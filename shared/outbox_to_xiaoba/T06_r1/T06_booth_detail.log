@@ -1,0 +1,12 @@
+00:02.124  blend            | Read blend: "/home/hatch/workspace/suizhonggang-toll-station/models/T05_lane_arrow.blend"
+/home/hatch/workspace/suizhonggang-toll-station/shared/inbox_from_xiaoba/T06_r1/01_add_booth_detail_r1.py:48: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+Info: Saved as "T06_booth_detail.blend"
+T06 MODEL SAVED {"stage": "T06_r1", "input_model": "models/T05_lane_arrow.blend", "output_model": "models/T06_booth_detail.blend", "render": "renders/T06_booth_service_detail_preview.png", "base_objects": 267, "added_mesh_objects": 18, "added_camera_objects": 1, "total_objects": 286, "detail_scope": ["aluminium service-window perimeter and mullions", "two transaction-shelf support brackets", "driver-facing card/ticket reader with screen and slot", "intercom housing, speaker grille and status lamp"], "dimension_status": "provisional, fitted to existing T03 booth geometry"}
+T06 DETAIL RENDER START
+02:39.724  render           | Saved: '/home/hatch/workspace/suizhonggang-toll-station/renders/T06_booth_service_detail_preview.png'
+T06 DETAIL RENDER SAVED /home/hatch/workspace/suizhonggang-toll-station/renders/T06_booth_service_detail_preview.png
+T06 COMPLETED
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit

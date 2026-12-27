@@ -1,0 +1,17 @@
+{
+  "stage": "T06_r1",
+  "input_model": "models/T05_lane_arrow.blend",
+  "output_model": "models/T06_booth_detail.blend",
+  "render": "renders/T06_booth_service_detail_preview.png",
+  "base_objects": 267,
+  "added_mesh_objects": 18,
+  "added_camera_objects": 1,
+  "total_objects": 286,
+  "detail_scope": [
+    "aluminium service-window perimeter and mullions",
+    "two transaction-shelf support brackets",
+    "driver-facing card/ticket reader with screen and slot",
+    "intercom housing, speaker grille and status lamp"
+  ],
+  "dimension_status": "provisional, fitted to existing T03 booth geometry"
+}
