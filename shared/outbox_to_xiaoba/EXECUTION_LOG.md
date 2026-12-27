@@ -1,0 +1,32 @@
+# 绥中港收费站三维建模执行记录
+
+## 任务协议（2026-12-27 用户下达）
+
+- 小八（ChatGPT 对话“联动业务系统建模”）是唯一技术负责人：定方案、查资料、设计模型、写完整 Blender Python 脚本与具体命令、分析结果、审查渲染、决定修改与验收。
+- Muse 仅作远程执行终端：与小八对话，在 Muse 自己的 Linux 环境执行小八给出的具体命令/代码/文件操作，返回真实输出、日志、文件与渲染截图；不自行设计方案、不改代码、不降精度、不省略步骤、不虚构结果。
+- 不操作用户本地 Windows/Mac，不调用 Workstation MCP；所有操作限 Muse 自己的 Linux 环境（项目目录内）。
+- 循环：汇报环境/状态 → 获取小八具体指令 → 实际执行 → 返回真实结果 → 获取下一步，直至小八明确宣布任务完成。用户不参与中间过程，只做最终视觉验收。
+- 指令不够具体时要求小八补全，不自行设计实现。
+- 额度保护：周额度剩余 ≤5% 时停止工作并通知用户（2026-12-27 用户规则）。启动时周额度已用 60%、剩余 40%，2026-12-30 11:07 HKT 重置。
+- 安全边界：执行前审查小八命令，仅在项目工作区内运行；涉及凭据、删除工作区外文件、对外发送、付费等超出授权的操作不执行，回报小八/用户。
+
+## 环境（2026-12-27 实测）
+
+- Blender：5.3.1（build 2026-12-08，hash 6dba84d904e6），已校验 SHA-256 并完成无界面 Cycles CPU 测试渲染。
+- Blender 路径：/home/hatch/workspace/tools/blender-current/blender
+- 系统：Ubuntu 24.04.5 LTS，Linux 7.0.0-58-generic，x86_64
+- CPU：AMD EPYC 9D25 126-Core Processor（本机分配 4 核）
+- 内存：7.8 GiB 总量（启动时可用约 1.5 GiB），Swap 1.0 GiB；无 GPU
+- 磁盘：/home/hatch 共 150G，可用约 148G
+- 系统 Python：3.12.3；Blender 内置 Python：3.13.13
+- 项目工作目录：/home/hatch/workspace/suizhonggang-toll-station（scripts/assets/models/renders/exports/logs）
+
+## 进度
+
+- 2026-12-27 22:33 HKT：任务启动，环境汇报待发送给小八，索取第一批可直接执行的命令及代码。
+- ChatGPT 对话：联动业务系统建模 https://chatgpt.com/g/g-p-6a4f55ac23b08191a34416edd4921a3f-li-hao-shen/c/6b2fb21b-e3fc-83ee-8289-d59c5b824237
+- 2026-12-27 22:36 HKT：环境汇报已发送一次，小八下达 T01（真实参考资料准备）。已原样创建并执行 scripts/01_prepare_references.py，日志 logs/T01_references.log。结果：脚本 Successful 1 / Failed 4；PDF 成功（5,767,958 字节，SHA-256 790aebab4917e1cbf9fa5f5ad24b866661a57624b83c7752aeec3ae9b76cd597），pdftotext 生成 351K 文本（9288 行，伴随 Adobe-GB1/SimSun 字体警告）。4 张照片文件已下载（570K–1.1M）但脚本校验报 Invalid JPEG signature；file 命令确认实际为 PNG 图像数据（约 1024×683），扩展名为 .jpg。未自行修复，待小八下一步指令。执行后内存可用约 1.0GiB，cgroup memory.max 为空，curl/pdftoppm/pdftotext/ffmpeg 均可用。
+- 2026-12-27 22:39 HKT：用户要求 Muse 与小八建立共享通信并商议。已建 shared/（inbox_from_xiaoba、outbox_to_xiaoba、archive、PROTOCOL.md、state.json），打包 shared-test-T01.zip（SHA-256 a526a8c85af04b84ecbd49e4e64806bc41af12e96072ffea90af2066169ad626），生成限时链接（2026-12-29 22:40 HKT 过期）发小八测试下载，并请其确认附件回传与 GitHub/云盘能力、选定通道。
+- 2026-12-27 22:40 HKT：用户表示“允许你所有的权限，后面不需要我审批”。项目范围内自主推进、不再逐项请示；仍不操作用户本地电脑、不调用 Workstation MCP，周额度剩余 ≤5% 停止。
+- 2026-12-27 22:41 HKT：用户提出通过 GitHub 共享，并表示可提供账号密码。已决定不用聊天传密码，改用 GitHub 官方 OAuth 连接 Muse；待用户完成连接并选择/新建仓库后，Muse 推送项目，小八一侧再接入同一仓库。
+- 2026-12-27 22:45 HKT：公开 GitHub 仓库已建成 https://github.com/3166962208/suizhonggang-toll-station （空仓库，默认分支 main）。首次推送文本文件（README、协议、状态、执行记录、脚本、日志、清单）；参考照片、PDF/手册文本、二进制包不进公开仓库，通过聊天附件/限时链接传递并记录哈希。

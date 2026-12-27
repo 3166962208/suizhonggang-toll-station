@@ -1,0 +1,43 @@
+[
+  {
+    "name": "station_aerial_oblique.jpg",
+    "url": "https://www.xinhuanet.com/photo/20250927/912ef4a3a20242e9976e83ffaff456f1/20250927912ef4a3a20242e9976e83ffaff456f1_20250927961c71ab4b0045aebc5d7ca0888235c5.jpg",
+    "path": "assets/references/station_aerial_oblique.jpg",
+    "status": "failed",
+    "error": "Invalid JPEG or PDF signature"
+  },
+  {
+    "name": "station_ground_front.jpg",
+    "url": "https://www.xinhuanet.com/photo/20250927/912ef4a3a20242e9976e83ffaff456f1/20250927912ef4a3a20242e9976e83ffaff456f1_202509277358f9f63444426582aa13b2c7a1c0e8.jpg",
+    "path": "assets/references/station_ground_front.jpg",
+    "status": "failed",
+    "error": "Invalid JPEG or PDF signature"
+  },
+  {
+    "name": "station_aerial_front.jpg",
+    "url": "https://www.xinhuanet.com/photo/20250927/912ef4a3a20242e9976e83ffaff456f1/20250927912ef4a3a20242e9976e83ffaff456f1_20250927c29edf25eb2b4a0f85e2a37fea35b64e.jpg",
+    "path": "assets/references/station_aerial_front.jpg",
+    "status": "failed",
+    "error": "Invalid JPEG or PDF signature"
+  },
+  {
+    "name": "station_ground_extra.jpg",
+    "url": "https://www.xinhuanet.com/photo/20250927/912ef4a3a20242e9976e83ffaff456f1/20250927912ef4a3a20242e9976e83ffaff456f1_202509277382dbc1176e46e79b7524235f8396e8.jpg",
+    "path": "assets/references/station_ground_extra.jpg",
+    "status": "failed",
+    "error": "Invalid JPEG or PDF signature"
+  },
+  {
+    "name": "liaoning_equipment_2024.pdf",
+    "url": "https://jtt.ln.gov.cn/jtt/xw/bmwj/2024042808380250155/2024042808375433963.pdf",
+    "path": "assets/references/liaoning_equipment_2024.pdf",
+    "status": "ok",
+    "size": 5767958,
+    "sha256": "790aebab4917e1cbf9fa5f5ad24b866661a57624b83c7752aeec3ae9b76cd597"
+  }
+]
+
+REFERENCE PREPARATION FINISHED
+Manifest: /home/hatch/workspace/suizhonggang-toll-station/assets/references/manifest.json
+Successful: 1
+Failed: 4
