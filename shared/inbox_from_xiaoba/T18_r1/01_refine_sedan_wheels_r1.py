@@ -1,20 +1,17 @@
 """T18 r1: replace only the four sedan wheel rims with a detailed 5-pair alloy design."""
 from pathlib import Path
 import bpy, bmesh, json, math
-
 SCRIPT = Path(__file__).resolve()
 ROOT = next((p for p in SCRIPT.parents if (p / "models").is_dir()), None)
 if ROOT is None: raise RuntimeError("Repository root not found")
 MODELS, RENDERS, LOGS = ROOT/"models", ROOT/"renders", ROOT/"logs"
 for folder in (MODELS, RENDERS, LOGS): folder.mkdir(parents=True, exist_ok=True)
-
 INPUT = MODELS/"T17_silver_sedan_prototype.blend"
 OUTPUT = MODELS/"T18_silver_sedan_wheels_refined.blend"
 RENDER = RENDERS/"T18_silver_sedan_wheels_preview.png"
 REPORT = LOGS/"T18_silver_sedan_wheels_report.json"
 if not INPUT.is_file() or Path(bpy.data.filepath).resolve() != INPUT.resolve():
     raise RuntimeError("Expected T17_silver_sedan_prototype.blend")
-
 scene = bpy.context.scene
 base_count = len(scene.objects)
 root = bpy.data.objects.get("T17_Silver_Sedan_Root")
@@ -22,22 +19,22 @@ review_camera = bpy.data.objects.get("T17_Vehicle_Review")
 overview_camera = scene.camera
 if root is None or review_camera is None or review_camera.type != "CAMERA":
     raise RuntimeError("T17 vehicle root or review camera missing")
-
 sides = (-1, 1)
 axles = (("Front", 1.36), ("Rear", -1.36))
-required = ["T17_Body_Shell", "T17_Cabin_Shell"]
-for axle, _ in axles:
-    for side in sides:
-        required += [f"T17_{axle}_Tire_{side}", f"T17_{axle}_Rim_{side}", f"T17_{axle}_Hub_{side}"]
+required = [
+    "T17_Body_Shell", "T17_Cabin_Shell",
+    "T17_Front_Tire_-1", "T17_Front_Rim_-1", "T17_Front_Hub_-1",
+    "T17_Front_Tire_1", "T17_Front_Rim_1", "T17_Front_Hub_1",
+    "T17_Rear_Tire_-1", "T17_Rear_Rim_-1", "T17_Rear_Hub_-1",
+    "T17_Rear_Tire_1", "T17_Rear_Rim_1", "T17_Rear_Hub_1"
+]
 missing = [name for name in required if bpy.data.objects.get(name) is None]
 if missing: raise RuntimeError("T17 actual-name validation failed: " + ", ".join(missing))
 if len(required) != 14: raise RuntimeError("Unexpected required-object list")
 if bpy.data.collections.get("31_T18_Wheel_Refinement"):
     raise RuntimeError("T18 collection already exists; refusing duplicate run")
-
 collection = bpy.data.collections.new("31_T18_Wheel_Refinement")
 scene.collection.children.link(collection)
-
 def material(name, color, roughness, metallic):
     mat = bpy.data.materials.get(name) or bpy.data.materials.new(name)
     mat.diffuse_color = (*color, 1.0)
@@ -47,12 +44,10 @@ def material(name, color, roughness, metallic):
     bsdf.inputs["Roughness"].default_value = roughness
     bsdf.inputs["Metallic"].default_value = metallic
     return mat
-
 alloy = material("T18_Aluminium_Alloy", (0.62,0.66,0.70), 0.22, 0.88)
 dark = material("T18_Brake_Rotor_Metal", (0.105,0.12,0.135), 0.42, 0.72)
 rubber = material("T18_Rim_Inner_Dark", (0.025,0.03,0.035), 0.5, 0.18)
 created, removed = [], []
-
 def finish_mesh(name, verts, faces, mat, loc, bevel=0.0):
     mesh = bpy.data.meshes.new(name+"_Mesh")
     mesh.from_pydata(verts, [], faces)
