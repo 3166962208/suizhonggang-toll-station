@@ -114,7 +114,7 @@ world=bpy.data.worlds.new("T38R3_Preview_World"); world.use_nodes=True
 bg=world.node_tree.nodes.get("Background")
 if bg: bg.inputs["Color"].default_value=(.72,.75,.78,1); bg.inputs["Strength"].default_value=.8
 try:
-    for obj in scene.objects: obj.hide_render=obj.name not in KEEP
+    for obj in scene.objects: obj.hide_render=(obj.name not in KEEP and obj not in (cam,sun))
     scene.camera=cam; scene.world=world; scene.render.engine="CYCLES"; scene.cycles.device="CPU"
     scene.cycles.samples=8; scene.cycles.use_denoising=False
     scene.render.threads_mode="FIXED"; scene.render.threads=2
