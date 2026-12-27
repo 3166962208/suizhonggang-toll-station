@@ -93,13 +93,15 @@ def cylinder_y(name, loc, radius, depth, mat, sides=32):
     faces += [tuple(reversed(range(sides))),tuple(range(sides,2*sides))]
     return add_mesh(name,verts,faces,mat,loc,0.002)
 
-# Remove only the six flat original grille/headlamp objects.
-for name in required[:9]:
+# Remove only the six flat original grille/headlamp objects; preserve bumper, plate and hood.
+old_fascia = ["T17_Front_Grille","T17_Grille_Slat_0.67","T17_Grille_Slat_0.72",
+              "T17_Grille_Slat_0.77","T17_Headlamp_-1","T17_Headlamp_1"]
+for name in old_fascia:
     obj = bpy.data.objects.get(name)
     if obj:
         bpy.data.objects.remove(obj,do_unlink=True)
         removed.append(name)
-if len(removed) != 9: raise RuntimeError(f"Expected 9 old fascia objects, removed {len(removed)}")
+if len(removed) != 6: raise RuntimeError(f"Expected 6 old fascia objects, removed {len(removed)}")
 
 # Recessed grille, four-piece satin frame, five horizontal slats and a generic badge.
 box("T21_Grille_Backplate",(0,2.268,0.72),(0.78,0.026,0.19),black,0.012)
