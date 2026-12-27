@@ -31,3 +31,11 @@
 - 2026-12-27 22:41 HKT：用户提出通过 GitHub 共享，并表示可提供账号密码。已决定不用聊天传密码，改用 GitHub 官方 OAuth 连接 Muse；待用户完成连接并选择/新建仓库后，Muse 推送项目，小八一侧再接入同一仓库。
 - 2026-12-27 22:45 HKT：公开 GitHub 仓库已建成 https://github.com/3166962208/suizhonggang-toll-station （空仓库，默认分支 main）。首次推送文本文件（README、协议、状态、执行记录、脚本、日志、清单）；参考照片、PDF/手册文本、二进制包不进公开仓库，通过聊天附件/限时链接传递并记录哈希。
 - 2026-12-27 22:56 HKT：与小八的浏览器调度在等待回复时被终止。已确认多条调度消息已发送、最近一条为 GitHub 仓库建成同步消息且小八正在生成回复；未取得完整回复，传文件测试（滑到底部上传 state.json）未完成。恢复时先滚到底部核对最新完整回复，避免重复发送。
+
+
+## T29 审查与 T30 下发（2026-12-28）
+
+- T29_r1 结果报告确认：输入 models/T28_silver_sedan_body_details_refined.blend，输出 models/T29_silver_sedan_materials_refined.blend；对象总数 490，未改变几何对象数量。渲染审查：玻璃、轮毂、金属饰条已有材质区分，但车身仍偏白模；决定保留 T29，不再继续单独打磨轿车，转向收费站主体设备。
+- 发现 T29_r1 的 outbox state.json 仍引用 models/T06_booth_detail.blend 和旧渲染图，属于过期状态字段；以 T29_silver_sedan_materials_report.json 的输入/输出路径为准，并修正共享根目录 shared/state.json。
+- T30_r1 已下发：非破坏性整站资产盘点与主视角基准渲染。输入 models/T29_silver_sedan_materials_refined.blend；不保存/修改 .blend；输出 logs/T30_station_asset_audit.json 与 renders/T30_station_overview.png，执行日志 logs/T30_station_asset_audit.log。脚本按对象名称做初步分类并导出坐标、尺寸、材质和世界包围盒；名称分类仅作盘点线索，不作为设备功能验收结论。
+- T30 文件：shared/inbox_from_xiaoba/T30_r1/01_audit_station_assets_r1.py（188 行）、shared/inbox_from_xiaoba/T30_r1/run_T30_r1.sh（16 行）。
