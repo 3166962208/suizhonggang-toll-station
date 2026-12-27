@@ -1,0 +1,177 @@
+{
+  "stage": "T26_r1",
+  "input_model": "models/T24_silver_sedan_window_trim.blend",
+  "output_model": "models/T26_silver_sedan_window_frames.blend",
+  "render": "renders/T26_silver_sedan_window_frames_preview.png",
+  "base_objects": 492,
+  "removed_count": 14,
+  "removed_objects": [
+    "T24_FrontWindow_Upper_-1",
+    "T24_FrontWindow_Lower_-1",
+    "T24_FrontWindow_A_-1",
+    "T24_RearWindow_Upper_-1",
+    "T24_RearWindow_Lower_-1",
+    "T24_RearWindow_C_-1",
+    "T24_FrontWindow_Upper_1",
+    "T24_FrontWindow_Lower_1",
+    "T24_FrontWindow_A_1",
+    "T24_RearWindow_Upper_1",
+    "T24_RearWindow_Lower_1",
+    "T24_RearWindow_C_1",
+    "T24_Windshield_Lower_Seal",
+    "T24_RearGlass_Lower_Seal"
+  ],
+  "added_count": 12,
+  "added_objects": [
+    "T26_Front_Windshield_Rubber_Seal",
+    "T26_Front_Windshield_Chrome_Trim",
+    "T26_Rear_Windshield_Rubber_Seal",
+    "T26_Rear_Windshield_Chrome_Trim",
+    "T26_Front_Side_Window_-1_Rubber_Seal",
+    "T26_Front_Side_Window_-1_Chrome_Trim",
+    "T26_Rear_Side_Window_-1_Rubber_Seal",
+    "T26_Rear_Side_Window_-1_Chrome_Trim",
+    "T26_Front_Side_Window_1_Rubber_Seal",
+    "T26_Front_Side_Window_1_Chrome_Trim",
+    "T26_Rear_Side_Window_1_Rubber_Seal",
+    "T26_Rear_Side_Window_1_Chrome_Trim"
+  ],
+  "total_objects": 490,
+  "window_source_vertices_world": {
+    "T17_Front_Windshield": [
+      [
+        -0.62,
+        -12.29,
+        1.02
+      ],
+      [
+        0.62,
+        -12.29,
+        1.02
+      ],
+      [
+        0.55,
+        -12.6,
+        1.44
+      ],
+      [
+        -0.55,
+        -12.6,
+        1.44
+      ]
+    ],
+    "T17_Rear_Windshield": [
+      [
+        -0.62,
+        -14.22,
+        1.02
+      ],
+      [
+        0.62,
+        -14.22,
+        1.02
+      ],
+      [
+        0.55,
+        -13.98,
+        1.44
+      ],
+      [
+        -0.55,
+        -13.98,
+        1.44
+      ]
+    ],
+    "T17_Front_Side_Window_-1": [
+      [
+        -0.746,
+        -12.38,
+        1.04
+      ],
+      [
+        -0.746,
+        -13.24,
+        1.04
+      ],
+      [
+        -0.63,
+        -13.24,
+        1.43
+      ],
+      [
+        -0.63,
+        -12.64,
+        1.43
+      ]
+    ],
+    "T17_Rear_Side_Window_-1": [
+      [
+        -0.746,
+        -13.36,
+        1.04
+      ],
+      [
+        -0.746,
+        -14.18,
+        1.04
+      ],
+      [
+        -0.63,
+        -13.96,
+        1.43
+      ],
+      [
+        -0.63,
+        -13.36,
+        1.43
+      ]
+    ],
+    "T17_Front_Side_Window_1": [
+      [
+        0.746,
+        -12.38,
+        1.04
+      ],
+      [
+        0.746,
+        -13.24,
+        1.04
+      ],
+      [
+        0.63,
+        -13.24,
+        1.43
+      ],
+      [
+        0.63,
+        -12.64,
+        1.43
+      ]
+    ],
+    "T17_Rear_Side_Window_1": [
+      [
+        0.746,
+        -13.36,
+        1.04
+      ],
+      [
+        0.746,
+        -14.18,
+        1.04
+      ],
+      [
+        0.63,
+        -13.96,
+        1.43
+      ],
+      [
+        0.63,
+        -13.36,
+        1.43
+      ]
+    ]
+  },
+  "rubber_offset": 0.006,
+  "chrome_offset": 0.016,
+  "validation_passed": true
+}
