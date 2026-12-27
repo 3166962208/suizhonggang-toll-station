@@ -18,12 +18,13 @@ for side in ("L","R"):
     expected.update("Column_"+side+"_Bolt_"+x+"_"+y for x in ("-0.3","0.3") for y in ("-0.3","0.3"))
     expected.update("Column_"+side+"_Cladding_%02d"%i for i in range(7))
 expected.update({"Truss_Upper_Chords","Truss_Lower_Chords","Truss_Diagonal_Webs","Truss_Node_Connectors",
-                 "Roof_Deck","Roof_Side_Edge_L","Roof_Side_Edge_R","Walkway_Column_L","Walkway_Column_R"})
+                 "Roof_Deck","Roof_Side_Edge_L","Roof_Side_Edge_R","Walkway_Column_L","Walkway_Column_R",
+                 "Walkway_Deck","Walkway_Foot_L","Walkway_Foot_R","Walkway_Rails"})
 expected.update("Roof_Standing_Seam_%02d"%i for i in range(21))
 canopy=sorted([o for o in scene.objects if o.name.startswith(("Column_","Truss_","Roof_","Walkway_"))],key=lambda o:o.name)
 names={o.name for o in canopy}
 missing=sorted(expected-names); unexpected=sorted(names-expected)
-if len(canopy)!=58 or missing or unexpected: raise RuntimeError("Canopy inventory mismatch: count=%d missing=%s unexpected=%s"%(len(canopy),missing,unexpected))
+if len(canopy)!=62 or missing or unexpected: raise RuntimeError("Canopy inventory mismatch: count=%d missing=%s unexpected=%s"%(len(canopy),missing,unexpected))
 if any(o.type!="MESH" for o in canopy): raise RuntimeError("Non-MESH object found in canopy inventory")
 
 def bounds(obj):
@@ -49,7 +50,10 @@ groups={
  "columns":[x for x in records if x["name"].startswith("Column_")],
  "truss":[x for x in records if x["name"].startswith("Truss_")],
  "roof":[x for x in records if x["name"].startswith("Roof_")],
- "walkway_columns":[x for x in records if x["name"].startswith("Walkway_")]}
+ "walkway_columns":[x for x in records if x["name"].startswith("Walkway_Column_")],
+ "walkway_deck":[x for x in records if x["name"]=="Walkway_Deck"],
+ "walkway_footings":[x for x in records if x["name"].startswith("Walkway_Foot_")],
+ "walkway_rails":[x for x in records if x["name"]=="Walkway_Rails"]}
 road_names=("Road_Main_Concrete","Shoulder_-1","Shoulder_1")
 road={n:bounds(bpy.data.objects[n]) for n in road_names if bpy.data.objects.get(n)}
 islands={o.name:bounds(o) for o in scene.objects if o.name.startswith("Island_") and o.type=="MESH"}
