@@ -1,0 +1,9 @@
+00:02.493  blend            | Read blend: "/home/hatch/workspace/suizhonggang-toll-station/models/T29_silver_sedan_materials_refined.blend"
+/home/hatch/workspace/suizhonggang-toll-station/shared/inbox_from_xiaoba/T31_r1/01_refine_barrier_gate_r1.py:35: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+01:57.149  render           | Saved: '/home/hatch/workspace/suizhonggang-toll-station/renders/T31_barrier_gate_preview.png'
+Info: Saved as "T31_barrier_gate_refined.blend"
+T31 RESULT {"added_objects": 22, "total_objects": 512, "total_mesh_objects": 473, "render_ok": true, "model_saved": true, "validation_passed": true}
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit
