@@ -39,3 +39,8 @@
 - 发现 T29_r1 的 outbox state.json 仍引用 models/T06_booth_detail.blend 和旧渲染图，属于过期状态字段；以 T29_silver_sedan_materials_report.json 的输入/输出路径为准，并修正共享根目录 shared/state.json。
 - T30_r1 已下发：非破坏性整站资产盘点与主视角基准渲染。输入 models/T29_silver_sedan_materials_refined.blend；不保存/修改 .blend；输出 logs/T30_station_asset_audit.json 与 renders/T30_station_overview.png，执行日志 logs/T30_station_asset_audit.log。脚本按对象名称做初步分类并导出坐标、尺寸、材质和世界包围盒；名称分类仅作盘点线索，不作为设备功能验收结论。
 - T30 文件：shared/inbox_from_xiaoba/T30_r1/01_audit_station_assets_r1.py（188 行）、shared/inbox_from_xiaoba/T30_r1/run_T30_r1.sh（16 行）。
+
+
+- 2026-12-28：T30_r1 审查通过（退出码0，490对象/451网格）。鸟瞰图确认当前为单车道收费站初步场景。T30 审计定位到既有栏杆机完整基础对象：Barrier_T03_Root、Motor_Pedestal、Motor_Cap、Hinge、Arm_White、5段红色条纹、End_Cap；共11对象（含Empty根节点）。其世界坐标范围约 x[-2.81,1.75]、y[2.82,3.58]、z[0.25,1.49]。T30 的 other=125 并非全部缺失设备，样本包含路肩、伸缩缝、车道虚线、顶棚饰面等名称未分类对象，后续资产盘点需完善分类规则。
+- 2026-12-28：下发 T31_r1 栏杆机精细化，输入仍为 models/T29_silver_sedan_materials_refined.blend（T30 不改模型）。采用原有 T03 栏杆机，不重复创建栏杆臂，不移动原始设备；新增22个细节网格：底座裙边、检修门/把手/锁/螺栓、散热槽、状态指示灯、横向铰轴/法兰及栏杆臂根部套箍。输出 models/T31_barrier_gate_refined.blend、renders/T31_barrier_gate_preview.png、logs/T31_barrier_gate_report.json、logs/T31_barrier_gate.log。
+- T31 GitHub 文件：shared/inbox_from_xiaoba/T31_r1/01_refine_barrier_gate_r1.py（166行，最终内容提交 13bcf6aede4b9c711ac2a5ea8253f34677a4cf75）；shared/inbox_from_xiaoba/T31_r1/run_T31_r1.sh（14行，提交 a31be4776f7cff7915b4a542ee1efc82f60d5bc9）。脚本已回读核对输入/输出路径、基础对象存在性检查及22对象数量校验；等待 Muse 执行与视觉回传。
