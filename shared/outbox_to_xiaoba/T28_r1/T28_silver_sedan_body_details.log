@@ -1,0 +1,7 @@
+00:02.337  blend            | Read blend: "/home/hatch/workspace/suizhonggang-toll-station/models/T27_silver_sedan_body_lines_corrected.blend"
+02:03.952  render           | Saved: '/home/hatch/workspace/suizhonggang-toll-station/renders/T28_sedan_body_details_preview.png'
+Info: Saved as "T28_silver_sedan_body_details_refined.blend"
+T28 COMPLETED {"stage": "T28_r1", "input_model": "models/T27_silver_sedan_body_lines_corrected.blend", "output_model": "models/T28_silver_sedan_body_details_refined.blend", "render": "renders/T28_sedan_body_details_preview.png", "base_objects": 490, "total_objects": 490, "updated_objects": ["T23_FrontDoor_Gap_L", "T23_RearDoor_Gap_L", "T23_B_Pillar_L", "T23_FrontHandle_L", "T23_RearHandle_L", "T23_HoodSide_Gap_L", "T23_FrontDoor_Gap_R", "T23_RearDoor_Gap_R", "T23_B_Pillar_R", "T23_FrontHandle_R", "T23_RearHandle_R", "T23_HoodSide_Gap_R", "T23_Hood_Front_Gap", "T23_Trunk_Gap"], "updated_count": 14, "validation_passed": true}
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit
