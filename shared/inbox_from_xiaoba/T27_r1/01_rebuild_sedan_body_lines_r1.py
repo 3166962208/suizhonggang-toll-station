@@ -64,6 +64,8 @@ gap_mat = get_material("T23_Gap_Black", (0.012, 0.016, 0.020), 0.05, 0.55)
 pillar_mat = get_material("T23_BTrim_Black", (0.025, 0.030, 0.036), 0.12, 0.38)
 handle_mat = get_material("T23_Handle_Silver", (0.62, 0.67, 0.72), 0.72, 0.25)
 
+created = []
+
 def add_box(name, center, size, mat):
     x, y, z = center
     hx, hy, hz = (v / 2.0 for v in size)
@@ -81,6 +83,7 @@ def add_box(name, center, size, mat):
     collection.objects.link(obj)
     obj["generated_by"] = "T27_r1"
     obj["coordinate_space"] = "world"
+    created.append(obj)
     return obj
 
 body, hood, trunk = (src[n] for n in ("T17_Body_Shell","T17_Hood","T17_Trunk_Lid"))
