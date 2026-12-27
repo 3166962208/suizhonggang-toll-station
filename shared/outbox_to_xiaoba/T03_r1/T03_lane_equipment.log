@@ -1,0 +1,12 @@
+00:02.489  blend            | Read blend: "/home/hatch/workspace/suizhonggang-toll-station/models/T02_lane_foundation.blend"
+/home/hatch/workspace/suizhonggang-toll-station/shared/inbox_from_xiaoba/T03_r1/01_add_lane_equipment_r1.py:63: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+Info: Saved as "T03_lane_equipment.blend"
+T03 MODEL SAVED {"stage": "T03_r1", "input_model": "models/T02_lane_foundation.blend", "output_model": "models/T03_lane_equipment.blend", "render": "renders/T03_lane_equipment_preview.png", "base_objects": 158, "added_objects": 105, "added_mesh_objects": 98, "total_objects": 265, "total_mesh_objects": 253, "added_vertices": 1840, "required_object_check": "passed", "missing_required_objects": [], "equipment": ["toll booth with driver-facing window and crash frame", "ATS/self-service terminal", "lowered barrier gate with red-white stripes", "fee display", "LPR camera pole", "suspended ETC readers and lane indicator", "reflective delineator posts"], "parameters_m": {"island_center_x": 2.5, "island_width": 1.5, "island_top": 0.25, "lane_width": 3.5, "truss_bottom": 5.9, "booth_y": -3.5, "ats_y": -3.5, "barrier_y": 3.2, "fee_display_y": -6.0, "lpr_y": -1.8}, "dimension_status": "provisional, no surveyed dimensions"}
+T03 RENDER START
+01:10.722  render           | Saved: '/home/hatch/workspace/suizhonggang-toll-station/renders/T03_lane_equipment_preview.png'
+T03 RENDER SAVED /home/hatch/workspace/suizhonggang-toll-station/renders/T03_lane_equipment_preview.png
+T03 COMPLETED
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit

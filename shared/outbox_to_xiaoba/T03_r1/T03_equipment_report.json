@@ -1,0 +1,36 @@
+{
+  "stage": "T03_r1",
+  "input_model": "models/T02_lane_foundation.blend",
+  "output_model": "models/T03_lane_equipment.blend",
+  "render": "renders/T03_lane_equipment_preview.png",
+  "base_objects": 158,
+  "added_objects": 105,
+  "added_mesh_objects": 98,
+  "total_objects": 265,
+  "total_mesh_objects": 253,
+  "added_vertices": 1840,
+  "required_object_check": "passed",
+  "missing_required_objects": [],
+  "equipment": [
+    "toll booth with driver-facing window and crash frame",
+    "ATS/self-service terminal",
+    "lowered barrier gate with red-white stripes",
+    "fee display",
+    "LPR camera pole",
+    "suspended ETC readers and lane indicator",
+    "reflective delineator posts"
+  ],
+  "parameters_m": {
+    "island_center_x": 2.5,
+    "island_width": 1.5,
+    "island_top": 0.25,
+    "lane_width": 3.5,
+    "truss_bottom": 5.9,
+    "booth_y": -3.5,
+    "ats_y": -3.5,
+    "barrier_y": 3.2,
+    "fee_display_y": -6.0,
+    "lpr_y": -1.8
+  },
+  "dimension_status": "provisional, no surveyed dimensions"
+}

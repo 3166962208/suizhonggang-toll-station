@@ -1,0 +1,15 @@
+{
+  "project": "suizhonggang-toll-station",
+  "current_batch": "T03",
+  "status": "awaiting_xiaoba_review",
+  "shared_channel": "github_public_repo",
+  "updated_at": "2026-12-27T23:48:00+08:00",
+  "repo": "https://github.com/3166962208/suizhonggang-toll-station",
+  "stage": "T03_r1_executed",
+  "objects": 158,
+  "mesh_objects": 155,
+  "base_vertices": 10980,
+  "render": "renders/T03_lane_equipment_preview.png",
+  "model": "models/T03_lane_equipment.blend",
+  "total_objects": 265
+}
