@@ -114,7 +114,7 @@ finally:
     scene.cycles.device=old["device"]; scene.cycles.use_denoising=old["denoise"]
     bpy.data.objects.remove(cam,do_unlink=True); bpy.data.objects.remove(sun,do_unlink=True)
     bpy.data.cameras.remove(cam_data); bpy.data.lights.remove(sun_data); bpy.data.worlds.remove(world)
-audit["validation_passed"]=audit["geometry_audit_passed"] and audit["preview_ok"] and len(scene.objects)==784
+audit["validation_passed"]=audit["geometry_audit_passed"] and audit["preview_ok"] and len(scene.objects)==784 and sum(o.type=="MESH" for o in scene.objects)==745
 REP.write_text(json.dumps(audit,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 print("T38 R4D1 RESULT",json.dumps({"lower_chord_bounds":lb,"left_overhang":left_overhang,
  "right_overhang":right_overhang,"end_asymmetry":audit["lower_chord_end_asymmetry_m"],
