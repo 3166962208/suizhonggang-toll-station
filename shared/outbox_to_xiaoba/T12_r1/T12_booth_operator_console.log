@@ -1,0 +1,14 @@
+00:02.497  blend            | Read blend: "/home/hatch/workspace/suizhonggang-toll-station/models/T11_booth_operator_console.blend"
+/home/hatch/workspace/suizhonggang-toll-station/shared/inbox_from_xiaoba/T12_r1/01_refine_operator_console_r1.py:58: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  key_mat.use_nodes = True
+/home/hatch/workspace/suizhonggang-toll-station/shared/inbox_from_xiaoba/T12_r1/01_refine_operator_console_r1.py:69: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  space_mat.use_nodes = True
+Info: Saved as "T12_booth_operator_console_refined.blend"
+T12 MODEL SAVED {"stage": "T12_r1", "input_model": "models/T11_booth_operator_console.blend", "output_model": "models/T12_booth_operator_console_refined.blend", "render": "renders/T12_booth_operator_console_preview.png", "base_objects": 307, "removed_objects": ["T11_Keyboard_Key_Row_01", "T11_Keyboard_Key_Row_02", "T11_Keyboard_Key_Row_03"], "added_objects": ["T12_Keyboard_Keycaps", "T12_Keyboard_Spacebar"], "keyboard_key_count": 32, "camera": "T11_Interior_Review", "camera_location": [-1.9900000095367432, -3.4800000190734863, 1.8200000524520874], "camera_target": [-2.319999933242798, -3.619999885559082, 1.5700000524520874], "camera_lens_mm": 24.0, "total_objects": 306, "geometry_validation_passed": true}
+T12 INTERIOR RENDER START
+03:01.110  render           | Saved: '/home/hatch/workspace/suizhonggang-toll-station/renders/T12_booth_operator_console_preview.png'
+T12 RENDER SAVED /home/hatch/workspace/suizhonggang-toll-station/renders/T12_booth_operator_console_preview.png
+T12 COMPLETED
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit
