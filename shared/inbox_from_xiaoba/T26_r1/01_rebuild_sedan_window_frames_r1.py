@@ -101,11 +101,11 @@ for name in WINDOWS:
     if normal.dot(axis) < 0:
         normal.negate()
     source_geometry[name] = [[round(v.x, 5), round(v.y, 5), round(v.z, 5)] for v in points]
-    make_outline("T26_" + name.replace("T17_", "") + "_Rubber_Seal",
-                 points, rubber, 0.010, normal * 0.006)
-    make_outline("T26_" + name.replace("T17_", "") + "_Chrome_Trim",
-                 points, chrome, 0.0035, normal * 0.016)
-    created.extend([collection.objects[-2].name, collection.objects[-1].name])
+    rubber_obj = make_outline("T26_" + name.replace("T17_", "") + "_Rubber_Seal",
+                               points, rubber, 0.010, normal * 0.006)
+    chrome_obj = make_outline("T26_" + name.replace("T17_", "") + "_Chrome_Trim",
+                              points, chrome, 0.0035, normal * 0.016)
+    created.extend([rubber_obj.name, chrome_obj.name])
 
 if len(created) != 12 or any(bpy.data.objects.get(n) is None for n in created):
     raise RuntimeError("T26 frame creation validation failed")
