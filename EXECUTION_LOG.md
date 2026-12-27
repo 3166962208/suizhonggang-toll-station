@@ -82,3 +82,5 @@
 - T38拆分：T38_r1只读审计现有模型及8车道坐标方案，并用Workbench输出低成本俯视布局预览，不保存/修改Blend；T38_r2扩展道路与路肩基底；T38_r3创建其余收费岛与标线；T38_r4扩展/重构雨棚结构。T39再做多车道设备集成，避免在T38复制全部设备。
 - T38资源约束：Muse环境7.8GiB RAM、无GPU。每个Python脚本不超过200行；每批只增加必要结构网格，不复制679对象全场景；优先共享材质、低多边形、后台单进程；布局审计用Workbench低分辨率，Cycles只用于最终渲染。
 - T38_r1 GitHub：shared/inbox_from_xiaoba/T38_r1/01_audit_multilane_layout_r1.py（133行，提交 f77e9cd617111db724a176c2a939e8be0d23cdc3）；shared/inbox_from_xiaoba/T38_r1/run_T38_r1.sh（15行，提交 6712b9312363b16f35bb0bc7cec1873525533e71）。等待Muse执行，回传 logs/T38_r1_lane_layout_audit.json、renders/T38_r1_lane_layout_preview.png 和日志；通过后再下发T38_r2。
+
+- T38_r1首次执行失败（2026-12-28）：退出码134，日志仅出现Vulkan初始化警告及缺少libEGL.so.1；根因是使用BLENDER_WORKBENCH触发图形后端初始化，且原脚本在渲染后才写JSON。已修正：预览改Cycles CPU，8 samples、70%分辨率、2线程、关闭降噪；为预览几何显式创建/复用材质并增加Sun/World照明；在启动渲染前先写入审计JSON（geometry_audit_passed=true、preview_status=pending），渲染成功/失败后再更新状态。即使渲染进程崩溃，坐标审计JSON仍应保留。模型仍只读，不保存Blend。新脚本 shared/inbox_from_xiaoba/T38_r1/01_audit_multilane_layout_r1.py（171行，commit 3ad6c3981fbe06dcf534bdce13d65c328d6de985）；新执行入口 shared/inbox_from_xiaoba/T38_r1/run_T38_r1.sh（31行，commit fa80f8be81b91e5c0f47c8921b146537a98c9092），会捕获Blender退出码并先检查审计JSON是否保留。等待Muse重新单文件下载并执行。
