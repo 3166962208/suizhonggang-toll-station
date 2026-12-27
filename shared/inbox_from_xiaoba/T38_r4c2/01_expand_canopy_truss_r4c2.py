@@ -60,7 +60,7 @@ def expand_object(obj):
           "minx":min(p.x for p in pts),"maxx":max(p.x for p in pts)})
     new_mesh=src.copy(); new_mesh.name=obj.name+"_ExpandedData"
     bm=bmesh.new(); bm.from_mesh(new_mesh)
-    bm.verts.ensure_lookup_table(); bm.edges.ensure_lookup_table(); bm.faces.ensure_lookup_table()
+    bm.verts.ensure_lookup_table(); bm.verts.index_update(); bm.edges.ensure_lookup_table(); bm.faces.ensure_lookup_table()
     if len(bm.verts)!=src_count: raise RuntimeError("BMesh vertex inventory mismatch: "+obj.name)
     geom=[{"verts":[],"edges":[],"faces":[]} for _ in comps]
     for v in bm.verts: geom[comp_of[v.index]]["verts"].append(v)
@@ -144,8 +144,10 @@ bg=world.node_tree.nodes.get("Background")
 if bg: bg.inputs["Color"].default_value=(.72,.75,.78,1); bg.inputs["Strength"].default_value=.8
 try:
     for o in scene.objects:
-        o.hide_render=not o.name.startswith(("Road_Main_Concrete","Shoulder_","Island_","Column_","Truss_","Walkway_"))
-        if o.name.startswith("Roof_"): o.hide_render=True
+        if o.name in (cam.name,sun.name): o.hide_render=False
+        else:
+            o.hide_render=not o.name.startswith(("Road_Main_Concrete","Shoulder_","Island_","Column_","Truss_","Walkway_"))
+            if o.name.startswith("Roof_"): o.hide_render=True
     scene.camera=cam; scene.world=world; scene.render.engine="CYCLES"; scene.cycles.device="CPU"
     scene.cycles.samples=8; scene.cycles.use_denoising=False
     scene.render.threads_mode="FIXED"; scene.render.threads=2
