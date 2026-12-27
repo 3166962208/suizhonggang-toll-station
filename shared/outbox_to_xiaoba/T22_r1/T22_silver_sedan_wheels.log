@@ -1,0 +1,12 @@
+00:02.462  blend            | Read blend: "/home/hatch/workspace/suizhonggang-toll-station/models/T21_silver_sedan_front_refined.blend"
+/home/hatch/workspace/suizhonggang-toll-station/shared/inbox_from_xiaoba/T22_r1/01_refine_sedan_wheels_r1.py:68: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+Traceback (most recent call last):
+  File "/home/hatch/workspace/suizhonggang-toll-station/shared/inbox_from_xiaoba/T22_r1/01_refine_sedan_wheels_r1.py", line 304, in <module>
+    raise RuntimeError(f"Expected 86 new objects, created {len(created)}")
+RuntimeError: Expected 86 new objects, created 84
+
+Error: script failed, file: '/home/hatch/workspace/suizhonggang-toll-station/shared/inbox_from_xiaoba/T22_r1/01_refine_sedan_wheels_r1.py', exiting.
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit
