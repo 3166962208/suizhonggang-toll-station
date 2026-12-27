@@ -112,6 +112,8 @@ for obj in mesh_objects:
     frame_points.extend([lo, hi])
 if not frame_points:
     raise RuntimeError("No elevated mesh geometry available for overview framing")
+REPORT.parent.mkdir(parents=True, exist_ok=True)
+RENDER.parent.mkdir(parents=True, exist_ok=True)
 
 bmin = [min(p[i] for p in frame_points) for i in range(3)]
 bmax = [max(p[i] for p in frame_points) for i in range(3)]
