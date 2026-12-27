@@ -18,13 +18,10 @@ if not INPUT.is_file() or Path(bpy.data.filepath).resolve() != INPUT.resolve():
 scene = bpy.context.scene
 overview_camera = scene.camera
 base_count = len(scene.objects)
-required = ["T04_Vehicle_Stop_Line", "T05_Lane_Forward_Arrow",
-            "Barrier_Arm_White", "T03_Review_Oblique"]
+required = ["T04_Vehicle_Stop_Line","T05_Lane_Forward_Arrow","Barrier_Arm_White","T03_Review_Oblique"]
 missing = [n for n in required if bpy.data.objects.get(n) is None]
-if missing:
-    raise RuntimeError("Missing lane foundation objects: " + ", ".join(missing))
-if bpy.data.collections.get("30_T17_Vehicle_Prototype"):
-    raise RuntimeError("T17 collection already exists; refusing duplicate run")
+if missing: raise RuntimeError("Missing lane foundation objects: " + ", ".join(missing))
+if bpy.data.collections.get("30_T17_Vehicle_Prototype"): raise RuntimeError("T17 collection already exists; refusing duplicate run")
 collection = bpy.data.collections.new("30_T17_Vehicle_Prototype")
 scene.collection.children.link(collection)
 root = bpy.data.objects.new("T17_Silver_Sedan_Root", None)
@@ -42,8 +39,7 @@ def material(name, color, roughness, metallic=0.0, emission=None):
     if emission:
         socket = "Emission Color" if "Emission Color" in bsdf.inputs else "Emission"
         bsdf.inputs[socket].default_value = (*emission, 1.0)
-        if "Emission Strength" in bsdf.inputs:
-            bsdf.inputs["Emission Strength"].default_value = 1.4
+        if "Emission Strength" in bsdf.inputs: bsdf.inputs["Emission Strength"].default_value = 1.4
     return mat
 silver = material("T17_Pearl_Silver_Paint", (0.48, 0.53, 0.58), 0.24, 0.72)
 dark = material("T17_Gloss_Black_Trim", (0.018, 0.024, 0.031), 0.28, 0.35)
@@ -69,10 +65,8 @@ def mesh_object(name, vertices, faces, mat, bevel=0.0):
     return obj
 def box(name, loc, dims, mat, bevel=0.0):
     x, y, z = (v * 0.5 for v in dims)
-    verts = [(-x,-y,-z),(x,-y,-z),(x,y,-z),(-x,y,-z),
-             (-x,-y,z),(x,-y,z),(x,y,z),(-x,y,z)]
-    faces = [(0,3,2,1),(4,5,6,7),(0,1,5,4),
-             (1,2,6,5),(2,3,7,6),(3,0,4,7)]
+    verts = [(-x,-y,-z),(x,-y,-z),(x,y,-z),(-x,y,-z),(-x,-y,z),(x,-y,z),(x,y,z),(-x,y,z)]
+    faces = [(0,3,2,1),(4,5,6,7),(0,1,5,4),(1,2,6,5),(2,3,7,6),(3,0,4,7)]
     obj = mesh_object(name, verts, faces, mat, bevel)
     obj.location = loc
     return obj
@@ -119,16 +113,12 @@ cabin_faces = [(0,1,2,3),(4,7,6,5),(0,4,5,1),(1,5,6,2),(2,6,7,3),(3,7,4,0)]
 mesh_object("T17_Cabin_Shell", bottom + top, cabin_faces, silver, 0.025)
 box("T17_Roof", (0,-0.10,1.49), (1.30,1.48,0.10), silver, 0.08)
 # Glazing: front/rear windscreens and four side panes.
-quad("T17_Front_Windshield", [(-0.62,0.91,1.02),(0.62,0.91,1.02),
-    (0.55,0.60,1.44),(-0.55,0.60,1.44)], glass)
-quad("T17_Rear_Windshield", [(-0.62,-1.02,1.02),(0.62,-1.02,1.02),
-    (0.55,-0.78,1.44),(-0.55,-0.78,1.44)], glass)
+quad("T17_Front_Windshield", [(-0.62,0.91,1.02),(0.62,0.91,1.02),(0.55,0.60,1.44),(-0.55,0.60,1.44)], glass)
+quad("T17_Rear_Windshield", [(-0.62,-1.02,1.02),(0.62,-1.02,1.02),(0.55,-0.78,1.44),(-0.55,-0.78,1.44)], glass)
 for side in (-1,1):
     x = side * 0.746
-    quad("T17_Front_Side_Window_%s" % side,
-         [(x,0.82,1.04),(x,-0.04,1.04),(side*0.63,-0.04,1.43),(side*0.63,0.56,1.43)], glass)
-    quad("T17_Rear_Side_Window_%s" % side,
-         [(x,-0.16,1.04),(x,-0.98,1.04),(side*0.63,-0.76,1.43),(side*0.63,-0.16,1.43)], glass)
+    quad("T17_Front_Side_Window_%s" % side, [(x,0.82,1.04),(x,-0.04,1.04),(side*0.63,-0.04,1.43),(side*0.63,0.56,1.43)], glass)
+    quad("T17_Rear_Side_Window_%s" % side, [(x,-0.16,1.04),(x,-0.98,1.04),(side*0.63,-0.76,1.43),(side*0.63,-0.16,1.43)], glass)
     tube("T17_A_Pillar_%s" % side, (side*0.75,0.91,1.00), (side*0.62,0.58,1.49), 0.035, silver)
     tube("T17_B_Pillar_%s" % side, (side*0.75,-0.10,1.00), (side*0.62,-0.10,1.49), 0.038, dark)
     tube("T17_C_Pillar_%s" % side, (side*0.75,-1.02,1.00), (side*0.62,-0.78,1.49), 0.035, silver)
@@ -184,24 +174,16 @@ scene.render.image_settings.file_format = "PNG"
 scene.render.resolution_x, scene.render.resolution_y = 900, 675
 scene.render.resolution_percentage = 100
 report = {
-    "stage": "T17_r1",
-    "input_model": "models/T16_booth_operator_console_visibility_fixed.blend",
-    "output_model": "models/T17_silver_sedan_prototype.blend",
-    "render": "renders/T17_silver_sedan_preview.png",
-    "base_objects": base_count,
-    "vehicle_mesh_objects": len(parts),
-    "added_objects": len(parts) + 3,
-    "total_objects": len(scene.objects),
-    "vehicle": "silver passenger sedan, front facing +Y toward toll canopy",
-    "vehicle_center_m": [0.0,-13.2,0.0],
-    "actual_bounding_dimensions_m": {"length":round(actual_length,3),"width":round(actual_width,3),"height":round(actual_height,3)},
-    "lane_width_m": 3.5,
-    "side_clearance_m": round((3.5-actual_width)/2,3),
-    "arrow_center_y_m": -7.2,
-    "front_to_arrow_gap_m": round((-7.2-1.775)-ymax,3),
-    "review_camera": cam.name,
-    "geometry_validation_passed": True,
-    "dimension_status": "provisional photo-based vehicle proportions; not surveyed",
+    "stage":"T17_r1", "input_model":"models/T16_booth_operator_console_visibility_fixed.blend",
+    "output_model":"models/T17_silver_sedan_prototype.blend", "render":"renders/T17_silver_sedan_preview.png",
+    "base_objects":base_count, "vehicle_mesh_objects":len(parts), "added_objects":len(parts)+3,
+    "total_objects":len(scene.objects), "vehicle":"silver passenger sedan, front facing +Y toward toll canopy",
+    "vehicle_center_m":[0.0,-13.2,0.0],
+    "actual_bounding_dimensions_m":{"length":round(actual_length,3),"width":round(actual_width,3),"height":round(actual_height,3)},
+    "lane_width_m":3.5, "side_clearance_m":round((3.5-actual_width)/2,3),
+    "arrow_center_y_m":-7.2, "front_to_arrow_gap_m":round((-7.2-1.775)-ymax,3),
+    "review_camera":cam.name, "geometry_validation_passed":True,
+    "dimension_status":"provisional photo-based vehicle proportions; not surveyed",
 }
 REPORT.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 scene.camera = overview_camera
