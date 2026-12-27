@@ -1,0 +1,44 @@
+{
+  "stage": "T13_r1",
+  "input_model": "models/T12_booth_operator_console_refined.blend",
+  "output_model": "models/T13_booth_operator_console_review.blend",
+  "render": "renders/T13_booth_operator_console_preview.png",
+  "base_objects": 306,
+  "added_objects": [
+    "T13_Interior_Review",
+    "T13_Console_Fill"
+  ],
+  "added_mesh_objects": 0,
+  "added_camera_objects": 1,
+  "added_light_objects": 1,
+  "total_objects": 308,
+  "display_center": [
+    -2.2820000648498535,
+    -3.619999885559082,
+    1.5800000429153442
+  ],
+  "keyboard_center": [
+    -2.509999990463257,
+    -3.380000114440918,
+    1.4219999313354492
+  ],
+  "mouse_center": [
+    -2.379999876022339,
+    -3.200000047683716,
+    1.4240000247955322
+  ],
+  "camera_location": [
+    -1.7799999713897705,
+    -3.9600000381469727,
+    1.8600000143051147
+  ],
+  "camera_target": [
+    -2.3673598766326904,
+    -3.5047998428344727,
+    1.5137999057769775
+  ],
+  "camera_lens_mm": 32.0,
+  "fill_light_energy_w": 115.0,
+  "geometry_modified": false,
+  "geometry_validation_passed": true
+}
