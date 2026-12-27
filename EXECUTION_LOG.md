@@ -128,3 +128,5 @@
 
 - 2026-12-28：T38_r4c2 桁架扩展验收通过。Muse退出码0；报告`shared/outbox_to_xiaoba/T38_r4c2/T38_r4c2_truss_report.json`确认`validation_passed=true`，场景对象784/网格745不变。四个桁架网格按10m模块重复扩展，最终X约[-24.44,18.82]，Y/Z尺寸及原材质/面材质索引保留；下弦杆与九组立柱中心对齐误差均为0。预览显示九组立柱上方形成连续桁架网格。当前模型`models/T38_r4c2_canopy_truss_expanded.blend`。
 - T38_r4c3 已下发屋面扩展：将`Roof_Deck`由10.24m扩展至44m，中心X=-2.5，目标X[-24.5,19.5]，Y/Z保持原值；左右侧边梁分别移至X=-24.5/19.5边界；将原21个直立锁边对象分配承载88条锁边，沿宽度均匀排布，节距约0.503m。保留原24个屋面对象、场景784对象/745网格、材质槽、Bevel/Weighted Normal修改器和对象变换，不新增对象。输入`models/T38_r4c2_canopy_truss_expanded.blend`；输出`models/T38_r4c3_canopy_roof_expanded.blend`、报告`logs/T38_r4c3_roof_report.json`、预览`renders/T38_r4c3_roof_preview.png`、日志`logs/T38_r4c3_roof.log`。Python`shared/inbox_from_xiaoba/T38_r4c3/01_expand_canopy_roof_r4c3.py`（164行，最新提交`05fa951a4be53dc0448a51f0c3ae247ed40362a8`）；Runner`shared/inbox_from_xiaoba/T38_r4c3/run_T38_r4c3.sh`（21行，提交`ed13dc7a68f2ae8cc4879b3f3fd311af5693fc77`）。Cycles CPU 8 samples/50%/2线程。等待Muse执行与预览验收。
+
+- T38_r4c2后续观察项：报告中`Truss_Lower_Chords`最终X范围[-24.423,17.548]，相对雨棚中心-2.5m略显不对称；`Truss_Upper_Chords`范围[-23.797,18.797]则基本对称。九组立柱对齐误差均为0，整批几何验证通过，因此不阻塞r4c3；屋面预览验收时重点观察右侧外端下弦杆终止位置，如确认缺少悬挑/连接段，再单独下发小修复批次。
