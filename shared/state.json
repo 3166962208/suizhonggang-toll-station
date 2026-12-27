@@ -1,12 +1,12 @@
 {
   "project": "suizhonggang-toll-station",
-  "current_batch": "T37_r2",
-  "last_completed_batch": "T36",
+  "current_batch": "T38_r1",
+  "last_completed_batch": "T37_r2",
   "status": "dispatched_waiting_muse_execution",
   "shared_channel": "github_public_repo",
-  "current_model": "models/T37_pavement_markings_refined.blend",
-  "next_action": "Use the existing runner: bash shared/inbox_from_xiaoba/T37_r2/run_T37_r2.sh. The updated 134-line Python script is at shared/inbox_from_xiaoba/T37_r2/01_correct_pavement_markings_r2.py (commit b57d7e9b1daaf52848c015e3e10afcc1dfb19390). Return the r2 report, both ground-level previews, execution log and corrected blend.",
-  "updated_at": "2026-12-28T05:05:00+08:00",
+  "current_model": "models/T37_pavement_markings_corrected.blend",
+  "next_action": "Download the two T38_r1 files individually and run bash shared/inbox_from_xiaoba/T38_r1/run_T38_r1.sh. Return logs/T38_r1_lane_layout_audit.json, renders/T38_r1_lane_layout_preview.png and logs/T38_r1_lane_layout_audit.log. This is read-only and must not save or modify the blend. If the layout audit passes, proceed to T38_r2 road/shoulder expansion.",
+  "updated_at": "2026-12-28T06:00:00+08:00",
   "repo": "https://github.com/3166962208/suizhonggang-toll-station",
-  "note": "T36 accepted: 36 meshes added; 679 objects/640 meshes. T37 r1 not accepted. First T37 r2 attempt failed before model/render creation because r1 had removed three original material datablocks. Updated T37 r2 script uses materials present in the actual T37 input blend: Road_Main_Concrete=Concrete_Island, Shoulder_-1/1=T37_Shoulder, 12 White_Dash=Worn_White_Paint, 6 Chevron=Road_Ochre_Paint, stop line=Worn_White_Paint, forward arrow=T37_Marking_White. It verifies actual assignments and snapshots material slots plus polygon indices for islands, expansion joints and delineators to ensure no unintended changes. No geometry changes; expected 679 objects/640 meshes. After T37 acceptance, T38-T43 cover multi-lane station expansion, per-lane equipment integration, whole-station environment/visual polish, GLB export and validation, browser interactive page, and complete deliverable package."
+  "note": "T37_r2 accepted: validation_passed=true; 679 objects/640 meshes; 23 exact material assignments; island face-material slots, expansion joints and delineators preserved; two previews rendered. Current model is models/T37_pavement_markings_corrected.blend. T38 target is 8 lanes in two 4-lane banks, based on the station reference photos and the current model's 3.5m clear lane + 1.5m island geometry. Lane pitch 5m; lane centers x=[-20,-15,-10,-5,0,5,10,15]; 9 island centers x=[-22.5,-17.5,-12.5,-7.5,-2.5,2.5,7.5,12.5,17.5]; center divider x=-2.5. Road target 48m wide x[-26.5,21.5], y[-30,22] (52m), shoulders 5.5m each side; canopy target width44m. A/B labels are provisional, do not infer inbound/outbound. T38_r1 is read-only audit plus low-cost Workbench layout preview, no blend save. Next sub-batches: T38_r2 road/shoulder base; T38_r3 islands and markings; T38_r4 canopy structure. T39 equipment integration. Keep each Python script <=200 lines, do not duplicate all 679 objects, and account for 7.8GiB RAM/no GPU."
 }
