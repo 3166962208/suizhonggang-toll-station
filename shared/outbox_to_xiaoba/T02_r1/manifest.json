@@ -1,0 +1,42 @@
+[
+  {
+    "name": "station_aerial_oblique.png",
+    "url": "https://www.xinhuanet.com/photo/20250927/912ef4a3a20242e9976e83ffaff456f1/20250927912ef4a3a20242e9976e83ffaff456f1_20250927961c71ab4b0045aebc5d7ca0888235c5.jpg",
+    "path": "assets/references/station_aerial_oblique.png",
+    "status": "ok",
+    "size": 959967,
+    "sha256": "c2e70b899d4b93a4a1c3acfe2bd5acf02fb672fd219f4583ab4b98c91933b3ca"
+  },
+  {
+    "name": "station_ground_front.png",
+    "url": "https://www.xinhuanet.com/photo/20250927/912ef4a3a20242e9976e83ffaff456f1/20250927912ef4a3a20242e9976e83ffaff456f1_202509277358f9f63444426582aa13b2c7a1c0e8.jpg",
+    "path": "assets/references/station_ground_front.png",
+    "status": "ok",
+    "size": 583368,
+    "sha256": "df8edc8d270dfa2f70e9025aabd0de8624ed920725affa17f9fd795ac41b1348"
+  },
+  {
+    "name": "station_aerial_front.png",
+    "url": "https://www.xinhuanet.com/photo/20250927/912ef4a3a20242e9976e83ffaff456f1/20250927912ef4a3a20242e9976e83ffaff456f1_20250927c29edf25eb2b4a0f85e2a37fea35b64e.jpg",
+    "path": "assets/references/station_aerial_front.png",
+    "status": "ok",
+    "size": 1052868,
+    "sha256": "b278217f80b80d526720d0a966a6b32c62696e0f6bbb1c27a68a6439a2b46887"
+  },
+  {
+    "name": "station_ground_extra.png",
+    "url": "https://www.xinhuanet.com/photo/20250927/912ef4a3a20242e9976e83ffaff456f1/20250927912ef4a3a20242e9976e83ffaff456f1_202509277382dbc1176e46e79b7524235f8396e8.jpg",
+    "path": "assets/references/station_ground_extra.png",
+    "status": "ok",
+    "size": 848888,
+    "sha256": "21afb9e829419013fe2eb639e46ba0ca4636ba67a80692df240a6df5bec4f42b"
+  },
+  {
+    "name": "liaoning_equipment_2024.pdf",
+    "url": "https://jtt.ln.gov.cn/jtt/xw/bmwj/2024042808380250155/2024042808375433963.pdf",
+    "path": "assets/references/liaoning_equipment_2024.pdf",
+    "status": "ok",
+    "size": 5767958,
+    "sha256": "790aebab4917e1cbf9fa5f5ad24b866661a57624b83c7752aeec3ae9b76cd597"
+  }
+]

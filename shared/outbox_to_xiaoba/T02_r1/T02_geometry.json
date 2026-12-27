@@ -1,0 +1,21 @@
+{
+  "stage": "T02_r1",
+  "parameters_m": {
+    "lane_width": 3.5,
+    "island_width": 1.5,
+    "island_length": 22.0,
+    "island_height": 0.25,
+    "road_width": 13.0,
+    "road_length": 42.0,
+    "canopy_width": 10.0,
+    "canopy_depth": 13.0,
+    "truss_bottom": 5.9,
+    "truss_depth": 0.85,
+    "walkway_floor": 5.25,
+    "walkway_y": 9.6
+  },
+  "objects": 158,
+  "mesh_objects": 155,
+  "base_vertices": 10980,
+  "dimension_status": "provisional, no surveyed dimensions"
+}
