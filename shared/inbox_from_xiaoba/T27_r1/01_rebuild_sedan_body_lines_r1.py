@@ -140,6 +140,8 @@ if len(names) != 14 or actual != expected:
     raise RuntimeError("T27 object-name/count validation failed")
 if len(bpy.context.scene.objects) != base_count:
     raise RuntimeError("T27 scene object count changed unexpectedly")
+if any(o.parent is not None for o in created):
+    raise RuntimeError("T27 world-space geometry must remain unparented")
 new_bounds = {o.name: bounds(o) for o in created}
 if any(b["y"][0] < -15.6 or b["y"][1] > -10.7 for b in new_bounds.values()):
     raise RuntimeError("T27 geometry remains outside vehicle longitudinal bounds")
