@@ -73,3 +73,4 @@
 - 2026-12-28 04:30 HKT：T35 回传 b668bb7 通过；T36 车道信号灯（7eea8b7/73d40ea）执行成功退出码0，新增36总计679，模型 models/T36_lane_signal_refined.blend，渲染 renders/T36_lane_signal_preview.png。
 - 2026-12-28 04:37 HKT：T36 回传 b014edd 通过；T37 道路材质对话脚本执行成功退出码0，总计679不变，仅14对象匹配改材质（Road_Main_Concrete被赋沥青、路肩2、橙色带9、停车线/箭头），岛红黑与车道线未匹配到。模型 models/T37_pavement_markings_refined.blend，渲染 renders/T37_pavement_markings_preview.png。
 - 2026-12-28 04:46 HKT：T37 r1 回传 15de4ab 不完整通过；T37 r2（f272ce6/5147272）执行失败退出码1：Missing original materials: Concrete_Pavement, Shoulder_Dry_Earth, T05_Arrow_White（r1 替换材质槽后原材质已不在文件中）。已列实际材质回传小八修正，未自行改。
+- 2026-12-28 04:50 HKT：T37 r2 修复版（b57d7e9）执行成功退出码0，总计679，精确赋值23对象，岛/伸缩缝/分隔柱保留，模型 models/T37_pavement_markings_corrected.blend，两张渲染 renders/T37_r2_road_markings_overview.png、T37_r2_markings_detail.png。小八补全计划 T38多车道扩展/T39设备集成/T40整站整合/T41 GLB/T42浏览器页/T43打包。

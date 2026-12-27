@@ -1,11 +1,8 @@
-00:02.086  blend            | Read blend: "/home/hatch/workspace/suizhonggang-toll-station/models/T37_pavement_markings_refined.blend"
-Traceback (most recent call last):
-  File "/home/hatch/workspace/suizhonggang-toll-station/shared/inbox_from_xiaoba/T37_r2/01_correct_pavement_markings_r2.py", line 37, in <module>
-    if missing_mats: raise RuntimeError("Missing original materials: "+", ".join(missing_mats))
-                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-RuntimeError: Missing original materials: Concrete_Pavement, Shoulder_Dry_Earth, T05_Arrow_White
-
-Error: script failed, file: '/home/hatch/workspace/suizhonggang-toll-station/shared/inbox_from_xiaoba/T37_r2/01_correct_pavement_markings_r2.py', exiting.
+00:00.976  blend            | Read blend: "/home/hatch/workspace/suizhonggang-toll-station/models/T37_pavement_markings_refined.blend"
+00:52.991  render           | Saved: '/home/hatch/workspace/suizhonggang-toll-station/renders/T37_r2_road_markings_overview.png'
+01:49.392  render           | Saved: '/home/hatch/workspace/suizhonggang-toll-station/renders/T37_r2_markings_detail.png'
+Info: Saved as "T37_pavement_markings_corrected.blend"
+T37 R2 RESULT {"total_objects": 679, "total_mesh_objects": 640, "assigned_material_object_count": 23, "material_map": {"road_concrete": "Concrete_Island", "shoulder_earth": "T37_Shoulder", "white_dashes": "Worn_White_Paint", "yellow_chevrons": "Road_Ochre_Paint", "stop_line": "Worn_White_Paint", "forward_arrow": "T37_Marking_White"}, "expansion_joints_preserved": true, "delineator_materials_preserved": true, "untouched_material_assignments_preserved": true, "assignment_check": true, "renders": [{"path": "renders/T37_r2_road_markings_overview.png", "ok": true}, {"path": "renders/T37_r2_markings_detail.png", "ok": true}], "model_saved": true, "validation_passed": true}
 Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
 
 Blender quit

@@ -1,0 +1,97 @@
+{
+  "stage": "T37_r2",
+  "input_model": "models/T37_pavement_markings_refined.blend",
+  "output_model": "models/T37_pavement_markings_corrected.blend",
+  "base_objects": 679,
+  "total_objects": 679,
+  "total_mesh_objects": 640,
+  "assigned_material_object_count": 23,
+  "material_map": {
+    "road_concrete": "Concrete_Island",
+    "shoulder_earth": "T37_Shoulder",
+    "white_dashes": "Worn_White_Paint",
+    "yellow_chevrons": "Road_Ochre_Paint",
+    "stop_line": "Worn_White_Paint",
+    "forward_arrow": "T37_Marking_White"
+  },
+  "assigned_objects": {
+    "road_concrete": [
+      "Road_Main_Concrete"
+    ],
+    "shoulder_earth": [
+      "Shoulder_-1",
+      "Shoulder_1"
+    ],
+    "white_dashes": [
+      "White_Dash_-1.69_-19",
+      "White_Dash_-1.69_-15",
+      "White_Dash_-1.69_-12",
+      "White_Dash_-1.69_12",
+      "White_Dash_-1.69_15",
+      "White_Dash_-1.69_19",
+      "White_Dash_1.69_-19",
+      "White_Dash_1.69_-15",
+      "White_Dash_1.69_-12",
+      "White_Dash_1.69_12",
+      "White_Dash_1.69_15",
+      "White_Dash_1.69_19"
+    ],
+    "yellow_chevrons": [
+      "Chevron_0_L",
+      "Chevron_0_R",
+      "Chevron_1_L",
+      "Chevron_1_R",
+      "Chevron_2_L",
+      "Chevron_2_R"
+    ],
+    "stop_line": [
+      "T04_Vehicle_Stop_Line"
+    ],
+    "forward_arrow": [
+      "T05_Lane_Forward_Arrow"
+    ]
+  },
+  "island_material_audit": {
+    "Island_L": {
+      "slots": [
+        "Curb_Safety_Red",
+        "Curb_Black",
+        "Concrete_Island"
+      ],
+      "polygon_usage": {
+        "Curb_Safety_Red": 63,
+        "Curb_Black": 59,
+        "Concrete_Island": 2
+      }
+    },
+    "Island_R": {
+      "slots": [
+        "Curb_Safety_Red",
+        "Curb_Black",
+        "Concrete_Island"
+      ],
+      "polygon_usage": {
+        "Curb_Safety_Red": 63,
+        "Curb_Black": 59,
+        "Concrete_Island": 2
+      }
+    }
+  },
+  "expansion_joints_preserved": true,
+  "delineator_materials_preserved": true,
+  "untouched_material_assignments_preserved": true,
+  "assignment_check": true,
+  "renders": [
+    {
+      "path": "renders/T37_r2_road_markings_overview.png",
+      "ok": true
+    },
+    {
+      "path": "renders/T37_r2_markings_detail.png",
+      "ok": true
+    }
+  ],
+  "render_errors": [],
+  "model_saved": true,
+  "validation_passed": true
+}
