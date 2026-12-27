@@ -299,12 +299,12 @@ for (axle, side), spec in wheel_specs.items():
                (center[0],valve_y,valve_z),side*half_width*0.91,
                0.006,0.018,valve_mat,12)
 
-# The old assembly is gone; the new design has 21 objects per wheel plus camera/light.
-if len(created) != 86:
-    raise RuntimeError(f"Expected 86 new objects, created {len(created)}")
-expected_total = base_count - len(removed) + len(created)
-if len(scene.objects) != expected_total:
-    raise RuntimeError(f"Scene count mismatch: expected {expected_total}, got {len(scene.objects)}")
+# Wheel geometry is created first: 21 objects per wheel, 84 total.
+if len(created) != 84:
+    raise RuntimeError(f"Expected 84 wheel geometry objects, created {len(created)}")
+geometry_total = base_count - len(removed) + len(created)
+if len(scene.objects) != geometry_total:
+    raise RuntimeError(f"Geometry-stage scene count mismatch: expected {geometry_total}, got {len(scene.objects)}")
 if any(obj.name.startswith(("T20_Front_","T20_Rear_")) for obj in scene.objects):
     raise RuntimeError("Old T20 wheel components remain in the scene")
 
@@ -329,6 +329,13 @@ light.location = (cx+0.72,cy+0.15,cz+0.92)
 light.rotation_euler = (target-Vector(light.location)).to_track_quat("-Z","Y").to_euler()
 light["generated_by"] = "T22_r1"
 created.append(light.name)
+
+# The review camera and softbox are the final two objects.
+if len(created) != 86:
+    raise RuntimeError(f"Expected 86 total new objects after camera/light, created {len(created)}")
+final_expected_total = base_count - len(removed) + len(created)
+if len(scene.objects) != final_expected_total:
+    raise RuntimeError(f"Final scene count mismatch: expected {final_expected_total}, got {len(scene.objects)}")
 
 report = {
     "stage":"T22_r1",
