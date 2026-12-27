@@ -1,0 +1,20 @@
+{
+  "stage": "T29_r1",
+  "input_model": "models/T28_silver_sedan_body_details_refined.blend",
+  "output_model": "models/T29_silver_sedan_materials_refined.blend",
+  "render": "renders/T29_sedan_materials_preview.png",
+  "base_objects": 490,
+  "total_objects": 490,
+  "group_counts": {
+    "body": 16,
+    "glass": 14,
+    "dark_trim": 19,
+    "chrome": 56,
+    "rubber": 4,
+    "brake": 8,
+    "red": 4,
+    "lamp": 7,
+    "amber": 8
+  },
+  "validation_passed": true
+}
