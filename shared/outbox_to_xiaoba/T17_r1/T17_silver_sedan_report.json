@@ -1,0 +1,28 @@
+{
+  "stage": "T17_r1",
+  "input_model": "models/T16_booth_operator_console_visibility_fixed.blend",
+  "output_model": "models/T17_silver_sedan_prototype.blend",
+  "render": "renders/T17_silver_sedan_preview.png",
+  "base_objects": 310,
+  "vehicle_mesh_objects": 51,
+  "added_objects": 54,
+  "total_objects": 364,
+  "vehicle": "silver passenger sedan, front facing +Y toward toll canopy",
+  "vehicle_center_m": [
+    0.0,
+    -13.2,
+    0.0
+  ],
+  "actual_bounding_dimensions_m": {
+    "length": 4.59,
+    "width": 2.148,
+    "height": 1.52
+  },
+  "lane_width_m": 3.5,
+  "side_clearance_m": 0.676,
+  "arrow_center_y_m": -7.2,
+  "front_to_arrow_gap_m": 1.93,
+  "review_camera": "T17_Vehicle_Review",
+  "geometry_validation_passed": true,
+  "dimension_status": "provisional photo-based vehicle proportions; not surveyed"
+}
