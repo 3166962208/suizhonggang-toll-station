@@ -1,0 +1,21 @@
+{
+  "stage": "T05_r1",
+  "input_model": "models/T04_stop_line.blend",
+  "output_model": "models/T05_lane_arrow.blend",
+  "render": "renders/T05_lane_arrow_preview.png",
+  "base_objects": 266,
+  "added_objects": 1,
+  "total_objects": 267,
+  "arrow": {
+    "object": "T05_Lane_Forward_Arrow",
+    "center_x_m": 0.0,
+    "center_y_m": -7.2,
+    "travel_direction": "+Y toward toll canopy",
+    "width_m": 1.36,
+    "length_m": 3.55,
+    "paint_thickness_m": 0.008,
+    "road_surface_z_m": 0.0,
+    "material": "T05_Arrow_White"
+  },
+  "dimension_status": "provisional, no surveyed dimensions"
+}

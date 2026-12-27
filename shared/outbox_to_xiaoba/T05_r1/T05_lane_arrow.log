@@ -1,0 +1,12 @@
+00:02.181  blend            | Read blend: "/home/hatch/workspace/suizhonggang-toll-station/models/T04_stop_line.blend"
+/home/hatch/workspace/suizhonggang-toll-station/shared/inbox_from_xiaoba/T05_r1/01_add_lane_arrow_r1.py:54: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  paint.use_nodes = True
+Info: Saved as "T05_lane_arrow.blend"
+T05 MODEL SAVED {"stage": "T05_r1", "input_model": "models/T04_stop_line.blend", "output_model": "models/T05_lane_arrow.blend", "render": "renders/T05_lane_arrow_preview.png", "base_objects": 266, "added_objects": 1, "total_objects": 267, "arrow": {"object": "T05_Lane_Forward_Arrow", "center_x_m": 0.0, "center_y_m": -7.2, "travel_direction": "+Y toward toll canopy", "width_m": 1.36, "length_m": 3.55, "paint_thickness_m": 0.008, "road_surface_z_m": 0.0, "material": "T05_Arrow_White"}, "dimension_status": "provisional, no surveyed dimensions"}
+T05 RENDER START
+01:10.905  render           | Saved: '/home/hatch/workspace/suizhonggang-toll-station/renders/T05_lane_arrow_preview.png'
+T05 RENDER SAVED /home/hatch/workspace/suizhonggang-toll-station/renders/T05_lane_arrow_preview.png
+T05 COMPLETED
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit
