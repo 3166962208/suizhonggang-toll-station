@@ -1,0 +1,9 @@
+00:02.392  blend            | Read blend: "/home/hatch/workspace/suizhonggang-toll-station/models/T24_silver_sedan_window_trim.blend"
+T25 AUDIT COMPLETED
+vehicle_mesh_count: 75
+window_candidate_count: 8
+t24_trim_count: 14
+audit_json: /home/hatch/workspace/suizhonggang-toll-station/logs/T25_window_geometry_audit.json
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit

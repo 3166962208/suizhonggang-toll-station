@@ -1,0 +1,3636 @@
+{
+  "stage": "T25_r1",
+  "mode": "read_only_geometry_audit",
+  "input_model": "models/T24_silver_sedan_window_trim.blend",
+  "scene_object_count": 492,
+  "vehicle_root_found": true,
+  "vehicle_mesh_count": 75,
+  "vehicle_meshes": [
+    {
+      "name": "T17_Body_Shell",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Pearl_Silver_Paint"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.91,
+          -15.44,
+          0.35
+        ],
+        "max": [
+          0.91,
+          -10.96,
+          0.97
+        ],
+        "dimensions": [
+          1.82,
+          4.48,
+          0.62
+        ]
+      }
+    },
+    {
+      "name": "T17_Hood",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Pearl_Silver_Paint"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.88,
+          -12.33,
+          0.82
+        ],
+        "max": [
+          0.88,
+          -11.11,
+          1.0
+        ],
+        "dimensions": [
+          1.76,
+          1.22,
+          0.18
+        ]
+      }
+    },
+    {
+      "name": "T17_Trunk_Lid",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Pearl_Silver_Paint"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.86,
+          -15.26,
+          0.805
+        ],
+        "max": [
+          0.86,
+          -14.38,
+          0.975
+        ],
+        "dimensions": [
+          1.72,
+          0.88,
+          0.17
+        ]
+      }
+    },
+    {
+      "name": "T17_Front_Bumper",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Gloss_Black_Trim"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.85,
+          -11.07,
+          0.335
+        ],
+        "max": [
+          0.85,
+          -10.93,
+          0.525
+        ],
+        "dimensions": [
+          1.7,
+          0.14,
+          0.19
+        ]
+      }
+    },
+    {
+      "name": "T17_Rear_Bumper",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Gloss_Black_Trim"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.84,
+          -15.47,
+          0.34
+        ],
+        "max": [
+          0.84,
+          -15.33,
+          0.52
+        ],
+        "dimensions": [
+          1.68,
+          0.14,
+          0.18
+        ]
+      }
+    },
+    {
+      "name": "T17_Side_Skirt_-1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Gloss_Black_Trim"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.925,
+          -14.525,
+          0.34
+        ],
+        "max": [
+          -0.855,
+          -11.875,
+          0.52
+        ],
+        "dimensions": [
+          0.07,
+          2.65,
+          0.18
+        ]
+      }
+    },
+    {
+      "name": "T17_Side_Skirt_1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Gloss_Black_Trim"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          0.855,
+          -14.525,
+          0.34
+        ],
+        "max": [
+          0.925,
+          -11.875,
+          0.52
+        ],
+        "dimensions": [
+          0.07,
+          2.65,
+          0.18
+        ]
+      }
+    },
+    {
+      "name": "T17_Cabin_Shell",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Pearl_Silver_Paint"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.7342,
+          -14.2715,
+          0.94
+        ],
+        "max": [
+          0.7342,
+          -12.249,
+          1.49
+        ],
+        "dimensions": [
+          1.4685,
+          2.0225,
+          0.55
+        ]
+      }
+    },
+    {
+      "name": "T17_Roof",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Pearl_Silver_Paint"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.65,
+          -14.04,
+          1.44
+        ],
+        "max": [
+          0.65,
+          -12.56,
+          1.54
+        ],
+        "dimensions": [
+          1.3,
+          1.48,
+          0.1
+        ]
+      }
+    },
+    {
+      "name": "T17_Front_Windshield",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Tinted_Glass"
+      ],
+      "vertex_count": 4,
+      "bounds_world": {
+        "min": [
+          -0.62,
+          -12.6,
+          1.02
+        ],
+        "max": [
+          0.62,
+          -12.29,
+          1.44
+        ],
+        "dimensions": [
+          1.24,
+          0.31,
+          0.42
+        ]
+      }
+    },
+    {
+      "name": "T17_Rear_Windshield",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Tinted_Glass"
+      ],
+      "vertex_count": 4,
+      "bounds_world": {
+        "min": [
+          -0.62,
+          -14.22,
+          1.02
+        ],
+        "max": [
+          0.62,
+          -13.98,
+          1.44
+        ],
+        "dimensions": [
+          1.24,
+          0.24,
+          0.42
+        ]
+      }
+    },
+    {
+      "name": "T17_Front_Side_Window_-1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Tinted_Glass"
+      ],
+      "vertex_count": 4,
+      "bounds_world": {
+        "min": [
+          -0.746,
+          -13.24,
+          1.04
+        ],
+        "max": [
+          -0.63,
+          -12.38,
+          1.43
+        ],
+        "dimensions": [
+          0.116,
+          0.86,
+          0.39
+        ]
+      }
+    },
+    {
+      "name": "T17_Rear_Side_Window_-1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Tinted_Glass"
+      ],
+      "vertex_count": 4,
+      "bounds_world": {
+        "min": [
+          -0.746,
+          -14.18,
+          1.04
+        ],
+        "max": [
+          -0.63,
+          -13.36,
+          1.43
+        ],
+        "dimensions": [
+          0.116,
+          0.82,
+          0.39
+        ]
+      }
+    },
+    {
+      "name": "T17_A_Pillar_-1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Pearl_Silver_Paint"
+      ],
+      "vertex_count": 20,
+      "bounds_world": {
+        "min": [
+          -0.7826,
+          -12.6491,
+          0.9805
+        ],
+        "max": [
+          -0.5874,
+          -12.2609,
+          1.5095
+        ],
+        "dimensions": [
+          0.1951,
+          0.3881,
+          0.529
+        ]
+      }
+    },
+    {
+      "name": "T17_B_Pillar_-1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Gloss_Black_Trim"
+      ],
+      "vertex_count": 20,
+      "bounds_world": {
+        "min": [
+          -0.7849,
+          -13.338,
+          0.9907
+        ],
+        "max": [
+          -0.5851,
+          -13.262,
+          1.4993
+        ],
+        "dimensions": [
+          0.1999,
+          0.076,
+          0.5085
+        ]
+      }
+    },
+    {
+      "name": "T17_C_Pillar_-1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Pearl_Silver_Paint"
+      ],
+      "vertex_count": 20,
+      "bounds_world": {
+        "min": [
+          -0.7835,
+          -14.2507,
+          0.9838
+        ],
+        "max": [
+          -0.5865,
+          -13.9493,
+          1.5062
+        ],
+        "dimensions": [
+          0.1969,
+          0.3014,
+          0.5224
+        ]
+      }
+    },
+    {
+      "name": "T17_Mirror_Housing_-1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Pearl_Silver_Paint"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -1.06,
+          -12.72,
+          1.205
+        ],
+        "max": [
+          -0.86,
+          -12.42,
+          1.355
+        ],
+        "dimensions": [
+          0.2,
+          0.3,
+          0.15
+        ]
+      }
+    },
+    {
+      "name": "T17_Mirror_Glass_-1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Tinted_Glass"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -1.074,
+          -12.665,
+          1.2375
+        ],
+        "max": [
+          -1.056,
+          -12.475,
+          1.3225
+        ],
+        "dimensions": [
+          0.018,
+          0.19,
+          0.085
+        ]
+      }
+    },
+    {
+      "name": "T17_Door_Handle_-1_0.18",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Gloss_Black_Trim"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.9425,
+          -13.115,
+          0.9675
+        ],
+        "max": [
+          -0.9075,
+          -12.925,
+          1.0125
+        ],
+        "dimensions": [
+          0.035,
+          0.19,
+          0.045
+        ]
+      }
+    },
+    {
+      "name": "T17_Door_Handle_-1_-0.66",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Gloss_Black_Trim"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.9425,
+          -13.955,
+          0.9675
+        ],
+        "max": [
+          -0.9075,
+          -13.765,
+          1.0125
+        ],
+        "dimensions": [
+          0.035,
+          0.19,
+          0.045
+        ]
+      }
+    },
+    {
+      "name": "T17_Front_Side_Window_1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Tinted_Glass"
+      ],
+      "vertex_count": 4,
+      "bounds_world": {
+        "min": [
+          0.63,
+          -13.24,
+          1.04
+        ],
+        "max": [
+          0.746,
+          -12.38,
+          1.43
+        ],
+        "dimensions": [
+          0.116,
+          0.86,
+          0.39
+        ]
+      }
+    },
+    {
+      "name": "T17_Rear_Side_Window_1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Tinted_Glass"
+      ],
+      "vertex_count": 4,
+      "bounds_world": {
+        "min": [
+          0.63,
+          -14.18,
+          1.04
+        ],
+        "max": [
+          0.746,
+          -13.36,
+          1.43
+        ],
+        "dimensions": [
+          0.116,
+          0.82,
+          0.39
+        ]
+      }
+    },
+    {
+      "name": "T17_A_Pillar_1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Pearl_Silver_Paint"
+      ],
+      "vertex_count": 20,
+      "bounds_world": {
+        "min": [
+          0.5874,
+          -12.6491,
+          0.9805
+        ],
+        "max": [
+          0.7826,
+          -12.2609,
+          1.5095
+        ],
+        "dimensions": [
+          0.1951,
+          0.3881,
+          0.529
+        ]
+      }
+    },
+    {
+      "name": "T17_B_Pillar_1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Gloss_Black_Trim"
+      ],
+      "vertex_count": 20,
+      "bounds_world": {
+        "min": [
+          0.5851,
+          -13.338,
+          0.9907
+        ],
+        "max": [
+          0.7849,
+          -13.262,
+          1.4993
+        ],
+        "dimensions": [
+          0.1999,
+          0.076,
+          0.5085
+        ]
+      }
+    },
+    {
+      "name": "T17_C_Pillar_1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Pearl_Silver_Paint"
+      ],
+      "vertex_count": 20,
+      "bounds_world": {
+        "min": [
+          0.5865,
+          -14.2507,
+          0.9838
+        ],
+        "max": [
+          0.7835,
+          -13.9493,
+          1.5062
+        ],
+        "dimensions": [
+          0.1969,
+          0.3014,
+          0.5224
+        ]
+      }
+    },
+    {
+      "name": "T17_Mirror_Housing_1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Pearl_Silver_Paint"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          0.86,
+          -12.72,
+          1.205
+        ],
+        "max": [
+          1.06,
+          -12.42,
+          1.355
+        ],
+        "dimensions": [
+          0.2,
+          0.3,
+          0.15
+        ]
+      }
+    },
+    {
+      "name": "T17_Mirror_Glass_1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Tinted_Glass"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          1.056,
+          -12.665,
+          1.2375
+        ],
+        "max": [
+          1.074,
+          -12.475,
+          1.3225
+        ],
+        "dimensions": [
+          0.018,
+          0.19,
+          0.085
+        ]
+      }
+    },
+    {
+      "name": "T17_Door_Handle_1_0.18",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Gloss_Black_Trim"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          0.9075,
+          -13.115,
+          0.9675
+        ],
+        "max": [
+          0.9425,
+          -12.925,
+          1.0125
+        ],
+        "dimensions": [
+          0.035,
+          0.19,
+          0.045
+        ]
+      }
+    },
+    {
+      "name": "T17_Door_Handle_1_-0.66",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Gloss_Black_Trim"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          0.9075,
+          -13.955,
+          0.9675
+        ],
+        "max": [
+          0.9425,
+          -13.765,
+          1.0125
+        ],
+        "dimensions": [
+          0.035,
+          0.19,
+          0.045
+        ]
+      }
+    },
+    {
+      "name": "T17_Tail_Lamp_-1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_LED_Tail_Lamp"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.76,
+          -15.4675,
+          0.83
+        ],
+        "max": [
+          -0.42,
+          -15.4225,
+          0.99
+        ],
+        "dimensions": [
+          0.34,
+          0.045,
+          0.16
+        ]
+      }
+    },
+    {
+      "name": "T17_Tail_Lamp_1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_LED_Tail_Lamp"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          0.42,
+          -15.4675,
+          0.83
+        ],
+        "max": [
+          0.76,
+          -15.4225,
+          0.99
+        ],
+        "dimensions": [
+          0.34,
+          0.045,
+          0.16
+        ]
+      }
+    },
+    {
+      "name": "T17_Front_Plate",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_License_Plate"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.215,
+          -10.923,
+          0.4975
+        ],
+        "max": [
+          0.215,
+          -10.905,
+          0.6025
+        ],
+        "dimensions": [
+          0.43,
+          0.018,
+          0.105
+        ]
+      }
+    },
+    {
+      "name": "T17_Rear_Plate",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_License_Plate"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.215,
+          -15.495,
+          0.4975
+        ],
+        "max": [
+          0.215,
+          -15.477,
+          0.6025
+        ],
+        "dimensions": [
+          0.43,
+          0.018,
+          0.105
+        ]
+      }
+    },
+    {
+      "name": "T21_Grille_Backplate",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Grille_Recess"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.39,
+          -10.945,
+          0.625
+        ],
+        "max": [
+          0.39,
+          -10.919,
+          0.815
+        ],
+        "dimensions": [
+          0.78,
+          0.026,
+          0.19
+        ]
+      }
+    },
+    {
+      "name": "T21_Grille_Frame_Top",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Satin_Chrome"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.42,
+          -10.9255,
+          0.815
+        ],
+        "max": [
+          0.42,
+          -10.8905,
+          0.833
+        ],
+        "dimensions": [
+          0.84,
+          0.035,
+          0.018
+        ]
+      }
+    },
+    {
+      "name": "T21_Grille_Frame_Bottom",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Satin_Chrome"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.42,
+          -10.9255,
+          0.607
+        ],
+        "max": [
+          0.42,
+          -10.8905,
+          0.625
+        ],
+        "dimensions": [
+          0.84,
+          0.035,
+          0.018
+        ]
+      }
+    },
+    {
+      "name": "T21_Grille_Frame_Side_-1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Satin_Chrome"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.42,
+          -10.9255,
+          0.61
+        ],
+        "max": [
+          -0.402,
+          -10.8905,
+          0.83
+        ],
+        "dimensions": [
+          0.018,
+          0.035,
+          0.22
+        ]
+      }
+    },
+    {
+      "name": "T21_Grille_Frame_Side_1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Satin_Chrome"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          0.402,
+          -10.9255,
+          0.61
+        ],
+        "max": [
+          0.42,
+          -10.8905,
+          0.83
+        ],
+        "dimensions": [
+          0.018,
+          0.035,
+          0.22
+        ]
+      }
+    },
+    {
+      "name": "T21_Grille_Slat_0",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Satin_Chrome"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.3775,
+          -10.906,
+          0.6455
+        ],
+        "max": [
+          0.3775,
+          -10.892,
+          0.6545
+        ],
+        "dimensions": [
+          0.755,
+          0.014,
+          0.009
+        ]
+      }
+    },
+    {
+      "name": "T21_Grille_Slat_1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Satin_Chrome"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.3775,
+          -10.906,
+          0.6805
+        ],
+        "max": [
+          0.3775,
+          -10.892,
+          0.6895
+        ],
+        "dimensions": [
+          0.755,
+          0.014,
+          0.009
+        ]
+      }
+    },
+    {
+      "name": "T21_Grille_Slat_2",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Satin_Chrome"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.3775,
+          -10.906,
+          0.7155
+        ],
+        "max": [
+          0.3775,
+          -10.892,
+          0.7245
+        ],
+        "dimensions": [
+          0.755,
+          0.014,
+          0.009
+        ]
+      }
+    },
+    {
+      "name": "T21_Grille_Slat_3",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Satin_Chrome"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.3775,
+          -10.906,
+          0.7505
+        ],
+        "max": [
+          0.3775,
+          -10.892,
+          0.7595
+        ],
+        "dimensions": [
+          0.755,
+          0.014,
+          0.009
+        ]
+      }
+    },
+    {
+      "name": "T21_Grille_Slat_4",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Satin_Chrome"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.3775,
+          -10.906,
+          0.7855
+        ],
+        "max": [
+          0.3775,
+          -10.892,
+          0.7945
+        ],
+        "dimensions": [
+          0.755,
+          0.014,
+          0.009
+        ]
+      }
+    },
+    {
+      "name": "T21_Grille_Badge_Base",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Grille_Recess"
+      ],
+      "vertex_count": 80,
+      "bounds_world": {
+        "min": [
+          -0.043,
+          -10.896,
+          0.677
+        ],
+        "max": [
+          0.043,
+          -10.882,
+          0.763
+        ],
+        "dimensions": [
+          0.086,
+          0.014,
+          0.086
+        ]
+      }
+    },
+    {
+      "name": "T21_Grille_Badge_Chrome",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Generic_Badge"
+      ],
+      "vertex_count": 80,
+      "bounds_world": {
+        "min": [
+          -0.031,
+          -10.885,
+          0.689
+        ],
+        "max": [
+          0.031,
+          -10.873,
+          0.751
+        ],
+        "dimensions": [
+          0.062,
+          0.012,
+          0.062
+        ]
+      }
+    },
+    {
+      "name": "T21_Headlamp_Housing_-1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Grille_Recess"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.8025,
+          -10.96,
+          0.825
+        ],
+        "max": [
+          -0.3775,
+          -10.908,
+          0.995
+        ],
+        "dimensions": [
+          0.425,
+          0.052,
+          0.17
+        ]
+      }
+    },
+    {
+      "name": "T21_Headlamp_Clear_Lens_-1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Headlamp_Lens"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.783,
+          -10.911,
+          0.844
+        ],
+        "max": [
+          -0.397,
+          -10.893,
+          0.976
+        ],
+        "dimensions": [
+          0.386,
+          0.018,
+          0.132
+        ]
+      }
+    },
+    {
+      "name": "T21_Projector_Bezel_-1_0",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Satin_Chrome"
+      ],
+      "vertex_count": 64,
+      "bounds_world": {
+        "min": [
+          -0.709,
+          -10.896,
+          0.876
+        ],
+        "max": [
+          -0.641,
+          -10.882,
+          0.944
+        ],
+        "dimensions": [
+          0.068,
+          0.014,
+          0.068
+        ]
+      }
+    },
+    {
+      "name": "T21_Projector_Lens_-1_0",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Projector_Reflector"
+      ],
+      "vertex_count": 64,
+      "bounds_world": {
+        "min": [
+          -0.698,
+          -10.884,
+          0.887
+        ],
+        "max": [
+          -0.652,
+          -10.872,
+          0.933
+        ],
+        "dimensions": [
+          0.046,
+          0.012,
+          0.046
+        ]
+      }
+    },
+    {
+      "name": "T21_Projector_Bezel_-1_1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Satin_Chrome"
+      ],
+      "vertex_count": 64,
+      "bounds_world": {
+        "min": [
+          -0.539,
+          -10.896,
+          0.876
+        ],
+        "max": [
+          -0.471,
+          -10.882,
+          0.944
+        ],
+        "dimensions": [
+          0.068,
+          0.014,
+          0.068
+        ]
+      }
+    },
+    {
+      "name": "T21_Projector_Lens_-1_1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Projector_Reflector"
+      ],
+      "vertex_count": 64,
+      "bounds_world": {
+        "min": [
+          -0.528,
+          -10.884,
+          0.887
+        ],
+        "max": [
+          -0.482,
+          -10.872,
+          0.933
+        ],
+        "dimensions": [
+          0.046,
+          0.012,
+          0.046
+        ]
+      }
+    },
+    {
+      "name": "T21_DRL_-1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Projector_Reflector"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.7325,
+          -10.893,
+          0.9535
+        ],
+        "max": [
+          -0.4475,
+          -10.881,
+          0.9625
+        ],
+        "dimensions": [
+          0.285,
+          0.012,
+          0.009
+        ]
+      }
+    },
+    {
+      "name": "T21_Amber_Indicator_-1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Indicator_Amber"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.794,
+          -10.9,
+          0.876
+        ],
+        "max": [
+          -0.776,
+          -10.888,
+          0.944
+        ],
+        "dimensions": [
+          0.018,
+          0.012,
+          0.068
+        ]
+      }
+    },
+    {
+      "name": "T21_Headlamp_Housing_1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Grille_Recess"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          0.3775,
+          -10.96,
+          0.825
+        ],
+        "max": [
+          0.8025,
+          -10.908,
+          0.995
+        ],
+        "dimensions": [
+          0.425,
+          0.052,
+          0.17
+        ]
+      }
+    },
+    {
+      "name": "T21_Headlamp_Clear_Lens_1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Headlamp_Lens"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          0.397,
+          -10.911,
+          0.844
+        ],
+        "max": [
+          0.783,
+          -10.893,
+          0.976
+        ],
+        "dimensions": [
+          0.386,
+          0.018,
+          0.132
+        ]
+      }
+    },
+    {
+      "name": "T21_Projector_Bezel_1_0",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Satin_Chrome"
+      ],
+      "vertex_count": 64,
+      "bounds_world": {
+        "min": [
+          0.471,
+          -10.896,
+          0.876
+        ],
+        "max": [
+          0.539,
+          -10.882,
+          0.944
+        ],
+        "dimensions": [
+          0.068,
+          0.014,
+          0.068
+        ]
+      }
+    },
+    {
+      "name": "T21_Projector_Lens_1_0",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Projector_Reflector"
+      ],
+      "vertex_count": 64,
+      "bounds_world": {
+        "min": [
+          0.482,
+          -10.884,
+          0.887
+        ],
+        "max": [
+          0.528,
+          -10.872,
+          0.933
+        ],
+        "dimensions": [
+          0.046,
+          0.012,
+          0.046
+        ]
+      }
+    },
+    {
+      "name": "T21_Projector_Bezel_1_1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Satin_Chrome"
+      ],
+      "vertex_count": 64,
+      "bounds_world": {
+        "min": [
+          0.641,
+          -10.896,
+          0.876
+        ],
+        "max": [
+          0.709,
+          -10.882,
+          0.944
+        ],
+        "dimensions": [
+          0.068,
+          0.014,
+          0.068
+        ]
+      }
+    },
+    {
+      "name": "T21_Projector_Lens_1_1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Projector_Reflector"
+      ],
+      "vertex_count": 64,
+      "bounds_world": {
+        "min": [
+          0.652,
+          -10.884,
+          0.887
+        ],
+        "max": [
+          0.698,
+          -10.872,
+          0.933
+        ],
+        "dimensions": [
+          0.046,
+          0.012,
+          0.046
+        ]
+      }
+    },
+    {
+      "name": "T21_DRL_1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Projector_Reflector"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          0.4475,
+          -10.893,
+          0.9535
+        ],
+        "max": [
+          0.7325,
+          -10.881,
+          0.9625
+        ],
+        "dimensions": [
+          0.285,
+          0.012,
+          0.009
+        ]
+      }
+    },
+    {
+      "name": "T21_Amber_Indicator_1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "34_T21_Front_Fascia"
+      ],
+      "materials": [
+        "T21_Indicator_Amber"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          0.776,
+          -10.9,
+          0.876
+        ],
+        "max": [
+          0.794,
+          -10.888,
+          0.944
+        ],
+        "dimensions": [
+          0.018,
+          0.012,
+          0.068
+        ]
+      }
+    },
+    {
+      "name": "T23_FrontDoor_Gap_L",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "36_T23_Body_Lines"
+      ],
+      "materials": [
+        "T23_Gap_Black"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -1.016,
+          -23.9275,
+          0.69
+        ],
+        "max": [
+          -1.004,
+          -23.9125,
+          1.31
+        ],
+        "dimensions": [
+          0.012,
+          0.015,
+          0.62
+        ]
+      }
+    },
+    {
+      "name": "T23_RearDoor_Gap_L",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "36_T23_Body_Lines"
+      ],
+      "materials": [
+        "T23_Gap_Black"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -1.016,
+          -25.2575,
+          0.69
+        ],
+        "max": [
+          -1.004,
+          -25.2425,
+          1.31
+        ],
+        "dimensions": [
+          0.012,
+          0.015,
+          0.62
+        ]
+      }
+    },
+    {
+      "name": "T23_HoodSide_Gap_L",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "36_T23_Body_Lines"
+      ],
+      "materials": [
+        "T23_Gap_Black"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -1.016,
+          -23.38,
+          0.9925
+        ],
+        "max": [
+          -1.004,
+          -22.58,
+          1.0075
+        ],
+        "dimensions": [
+          0.012,
+          0.8,
+          0.015
+        ]
+      }
+    },
+    {
+      "name": "T23_B_Pillar_L",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "36_T23_Body_Lines"
+      ],
+      "materials": [
+        "T23_BTrim_Black"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -1.019,
+          -24.6475,
+          0.94
+        ],
+        "max": [
+          -1.001,
+          -24.5925,
+          1.42
+        ],
+        "dimensions": [
+          0.018,
+          0.055,
+          0.48
+        ]
+      }
+    },
+    {
+      "name": "T23_FrontHandle_L",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "36_T23_Body_Lines"
+      ],
+      "materials": [
+        "T23_Handle_Silver"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -1.02,
+          -24.4,
+          1.045
+        ],
+        "max": [
+          -1.0,
+          -24.2,
+          1.075
+        ],
+        "dimensions": [
+          0.02,
+          0.2,
+          0.03
+        ]
+      }
+    },
+    {
+      "name": "T23_RearHandle_L",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "36_T23_Body_Lines"
+      ],
+      "materials": [
+        "T23_Handle_Silver"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -1.02,
+          -25.25,
+          1.045
+        ],
+        "max": [
+          -1.0,
+          -25.05,
+          1.075
+        ],
+        "dimensions": [
+          0.02,
+          0.2,
+          0.03
+        ]
+      }
+    },
+    {
+      "name": "T23_FrontDoor_Gap_R",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "36_T23_Body_Lines"
+      ],
+      "materials": [
+        "T23_Gap_Black"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          1.004,
+          -23.9275,
+          0.69
+        ],
+        "max": [
+          1.016,
+          -23.9125,
+          1.31
+        ],
+        "dimensions": [
+          0.012,
+          0.015,
+          0.62
+        ]
+      }
+    },
+    {
+      "name": "T23_RearDoor_Gap_R",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "36_T23_Body_Lines"
+      ],
+      "materials": [
+        "T23_Gap_Black"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          1.004,
+          -25.2575,
+          0.69
+        ],
+        "max": [
+          1.016,
+          -25.2425,
+          1.31
+        ],
+        "dimensions": [
+          0.012,
+          0.015,
+          0.62
+        ]
+      }
+    },
+    {
+      "name": "T23_HoodSide_Gap_R",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "36_T23_Body_Lines"
+      ],
+      "materials": [
+        "T23_Gap_Black"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          1.004,
+          -23.38,
+          0.9925
+        ],
+        "max": [
+          1.016,
+          -22.58,
+          1.0075
+        ],
+        "dimensions": [
+          0.012,
+          0.8,
+          0.015
+        ]
+      }
+    },
+    {
+      "name": "T23_B_Pillar_R",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "36_T23_Body_Lines"
+      ],
+      "materials": [
+        "T23_BTrim_Black"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          1.001,
+          -24.6475,
+          0.94
+        ],
+        "max": [
+          1.019,
+          -24.5925,
+          1.42
+        ],
+        "dimensions": [
+          0.018,
+          0.055,
+          0.48
+        ]
+      }
+    },
+    {
+      "name": "T23_FrontHandle_R",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "36_T23_Body_Lines"
+      ],
+      "materials": [
+        "T23_Handle_Silver"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          1.0,
+          -24.4,
+          1.045
+        ],
+        "max": [
+          1.02,
+          -24.2,
+          1.075
+        ],
+        "dimensions": [
+          0.02,
+          0.2,
+          0.03
+        ]
+      }
+    },
+    {
+      "name": "T23_RearHandle_R",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "36_T23_Body_Lines"
+      ],
+      "materials": [
+        "T23_Handle_Silver"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          1.0,
+          -25.25,
+          1.045
+        ],
+        "max": [
+          1.02,
+          -25.05,
+          1.075
+        ],
+        "dimensions": [
+          0.02,
+          0.2,
+          0.03
+        ]
+      }
+    },
+    {
+      "name": "T23_Hood_Front_Gap",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "36_T23_Body_Lines"
+      ],
+      "materials": [
+        "T23_Gap_Black"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.775,
+          -22.6275,
+          1.014
+        ],
+        "max": [
+          0.775,
+          -22.6125,
+          1.026
+        ],
+        "dimensions": [
+          1.55,
+          0.015,
+          0.012
+        ]
+      }
+    },
+    {
+      "name": "T23_Trunk_Gap",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "36_T23_Body_Lines"
+      ],
+      "materials": [
+        "T23_Gap_Black"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.725,
+          -28.5575,
+          1.044
+        ],
+        "max": [
+          0.725,
+          -28.5425,
+          1.056
+        ],
+        "dimensions": [
+          1.45,
+          0.015,
+          0.012
+        ]
+      }
+    }
+  ],
+  "window_candidates": [
+    {
+      "name": "T17_Front_Windshield",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Tinted_Glass"
+      ],
+      "vertex_count": 4,
+      "bounds_world": {
+        "min": [
+          -0.62,
+          -12.6,
+          1.02
+        ],
+        "max": [
+          0.62,
+          -12.29,
+          1.44
+        ],
+        "dimensions": [
+          1.24,
+          0.31,
+          0.42
+        ]
+      },
+      "sample_world_vertices": [
+        [
+          -0.62,
+          -12.29,
+          1.02
+        ],
+        [
+          0.62,
+          -12.29,
+          1.02
+        ],
+        [
+          0.55,
+          -12.6,
+          1.44
+        ],
+        [
+          -0.55,
+          -12.6,
+          1.44
+        ]
+      ]
+    },
+    {
+      "name": "T17_Rear_Windshield",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Tinted_Glass"
+      ],
+      "vertex_count": 4,
+      "bounds_world": {
+        "min": [
+          -0.62,
+          -14.22,
+          1.02
+        ],
+        "max": [
+          0.62,
+          -13.98,
+          1.44
+        ],
+        "dimensions": [
+          1.24,
+          0.24,
+          0.42
+        ]
+      },
+      "sample_world_vertices": [
+        [
+          -0.62,
+          -14.22,
+          1.02
+        ],
+        [
+          0.62,
+          -14.22,
+          1.02
+        ],
+        [
+          0.55,
+          -13.98,
+          1.44
+        ],
+        [
+          -0.55,
+          -13.98,
+          1.44
+        ]
+      ]
+    },
+    {
+      "name": "T17_Front_Side_Window_-1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Tinted_Glass"
+      ],
+      "vertex_count": 4,
+      "bounds_world": {
+        "min": [
+          -0.746,
+          -13.24,
+          1.04
+        ],
+        "max": [
+          -0.63,
+          -12.38,
+          1.43
+        ],
+        "dimensions": [
+          0.116,
+          0.86,
+          0.39
+        ]
+      },
+      "sample_world_vertices": [
+        [
+          -0.746,
+          -12.38,
+          1.04
+        ],
+        [
+          -0.746,
+          -13.24,
+          1.04
+        ],
+        [
+          -0.63,
+          -13.24,
+          1.43
+        ],
+        [
+          -0.63,
+          -12.64,
+          1.43
+        ]
+      ]
+    },
+    {
+      "name": "T17_Rear_Side_Window_-1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Tinted_Glass"
+      ],
+      "vertex_count": 4,
+      "bounds_world": {
+        "min": [
+          -0.746,
+          -14.18,
+          1.04
+        ],
+        "max": [
+          -0.63,
+          -13.36,
+          1.43
+        ],
+        "dimensions": [
+          0.116,
+          0.82,
+          0.39
+        ]
+      },
+      "sample_world_vertices": [
+        [
+          -0.746,
+          -13.36,
+          1.04
+        ],
+        [
+          -0.746,
+          -14.18,
+          1.04
+        ],
+        [
+          -0.63,
+          -13.96,
+          1.43
+        ],
+        [
+          -0.63,
+          -13.36,
+          1.43
+        ]
+      ]
+    },
+    {
+      "name": "T17_Mirror_Glass_-1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Tinted_Glass"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -1.074,
+          -12.665,
+          1.2375
+        ],
+        "max": [
+          -1.056,
+          -12.475,
+          1.3225
+        ],
+        "dimensions": [
+          0.018,
+          0.19,
+          0.085
+        ]
+      },
+      "sample_world_vertices": [
+        [
+          -1.074,
+          -12.665,
+          1.2375
+        ],
+        [
+          -1.056,
+          -12.665,
+          1.2375
+        ],
+        [
+          -1.056,
+          -12.475,
+          1.2375
+        ],
+        [
+          -1.074,
+          -12.475,
+          1.2375
+        ],
+        [
+          -1.074,
+          -12.665,
+          1.3225
+        ],
+        [
+          -1.056,
+          -12.665,
+          1.3225
+        ],
+        [
+          -1.056,
+          -12.475,
+          1.3225
+        ],
+        [
+          -1.074,
+          -12.475,
+          1.3225
+        ]
+      ]
+    },
+    {
+      "name": "T17_Front_Side_Window_1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Tinted_Glass"
+      ],
+      "vertex_count": 4,
+      "bounds_world": {
+        "min": [
+          0.63,
+          -13.24,
+          1.04
+        ],
+        "max": [
+          0.746,
+          -12.38,
+          1.43
+        ],
+        "dimensions": [
+          0.116,
+          0.86,
+          0.39
+        ]
+      },
+      "sample_world_vertices": [
+        [
+          0.746,
+          -12.38,
+          1.04
+        ],
+        [
+          0.746,
+          -13.24,
+          1.04
+        ],
+        [
+          0.63,
+          -13.24,
+          1.43
+        ],
+        [
+          0.63,
+          -12.64,
+          1.43
+        ]
+      ]
+    },
+    {
+      "name": "T17_Rear_Side_Window_1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Tinted_Glass"
+      ],
+      "vertex_count": 4,
+      "bounds_world": {
+        "min": [
+          0.63,
+          -14.18,
+          1.04
+        ],
+        "max": [
+          0.746,
+          -13.36,
+          1.43
+        ],
+        "dimensions": [
+          0.116,
+          0.82,
+          0.39
+        ]
+      },
+      "sample_world_vertices": [
+        [
+          0.746,
+          -13.36,
+          1.04
+        ],
+        [
+          0.746,
+          -14.18,
+          1.04
+        ],
+        [
+          0.63,
+          -13.96,
+          1.43
+        ],
+        [
+          0.63,
+          -13.36,
+          1.43
+        ]
+      ]
+    },
+    {
+      "name": "T17_Mirror_Glass_1",
+      "type": "MESH",
+      "parent": "T17_Silver_Sedan_Root",
+      "collections": [
+        "30_T17_Vehicle_Prototype"
+      ],
+      "materials": [
+        "T17_Tinted_Glass"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          1.056,
+          -12.665,
+          1.2375
+        ],
+        "max": [
+          1.074,
+          -12.475,
+          1.3225
+        ],
+        "dimensions": [
+          0.018,
+          0.19,
+          0.085
+        ]
+      },
+      "sample_world_vertices": [
+        [
+          1.056,
+          -12.665,
+          1.2375
+        ],
+        [
+          1.074,
+          -12.665,
+          1.2375
+        ],
+        [
+          1.074,
+          -12.475,
+          1.2375
+        ],
+        [
+          1.056,
+          -12.475,
+          1.2375
+        ],
+        [
+          1.056,
+          -12.665,
+          1.3225
+        ],
+        [
+          1.074,
+          -12.665,
+          1.3225
+        ],
+        [
+          1.074,
+          -12.475,
+          1.3225
+        ],
+        [
+          1.056,
+          -12.475,
+          1.3225
+        ]
+      ]
+    }
+  ],
+  "t24_trim_objects": [
+    {
+      "name": "T24_FrontWindow_Upper_-1",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "37_T24_Window_Trim"
+      ],
+      "materials": [
+        "T24_Window_Trim"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.994,
+          -10.64,
+          1.349
+        ],
+        "max": [
+          -0.976,
+          -9.96,
+          1.371
+        ],
+        "dimensions": [
+          0.018,
+          0.68,
+          0.022
+        ]
+      },
+      "sample_world_vertices": [
+        [
+          -0.994,
+          -10.64,
+          1.349
+        ],
+        [
+          -0.976,
+          -10.64,
+          1.349
+        ],
+        [
+          -0.976,
+          -9.96,
+          1.349
+        ],
+        [
+          -0.994,
+          -9.96,
+          1.349
+        ],
+        [
+          -0.994,
+          -10.64,
+          1.371
+        ],
+        [
+          -0.976,
+          -10.64,
+          1.371
+        ],
+        [
+          -0.976,
+          -9.96,
+          1.371
+        ],
+        [
+          -0.994,
+          -9.96,
+          1.371
+        ]
+      ]
+    },
+    {
+      "name": "T24_FrontWindow_Lower_-1",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "37_T24_Window_Trim"
+      ],
+      "materials": [
+        "T24_Glass_Seal"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.993,
+          -10.64,
+          0.89
+        ],
+        "max": [
+          -0.977,
+          -9.96,
+          0.91
+        ],
+        "dimensions": [
+          0.016,
+          0.68,
+          0.02
+        ]
+      },
+      "sample_world_vertices": [
+        [
+          -0.993,
+          -10.64,
+          0.89
+        ],
+        [
+          -0.977,
+          -10.64,
+          0.89
+        ],
+        [
+          -0.977,
+          -9.96,
+          0.89
+        ],
+        [
+          -0.993,
+          -9.96,
+          0.89
+        ],
+        [
+          -0.993,
+          -10.64,
+          0.91
+        ],
+        [
+          -0.977,
+          -10.64,
+          0.91
+        ],
+        [
+          -0.977,
+          -9.96,
+          0.91
+        ],
+        [
+          -0.993,
+          -9.96,
+          0.91
+        ]
+      ]
+    },
+    {
+      "name": "T24_FrontWindow_A_-1",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "37_T24_Window_Trim"
+      ],
+      "materials": [
+        "T24_Window_Trim"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.995,
+          -9.995,
+          0.83
+        ],
+        "max": [
+          -0.975,
+          -9.965,
+          1.41
+        ],
+        "dimensions": [
+          0.02,
+          0.03,
+          0.58
+        ]
+      },
+      "sample_world_vertices": [
+        [
+          -0.995,
+          -9.995,
+          0.83
+        ],
+        [
+          -0.975,
+          -9.995,
+          0.83
+        ],
+        [
+          -0.975,
+          -9.965,
+          0.83
+        ],
+        [
+          -0.995,
+          -9.965,
+          0.83
+        ],
+        [
+          -0.995,
+          -9.995,
+          1.41
+        ],
+        [
+          -0.975,
+          -9.995,
+          1.41
+        ],
+        [
+          -0.975,
+          -9.965,
+          1.41
+        ],
+        [
+          -0.995,
+          -9.965,
+          1.41
+        ]
+      ]
+    },
+    {
+      "name": "T24_RearWindow_Upper_-1",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "37_T24_Window_Trim"
+      ],
+      "materials": [
+        "T24_Window_Trim"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.994,
+          -11.41,
+          1.349
+        ],
+        "max": [
+          -0.976,
+          -10.63,
+          1.371
+        ],
+        "dimensions": [
+          0.018,
+          0.78,
+          0.022
+        ]
+      },
+      "sample_world_vertices": [
+        [
+          -0.994,
+          -11.41,
+          1.349
+        ],
+        [
+          -0.976,
+          -11.41,
+          1.349
+        ],
+        [
+          -0.976,
+          -10.63,
+          1.349
+        ],
+        [
+          -0.994,
+          -10.63,
+          1.349
+        ],
+        [
+          -0.994,
+          -11.41,
+          1.371
+        ],
+        [
+          -0.976,
+          -11.41,
+          1.371
+        ],
+        [
+          -0.976,
+          -10.63,
+          1.371
+        ],
+        [
+          -0.994,
+          -10.63,
+          1.371
+        ]
+      ]
+    },
+    {
+      "name": "T24_RearWindow_Lower_-1",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "37_T24_Window_Trim"
+      ],
+      "materials": [
+        "T24_Glass_Seal"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.993,
+          -11.41,
+          0.89
+        ],
+        "max": [
+          -0.977,
+          -10.63,
+          0.91
+        ],
+        "dimensions": [
+          0.016,
+          0.78,
+          0.02
+        ]
+      },
+      "sample_world_vertices": [
+        [
+          -0.993,
+          -11.41,
+          0.89
+        ],
+        [
+          -0.977,
+          -11.41,
+          0.89
+        ],
+        [
+          -0.977,
+          -10.63,
+          0.89
+        ],
+        [
+          -0.993,
+          -10.63,
+          0.89
+        ],
+        [
+          -0.993,
+          -11.41,
+          0.91
+        ],
+        [
+          -0.977,
+          -11.41,
+          0.91
+        ],
+        [
+          -0.977,
+          -10.63,
+          0.91
+        ],
+        [
+          -0.993,
+          -10.63,
+          0.91
+        ]
+      ]
+    },
+    {
+      "name": "T24_RearWindow_C_-1",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "37_T24_Window_Trim"
+      ],
+      "materials": [
+        "T24_Window_Trim"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.995,
+          -11.555,
+          0.85
+        ],
+        "max": [
+          -0.975,
+          -11.525,
+          1.41
+        ],
+        "dimensions": [
+          0.02,
+          0.03,
+          0.56
+        ]
+      },
+      "sample_world_vertices": [
+        [
+          -0.995,
+          -11.555,
+          0.85
+        ],
+        [
+          -0.975,
+          -11.555,
+          0.85
+        ],
+        [
+          -0.975,
+          -11.525,
+          0.85
+        ],
+        [
+          -0.995,
+          -11.525,
+          0.85
+        ],
+        [
+          -0.995,
+          -11.555,
+          1.41
+        ],
+        [
+          -0.975,
+          -11.555,
+          1.41
+        ],
+        [
+          -0.975,
+          -11.525,
+          1.41
+        ],
+        [
+          -0.995,
+          -11.525,
+          1.41
+        ]
+      ]
+    },
+    {
+      "name": "T24_FrontWindow_Upper_1",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "37_T24_Window_Trim"
+      ],
+      "materials": [
+        "T24_Window_Trim"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          0.976,
+          -10.64,
+          1.349
+        ],
+        "max": [
+          0.994,
+          -9.96,
+          1.371
+        ],
+        "dimensions": [
+          0.018,
+          0.68,
+          0.022
+        ]
+      },
+      "sample_world_vertices": [
+        [
+          0.976,
+          -10.64,
+          1.349
+        ],
+        [
+          0.994,
+          -10.64,
+          1.349
+        ],
+        [
+          0.994,
+          -9.96,
+          1.349
+        ],
+        [
+          0.976,
+          -9.96,
+          1.349
+        ],
+        [
+          0.976,
+          -10.64,
+          1.371
+        ],
+        [
+          0.994,
+          -10.64,
+          1.371
+        ],
+        [
+          0.994,
+          -9.96,
+          1.371
+        ],
+        [
+          0.976,
+          -9.96,
+          1.371
+        ]
+      ]
+    },
+    {
+      "name": "T24_FrontWindow_Lower_1",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "37_T24_Window_Trim"
+      ],
+      "materials": [
+        "T24_Glass_Seal"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          0.977,
+          -10.64,
+          0.89
+        ],
+        "max": [
+          0.993,
+          -9.96,
+          0.91
+        ],
+        "dimensions": [
+          0.016,
+          0.68,
+          0.02
+        ]
+      },
+      "sample_world_vertices": [
+        [
+          0.977,
+          -10.64,
+          0.89
+        ],
+        [
+          0.993,
+          -10.64,
+          0.89
+        ],
+        [
+          0.993,
+          -9.96,
+          0.89
+        ],
+        [
+          0.977,
+          -9.96,
+          0.89
+        ],
+        [
+          0.977,
+          -10.64,
+          0.91
+        ],
+        [
+          0.993,
+          -10.64,
+          0.91
+        ],
+        [
+          0.993,
+          -9.96,
+          0.91
+        ],
+        [
+          0.977,
+          -9.96,
+          0.91
+        ]
+      ]
+    },
+    {
+      "name": "T24_FrontWindow_A_1",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "37_T24_Window_Trim"
+      ],
+      "materials": [
+        "T24_Window_Trim"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          0.975,
+          -9.995,
+          0.83
+        ],
+        "max": [
+          0.995,
+          -9.965,
+          1.41
+        ],
+        "dimensions": [
+          0.02,
+          0.03,
+          0.58
+        ]
+      },
+      "sample_world_vertices": [
+        [
+          0.975,
+          -9.995,
+          0.83
+        ],
+        [
+          0.995,
+          -9.995,
+          0.83
+        ],
+        [
+          0.995,
+          -9.965,
+          0.83
+        ],
+        [
+          0.975,
+          -9.965,
+          0.83
+        ],
+        [
+          0.975,
+          -9.995,
+          1.41
+        ],
+        [
+          0.995,
+          -9.995,
+          1.41
+        ],
+        [
+          0.995,
+          -9.965,
+          1.41
+        ],
+        [
+          0.975,
+          -9.965,
+          1.41
+        ]
+      ]
+    },
+    {
+      "name": "T24_RearWindow_Upper_1",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "37_T24_Window_Trim"
+      ],
+      "materials": [
+        "T24_Window_Trim"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          0.976,
+          -11.41,
+          1.349
+        ],
+        "max": [
+          0.994,
+          -10.63,
+          1.371
+        ],
+        "dimensions": [
+          0.018,
+          0.78,
+          0.022
+        ]
+      },
+      "sample_world_vertices": [
+        [
+          0.976,
+          -11.41,
+          1.349
+        ],
+        [
+          0.994,
+          -11.41,
+          1.349
+        ],
+        [
+          0.994,
+          -10.63,
+          1.349
+        ],
+        [
+          0.976,
+          -10.63,
+          1.349
+        ],
+        [
+          0.976,
+          -11.41,
+          1.371
+        ],
+        [
+          0.994,
+          -11.41,
+          1.371
+        ],
+        [
+          0.994,
+          -10.63,
+          1.371
+        ],
+        [
+          0.976,
+          -10.63,
+          1.371
+        ]
+      ]
+    },
+    {
+      "name": "T24_RearWindow_Lower_1",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "37_T24_Window_Trim"
+      ],
+      "materials": [
+        "T24_Glass_Seal"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          0.977,
+          -11.41,
+          0.89
+        ],
+        "max": [
+          0.993,
+          -10.63,
+          0.91
+        ],
+        "dimensions": [
+          0.016,
+          0.78,
+          0.02
+        ]
+      },
+      "sample_world_vertices": [
+        [
+          0.977,
+          -11.41,
+          0.89
+        ],
+        [
+          0.993,
+          -11.41,
+          0.89
+        ],
+        [
+          0.993,
+          -10.63,
+          0.89
+        ],
+        [
+          0.977,
+          -10.63,
+          0.89
+        ],
+        [
+          0.977,
+          -11.41,
+          0.91
+        ],
+        [
+          0.993,
+          -11.41,
+          0.91
+        ],
+        [
+          0.993,
+          -10.63,
+          0.91
+        ],
+        [
+          0.977,
+          -10.63,
+          0.91
+        ]
+      ]
+    },
+    {
+      "name": "T24_RearWindow_C_1",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "37_T24_Window_Trim"
+      ],
+      "materials": [
+        "T24_Window_Trim"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          0.975,
+          -11.555,
+          0.85
+        ],
+        "max": [
+          0.995,
+          -11.525,
+          1.41
+        ],
+        "dimensions": [
+          0.02,
+          0.03,
+          0.56
+        ]
+      },
+      "sample_world_vertices": [
+        [
+          0.975,
+          -11.555,
+          0.85
+        ],
+        [
+          0.995,
+          -11.555,
+          0.85
+        ],
+        [
+          0.995,
+          -11.525,
+          0.85
+        ],
+        [
+          0.975,
+          -11.525,
+          0.85
+        ],
+        [
+          0.975,
+          -11.555,
+          1.41
+        ],
+        [
+          0.995,
+          -11.555,
+          1.41
+        ],
+        [
+          0.995,
+          -11.525,
+          1.41
+        ],
+        [
+          0.975,
+          -11.525,
+          1.41
+        ]
+      ]
+    },
+    {
+      "name": "T24_Windshield_Lower_Seal",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "37_T24_Window_Trim"
+      ],
+      "materials": [
+        "T24_Glass_Seal"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.58,
+          -9.83,
+          0.989
+        ],
+        "max": [
+          0.58,
+          -9.81,
+          1.011
+        ],
+        "dimensions": [
+          1.16,
+          0.02,
+          0.022
+        ]
+      },
+      "sample_world_vertices": [
+        [
+          -0.58,
+          -9.83,
+          0.989
+        ],
+        [
+          0.58,
+          -9.83,
+          0.989
+        ],
+        [
+          0.58,
+          -9.81,
+          0.989
+        ],
+        [
+          -0.58,
+          -9.81,
+          0.989
+        ],
+        [
+          -0.58,
+          -9.83,
+          1.011
+        ],
+        [
+          0.58,
+          -9.83,
+          1.011
+        ],
+        [
+          0.58,
+          -9.81,
+          1.011
+        ],
+        [
+          -0.58,
+          -9.81,
+          1.011
+        ]
+      ]
+    },
+    {
+      "name": "T24_RearGlass_Lower_Seal",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "37_T24_Window_Trim"
+      ],
+      "materials": [
+        "T24_Glass_Seal"
+      ],
+      "vertex_count": 8,
+      "bounds_world": {
+        "min": [
+          -0.53,
+          -12.59,
+          1.019
+        ],
+        "max": [
+          0.53,
+          -12.57,
+          1.041
+        ],
+        "dimensions": [
+          1.06,
+          0.02,
+          0.022
+        ]
+      },
+      "sample_world_vertices": [
+        [
+          -0.53,
+          -12.59,
+          1.019
+        ],
+        [
+          0.53,
+          -12.59,
+          1.019
+        ],
+        [
+          0.53,
+          -12.57,
+          1.019
+        ],
+        [
+          -0.53,
+          -12.57,
+          1.019
+        ],
+        [
+          -0.53,
+          -12.59,
+          1.041
+        ],
+        [
+          0.53,
+          -12.59,
+          1.041
+        ],
+        [
+          0.53,
+          -12.57,
+          1.041
+        ],
+        [
+          -0.53,
+          -12.57,
+          1.041
+        ]
+      ]
+    }
+  ],
+  "camera": "T03_Review_Oblique",
+  "notes": [
+    "No geometry or materials were modified.",
+    "World-space bounds and sampled vertices are provided for precise T26 trim placement."
+  ]
+}
