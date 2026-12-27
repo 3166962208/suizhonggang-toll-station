@@ -1,0 +1,25 @@
+{
+  "stage": "T08_r1",
+  "input_model": "models/T07_booth_review_camera.blend",
+  "output_model": "models/T08_booth_hardware.blend",
+  "render": "renders/T08_booth_hardware_preview.png",
+  "base_objects": 286,
+  "added_objects": 7,
+  "total_objects": 293,
+  "added_names": [
+    "T08_Window_Handle_Left",
+    "T08_Window_Handle_Right",
+    "T08_Window_Latch_Box",
+    "T08_Window_Latch_Tab",
+    "T08_Counter_Front_Trim",
+    "T08_Counter_Return_Left",
+    "T08_Counter_Return_Right"
+  ],
+  "detail_scope": [
+    "two sliding-window handles",
+    "central latch box and latch tab",
+    "counter front trim",
+    "counter end returns"
+  ],
+  "missing_required_objects": []
+}

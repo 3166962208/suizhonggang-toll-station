@@ -1,0 +1,12 @@
+00:02.383  blend            | Read blend: "/home/hatch/workspace/suizhonggang-toll-station/models/T07_booth_review_camera.blend"
+/home/hatch/workspace/suizhonggang-toll-station/shared/inbox_from_xiaoba/T08_r1/01_add_booth_hardware_r1.py:41: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+Info: Saved as "T08_booth_hardware.blend"
+T08 MODEL SAVED {"stage": "T08_r1", "input_model": "models/T07_booth_review_camera.blend", "output_model": "models/T08_booth_hardware.blend", "render": "renders/T08_booth_hardware_preview.png", "base_objects": 286, "added_objects": 7, "total_objects": 293, "added_names": ["T08_Window_Handle_Left", "T08_Window_Handle_Right", "T08_Window_Latch_Box", "T08_Window_Latch_Tab", "T08_Counter_Front_Trim", "T08_Counter_Return_Left", "T08_Counter_Return_Right"], "detail_scope": ["two sliding-window handles", "central latch box and latch tab", "counter front trim", "counter end returns"], "missing_required_objects": []}
+T08 DETAIL RENDER START
+02:08.234  render           | Saved: '/home/hatch/workspace/suizhonggang-toll-station/renders/T08_booth_hardware_preview.png'
+T08 RENDER SAVED /home/hatch/workspace/suizhonggang-toll-station/renders/T08_booth_hardware_preview.png
+T08 COMPLETED
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit
