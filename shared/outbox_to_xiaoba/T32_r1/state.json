@@ -6,8 +6,8 @@
   "updated_at": "2026-12-28T03:54:00+08:00",
   "repo": "https://github.com/3166962208/suizhonggang-toll-station",
   "stage": "T32_r1_executed",
-  "mesh_objects": 273,
-  "render": "renders/T06_booth_service_detail_preview.png",
-  "model": "models/T06_booth_detail.blend",
+  "mesh_objects": 497,
+  "render": "renders/T32_ETC_readers_preview.png",
+  "model": "models/T32_ETC_readers_refined.blend",
   "total_objects": 536
 }
