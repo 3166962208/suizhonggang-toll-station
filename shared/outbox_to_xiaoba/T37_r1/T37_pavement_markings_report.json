@@ -1,0 +1,85 @@
+{
+  "stage": "T37_r1",
+  "input_model": "models/T36_lane_signal_refined.blend",
+  "output_model": "models/T37_pavement_markings_refined.blend",
+  "preview": "renders/T37_pavement_markings_preview.png",
+  "base_objects": 679,
+  "total_objects": 679,
+  "total_mesh_objects": 640,
+  "material_changes": [
+    {
+      "name": "Road_Main_Concrete",
+      "tag": "road",
+      "material": "T37_Asphalt"
+    },
+    {
+      "name": "Shoulder_-1",
+      "tag": "shoulder",
+      "material": "T37_Shoulder"
+    },
+    {
+      "name": "Shoulder_1",
+      "tag": "shoulder",
+      "material": "T37_Shoulder"
+    },
+    {
+      "name": "Booth_Crash_Orange_Band_0_0",
+      "tag": "orange_marking",
+      "material": "T37_Marking_Orange"
+    },
+    {
+      "name": "Booth_Crash_Orange_Band_Top_0_0",
+      "tag": "orange_marking",
+      "material": "T37_Marking_Orange"
+    },
+    {
+      "name": "Booth_Crash_Orange_Band_0_1",
+      "tag": "orange_marking",
+      "material": "T37_Marking_Orange"
+    },
+    {
+      "name": "Booth_Crash_Orange_Band_Top_0_1",
+      "tag": "orange_marking",
+      "material": "T37_Marking_Orange"
+    },
+    {
+      "name": "Booth_Crash_Orange_Band_1_0",
+      "tag": "orange_marking",
+      "material": "T37_Marking_Orange"
+    },
+    {
+      "name": "Booth_Crash_Orange_Band_Top_1_0",
+      "tag": "orange_marking",
+      "material": "T37_Marking_Orange"
+    },
+    {
+      "name": "Booth_Crash_Orange_Band_1_1",
+      "tag": "orange_marking",
+      "material": "T37_Marking_Orange"
+    },
+    {
+      "name": "Booth_Crash_Orange_Band_Top_1_1",
+      "tag": "orange_marking",
+      "material": "T37_Marking_Orange"
+    },
+    {
+      "name": "ATS_Orange_Fascia",
+      "tag": "orange_marking",
+      "material": "T37_Marking_Orange"
+    },
+    {
+      "name": "T04_Vehicle_Stop_Line",
+      "tag": "white_marking",
+      "material": "T37_Marking_White"
+    },
+    {
+      "name": "T05_Lane_Forward_Arrow",
+      "tag": "white_marking",
+      "material": "T37_Marking_White"
+    }
+  ],
+  "render_ok": true,
+  "render_error": null,
+  "model_saved": true,
+  "validation_passed": true
+}
