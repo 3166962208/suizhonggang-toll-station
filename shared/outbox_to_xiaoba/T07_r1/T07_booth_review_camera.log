@@ -1,0 +1,10 @@
+00:01.894  blend            | Read blend: "/home/hatch/workspace/suizhonggang-toll-station/models/T06_booth_detail.blend"
+Info: Saved as "T07_booth_review_camera.blend"
+T07 MODEL SAVED {"stage": "T07_r1", "input_model": "models/T06_booth_detail.blend", "output_model": "models/T07_booth_review_camera.blend", "render": "renders/T07_booth_review_camera_preview.png", "total_objects": 286, "added_objects": 0, "modified_objects": ["T06_Booth_Detail_Review"], "camera_location": [0.9, -3.8, 2.2], "camera_target": [-1.850000023841858, -3.5, 1.649999976158142], "lens_mm": 32, "verified_details": ["T06_Service_Frame_Left", "T06_Service_Frame_Right", "T06_Service_Frame_Vertical_Mullion", "T06_Counter_Support_00", "T06_Counter_Support_01", "T06_Card_Reader_Housing", "T06_Card_Reader_Screen", "T06_Card_Reader_Slot", "T06_Intercom_Housing", "T06_Intercom_Status_Lamp", "T06_Booth_Detail_Review"], "missing_details": [], "geometry_modified": false}
+T07 DETAIL RENDER START
+02:09.511  render           | Saved: '/home/hatch/workspace/suizhonggang-toll-station/renders/T07_booth_review_camera_preview.png'
+T07 RENDER SAVED /home/hatch/workspace/suizhonggang-toll-station/renders/T07_booth_review_camera_preview.png
+T07 COMPLETED
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit
