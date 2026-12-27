@@ -69,7 +69,7 @@ for label,(island_name,cx) in TARGETS.items():
     for suffix,src in sorted(left.items()):
         clone=src.copy()
         clone.name="Column_Expanded_%s_%s"%(label,suffix)
-        if clone.data is not src.data: raise RuntimeError("Expected linked mesh data for low-memory copy")
+        if clone.data.as_pointer()!=src.data.as_pointer(): raise RuntimeError("Expected linked mesh data for low-memory copy")
         if not src.users_collection: raise RuntimeError("Source object has no collection: "+src.name)
         for collection in src.users_collection: collection.objects.link(clone)
         clone.location.x+=dx
@@ -134,7 +134,7 @@ bg=world.node_tree.nodes.get("Background")
 if bg: bg.inputs["Color"].default_value=(.72,.75,.78,1); bg.inputs["Strength"].default_value=.8
 try:
     for obj in scene.objects:
-        if obj not in (cam,sun): obj.hide_render=not obj.name.startswith(("Road_Main_Concrete","Shoulder_","Island_","Column_","Truss_","Roof_","Walkway_"))
+        if obj.name not in (cam.name,sun.name): obj.hide_render=not obj.name.startswith(("Road_Main_Concrete","Shoulder_","Island_","Column_","Truss_","Roof_","Walkway_"))
     scene.camera=cam; scene.world=world; scene.render.engine="CYCLES"; scene.cycles.device="CPU"
     scene.cycles.samples=8; scene.cycles.use_denoising=False
     scene.render.threads_mode="FIXED"; scene.render.threads=2
