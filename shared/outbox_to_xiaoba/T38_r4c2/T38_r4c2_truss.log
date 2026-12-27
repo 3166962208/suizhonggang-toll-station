@@ -1,0 +1,9 @@
+00:02.631  blend            | Read blend: "/home/hatch/workspace/suizhonggang-toll-station/models/T38_r4b_canopy_supports_expanded.blend"
+/home/hatch/workspace/suizhonggang-toll-station/shared/inbox_from_xiaoba/T38_r4c2/01_expand_canopy_truss_r4c2.py:142: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world=bpy.data.worlds.new("T38R4C2_World"); world.use_nodes=True
+00:13.729  render           | Saved: '/home/hatch/workspace/suizhonggang-toll-station/renders/T38_r4c2_truss_preview.png'
+Info: Saved as "T38_r4c2_canopy_truss_expanded.blend"
+T38 R4C2 RESULT {"objects": 784, "meshes": 745, "module_offsets": [-20.0, -10.0, 10.0, 20.0], "support_alignment": {"-22.5": 0.0, "-17.5": 0.0, "-12.5": 0.0, "-7.5": 0.0, "-2.5": 0.0, "2.5": 0.0, "7.5": 0.0, "12.5": 0.0, "17.5": 0.0}, "truss_bounds": {"Truss_Diagonal_Webs": [[-24.40282, -6.52573, 5.87289], [18.77352, 6.52573, 6.77711]], "Truss_Lower_Chords": [[-24.423, -5.548, 5.85435], [17.548, 5.548, 5.94565]], "Truss_Node_Connectors": [[-24.444, -6.569, 5.855], [18.819, 6.569, 6.795]], "Truss_Upper_Chords": [[-23.797, -6.547, 6.7053], [18.797, 6.547, 6.7947]]}, "model_saved": true, "preview_ok": true, "validation_passed": true}
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit

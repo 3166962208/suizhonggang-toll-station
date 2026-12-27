@@ -1,0 +1,295 @@
+{
+  "stage": "T38_r4c2",
+  "input_model": "models/T38_r4b_canopy_supports_expanded.blend",
+  "output_model": "models/T38_r4c2_canopy_truss_expanded.blend",
+  "objects_before": 784,
+  "objects_after": 784,
+  "meshes_before": 745,
+  "meshes_after": 745,
+  "target_x_bounds": [
+    -24.5,
+    19.5
+  ],
+  "module_offsets_x": [
+    -20.0,
+    -10.0,
+    10.0,
+    20.0
+  ],
+  "module_pitch_m": 10.0,
+  "support_centers_x_m": [
+    -22.5,
+    -17.5,
+    -12.5,
+    -7.5,
+    -2.5,
+    2.5,
+    7.5,
+    12.5,
+    17.5
+  ],
+  "lower_chord_support_alignment_error_m": {
+    "-22.5": 0.0,
+    "-17.5": 0.0,
+    "-12.5": 0.0,
+    "-7.5": 0.0,
+    "-2.5": 0.0,
+    "2.5": 0.0,
+    "7.5": 0.0,
+    "12.5": 0.0,
+    "17.5": 0.0
+  },
+  "truss_objects": [
+    {
+      "name": "Truss_Diagonal_Webs",
+      "source_vertices": 2800,
+      "source_faces": 1680,
+      "source_components": 140,
+      "added_components": 462,
+      "added_vertices": 9240,
+      "final_vertices": 12040,
+      "final_faces": 7224,
+      "source_bounds": [
+        [
+          -5.02782,
+          -6.52573,
+          5.87289
+        ],
+        [
+          5.02782,
+          6.52573,
+          6.77711
+        ]
+      ],
+      "final_bounds": [
+        [
+          -24.40282,
+          -6.52573,
+          5.87289
+        ],
+        [
+          18.77352,
+          6.52573,
+          6.77711
+        ]
+      ],
+      "materials_preserved": true,
+      "source_face_material_slots": {
+        "0": 1680
+      },
+      "copy_modules": [
+        {
+          "offset_x": -20.0,
+          "components": 126,
+          "vertices": 2520
+        },
+        {
+          "offset_x": -10.0,
+          "components": 140,
+          "vertices": 2800
+        },
+        {
+          "offset_x": 10.0,
+          "components": 140,
+          "vertices": 2800
+        },
+        {
+          "offset_x": 20.0,
+          "components": 56,
+          "vertices": 1120
+        }
+      ]
+    },
+    {
+      "name": "Truss_Lower_Chords",
+      "source_vertices": 1160,
+      "source_faces": 696,
+      "source_components": 58,
+      "added_components": 193,
+      "added_vertices": 3860,
+      "final_vertices": 5020,
+      "final_faces": 3012,
+      "source_bounds": [
+        [
+          -4.423,
+          -5.548,
+          5.85435
+        ],
+        [
+          4.423,
+          5.548,
+          5.94565
+        ]
+      ],
+      "final_bounds": [
+        [
+          -24.423,
+          -5.548,
+          5.85435
+        ],
+        [
+          17.548,
+          5.548,
+          5.94565
+        ]
+      ],
+      "materials_preserved": true,
+      "source_face_material_slots": {
+        "0": 696
+      },
+      "copy_modules": [
+        {
+          "offset_x": -20.0,
+          "components": 58,
+          "vertices": 1160
+        },
+        {
+          "offset_x": -10.0,
+          "components": 58,
+          "vertices": 1160
+        },
+        {
+          "offset_x": 10.0,
+          "components": 58,
+          "vertices": 1160
+        },
+        {
+          "offset_x": 20.0,
+          "components": 19,
+          "vertices": 380
+        }
+      ]
+    },
+    {
+      "name": "Truss_Node_Connectors",
+      "source_vertices": 1992,
+      "source_faces": 1162,
+      "source_components": 83,
+      "added_components": 247,
+      "added_vertices": 5928,
+      "final_vertices": 7920,
+      "final_faces": 4620,
+      "source_bounds": [
+        [
+          -5.069,
+          -6.569,
+          5.855
+        ],
+        [
+          5.069,
+          6.569,
+          6.795
+        ]
+      ],
+      "final_bounds": [
+        [
+          -24.444,
+          -6.569,
+          5.855
+        ],
+        [
+          18.819,
+          6.569,
+          6.795
+        ]
+      ],
+      "materials_preserved": true,
+      "source_face_material_slots": {
+        "0": 1162
+      },
+      "copy_modules": [
+        {
+          "offset_x": -20.0,
+          "components": 67,
+          "vertices": 1608
+        },
+        {
+          "offset_x": -10.0,
+          "components": 75,
+          "vertices": 1800
+        },
+        {
+          "offset_x": 10.0,
+          "components": 75,
+          "vertices": 1800
+        },
+        {
+          "offset_x": 20.0,
+          "components": 30,
+          "vertices": 720
+        }
+      ]
+    },
+    {
+      "name": "Truss_Upper_Chords",
+      "source_vertices": 1640,
+      "source_faces": 984,
+      "source_components": 82,
+      "added_components": 240,
+      "added_vertices": 4800,
+      "final_vertices": 6440,
+      "final_faces": 3864,
+      "source_bounds": [
+        [
+          -5.047,
+          -6.547,
+          6.7053
+        ],
+        [
+          5.047,
+          6.547,
+          6.7947
+        ]
+      ],
+      "final_bounds": [
+        [
+          -23.797,
+          -6.547,
+          6.7053
+        ],
+        [
+          18.797,
+          6.547,
+          6.7947
+        ]
+      ],
+      "materials_preserved": true,
+      "source_face_material_slots": {
+        "0": 984
+      },
+      "copy_modules": [
+        {
+          "offset_x": -20.0,
+          "components": 60,
+          "vertices": 1200
+        },
+        {
+          "offset_x": -10.0,
+          "components": 75,
+          "vertices": 1500
+        },
+        {
+          "offset_x": 10.0,
+          "components": 75,
+          "vertices": 1500
+        },
+        {
+          "offset_x": 20.0,
+          "components": 30,
+          "vertices": 600
+        }
+      ]
+    }
+  ],
+  "model_saved": true,
+  "geometry_passed": true,
+  "preview_ok": true,
+  "preview_status": "rendered",
+  "render_engine": "CYCLES",
+  "render_device": "CPU",
+  "render_samples": 8,
+  "render_resolution_percentage": 50,
+  "render_threads": 2,
+  "render_error": null,
+  "validation_passed": true
+}
