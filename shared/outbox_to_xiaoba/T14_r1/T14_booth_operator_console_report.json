@@ -1,0 +1,139 @@
+{
+  "stage": "T14_r1",
+  "input_model": "models/T13_booth_operator_console_review.blend",
+  "output_model": "models/T14_booth_operator_console_review.blend",
+  "render": "renders/T14_booth_operator_console_preview.png",
+  "base_objects": 308,
+  "total_objects": 308,
+  "modified_objects": [
+    "T13_Interior_Review",
+    "T13_Console_Fill"
+  ],
+  "geometry_modified": false,
+  "display_center": [
+    -2.2820000648498535,
+    -3.619999885559082,
+    1.5800000429153442
+  ],
+  "keyboard_center": [
+    -2.5099997520446777,
+    -3.3799996376037598,
+    1.4219999313354492
+  ],
+  "mouse_center": [
+    -2.379999876022339,
+    -3.1999998092651367,
+    1.4240001440048218
+  ],
+  "camera_target": [
+    -2.3673598766326904,
+    -3.5047998428344727,
+    1.5137999057769775
+  ],
+  "selected_camera_location": [
+    -1.5473599433898926,
+    -2.8847999572753906,
+    1.893799901008606
+  ],
+  "camera_lens_mm": 24.0,
+  "candidate_results": [
+    {
+      "location": [
+        -1.58735990524292,
+        -3.1247997283935547,
+        1.9337998628616333
+      ],
+      "visible_targets": 0,
+      "blockers": [
+        {
+          "target": "T11_Monitor_Display",
+          "blocker": "T06_Service_Frame_Horizontal_Mullion"
+        },
+        {
+          "target": "T11_Keyboard_Base",
+          "blocker": "T06_Service_Frame_Horizontal_Mullion"
+        },
+        {
+          "target": "T11_Mouse_Body",
+          "blocker": "T06_Service_Frame_Horizontal_Mullion"
+        }
+      ]
+    },
+    {
+      "location": [
+        -1.58735990524292,
+        -3.3847999572753906,
+        1.9337998628616333
+      ],
+      "visible_targets": 0,
+      "blockers": [
+        {
+          "target": "T11_Monitor_Display",
+          "blocker": "T06_Service_Frame_Vertical_Mullion"
+        },
+        {
+          "target": "T11_Keyboard_Base",
+          "blocker": "T06_Service_Frame_Horizontal_Mullion"
+        },
+        {
+          "target": "T11_Mouse_Body",
+          "blocker": "T06_Service_Frame_Horizontal_Mullion"
+        }
+      ]
+    },
+    {
+      "location": [
+        -1.5473599433898926,
+        -2.8847999572753906,
+        1.893799901008606
+      ],
+      "visible_targets": 2,
+      "blockers": [
+        {
+          "target": "T11_Monitor_Display",
+          "blocker": "T06_Service_Frame_Horizontal_Mullion"
+        }
+      ]
+    },
+    {
+      "location": [
+        -1.647359848022461,
+        -3.6247997283935547,
+        1.9637999534606934
+      ],
+      "visible_targets": 2,
+      "blockers": [
+        {
+          "target": "T11_Mouse_Body",
+          "blocker": "T06_Service_Frame_Vertical_Mullion"
+        }
+      ]
+    }
+  ],
+  "projected_bounds": {
+    "T11_Monitor_Display": {
+      "min_x": 0.36338257789611816,
+      "max_x": 0.4615810811519623,
+      "min_y": 0.47677066922187805,
+      "max_y": 0.6220844984054565,
+      "in_front": true
+    },
+    "T11_Keyboard_Base": {
+      "min_x": 0.49071037769317627,
+      "max_x": 0.7252455949783325,
+      "min_y": 0.3676772713661194,
+      "max_y": 0.5011008381843567,
+      "in_front": true
+    },
+    "T11_Mouse_Body": {
+      "min_x": 0.6390160918235779,
+      "max_x": 0.7071158289909363,
+      "min_y": 0.33043229579925537,
+      "max_y": 0.3998944163322449,
+      "in_front": true
+    }
+  },
+  "fill_light_energy_w": 22.0,
+  "fill_light_size_m": 0.8999999761581421,
+  "geometry_validation_passed": true
+}
