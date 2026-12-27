@@ -1,8 +1,12 @@
 {
   "project": "suizhonggang-toll-station",
-  "current_batch": "T01",
-  "status": "executed_waiting_xiaoba_review",
+  "current_batch": "T30",
+  "last_completed_batch": "T29",
+  "status": "dispatched_waiting_muse_execution",
   "shared_channel": "github_public_repo",
-  "updated_at": "2026-12-27T22:45:00+08:00",
-  "repo": "https://github.com/3166962208/suizhonggang-toll-station"
+  "current_model": "models/T29_silver_sedan_materials_refined.blend",
+  "next_action": "Run shared/inbox_from_xiaoba/T30_r1/run_T30_r1.sh; return audit JSON, render, and log.",
+  "updated_at": "2026-12-28T03:34:00+08:00",
+  "repo": "https://github.com/3166962208/suizhonggang-toll-station",
+  "note": "T29_r1 report is authoritative for the current model. T29_r1/outbox state.json contains stale T06 model/render fields and must not be used as current state."
 }
