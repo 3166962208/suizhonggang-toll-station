@@ -1,0 +1,28 @@
+{
+  "stage": "T16_r1",
+  "input_model": "models/T15_booth_operator_console_review.blend",
+  "output_model": "models/T16_booth_operator_console_visibility_fixed.blend",
+  "render": "renders/T16_booth_operator_console_preview.png",
+  "base_objects": 310,
+  "total_objects": 310,
+  "added_objects": [],
+  "geometry_modified": false,
+  "temporarily_hidden_for_interior_render": [
+    "Booth_Service_Glass",
+    "T06_Service_Frame_Horizontal_Mullion",
+    "T06_Service_Frame_Vertical_Mullion",
+    "T08_Window_Latch_Box",
+    "T08_Window_Latch_Tab"
+  ],
+  "saved_hide_render_flags": {
+    "Booth_Service_Glass": false,
+    "T06_Service_Frame_Horizontal_Mullion": false,
+    "T06_Service_Frame_Vertical_Mullion": false,
+    "T08_Window_Latch_Box": false,
+    "T08_Window_Latch_Tab": false
+  },
+  "all_window_objects_visible_in_saved_model": true,
+  "active_saved_camera": "T03_Review_Oblique",
+  "preview_camera": "T15_Interior_Review",
+  "geometry_validation_passed": true
+}

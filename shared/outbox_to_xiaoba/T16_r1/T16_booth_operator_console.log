@@ -1,0 +1,11 @@
+00:02.176  blend            | Read blend: "/home/hatch/workspace/suizhonggang-toll-station/models/T15_booth_operator_console_review.blend"
+Info: Saved as "T16_booth_operator_console_visibility_fixed.blend"
+T16 MODEL SAVED WITH ALL WINDOW OBJECTS VISIBLE
+T16 INTERIOR RENDER START
+02:46.744  render           | Saved: '/home/hatch/workspace/suizhonggang-toll-station/renders/T16_booth_operator_console_preview.png'
+Info: Saved as "T16_booth_operator_console_visibility_fixed.blend"
+T16 REPORT {"stage": "T16_r1", "input_model": "models/T15_booth_operator_console_review.blend", "output_model": "models/T16_booth_operator_console_visibility_fixed.blend", "render": "renders/T16_booth_operator_console_preview.png", "base_objects": 310, "total_objects": 310, "added_objects": [], "geometry_modified": false, "temporarily_hidden_for_interior_render": ["Booth_Service_Glass", "T06_Service_Frame_Horizontal_Mullion", "T06_Service_Frame_Vertical_Mullion", "T08_Window_Latch_Box", "T08_Window_Latch_Tab"], "saved_hide_render_flags": {"Booth_Service_Glass": false, "T06_Service_Frame_Horizontal_Mullion": false, "T06_Service_Frame_Vertical_Mullion": false, "T08_Window_Latch_Box": false, "T08_Window_Latch_Tab": false}, "all_window_objects_visible_in_saved_model": true, "active_saved_camera": "T03_Review_Oblique", "preview_camera": "T15_Interior_Review", "geometry_validation_passed": true}
+T16 COMPLETED
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit
