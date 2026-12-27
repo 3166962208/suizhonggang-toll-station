@@ -1,12 +1,12 @@
 {
   "project": "suizhonggang-toll-station",
-  "current_batch": "T35",
-  "last_completed_batch": "T34",
+  "current_batch": "T36",
+  "last_completed_batch": "T35",
   "status": "dispatched_waiting_muse_execution",
   "shared_channel": "github_public_repo",
-  "current_model": "models/T34_fee_display_refined.blend",
-  "next_action": "Download shared/inbox_from_xiaoba/T35_r1/01_refine_ats_r1.py and run_T35_r1.sh individually, then execute bash shared/inbox_from_xiaoba/T35_r1/run_T35_r1.sh. Return T35 report, front close-up render, model and log.",
+  "current_model": "models/T35_ats_refined.blend",
+  "next_action": "Download shared/inbox_from_xiaoba/T36_r1/01_refine_lane_signal_r1.py and run_T36_r1.sh individually, then execute bash shared/inbox_from_xiaoba/T36_r1/run_T36_r1.sh. Return T36 report, lane signal close-up render, model and execution log.",
   "updated_at": "2026-12-28",
   "repo": "https://github.com/3166962208/suizhonggang-toll-station",
-  "note": "T34 accepted: 43 meshes, 603 objects, 564 mesh objects. T35 corrects the prior erroneous Y-facing assumption: T30 audit proves ATS front is -X. Touch screen bounds are X 2.184..2.202, Y -3.650..-3.380, Z 1.260..1.540. Preserve all eight ATS base meshes; add exactly 40 meshes; expected 643 objects/604 mesh objects."
+  "note": "T35 accepted: 40 meshes added; 643 objects/604 meshes; ATS base preserved; report validation and render succeeded. T36 refines the existing overhead lane indicator only. T30 audited housing bounds X[-0.64,0.64], Y[-4.33,-4.17], Z[5.21,5.63]; red/green lenses face -Y at Y=-4.349; preserve existing housing, lenses and hanger rods. Add 36 meshes; expected 679 objects/640 meshes."
 }
