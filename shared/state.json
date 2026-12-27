@@ -1,12 +1,12 @@
 {
   "project": "suizhonggang-toll-station",
-  "current_batch": "T32",
-  "last_completed_batch": "T31",
+  "current_batch": "T33",
+  "last_completed_batch": "T32",
   "status": "dispatched_waiting_muse_execution",
   "shared_channel": "github_public_repo",
-  "current_model": "models/T31_barrier_gate_refined.blend",
-  "next_action": "Run shared/inbox_from_xiaoba/T32_r1/run_T32_r1.sh; return T32 report JSON, close-up render, model, and execution log.",
+  "current_model": "models/T32_ETC_readers_refined.blend",
+  "next_action": "Run shared/inbox_from_xiaoba/T33_r1/run_T33_r1.sh; return T33 report JSON, LPR camera close-up render, model, and execution log.",
   "updated_at": "2026-12-28",
   "repo": "https://github.com/3166962208/suizhonggang-toll-station",
-  "note": "T31 passed visual review and is the current model. T32 refines only the two existing ETC readers at x=+/-0.95, y=-2.30, z=5.43; preserve the original reader housings, faces, hangers, canopy and lane indicator."
+  "note": "T32 passed structural validation; its current close-up is obstructed by the canopy, so obtain a later unobstructed underside view. T33 refines the single existing LPR camera at housing center (2.61,-1.80,4.62), lens facing -X; preserve the original pole, bracket, housing, lens and flash."
 }
