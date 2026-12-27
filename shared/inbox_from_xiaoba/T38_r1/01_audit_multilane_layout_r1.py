@@ -61,6 +61,20 @@ audit={"stage":"T38_r1","purpose":"read_only_multilane_layout_audit_and_plan_pre
  "current_lane_clear_width_m":lane_clear,"current_island_width_m":island_width,
  "target_layout":plan,"preview":str(IMG.relative_to(ROOT))}
 
+_preview_materials={}
+def preview_material(color):
+    key=tuple(round(float(v),3) for v in color[:3])
+    if key not in _preview_materials:
+        mat=bpy.data.materials.new("T38R1_Preview_Mat_%02d"%len(_preview_materials))
+        mat.diffuse_color=(key[0],key[1],key[2],1.0)
+        mat.use_nodes=True
+        shader=mat.node_tree.nodes.get("Principled BSDF")
+        if shader:
+            shader.inputs["Base Color"].default_value=(key[0],key[1],key[2],1.0)
+            shader.inputs["Roughness"].default_value=0.82
+        _preview_materials[key]=mat
+    return _preview_materials[key]
+
 def box(scene,name,center,size,color):
     x,y,z=size; cx,cy,cz=center
     verts=[(-x/2,-y/2,-z/2),(x/2,-y/2,-z/2),(x/2,y/2,-z/2),(-x/2,y/2,-z/2),
@@ -69,6 +83,7 @@ def box(scene,name,center,size,color):
     mesh=bpy.data.meshes.new(name+"_Mesh"); mesh.from_pydata(verts,[],faces); mesh.update()
     obj=bpy.data.objects.new(name,mesh); scene.collection.objects.link(obj)
     obj.location=(cx,cy,cz); obj.color=color
+    obj.data.materials.append(preview_material(color))
     return obj
 
 def label(scene,name,body,location,size=0.8):
@@ -76,17 +91,31 @@ def label(scene,name,body,location,size=0.8):
     curve.size=size; curve.align_x="CENTER"; curve.extrude=0
     obj=bpy.data.objects.new(name,curve); scene.collection.objects.link(obj)
     obj.location=location; obj.color=(0.08,0.08,0.08,1)
+    obj.data.materials.append(preview_material((0.08,0.08,0.08,1)))
     return obj
 
 preview=bpy.data.scenes.new("T38R1_Layout_Preview")
-preview.render.engine="BLENDER_WORKBENCH"
-preview.display.shading.light="STUDIO"; preview.display.shading.color_type="OBJECT"
-preview.display.shading.show_shadows=True; preview.display.shading.show_cavity=True
-preview.display.shading.background_type="WORLD"
-if preview.world is None: preview.world=bpy.data.worlds.new("T38R1_World")
-preview.world.color=(0.72,0.75,0.78)
+# Cycles CPU only: avoid Workbench/Vulkan/EGL initialization on the headless host.
+preview.render.engine="CYCLES"
+preview.cycles.device="CPU"
+preview.cycles.samples=8
+preview.cycles.use_denoising=False
+preview.render.threads_mode="FIXED"; preview.render.threads=2
 preview.render.resolution_x=1400; preview.render.resolution_y=1000
-preview.render.resolution_percentage=85; preview.render.image_settings.file_format="PNG"
+preview.render.resolution_percentage=70
+preview.render.image_settings.file_format="PNG"
+preview.render.film_transparent=False
+preview.view_settings.view_transform="Standard"
+if preview.world is None: preview.world=bpy.data.worlds.new("T38R1_World")
+preview.world.use_nodes=True
+bg=preview.world.node_tree.nodes.get("Background")
+if bg:
+    bg.inputs["Color"].default_value=(0.72,0.75,0.78,1.0)
+    bg.inputs["Strength"].default_value=0.8
+sun_data=bpy.data.lights.new("T38R1_Sun_Data","SUN")
+sun_data.energy=2.0; sun_data.angle=0.12
+sun=bpy.data.objects.new("T38R1_Sun",sun_data); preview.collection.objects.link(sun)
+sun.rotation_euler=(0.35,-0.25,-0.45)
 preview.render.filepath=str(IMG)
 cx,cy=road_center_x,(road_y_min+road_y_max)/2
 box(preview,"Road_Base",(cx,cy,-0.12),(road_width,52,0.2),(0.34,0.36,0.38,1))
@@ -113,17 +142,26 @@ label(preview,"Bank_B_Label","BANK B  |  4 LANES",(road_center_x+12.5,17.5,0.02)
 cam_data=bpy.data.cameras.new("T38R1_Camera_Data"); cam_data.type="ORTHO"; cam_data.ortho_scale=74
 cam=bpy.data.objects.new("T38R1_Camera",cam_data); preview.collection.objects.link(cam)
 cam.location=(cx,cy,90); cam.rotation_euler=(0,0,0); preview.camera=cam
+# Persist the geometry audit before rendering. A native renderer crash must not erase it.
+REP.parent.mkdir(parents=True,exist_ok=True); IMG.parent.mkdir(parents=True,exist_ok=True)
+audit.update({"geometry_audit_passed":True,"preview_ok":False,"preview_status":"pending",
+ "render_engine":"CYCLES","render_device":"CPU","render_samples":8,
+ "render_resolution_percentage":70,"render_threads":2,"render_error":None,
+ "validation_passed":False})
+REP.write_text(json.dumps(audit,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 render_error=None
 try:
     bpy.ops.render.render(write_still=True,scene=preview.name)
     audit["preview_ok"]=IMG.is_file() and IMG.stat().st_size>0
+    audit["preview_status"]="rendered" if audit["preview_ok"] else "missing_output"
 except Exception as exc:
-    audit["preview_ok"]=False; render_error=repr(exc)
+    audit["preview_ok"]=False
+    audit["preview_status"]="failed"
+    render_error=repr(exc)
 audit["render_error"]=render_error
-audit["validation_passed"]=audit["preview_ok"] and len(src.objects)==679 and audit["mesh_objects"]==640
-REP.parent.mkdir(parents=True,exist_ok=True); IMG.parent.mkdir(parents=True,exist_ok=True)
-REP.write_text(json.dumps(audit,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+audit["validation_passed"]=audit["geometry_audit_passed"] and audit["preview_ok"] and len(src.objects)==679 and audit["mesh_objects"]==640
 bpy.data.scenes.remove(preview,do_unlink=True)
+REP.write_text(json.dumps(audit,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 print("T38 R1 RESULT",json.dumps({"model_modified":False,"objects":len(src.objects),
  "meshes":audit["mesh_objects"],"lane_count":lane_count,"road_width_m":road_width,
  "road_length_m":plan["road_length_m"],"lane_centers_x_m":lane_centers,
