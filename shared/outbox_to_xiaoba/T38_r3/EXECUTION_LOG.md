@@ -78,3 +78,4 @@
 - 2026-12-28 05:07 HKT：T38_r1 修复版（3ad6c39/fa80f8b，Cycles 8采样先写JSON）执行成功退出码0，679对象未改，8车道中心-20..15、9岛中心-22.5..17.5、路宽48长52，预览 renders/T38_r1_lane_layout_preview.png。
 - 2026-12-28 05:15 HKT：T38_r1 回传 ea5fbe0 布局通过；T38_r2 道路扩展（e9a5fdc/8e782d9）执行成功退出码0，679对象不变，仅改道路与两路肩，模型 models/T38_r2_road_base_expanded.blend，预览 renders/T38_r2_road_base_preview.png。
 - 2026-12-28 05:22 HKT：T38_r2 回传 72f9fe9 通过；T38_r3 收费岛（1302a2f/b0f1e26）执行失败退出码1：line27 materials() 对相机对象取 obj.data.materials，AttributeError Camera has no materials，未生成模型。已回传小八修正（仅MESH取材质）。
+- 2026-12-28 05:26 HKT：T38_r3 修复版（7cecb77）执行成功退出码0，新增7岛总计686、9岛，模型 models/T38_r3_toll_islands_expanded.blend，预览 renders/T38_r3_toll_islands_preview.png。

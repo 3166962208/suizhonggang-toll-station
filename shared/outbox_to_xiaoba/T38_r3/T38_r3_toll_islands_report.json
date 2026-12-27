@@ -1,0 +1,199 @@
+{
+  "stage": "T38_r3",
+  "input_model": "models/T38_r2_road_base_expanded.blend",
+  "output_model": "models/T38_r3_toll_islands_expanded.blend",
+  "existing_islands_preserved": [
+    "Island_L",
+    "Island_R"
+  ],
+  "new_islands": [
+    [
+      "Island_A_Outer_L",
+      -22.5
+    ],
+    [
+      "Island_A_Separator_01",
+      -17.5
+    ],
+    [
+      "Island_A_Separator_02",
+      -12.5
+    ],
+    [
+      "Island_A_Separator_03",
+      -7.5
+    ],
+    [
+      "Island_B_Separator_01",
+      7.5
+    ],
+    [
+      "Island_B_Separator_02",
+      12.5
+    ],
+    [
+      "Island_B_Outer_R",
+      17.5
+    ]
+  ],
+  "island_count": 9,
+  "island_centers_x_m": [
+    -22.5,
+    -17.5,
+    -12.5,
+    -7.5,
+    -2.5,
+    2.5,
+    7.5,
+    12.5,
+    17.5
+  ],
+  "island_width_m": 1.5,
+  "island_length_m": 22.0,
+  "rounded_ends_preserved": true,
+  "material_slots_preserved": [
+    "Curb_Safety_Red",
+    "Curb_Black",
+    "Concrete_Island"
+  ],
+  "face_material_indices_preserved": true,
+  "modifier_stack_preserved": [
+    {
+      "name": "Edge_Radius",
+      "type": "BEVEL",
+      "width": 0.014,
+      "segments": 2
+    },
+    {
+      "name": "Weighted_Corner_Normals",
+      "type": "WEIGHTED_NORMAL",
+      "keep_sharp": true
+    }
+  ],
+  "island_bounds": {
+    "Island_L": {
+      "min": [
+        -3.25,
+        -11.0,
+        0.0010000000474974513
+      ],
+      "max": [
+        -1.75,
+        11.0,
+        0.25
+      ]
+    },
+    "Island_R": {
+      "min": [
+        1.75,
+        -11.0,
+        0.0010000000474974513
+      ],
+      "max": [
+        3.25,
+        11.0,
+        0.25
+      ]
+    },
+    "Island_A_Outer_L": {
+      "min": [
+        -23.25,
+        -11.0,
+        0.0010000000474974513
+      ],
+      "max": [
+        -21.75,
+        11.0,
+        0.25
+      ]
+    },
+    "Island_A_Separator_01": {
+      "min": [
+        -18.25,
+        -11.0,
+        0.0010000000474974513
+      ],
+      "max": [
+        -16.75,
+        11.0,
+        0.25
+      ]
+    },
+    "Island_A_Separator_02": {
+      "min": [
+        -13.25,
+        -11.0,
+        0.0010000000474974513
+      ],
+      "max": [
+        -11.75,
+        11.0,
+        0.25
+      ]
+    },
+    "Island_A_Separator_03": {
+      "min": [
+        -8.25,
+        -11.0,
+        0.0010000000474974513
+      ],
+      "max": [
+        -6.75,
+        11.0,
+        0.25
+      ]
+    },
+    "Island_B_Separator_01": {
+      "min": [
+        6.75,
+        -11.0,
+        0.0010000000474974513
+      ],
+      "max": [
+        8.25,
+        11.0,
+        0.25
+      ]
+    },
+    "Island_B_Separator_02": {
+      "min": [
+        11.75,
+        -11.0,
+        0.0010000000474974513
+      ],
+      "max": [
+        13.25,
+        11.0,
+        0.25
+      ]
+    },
+    "Island_B_Outer_R": {
+      "min": [
+        16.75,
+        -11.0,
+        0.0010000000474974513
+      ],
+      "max": [
+        18.25,
+        11.0,
+        0.25
+      ]
+    }
+  },
+  "objects_before": 679,
+  "objects_after": 686,
+  "meshes_before": 640,
+  "meshes_after": 647,
+  "all_original_object_transforms_materials_and_vertex_counts_unchanged": true,
+  "model_saved": true,
+  "preview_ok": true,
+  "preview_status": "rendered",
+  "render_engine": "CYCLES",
+  "render_device": "CPU",
+  "render_samples": 8,
+  "render_resolution_percentage": 70,
+  "render_threads": 2,
+  "render_error": null,
+  "geometry_passed": true,
+  "validation_passed": true
+}
