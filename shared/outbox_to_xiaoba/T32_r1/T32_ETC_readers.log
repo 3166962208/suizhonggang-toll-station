@@ -1,0 +1,9 @@
+00:02.486  blend            | Read blend: "/home/hatch/workspace/suizhonggang-toll-station/models/T31_barrier_gate_refined.blend"
+/home/hatch/workspace/suizhonggang-toll-station/shared/inbox_from_xiaoba/T32_r1/01_refine_etc_readers_r1.py:37: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+01:28.731  render           | Saved: '/home/hatch/workspace/suizhonggang-toll-station/renders/T32_ETC_readers_preview.png'
+Info: Saved as "T32_ETC_readers_refined.blend"
+T32 RESULT {"added_objects": 24, "total_objects": 536, "total_mesh_objects": 497, "render_ok": true, "model_saved": true, "validation_passed": true}
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit
