@@ -1,0 +1,142 @@
+{
+  "stage": "T38_r2",
+  "input_model": "models/T37_pavement_markings_corrected.blend",
+  "output_model": "models/T38_r2_road_base_expanded.blend",
+  "modified_objects": [
+    "Road_Main_Concrete",
+    "Shoulder_-1",
+    "Shoulder_1"
+  ],
+  "modified_object_count": 3,
+  "objects_before": 679,
+  "objects_after": 679,
+  "meshes_before": 640,
+  "meshes_after": 640,
+  "before_bounds": {
+    "Road_Main_Concrete": {
+      "min": [
+        -6.5,
+        -21.0,
+        -0.30000001192092896
+      ],
+      "max": [
+        6.5,
+        21.0,
+        0.0
+      ]
+    },
+    "Shoulder_-1": {
+      "min": [
+        -12.0,
+        -21.0,
+        -0.3799999952316284
+      ],
+      "max": [
+        -6.5,
+        21.0,
+        -0.07999999821186066
+      ]
+    },
+    "Shoulder_1": {
+      "min": [
+        6.5,
+        -21.0,
+        -0.3799999952316284
+      ],
+      "max": [
+        12.0,
+        21.0,
+        -0.07999999821186066
+      ]
+    }
+  },
+  "after_bounds": {
+    "Road_Main_Concrete": {
+      "min": [
+        -26.5,
+        -30.0,
+        -0.30000001192092896
+      ],
+      "max": [
+        21.5,
+        22.0,
+        0.0
+      ]
+    },
+    "Shoulder_-1": {
+      "min": [
+        -32.0,
+        -30.0,
+        -0.3799999952316284
+      ],
+      "max": [
+        -26.5,
+        22.0,
+        -0.07999999821186066
+      ]
+    },
+    "Shoulder_1": {
+      "min": [
+        21.5,
+        -30.0,
+        -0.3799999952316284
+      ],
+      "max": [
+        27.0,
+        22.0,
+        -0.07999999821186066
+      ]
+    }
+  },
+  "target_bounds": {
+    "Road_Main_Concrete": {
+      "min": [
+        -26.5,
+        -30.0,
+        -0.3
+      ],
+      "max": [
+        21.5,
+        22.0,
+        0.0
+      ]
+    },
+    "Shoulder_-1": {
+      "min": [
+        -32.0,
+        -30.0,
+        -0.38
+      ],
+      "max": [
+        -26.5,
+        22.0,
+        -0.08
+      ]
+    },
+    "Shoulder_1": {
+      "min": [
+        21.5,
+        -30.0,
+        -0.38
+      ],
+      "max": [
+        27.0,
+        22.0,
+        -0.08
+      ]
+    }
+  },
+  "material_slots_preserved": true,
+  "all_other_object_transforms_materials_and_vertex_counts_unchanged": true,
+  "model_saved": true,
+  "preview_ok": true,
+  "preview_status": "rendered",
+  "render_engine": "CYCLES",
+  "render_device": "CPU",
+  "render_samples": 8,
+  "render_resolution_percentage": 70,
+  "render_threads": 2,
+  "render_error": null,
+  "geometry_passed": true,
+  "validation_passed": true
+}

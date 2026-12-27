@@ -1,0 +1,9 @@
+00:02.402  blend            | Read blend: "/home/hatch/workspace/suizhonggang-toll-station/models/T37_pavement_markings_corrected.blend"
+/home/hatch/workspace/suizhonggang-toll-station/shared/inbox_from_xiaoba/T38_r2/01_expand_road_shoulders_r2.py:104: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world=bpy.data.worlds.new("T38R2_Preview_World"); world.use_nodes=True
+00:14.721  render           | Saved: '/home/hatch/workspace/suizhonggang-toll-station/renders/T38_r2_road_base_preview.png'
+Info: Saved as "T38_r2_road_base_expanded.blend"
+T38 R2 RESULT {"model_saved": true, "objects": 679, "meshes": 640, "modified_objects": ["Road_Main_Concrete", "Shoulder_-1", "Shoulder_1"], "preview_ok": true, "validation_passed": true}
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit
