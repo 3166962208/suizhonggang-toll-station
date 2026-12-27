@@ -82,6 +82,7 @@ def rebuild_seam_mesh(obj,centers):
     old=obj.data; obj.data=mesh
     if old.users==0: bpy.data.meshes.remove(old)
 for obj,centers in zip(SEAMS,groups): rebuild_seam_mesh(obj,centers)
+bpy.context.view_layer.update()
 # Structural checks: dimensions, fascia placement, seam inventory/pitch, support alignment.
 deck_b=world_bounds(DECK); left_b=world_bounds(LEFT); right_b=world_bounds(RIGHT)
 if abs(deck_b[0][0]-XMIN)>0.002 or abs(deck_b[1][0]-XMAX)>0.002: raise RuntimeError("Roof deck X bounds mismatch")
@@ -155,8 +156,7 @@ finally:
     scene.cycles.device=old["device"]; scene.cycles.use_denoising=old["denoise"]
     bpy.data.objects.remove(cam,do_unlink=True); bpy.data.objects.remove(sun,do_unlink=True)
     bpy.data.cameras.remove(cam_data); bpy.data.lights.remove(sun_data); bpy.data.worlds.remove(world)
-audit["validation_passed"]=audit["geometry_passed"] if "geometry_passed" in audit else audit["model_saved"] and audit["preview_ok"]
-audit["validation_passed"]=audit["model_saved"] and audit["preview_ok"] and len(scene.objects)==784 and sum(o.type=="MESH" for o in scene.objects)==745
+audit["validation_passed"]=audit["geometry_passed"] and audit["model_saved"] and audit["preview_ok"] and len(scene.objects)==784 and sum(o.type=="MESH" for o in scene.objects)==745
 REP.write_text(json.dumps(audit,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 print("T38 R4C3 RESULT",json.dumps({"roof_x":audit["roof_deck_bounds"],"seams":audit["standing_seam_count"],
  "pitch":round(pitch,6),"supports":support_x,"preview_ok":audit["preview_ok"],
