@@ -1,0 +1,3014 @@
+{
+  "stage": "T38_r4a",
+  "purpose": "read_only_canopy_inventory_before_expansion",
+  "input_model": "models/T38_r3_toll_islands_expanded.blend",
+  "model_saved": false,
+  "objects_before": 686,
+  "meshes_before": 647,
+  "canopy_object_count": 62,
+  "canopy_bounds": {
+    "min": [
+      -5.16,
+      -6.62,
+      0.25
+    ],
+    "max": [
+      5.16,
+      10.19,
+      7.08
+    ]
+  },
+  "group_counts": {
+    "columns": 28,
+    "truss": 4,
+    "roof": 24,
+    "walkway_columns": 2,
+    "walkway_deck": 1,
+    "walkway_footings": 2,
+    "walkway_rails": 1
+  },
+  "group_bounds": {
+    "columns": {
+      "min": [
+        -2.97,
+        -0.47,
+        0.25
+      ],
+      "max": [
+        2.97,
+        0.47,
+        5.96
+      ]
+    },
+    "truss": {
+      "min": [
+        -5.069,
+        -6.569,
+        5.85435
+      ],
+      "max": [
+        5.069,
+        6.569,
+        6.795
+      ]
+    },
+    "roof": {
+      "min": [
+        -5.16,
+        -6.62,
+        6.66
+      ],
+      "max": [
+        5.16,
+        6.62,
+        7.08
+      ]
+    },
+    "walkway_columns": {
+      "min": [
+        -2.605,
+        9.485,
+        0.25
+      ],
+      "max": [
+        2.605,
+        9.715,
+        5.25
+      ]
+    },
+    "walkway_deck": {
+      "min": [
+        -5.0,
+        9.01,
+        5.18
+      ],
+      "max": [
+        5.0,
+        10.19,
+        5.32
+      ]
+    },
+    "walkway_footings": {
+      "min": [
+        -2.71,
+        9.39,
+        0.25
+      ],
+      "max": [
+        2.71,
+        9.81,
+        0.35
+      ]
+    },
+    "walkway_rails": {
+      "min": [
+        -5.018,
+        9.014,
+        5.33
+      ],
+      "max": [
+        5.018,
+        10.186,
+        6.37473
+      ]
+    }
+  },
+  "road_bounds": {
+    "Road_Main_Concrete": {
+      "min": [
+        -26.5,
+        -30.0,
+        -0.3
+      ],
+      "max": [
+        21.5,
+        22.0,
+        0.0
+      ]
+    },
+    "Shoulder_-1": {
+      "min": [
+        -32.0,
+        -30.0,
+        -0.38
+      ],
+      "max": [
+        -26.5,
+        22.0,
+        -0.08
+      ]
+    },
+    "Shoulder_1": {
+      "min": [
+        21.5,
+        -30.0,
+        -0.38
+      ],
+      "max": [
+        27.0,
+        22.0,
+        -0.08
+      ]
+    }
+  },
+  "island_count": 9,
+  "island_bounds": {
+    "Island_L": {
+      "min": [
+        -3.25,
+        -11.0,
+        0.001
+      ],
+      "max": [
+        -1.75,
+        11.0,
+        0.25
+      ]
+    },
+    "Island_R": {
+      "min": [
+        1.75,
+        -11.0,
+        0.001
+      ],
+      "max": [
+        3.25,
+        11.0,
+        0.25
+      ]
+    },
+    "Island_A_Outer_L": {
+      "min": [
+        -23.25,
+        -11.0,
+        0.001
+      ],
+      "max": [
+        -21.75,
+        11.0,
+        0.25
+      ]
+    },
+    "Island_A_Separator_01": {
+      "min": [
+        -18.25,
+        -11.0,
+        0.001
+      ],
+      "max": [
+        -16.75,
+        11.0,
+        0.25
+      ]
+    },
+    "Island_A_Separator_02": {
+      "min": [
+        -13.25,
+        -11.0,
+        0.001
+      ],
+      "max": [
+        -11.75,
+        11.0,
+        0.25
+      ]
+    },
+    "Island_A_Separator_03": {
+      "min": [
+        -8.25,
+        -11.0,
+        0.001
+      ],
+      "max": [
+        -6.75,
+        11.0,
+        0.25
+      ]
+    },
+    "Island_B_Separator_01": {
+      "min": [
+        6.75,
+        -11.0,
+        0.001
+      ],
+      "max": [
+        8.25,
+        11.0,
+        0.25
+      ]
+    },
+    "Island_B_Separator_02": {
+      "min": [
+        11.75,
+        -11.0,
+        0.001
+      ],
+      "max": [
+        13.25,
+        11.0,
+        0.25
+      ]
+    },
+    "Island_B_Outer_R": {
+      "min": [
+        16.75,
+        -11.0,
+        0.001
+      ],
+      "max": [
+        18.25,
+        11.0,
+        0.25
+      ]
+    }
+  },
+  "existing_objects": [
+    {
+      "name": "Column_L_BasePlate",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -2.5,
+        0.0,
+        0.525
+      ],
+      "dimensions": [
+        0.76,
+        0.76,
+        0.07
+      ],
+      "world_bounds": {
+        "min": [
+          -2.88,
+          -0.38,
+          0.49
+        ],
+        "max": [
+          -2.12,
+          0.38,
+          0.56
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Galvanized_Steel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Column_L_Bolt_-0.3_-0.3",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.07,
+        0.06062,
+        0.07
+      ],
+      "world_bounds": {
+        "min": [
+          -2.835,
+          -0.33031,
+          0.55
+        ],
+        "max": [
+          -2.765,
+          -0.26969,
+          0.62
+        ]
+      },
+      "vertices": 12,
+      "polygons": 8,
+      "materials": [
+        "Galvanized_Steel"
+      ],
+      "face_material_index_counts": {
+        "0": 8
+      },
+      "modifiers": [],
+      "hide_render": false
+    },
+    {
+      "name": "Column_L_Bolt_-0.3_0.3",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.07,
+        0.06062,
+        0.07
+      ],
+      "world_bounds": {
+        "min": [
+          -2.835,
+          0.26969,
+          0.55
+        ],
+        "max": [
+          -2.765,
+          0.33031,
+          0.62
+        ]
+      },
+      "vertices": 12,
+      "polygons": 8,
+      "materials": [
+        "Galvanized_Steel"
+      ],
+      "face_material_index_counts": {
+        "0": 8
+      },
+      "modifiers": [],
+      "hide_render": false
+    },
+    {
+      "name": "Column_L_Bolt_0.3_-0.3",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.07,
+        0.06062,
+        0.07
+      ],
+      "world_bounds": {
+        "min": [
+          -2.235,
+          -0.33031,
+          0.55
+        ],
+        "max": [
+          -2.165,
+          -0.26969,
+          0.62
+        ]
+      },
+      "vertices": 12,
+      "polygons": 8,
+      "materials": [
+        "Galvanized_Steel"
+      ],
+      "face_material_index_counts": {
+        "0": 8
+      },
+      "modifiers": [],
+      "hide_render": false
+    },
+    {
+      "name": "Column_L_Bolt_0.3_0.3",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.07,
+        0.06062,
+        0.07
+      ],
+      "world_bounds": {
+        "min": [
+          -2.235,
+          0.26969,
+          0.55
+        ],
+        "max": [
+          -2.165,
+          0.33031,
+          0.62
+        ]
+      },
+      "vertices": 12,
+      "polygons": 8,
+      "materials": [
+        "Galvanized_Steel"
+      ],
+      "face_material_index_counts": {
+        "0": 8
+      },
+      "modifiers": [],
+      "hide_render": false
+    },
+    {
+      "name": "Column_L_Cladding_00",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -2.5,
+        0.0,
+        0.94143
+      ],
+      "dimensions": [
+        0.6,
+        0.6,
+        0.75686
+      ],
+      "world_bounds": {
+        "min": [
+          -2.8,
+          -0.3,
+          0.563
+        ],
+        "max": [
+          -2.2,
+          0.3,
+          1.31986
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Column_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Column_L_Cladding_01",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -2.5,
+        0.0,
+        1.70429
+      ],
+      "dimensions": [
+        0.6,
+        0.6,
+        0.75686
+      ],
+      "world_bounds": {
+        "min": [
+          -2.8,
+          -0.3,
+          1.32586
+        ],
+        "max": [
+          -2.2,
+          0.3,
+          2.08271
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Column_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Column_L_Cladding_02",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -2.5,
+        0.0,
+        2.46714
+      ],
+      "dimensions": [
+        0.6,
+        0.6,
+        0.75686
+      ],
+      "world_bounds": {
+        "min": [
+          -2.8,
+          -0.3,
+          2.08871
+        ],
+        "max": [
+          -2.2,
+          0.3,
+          2.84557
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Column_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Column_L_Cladding_03",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -2.5,
+        0.0,
+        3.23
+      ],
+      "dimensions": [
+        0.6,
+        0.6,
+        0.75686
+      ],
+      "world_bounds": {
+        "min": [
+          -2.8,
+          -0.3,
+          2.85157
+        ],
+        "max": [
+          -2.2,
+          0.3,
+          3.60843
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Column_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Column_L_Cladding_04",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -2.5,
+        0.0,
+        3.99286
+      ],
+      "dimensions": [
+        0.6,
+        0.6,
+        0.75686
+      ],
+      "world_bounds": {
+        "min": [
+          -2.8,
+          -0.3,
+          3.61443
+        ],
+        "max": [
+          -2.2,
+          0.3,
+          4.37129
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Column_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Column_L_Cladding_05",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -2.5,
+        0.0,
+        4.75571
+      ],
+      "dimensions": [
+        0.6,
+        0.6,
+        0.75686
+      ],
+      "world_bounds": {
+        "min": [
+          -2.8,
+          -0.3,
+          4.37729
+        ],
+        "max": [
+          -2.2,
+          0.3,
+          5.13414
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Column_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Column_L_Cladding_06",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -2.5,
+        0.0,
+        5.51857
+      ],
+      "dimensions": [
+        0.6,
+        0.6,
+        0.75686
+      ],
+      "world_bounds": {
+        "min": [
+          -2.8,
+          -0.3,
+          5.14014
+        ],
+        "max": [
+          -2.2,
+          0.3,
+          5.897
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Column_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Column_L_Footing",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -2.5,
+        0.0,
+        0.37
+      ],
+      "dimensions": [
+        0.94,
+        0.94,
+        0.24
+      ],
+      "world_bounds": {
+        "min": [
+          -2.97,
+          -0.47,
+          0.25
+        ],
+        "max": [
+          -2.03,
+          0.47,
+          0.49
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Concrete_Island"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Column_L_Head",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -2.5,
+        0.0,
+        5.9
+      ],
+      "dimensions": [
+        0.72,
+        0.72,
+        0.12
+      ],
+      "world_bounds": {
+        "min": [
+          -2.86,
+          -0.36,
+          5.84
+        ],
+        "max": [
+          -2.14,
+          0.36,
+          5.96
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Galvanized_Steel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Column_R_BasePlate",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        2.5,
+        0.0,
+        0.525
+      ],
+      "dimensions": [
+        0.76,
+        0.76,
+        0.07
+      ],
+      "world_bounds": {
+        "min": [
+          2.12,
+          -0.38,
+          0.49
+        ],
+        "max": [
+          2.88,
+          0.38,
+          0.56
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Galvanized_Steel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Column_R_Bolt_-0.3_-0.3",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.07,
+        0.06062,
+        0.07
+      ],
+      "world_bounds": {
+        "min": [
+          2.165,
+          -0.33031,
+          0.55
+        ],
+        "max": [
+          2.235,
+          -0.26969,
+          0.62
+        ]
+      },
+      "vertices": 12,
+      "polygons": 8,
+      "materials": [
+        "Galvanized_Steel"
+      ],
+      "face_material_index_counts": {
+        "0": 8
+      },
+      "modifiers": [],
+      "hide_render": false
+    },
+    {
+      "name": "Column_R_Bolt_-0.3_0.3",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.07,
+        0.06062,
+        0.07
+      ],
+      "world_bounds": {
+        "min": [
+          2.165,
+          0.26969,
+          0.55
+        ],
+        "max": [
+          2.235,
+          0.33031,
+          0.62
+        ]
+      },
+      "vertices": 12,
+      "polygons": 8,
+      "materials": [
+        "Galvanized_Steel"
+      ],
+      "face_material_index_counts": {
+        "0": 8
+      },
+      "modifiers": [],
+      "hide_render": false
+    },
+    {
+      "name": "Column_R_Bolt_0.3_-0.3",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.07,
+        0.06062,
+        0.07
+      ],
+      "world_bounds": {
+        "min": [
+          2.765,
+          -0.33031,
+          0.55
+        ],
+        "max": [
+          2.835,
+          -0.26969,
+          0.62
+        ]
+      },
+      "vertices": 12,
+      "polygons": 8,
+      "materials": [
+        "Galvanized_Steel"
+      ],
+      "face_material_index_counts": {
+        "0": 8
+      },
+      "modifiers": [],
+      "hide_render": false
+    },
+    {
+      "name": "Column_R_Bolt_0.3_0.3",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.07,
+        0.06062,
+        0.07
+      ],
+      "world_bounds": {
+        "min": [
+          2.765,
+          0.26969,
+          0.55
+        ],
+        "max": [
+          2.835,
+          0.33031,
+          0.62
+        ]
+      },
+      "vertices": 12,
+      "polygons": 8,
+      "materials": [
+        "Galvanized_Steel"
+      ],
+      "face_material_index_counts": {
+        "0": 8
+      },
+      "modifiers": [],
+      "hide_render": false
+    },
+    {
+      "name": "Column_R_Cladding_00",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        2.5,
+        0.0,
+        0.94143
+      ],
+      "dimensions": [
+        0.6,
+        0.6,
+        0.75686
+      ],
+      "world_bounds": {
+        "min": [
+          2.2,
+          -0.3,
+          0.563
+        ],
+        "max": [
+          2.8,
+          0.3,
+          1.31986
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Column_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Column_R_Cladding_01",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        2.5,
+        0.0,
+        1.70429
+      ],
+      "dimensions": [
+        0.6,
+        0.6,
+        0.75686
+      ],
+      "world_bounds": {
+        "min": [
+          2.2,
+          -0.3,
+          1.32586
+        ],
+        "max": [
+          2.8,
+          0.3,
+          2.08271
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Column_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Column_R_Cladding_02",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        2.5,
+        0.0,
+        2.46714
+      ],
+      "dimensions": [
+        0.6,
+        0.6,
+        0.75686
+      ],
+      "world_bounds": {
+        "min": [
+          2.2,
+          -0.3,
+          2.08871
+        ],
+        "max": [
+          2.8,
+          0.3,
+          2.84557
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Column_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Column_R_Cladding_03",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        2.5,
+        0.0,
+        3.23
+      ],
+      "dimensions": [
+        0.6,
+        0.6,
+        0.75686
+      ],
+      "world_bounds": {
+        "min": [
+          2.2,
+          -0.3,
+          2.85157
+        ],
+        "max": [
+          2.8,
+          0.3,
+          3.60843
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Column_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Column_R_Cladding_04",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        2.5,
+        0.0,
+        3.99286
+      ],
+      "dimensions": [
+        0.6,
+        0.6,
+        0.75686
+      ],
+      "world_bounds": {
+        "min": [
+          2.2,
+          -0.3,
+          3.61443
+        ],
+        "max": [
+          2.8,
+          0.3,
+          4.37129
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Column_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Column_R_Cladding_05",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        2.5,
+        0.0,
+        4.75571
+      ],
+      "dimensions": [
+        0.6,
+        0.6,
+        0.75686
+      ],
+      "world_bounds": {
+        "min": [
+          2.2,
+          -0.3,
+          4.37729
+        ],
+        "max": [
+          2.8,
+          0.3,
+          5.13414
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Column_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Column_R_Cladding_06",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        2.5,
+        0.0,
+        5.51857
+      ],
+      "dimensions": [
+        0.6,
+        0.6,
+        0.75686
+      ],
+      "world_bounds": {
+        "min": [
+          2.2,
+          -0.3,
+          5.14014
+        ],
+        "max": [
+          2.8,
+          0.3,
+          5.897
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Column_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Column_R_Footing",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        2.5,
+        0.0,
+        0.37
+      ],
+      "dimensions": [
+        0.94,
+        0.94,
+        0.24
+      ],
+      "world_bounds": {
+        "min": [
+          2.03,
+          -0.47,
+          0.25
+        ],
+        "max": [
+          2.97,
+          0.47,
+          0.49
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Concrete_Island"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Column_R_Head",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        2.5,
+        0.0,
+        5.9
+      ],
+      "dimensions": [
+        0.72,
+        0.72,
+        0.12
+      ],
+      "world_bounds": {
+        "min": [
+          2.14,
+          -0.36,
+          5.84
+        ],
+        "max": [
+          2.86,
+          0.36,
+          5.96
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Galvanized_Steel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Roof_Deck",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        6.95
+      ],
+      "dimensions": [
+        10.24,
+        13.24,
+        0.16
+      ],
+      "world_bounds": {
+        "min": [
+          -5.12,
+          -6.62,
+          6.87
+        ],
+        "max": [
+          5.12,
+          6.62,
+          7.03
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Roof_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Roof_Side_Edge_L",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -5.12,
+        0.0,
+        6.87
+      ],
+      "dimensions": [
+        0.08,
+        13.15,
+        0.42
+      ],
+      "world_bounds": {
+        "min": [
+          -5.16,
+          -6.575,
+          6.66
+        ],
+        "max": [
+          -5.08,
+          6.575,
+          7.08
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Roof_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Roof_Side_Edge_R",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        5.12,
+        0.0,
+        6.87
+      ],
+      "dimensions": [
+        0.08,
+        13.15,
+        0.42
+      ],
+      "world_bounds": {
+        "min": [
+          5.08,
+          -6.575,
+          6.66
+        ],
+        "max": [
+          5.16,
+          6.575,
+          7.08
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Roof_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Roof_Standing_Seam_00",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -5.0,
+        0.0,
+        7.043
+      ],
+      "dimensions": [
+        0.022,
+        13.19,
+        0.026
+      ],
+      "world_bounds": {
+        "min": [
+          -5.011,
+          -6.595,
+          7.03
+        ],
+        "max": [
+          -4.989,
+          6.595,
+          7.056
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Roof_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Roof_Standing_Seam_01",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -4.5,
+        0.0,
+        7.043
+      ],
+      "dimensions": [
+        0.022,
+        13.19,
+        0.026
+      ],
+      "world_bounds": {
+        "min": [
+          -4.511,
+          -6.595,
+          7.03
+        ],
+        "max": [
+          -4.489,
+          6.595,
+          7.056
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Roof_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Roof_Standing_Seam_02",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -4.0,
+        0.0,
+        7.043
+      ],
+      "dimensions": [
+        0.022,
+        13.19,
+        0.026
+      ],
+      "world_bounds": {
+        "min": [
+          -4.011,
+          -6.595,
+          7.03
+        ],
+        "max": [
+          -3.989,
+          6.595,
+          7.056
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Roof_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Roof_Standing_Seam_03",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -3.5,
+        0.0,
+        7.043
+      ],
+      "dimensions": [
+        0.022,
+        13.19,
+        0.026
+      ],
+      "world_bounds": {
+        "min": [
+          -3.511,
+          -6.595,
+          7.03
+        ],
+        "max": [
+          -3.489,
+          6.595,
+          7.056
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Roof_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Roof_Standing_Seam_04",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -3.0,
+        0.0,
+        7.043
+      ],
+      "dimensions": [
+        0.022,
+        13.19,
+        0.026
+      ],
+      "world_bounds": {
+        "min": [
+          -3.011,
+          -6.595,
+          7.03
+        ],
+        "max": [
+          -2.989,
+          6.595,
+          7.056
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Roof_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Roof_Standing_Seam_05",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -2.5,
+        0.0,
+        7.043
+      ],
+      "dimensions": [
+        0.022,
+        13.19,
+        0.026
+      ],
+      "world_bounds": {
+        "min": [
+          -2.511,
+          -6.595,
+          7.03
+        ],
+        "max": [
+          -2.489,
+          6.595,
+          7.056
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Roof_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Roof_Standing_Seam_06",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -2.0,
+        0.0,
+        7.043
+      ],
+      "dimensions": [
+        0.022,
+        13.19,
+        0.026
+      ],
+      "world_bounds": {
+        "min": [
+          -2.011,
+          -6.595,
+          7.03
+        ],
+        "max": [
+          -1.989,
+          6.595,
+          7.056
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Roof_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Roof_Standing_Seam_07",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -1.5,
+        0.0,
+        7.043
+      ],
+      "dimensions": [
+        0.022,
+        13.19,
+        0.026
+      ],
+      "world_bounds": {
+        "min": [
+          -1.511,
+          -6.595,
+          7.03
+        ],
+        "max": [
+          -1.489,
+          6.595,
+          7.056
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Roof_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Roof_Standing_Seam_08",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -1.0,
+        0.0,
+        7.043
+      ],
+      "dimensions": [
+        0.022,
+        13.19,
+        0.026
+      ],
+      "world_bounds": {
+        "min": [
+          -1.011,
+          -6.595,
+          7.03
+        ],
+        "max": [
+          -0.989,
+          6.595,
+          7.056
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Roof_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Roof_Standing_Seam_09",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -0.5,
+        0.0,
+        7.043
+      ],
+      "dimensions": [
+        0.022,
+        13.19,
+        0.026
+      ],
+      "world_bounds": {
+        "min": [
+          -0.511,
+          -6.595,
+          7.03
+        ],
+        "max": [
+          -0.489,
+          6.595,
+          7.056
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Roof_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Roof_Standing_Seam_10",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        7.043
+      ],
+      "dimensions": [
+        0.022,
+        13.19,
+        0.026
+      ],
+      "world_bounds": {
+        "min": [
+          -0.011,
+          -6.595,
+          7.03
+        ],
+        "max": [
+          0.011,
+          6.595,
+          7.056
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Roof_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Roof_Standing_Seam_11",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.5,
+        0.0,
+        7.043
+      ],
+      "dimensions": [
+        0.022,
+        13.19,
+        0.026
+      ],
+      "world_bounds": {
+        "min": [
+          0.489,
+          -6.595,
+          7.03
+        ],
+        "max": [
+          0.511,
+          6.595,
+          7.056
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Roof_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Roof_Standing_Seam_12",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        1.0,
+        0.0,
+        7.043
+      ],
+      "dimensions": [
+        0.022,
+        13.19,
+        0.026
+      ],
+      "world_bounds": {
+        "min": [
+          0.989,
+          -6.595,
+          7.03
+        ],
+        "max": [
+          1.011,
+          6.595,
+          7.056
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Roof_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Roof_Standing_Seam_13",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        1.5,
+        0.0,
+        7.043
+      ],
+      "dimensions": [
+        0.022,
+        13.19,
+        0.026
+      ],
+      "world_bounds": {
+        "min": [
+          1.489,
+          -6.595,
+          7.03
+        ],
+        "max": [
+          1.511,
+          6.595,
+          7.056
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Roof_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Roof_Standing_Seam_14",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        2.0,
+        0.0,
+        7.043
+      ],
+      "dimensions": [
+        0.022,
+        13.19,
+        0.026
+      ],
+      "world_bounds": {
+        "min": [
+          1.989,
+          -6.595,
+          7.03
+        ],
+        "max": [
+          2.011,
+          6.595,
+          7.056
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Roof_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Roof_Standing_Seam_15",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        2.5,
+        0.0,
+        7.043
+      ],
+      "dimensions": [
+        0.022,
+        13.19,
+        0.026
+      ],
+      "world_bounds": {
+        "min": [
+          2.489,
+          -6.595,
+          7.03
+        ],
+        "max": [
+          2.511,
+          6.595,
+          7.056
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Roof_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Roof_Standing_Seam_16",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        3.0,
+        0.0,
+        7.043
+      ],
+      "dimensions": [
+        0.022,
+        13.19,
+        0.026
+      ],
+      "world_bounds": {
+        "min": [
+          2.989,
+          -6.595,
+          7.03
+        ],
+        "max": [
+          3.011,
+          6.595,
+          7.056
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Roof_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Roof_Standing_Seam_17",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        3.5,
+        0.0,
+        7.043
+      ],
+      "dimensions": [
+        0.022,
+        13.19,
+        0.026
+      ],
+      "world_bounds": {
+        "min": [
+          3.489,
+          -6.595,
+          7.03
+        ],
+        "max": [
+          3.511,
+          6.595,
+          7.056
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Roof_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Roof_Standing_Seam_18",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        4.0,
+        0.0,
+        7.043
+      ],
+      "dimensions": [
+        0.022,
+        13.19,
+        0.026
+      ],
+      "world_bounds": {
+        "min": [
+          3.989,
+          -6.595,
+          7.03
+        ],
+        "max": [
+          4.011,
+          6.595,
+          7.056
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Roof_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Roof_Standing_Seam_19",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        4.5,
+        0.0,
+        7.043
+      ],
+      "dimensions": [
+        0.022,
+        13.19,
+        0.026
+      ],
+      "world_bounds": {
+        "min": [
+          4.489,
+          -6.595,
+          7.03
+        ],
+        "max": [
+          4.511,
+          6.595,
+          7.056
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Roof_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Roof_Standing_Seam_20",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        5.0,
+        0.0,
+        7.043
+      ],
+      "dimensions": [
+        0.022,
+        13.19,
+        0.026
+      ],
+      "world_bounds": {
+        "min": [
+          4.989,
+          -6.595,
+          7.03
+        ],
+        "max": [
+          5.011,
+          6.595,
+          7.056
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Silver_Gray_Roof_Panel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Truss_Diagonal_Webs",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        10.05564,
+        13.05145,
+        0.90421
+      ],
+      "world_bounds": {
+        "min": [
+          -5.02782,
+          -6.52573,
+          5.87289
+        ],
+        "max": [
+          5.02782,
+          6.52573,
+          6.77711
+        ]
+      },
+      "vertices": 2800,
+      "polygons": 1680,
+      "materials": [
+        "Galvanized_Steel"
+      ],
+      "face_material_index_counts": {
+        "0": 1680
+      },
+      "modifiers": [],
+      "hide_render": false
+    },
+    {
+      "name": "Truss_Lower_Chords",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        8.846,
+        11.096,
+        0.0913
+      ],
+      "world_bounds": {
+        "min": [
+          -4.423,
+          -5.548,
+          5.85435
+        ],
+        "max": [
+          4.423,
+          5.548,
+          5.94565
+        ]
+      },
+      "vertices": 1160,
+      "polygons": 696,
+      "materials": [
+        "Galvanized_Steel"
+      ],
+      "face_material_index_counts": {
+        "0": 696
+      },
+      "modifiers": [],
+      "hide_render": false
+    },
+    {
+      "name": "Truss_Node_Connectors",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        10.138,
+        13.138,
+        0.94
+      ],
+      "world_bounds": {
+        "min": [
+          -5.069,
+          -6.569,
+          5.855
+        ],
+        "max": [
+          5.069,
+          6.569,
+          6.795
+        ]
+      },
+      "vertices": 1992,
+      "polygons": 1162,
+      "materials": [
+        "Galvanized_Steel"
+      ],
+      "face_material_index_counts": {
+        "0": 1162
+      },
+      "modifiers": [],
+      "hide_render": false
+    },
+    {
+      "name": "Truss_Upper_Chords",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        10.094,
+        13.094,
+        0.0894
+      ],
+      "world_bounds": {
+        "min": [
+          -5.047,
+          -6.547,
+          6.7053
+        ],
+        "max": [
+          5.047,
+          6.547,
+          6.7947
+        ]
+      },
+      "vertices": 1640,
+      "polygons": 984,
+      "materials": [
+        "Galvanized_Steel"
+      ],
+      "face_material_index_counts": {
+        "0": 984
+      },
+      "modifiers": [],
+      "hide_render": false
+    },
+    {
+      "name": "Walkway_Column_L",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -2.5,
+        9.6,
+        2.75
+      ],
+      "dimensions": [
+        0.21,
+        0.23,
+        5.0
+      ],
+      "world_bounds": {
+        "min": [
+          -2.605,
+          9.485,
+          0.25
+        ],
+        "max": [
+          -2.395,
+          9.715,
+          5.25
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Galvanized_Steel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Walkway_Column_R",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        2.5,
+        9.6,
+        2.75
+      ],
+      "dimensions": [
+        0.21,
+        0.23,
+        5.0
+      ],
+      "world_bounds": {
+        "min": [
+          2.395,
+          9.485,
+          0.25
+        ],
+        "max": [
+          2.605,
+          9.715,
+          5.25
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Galvanized_Steel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Walkway_Deck",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        9.6,
+        5.25
+      ],
+      "dimensions": [
+        10.0,
+        1.18,
+        0.14
+      ],
+      "world_bounds": {
+        "min": [
+          -5.0,
+          9.01,
+          5.18
+        ],
+        "max": [
+          5.0,
+          10.19,
+          5.32
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Walkway_Galvanized_Deck"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Walkway_Foot_L",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -2.5,
+        9.6,
+        0.3
+      ],
+      "dimensions": [
+        0.42,
+        0.42,
+        0.1
+      ],
+      "world_bounds": {
+        "min": [
+          -2.71,
+          9.39,
+          0.25
+        ],
+        "max": [
+          -2.29,
+          9.81,
+          0.35
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Galvanized_Steel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Walkway_Foot_R",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        2.5,
+        9.6,
+        0.3
+      ],
+      "dimensions": [
+        0.42,
+        0.42,
+        0.1
+      ],
+      "world_bounds": {
+        "min": [
+          2.29,
+          9.39,
+          0.25
+        ],
+        "max": [
+          2.71,
+          9.81,
+          0.35
+        ]
+      },
+      "vertices": 8,
+      "polygons": 6,
+      "materials": [
+        "Galvanized_Steel"
+      ],
+      "face_material_index_counts": {
+        "0": 6
+      },
+      "modifiers": [
+        {
+          "name": "Edge_Radius",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Weighted_Corner_Normals",
+          "type": "WEIGHTED_NORMAL"
+        }
+      ],
+      "hide_render": false
+    },
+    {
+      "name": "Walkway_Rails",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        10.036,
+        1.172,
+        1.04473
+      ],
+      "world_bounds": {
+        "min": [
+          -5.018,
+          9.014,
+          5.33
+        ],
+        "max": [
+          5.018,
+          10.186,
+          6.37473
+        ]
+      },
+      "vertices": 1220,
+      "polygons": 732,
+      "materials": [
+        "Galvanized_Steel"
+      ],
+      "face_material_index_counts": {
+        "0": 732
+      },
+      "modifiers": [],
+      "hide_render": false
+    }
+  ],
+  "missing_canopy_names": [],
+  "unexpected_canopy_names": [],
+  "preview_ok": true,
+  "preview_status": "rendered",
+  "render_engine": "CYCLES",
+  "render_device": "CPU",
+  "render_samples": 8,
+  "render_resolution_percentage": 60,
+  "render_threads": 2,
+  "render_error": null,
+  "geometry_audit_passed": true,
+  "validation_passed": true
+}

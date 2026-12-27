@@ -80,3 +80,4 @@
 - 2026-12-28 05:22 HKT：T38_r2 回传 72f9fe9 通过；T38_r3 收费岛（1302a2f/b0f1e26）执行失败退出码1：line27 materials() 对相机对象取 obj.data.materials，AttributeError Camera has no materials，未生成模型。已回传小八修正（仅MESH取材质）。
 - 2026-12-28 05:26 HKT：T38_r3 修复版（7cecb77）执行成功退出码0，新增7岛总计686、9岛，模型 models/T38_r3_toll_islands_expanded.blend，预览 renders/T38_r3_toll_islands_preview.png。
 - 2026-12-28 05:33 HKT：T38_r3 回传 0414111 通过；T38_r4a 雨棚审计（14a0ca7/70c2592）执行失败退出码1：Canopy inventory mismatch count=62 missing=[] unexpected=['Walkway_Deck','Walkway_Foot_L','Walkway_Foot_R','Walkway_Rails']（预期58）。已回传小八修正清单。
+- 2026-12-28 05:36 HKT：T38_r4a 修复版（c70e47f）执行成功退出码0，雨棚62对象、bounds X -5.16..5.16/Y -6.62..10.19/Z 0.25..7.08，未改模型，预览 renders/T38_r4a_canopy_audit_preview.png。
