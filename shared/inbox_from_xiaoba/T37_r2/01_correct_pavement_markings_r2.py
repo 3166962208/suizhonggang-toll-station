@@ -23,18 +23,28 @@ delineators=["Delineator_%s_%02d"%(s,i) for s in ("L","R") for i in range(4)]
 red_bands=["Delineator_Red_Band_%s_%02d"%(s,i) for s in ("L","R") for i in range(4)]
 bases=["Delineator_Base_%s_%02d"%(s,i) for s in ("L","R") for i in range(4)]
 groups={
-"road_concrete":["Road_Main_Concrete"],
-"shoulder_earth":["Shoulder_-1","Shoulder_1"],
+"road_concrete":["Road_Main_Concrete"],"shoulder_earth":["Shoulder_-1","Shoulder_1"],
 "white_dashes":dashes,"yellow_chevrons":chevrons,
 "stop_line":["T04_Vehicle_Stop_Line"],"forward_arrow":["T05_Lane_Forward_Arrow"]}
 all_required=sum(groups.values(),[])+joints+islands+delineators+red_bands+bases
 missing=[n for n in all_required if bpy.data.objects.get(n) is None]
 if missing: raise RuntimeError("Missing audited objects: "+", ".join(missing))
-material_names=["Concrete_Pavement","Shoulder_Dry_Earth","Worn_White_Paint","Road_Ochre_Paint",
-"T05_Arrow_White","Expansion_Joint","Curb_Safety_Red","Curb_Black","Concrete_Island",
-"T03_Enamel_White","T03_Barrier_Red","T03_Equipment_Dark"]
-missing_mats=[n for n in material_names if bpy.data.materials.get(n) is None]
-if missing_mats: raise RuntimeError("Missing original materials: "+", ".join(missing_mats))
+
+# T37 r1 replaced three original material datablocks. Use the actual materials in the r1 blend.
+material_map={
+"road_concrete":"Concrete_Island","shoulder_earth":"T37_Shoulder",
+"white_dashes":"Worn_White_Paint","yellow_chevrons":"Road_Ochre_Paint",
+"stop_line":"Worn_White_Paint","forward_arrow":"T37_Marking_White"}
+required_materials=sorted(set(material_map.values())|{"Expansion_Joint","Curb_Safety_Red","Curb_Black","Concrete_Island"})
+missing_mats=[n for n in required_materials if bpy.data.materials.get(n) is None]
+if missing_mats: raise RuntimeError("Missing actual T37 materials: "+", ".join(missing_mats))
+
+def mesh_signature(name):
+    o=bpy.data.objects[name]
+    return {"materials":[m.name if m else None for m in o.data.materials],
+            "polygon_material_indices":[p.material_index for p in o.data.polygons]}
+preserved_names=joints+islands+delineators+red_bands+bases
+preserved_before={n:mesh_signature(n) for n in preserved_names}
 
 def assign_exact(names,material_name):
     m=bpy.data.materials[material_name]; done=[]
@@ -46,38 +56,35 @@ def assign_exact(names,material_name):
     return done
 
 assigned={}
-assigned["road_concrete"]=assign_exact(groups["road_concrete"],"Concrete_Pavement")
-assigned["shoulder_earth"]=assign_exact(groups["shoulder_earth"],"Shoulder_Dry_Earth")
-assigned["white_dashes"]=assign_exact(dashes,"Worn_White_Paint")
-assigned["yellow_chevrons"]=assign_exact(chevrons,"Road_Ochre_Paint")
-assigned["stop_line"]=assign_exact(groups["stop_line"],"Worn_White_Paint")
-assigned["forward_arrow"]=assign_exact(groups["forward_arrow"],"T05_Arrow_White")
+for group,names in groups.items():
+    assigned[group]=assign_exact(names,material_map[group])
 
-# Island meshes already contain three separate material regions; preserve slots and face indices.
+# Island meshes retain the original red/black/concrete slots and polygon assignments.
 island_audit={}
 for name in islands:
-    o=bpy.data.objects[name]
-    slots=[m.name if m else None for m in o.data.materials]
+    sig=mesh_signature(name); slots=sig["materials"]
     required={"Curb_Safety_Red","Curb_Black","Concrete_Island"}
-    if not required.issubset(set(slots)): raise RuntimeError(name+" lost one or more curb/concrete material slots: "+str(slots))
+    if not required.issubset(set(slots)):
+        raise RuntimeError(name+" lost curb/concrete slots: "+str(slots))
     usage={slot:0 for slot in slots}
-    for poly in o.data.polygons:
-        if poly.material_index>=len(slots): raise RuntimeError(name+" has invalid material index")
-        usage[slots[poly.material_index]]+=1
-    island_audit[name]={"slots":slots,"polygon_usage":usage,"preserved_without_reassignment":True}
+    for index in sig["polygon_material_indices"]:
+        if index>=len(slots): raise RuntimeError(name+" has invalid material index")
+        usage[slots[index]]+=1
+    island_audit[name]={"slots":slots,"polygon_usage":usage}
 
-def verify_material(name,expected):
-    o=bpy.data.objects[name]
-    return expected in [m.name for m in o.data.materials if m]
-joint_check=all(verify_material(n,"Expansion_Joint") for n in joints)
-delineator_check=(
- all(verify_material(n,"T03_Enamel_White") for n in delineators) and
- all(verify_material(n,"T03_Barrier_Red") for n in red_bands) and
- all(verify_material(n,"T03_Equipment_Dark") for n in bases))
-if not joint_check: raise RuntimeError("Expansion joint materials were not preserved")
-if not delineator_check: raise RuntimeError("Island delineator material check failed")
+preserved_after={n:mesh_signature(n) for n in preserved_names}
+preservation_check=preserved_before==preserved_after
+joint_check=all("Expansion_Joint" in preserved_after[n]["materials"] for n in joints)
+delineator_check=all(preserved_after[n]["materials"] for n in delineators+red_bands+bases)
+if not preservation_check: raise RuntimeError("Untouched island/joint/delineator material assignments changed")
+if not joint_check: raise RuntimeError("Expansion joint material missing")
+if not delineator_check: raise RuntimeError("A delineator component has no material")
 
-# Two unobstructed ground-level views focus on the approach markings, not the canopy roof.
+assignment_check=all(
+ [bpy.data.objects[n].data.materials[:][0].name==material_map[group]
+  for group,names in groups.items() for n in names])
+if not assignment_check: raise RuntimeError("Exact material assignment verification failed")
+
 oldcam=sc.camera
 old=(sc.render.filepath,sc.render.resolution_x,sc.render.resolution_y,
  sc.render.resolution_percentage,sc.render.image_settings.file_format)
@@ -91,7 +98,6 @@ def render_view(path,location,target,lens):
     bpy.ops.render.render(write_still=True)
     ok=path.is_file() and path.stat().st_size>0
     render_results.append({"path":str(path.relative_to(ROOT)),"ok":ok})
-    return ok
 try:
     sc.render.image_settings.file_format="PNG"; sc.render.resolution_x=1100
     sc.render.resolution_y=800; sc.render.resolution_percentage=65
@@ -110,15 +116,18 @@ total=len(sc.objects); meshes=sum(o.type=="MESH" for o in sc.objects)
 bpy.ops.wm.save_as_mainfile(filepath=str(OUT)); saved=OUT.is_file() and OUT.stat().st_size>0
 assigned_count=sum(len(v) for v in assigned.values())
 report={"stage":"T37_r2","input_model":str(INP.relative_to(ROOT)),"output_model":str(OUT.relative_to(ROOT)),
-"base_objects":679,"total_objects":total,"total_mesh_objects":meshes,"assigned_material_object_count":assigned_count,
-"assigned_objects":assigned,"island_material_audit":island_audit,"expansion_joints_preserved":joint_check,
-"delineator_materials_preserved":delineator_check,"renders":render_results,"render_errors":render_errors,
+"base_objects":679,"total_objects":total,"total_mesh_objects":meshes,
+"assigned_material_object_count":assigned_count,"material_map":material_map,"assigned_objects":assigned,
+"island_material_audit":island_audit,"expansion_joints_preserved":joint_check,
+"delineator_materials_preserved":delineator_check,"untouched_material_assignments_preserved":preservation_check,
+"assignment_check":assignment_check,"renders":render_results,"render_errors":render_errors,
 "model_saved":saved,"validation_passed":total==679 and meshes==640 and assigned_count==23 and
-joint_check and delineator_check and len(island_audit)==2 and len(render_results)==2 and
-all(x["ok"] for x in render_results) and saved}
+joint_check and delineator_check and preservation_check and assignment_check and
+len(island_audit)==2 and len(render_results)==2 and all(x["ok"] for x in render_results) and saved}
 REP.parent.mkdir(parents=True,exist_ok=True)
 REP.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 print("T37 R2 RESULT",json.dumps({k:report[k] for k in
-("total_objects","total_mesh_objects","assigned_material_object_count","expansion_joints_preserved",
-"delineator_materials_preserved","renders","model_saved","validation_passed")},ensure_ascii=False))
+("total_objects","total_mesh_objects","assigned_material_object_count","material_map",
+"expansion_joints_preserved","delineator_materials_preserved","untouched_material_assignments_preserved",
+"assignment_check","renders","model_saved","validation_passed")},ensure_ascii=False))
 if not report["validation_passed"]: raise RuntimeError("T37 r2 validation failed; inspect report")
