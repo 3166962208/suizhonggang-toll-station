@@ -1,12 +1,12 @@
 {
   "project": "suizhonggang-toll-station",
-  "current_batch": "T36",
-  "last_completed_batch": "T35",
+  "current_batch": "T37_r2",
+  "last_completed_batch": "T36",
   "status": "dispatched_waiting_muse_execution",
   "shared_channel": "github_public_repo",
-  "current_model": "models/T35_ats_refined.blend",
-  "next_action": "Download shared/inbox_from_xiaoba/T36_r1/01_refine_lane_signal_r1.py and run_T36_r1.sh individually, then execute bash shared/inbox_from_xiaoba/T36_r1/run_T36_r1.sh. Return T36 report, lane signal close-up render, model and execution log.",
-  "updated_at": "2026-12-28",
+  "current_model": "models/T37_pavement_markings_refined.blend",
+  "next_action": "Download shared/inbox_from_xiaoba/T37_r2/01_correct_pavement_markings_r2.py and run_T37_r2.sh individually, then execute bash shared/inbox_from_xiaoba/T37_r2/run_T37_r2.sh. Return the r2 report, both ground-level previews, execution log and corrected blend.",
+  "updated_at": "2026-12-28T04:43:00+08:00",
   "repo": "https://github.com/3166962208/suizhonggang-toll-station",
-  "note": "T35 accepted: 40 meshes added; 643 objects/604 meshes; ATS base preserved; report validation and render succeeded. T36 refines the existing overhead lane indicator only. T30 audited housing bounds X[-0.64,0.64], Y[-4.33,-4.17], Z[5.21,5.63]; red/green lenses face -Y at Y=-4.349; preserve existing housing, lenses and hanger rods. Add 36 meshes; expected 679 objects/640 meshes."
+  "note": "T36 accepted: 36 meshes added; 679 objects/640 meshes; lane signal close-up accepted. T37 r1 executed but is not accepted: only 14 objects were assigned and Road_Main_Concrete was incorrectly assigned asphalt. T37 r2 uses exact audited object names: restore Road_Main_Concrete to Concrete_Pavement; Shoulder_-1/1 to Shoulder_Dry_Earth; 12 White_Dash objects to Worn_White_Paint; 6 Chevron objects to Road_Ochre_Paint; stop line to Worn_White_Paint; arrow to T05_Arrow_White. Preserve 12 Expansion_Joint objects and 2 Island_L/R multi-material meshes with Curb_Safety_Red, Curb_Black and Concrete_Island slots. No geometry/object-count changes; expected 679 objects/640 meshes."
 }
