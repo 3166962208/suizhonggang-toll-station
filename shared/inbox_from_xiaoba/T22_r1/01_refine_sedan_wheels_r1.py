@@ -249,7 +249,7 @@ for (axle, side), spec in wheel_specs.items():
     # Rounded tire carcass with subtle circumferential tread channels.
     tire_mesh(f"{prefix}_Tire_{side}", center, radius, half_width)
     torus_x(f"{prefix}_Sidewall_Ring_{side}", center,
-            side*half_width*0.91, radius*0.735, 0.0025, dark_alloy)
+            side*half_width*0.91, radius*0.735, 0.0025, rubber)
     for groove_index, dx in enumerate((-0.035,0.035)):
         torus_x(f"{prefix}_Tread_Groove_{groove_index}_{side}", center,
                 dx, radius*0.992, 0.0018, groove_mat)
@@ -258,7 +258,7 @@ for (axle, side), spec in wheel_specs.items():
     annulus_x(f"{prefix}_Rim_Barrel_{side}", center, 0.0,
               radius*0.72, radius*0.625, half_width*1.45, dark_alloy)
     torus_x(f"{prefix}_Rim_Lip_{side}", center, outward,
-            radius*0.705, radius*0.035, alloy)
+            radius*0.705, radius*0.018, alloy)
 
     # Brake rotor remains an annulus so the inner opening is visible.
     annulus_x(f"{prefix}_Brake_Rotor_{side}", center,
