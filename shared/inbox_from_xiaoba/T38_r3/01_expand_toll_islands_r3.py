@@ -24,7 +24,9 @@ def bounds(obj):
     return {"min":[min(p[i] for p in pts) for i in range(3)],
             "max":[max(p[i] for p in pts) for i in range(3)]}
 def close(a,b,tol=.01): return abs(a-b)<=tol
-def materials(obj): return [m.name if m else None for m in obj.data.materials]
+def materials(obj):
+    if obj.type!="MESH": return []
+    return [m.name if m else None for m in obj.data.materials]
 def faces(obj): return [p.material_index for p in obj.data.polygons]
 def mods(obj):
     out=[]
