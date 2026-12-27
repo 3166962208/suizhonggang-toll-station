@@ -1,0 +1,71 @@
+{
+  "stage": "T38_r4b",
+  "input_model": "models/T38_r3_toll_islands_expanded.blend",
+  "output_model": "models/T38_r4b_canopy_supports_expanded.blend",
+  "objects_before": 686,
+  "objects_after": 784,
+  "mesh_objects_before": 647,
+  "mesh_objects_after": 745,
+  "new_support_objects": 98,
+  "new_support_meshes": 98,
+  "support_assemblies_added": 7,
+  "support_assemblies_total": 9,
+  "support_centers_x_m": [
+    -22.5,
+    -17.5,
+    -12.5,
+    -7.5,
+    -2.5,
+    2.5,
+    7.5,
+    12.5,
+    17.5
+  ],
+  "new_support_island_map": {
+    "M22_5": {
+      "island": "Island_A_Outer_L",
+      "center_x": -22.5
+    },
+    "M17_5": {
+      "island": "Island_A_Separator_01",
+      "center_x": -17.5
+    },
+    "M12_5": {
+      "island": "Island_A_Separator_02",
+      "center_x": -12.5
+    },
+    "M7_5": {
+      "island": "Island_A_Separator_03",
+      "center_x": -7.5
+    },
+    "P7_5": {
+      "island": "Island_B_Separator_01",
+      "center_x": 7.5
+    },
+    "P12_5": {
+      "island": "Island_B_Separator_02",
+      "center_x": 12.5
+    },
+    "P17_5": {
+      "island": "Island_B_Outer_R",
+      "center_x": 17.5
+    }
+  },
+  "source_assembly_objects": 14,
+  "linked_mesh_data": true,
+  "materials_and_modifiers_preserved": true,
+  "footings_fit_islands": true,
+  "walkway_structure_unchanged": true,
+  "original_objects_unchanged": true,
+  "model_saved": true,
+  "geometry_passed": true,
+  "preview_ok": true,
+  "preview_status": "rendered",
+  "render_engine": "CYCLES",
+  "render_device": "CPU",
+  "render_samples": 8,
+  "render_resolution_percentage": 55,
+  "render_threads": 2,
+  "render_error": null,
+  "validation_passed": true
+}
