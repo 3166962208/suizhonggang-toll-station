@@ -1,12 +1,12 @@
 {
   "project": "suizhonggang-toll-station",
-  "current_batch": "T34",
-  "last_completed_batch": "T33",
+  "current_batch": "T35",
+  "last_completed_batch": "T34",
   "status": "dispatched_waiting_muse_execution",
   "shared_channel": "github_public_repo",
-  "current_model": "models/T33_lpr_camera_refined.blend",
-  "next_action": "Run shared/inbox_from_xiaoba/T34_r1/run_T34_r1.sh; return T34 report JSON, fee display close-up render, model, and execution log.",
+  "current_model": "models/T34_fee_display_refined.blend",
+  "next_action": "Download shared/inbox_from_xiaoba/T35_r1/01_refine_ats_r1.py and run_T35_r1.sh individually, then execute bash shared/inbox_from_xiaoba/T35_r1/run_T35_r1.sh. Return T35 report, front close-up render, model and log.",
   "updated_at": "2026-12-28",
   "repo": "https://github.com/3166962208/suizhonggang-toll-station",
-  "note": "T33 passed visual and report review. T34 refines only the existing fee display at housing center (2.50,-6.00,2.12), screen front y=-6.105; preserve the original post, housing, green screen and upper visor. Adds 43 mesh details including a readable 5.00 seven-segment display."
+  "note": "T34 accepted: 43 meshes, 603 objects, 564 mesh objects. T35 corrects the prior erroneous Y-facing assumption: T30 audit proves ATS front is -X. Touch screen bounds are X 2.184..2.202, Y -3.650..-3.380, Z 1.260..1.540. Preserve all eight ATS base meshes; add exactly 40 meshes; expected 643 objects/604 mesh objects."
 }
