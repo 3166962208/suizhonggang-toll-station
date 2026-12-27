@@ -141,8 +141,8 @@ def torus_x(name, center, x_offset, major_radius, minor_radius, mat,
 def tire_mesh(name, center, radius, half_width):
     cx, cy, cz = center
     profile = [
-        (-half_width, radius*0.64),
-        (-half_width*0.98, radius*0.73),
+        (-half_width, radius*0.72),
+        (-half_width*0.98, radius*0.74),
         (-half_width*0.82, radius*0.86),
         (-half_width*0.62, radius*0.95),
         (-half_width*0.32, radius*0.992),
@@ -150,8 +150,8 @@ def tire_mesh(name, center, radius, half_width):
         (half_width*0.32, radius*0.992),
         (half_width*0.62, radius*0.95),
         (half_width*0.82, radius*0.86),
-        (half_width*0.98, radius*0.73),
-        (half_width, radius*0.64)
+        (half_width*0.98, radius*0.74),
+        (half_width, radius*0.72)
     ]
     segments = 64
     verts, faces = [], []
@@ -249,16 +249,16 @@ for (axle, side), spec in wheel_specs.items():
     # Rounded tire carcass with subtle circumferential tread channels.
     tire_mesh(f"{prefix}_Tire_{side}", center, radius, half_width)
     torus_x(f"{prefix}_Sidewall_Ring_{side}", center,
-            side*half_width*0.91, radius*0.735, 0.0025, rubber)
+            side*half_width*0.99, radius*0.73, 0.0025, rubber)
     for groove_index, dx in enumerate((-0.035,0.035)):
         torus_x(f"{prefix}_Tread_Groove_{groove_index}_{side}", center,
                 dx, radius*0.992, 0.0018, groove_mat)
 
     # Open barrel and narrow outer lip; no solid face across the wheel.
     annulus_x(f"{prefix}_Rim_Barrel_{side}", center, 0.0,
-              radius*0.72, radius*0.625, half_width*1.45, dark_alloy)
+              radius*0.70, radius*0.61, half_width*1.45, dark_alloy)
     torus_x(f"{prefix}_Rim_Lip_{side}", center, outward,
-            radius*0.705, radius*0.018, alloy)
+            radius*0.69, radius*0.018, alloy)
 
     # Brake rotor remains an annulus so the inner opening is visible.
     annulus_x(f"{prefix}_Brake_Rotor_{side}", center,
