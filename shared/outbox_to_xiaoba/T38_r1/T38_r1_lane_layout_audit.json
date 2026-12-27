@@ -1,0 +1,213 @@
+{
+  "stage": "T38_r1",
+  "purpose": "read_only_multilane_layout_audit_and_plan_preview",
+  "input_model": "models/T37_pavement_markings_corrected.blend",
+  "model_modified": false,
+  "base_objects": 679,
+  "mesh_objects": 640,
+  "existing_bounds": {
+    "road": {
+      "min": [
+        -6.5,
+        -21.0,
+        -0.3
+      ],
+      "max": [
+        6.5,
+        21.0,
+        0.0
+      ],
+      "dimensions": [
+        13.0,
+        42.0,
+        0.3
+      ]
+    },
+    "island_left": {
+      "min": [
+        -3.25,
+        -11.0,
+        0.001
+      ],
+      "max": [
+        -1.75,
+        11.0,
+        0.25
+      ],
+      "dimensions": [
+        1.5,
+        22.0,
+        0.249
+      ]
+    },
+    "island_right": {
+      "min": [
+        1.75,
+        -11.0,
+        0.001
+      ],
+      "max": [
+        3.25,
+        11.0,
+        0.25
+      ],
+      "dimensions": [
+        1.5,
+        22.0,
+        0.249
+      ]
+    },
+    "canopy_column_left": {
+      "min": [
+        -2.97,
+        -0.47,
+        0.25
+      ],
+      "max": [
+        -2.03,
+        0.47,
+        0.49
+      ],
+      "dimensions": [
+        0.94,
+        0.94,
+        0.24
+      ]
+    },
+    "canopy_column_right": {
+      "min": [
+        2.03,
+        -0.47,
+        0.25
+      ],
+      "max": [
+        2.97,
+        0.47,
+        0.49
+      ],
+      "dimensions": [
+        0.94,
+        0.94,
+        0.24
+      ]
+    },
+    "booth": {
+      "min": [
+        -3.16,
+        -4.46,
+        0.25
+      ],
+      "max": [
+        -1.84,
+        -2.54,
+        0.59
+      ],
+      "dimensions": [
+        1.32,
+        1.92,
+        0.34
+      ]
+    },
+    "ats": {
+      "min": [
+        2.22,
+        -3.86,
+        0.25
+      ],
+      "max": [
+        2.78,
+        -3.14,
+        1.87
+      ],
+      "dimensions": [
+        0.56,
+        0.72,
+        1.62
+      ]
+    },
+    "vehicle": {
+      "min": [
+        -0.91,
+        -15.44,
+        0.35
+      ],
+      "max": [
+        0.91,
+        -10.96,
+        0.97
+      ],
+      "dimensions": [
+        1.82,
+        4.48,
+        0.62
+      ]
+    }
+  },
+  "current_lane_clear_width_m": 3.5,
+  "current_island_width_m": 1.5,
+  "target_layout": {
+    "lane_count": 8,
+    "bank_a_lanes": 4,
+    "bank_b_lanes": 4,
+    "direction_labels": "A/B only; inbound/outbound not inferred",
+    "lane_width_m": 3.5,
+    "island_width_m": 1.5,
+    "lane_pitch_m": 5.0,
+    "lane_centers_x_m": [
+      -20.0,
+      -15.0,
+      -10.0,
+      -5.0,
+      0.0,
+      5.0,
+      10.0,
+      15.0
+    ],
+    "island_centers_x_m": [
+      -22.5,
+      -17.5,
+      -12.5,
+      -7.5,
+      -2.5,
+      2.5,
+      7.5,
+      12.5,
+      17.5
+    ],
+    "central_divider_x_m": -2.5,
+    "occupied_island_span_m": 41.5,
+    "road_center_x_m": -2.5,
+    "road_width_m": 48.0,
+    "road_x_bounds_m": [
+      -26.5,
+      21.5
+    ],
+    "road_y_bounds_m": [
+      -30.0,
+      22.0
+    ],
+    "road_length_m": 52.0,
+    "outer_margin_each_side_m": 3.25,
+    "shoulder_width_each_side_m": 5.5,
+    "canopy_target_width_m": 44.0,
+    "existing_lane_mapping": {
+      "lane_number": 5,
+      "bank": "B",
+      "center_x_m": 0.0,
+      "left_island_x_m": -2.5,
+      "right_island_x_m": 2.5
+    },
+    "basis": "Derived from the current model: 3.5m clear lane + 1.5m island = 5.0m pitch; 8 lanes + 9 islands + 3.25m outer margins. Photo supports a 4+4 visual arrangement. Modeling proposal, not an as-built survey."
+  },
+  "preview": "renders/T38_r1_lane_layout_preview.png",
+  "geometry_audit_passed": true,
+  "preview_ok": true,
+  "preview_status": "rendered",
+  "render_engine": "CYCLES",
+  "render_device": "CPU",
+  "render_samples": 8,
+  "render_resolution_percentage": 70,
+  "render_threads": 2,
+  "render_error": null,
+  "validation_passed": true
+}

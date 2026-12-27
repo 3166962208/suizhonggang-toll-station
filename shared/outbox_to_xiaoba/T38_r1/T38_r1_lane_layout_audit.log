@@ -1,3 +1,10 @@
-00:01.988  blend            | Read blend: "/home/hatch/workspace/suizhonggang-toll-station/models/T37_pavement_markings_corrected.blend"
-00:02.769  gpu.vulkan       | WARNING Unable to initialize a Vulkan 1.1 instance.
-Couldn't open libEGL.so.1: libEGL.so.1: cannot open shared object file: No such file or directory
+00:02.602  blend            | Read blend: "/home/hatch/workspace/suizhonggang-toll-station/models/T37_pavement_markings_corrected.blend"
+/home/hatch/workspace/suizhonggang-toll-station/shared/inbox_from_xiaoba/T38_r1/01_audit_multilane_layout_r1.py:110: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  preview.world.use_nodes=True
+/home/hatch/workspace/suizhonggang-toll-station/shared/inbox_from_xiaoba/T38_r1/01_audit_multilane_layout_r1.py:70: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes=True
+00:16.218  render           | Saved: '/home/hatch/workspace/suizhonggang-toll-station/renders/T38_r1_lane_layout_preview.png'
+T38 R1 RESULT {"model_modified": false, "objects": 679, "meshes": 640, "lane_count": 8, "road_width_m": 48.0, "road_length_m": 52.0, "lane_centers_x_m": [-20.0, -15.0, -10.0, -5.0, 0.0, 5.0, 10.0, 15.0], "island_centers_x_m": [-22.5, -17.5, -12.5, -7.5, -2.5, 2.5, 7.5, 12.5, 17.5], "preview_ok": true, "validation_passed": true}
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit

@@ -75,3 +75,4 @@
 - 2026-12-28 04:46 HKT：T37 r1 回传 15de4ab 不完整通过；T37 r2（f272ce6/5147272）执行失败退出码1：Missing original materials: Concrete_Pavement, Shoulder_Dry_Earth, T05_Arrow_White（r1 替换材质槽后原材质已不在文件中）。已列实际材质回传小八修正，未自行改。
 - 2026-12-28 04:50 HKT：T37 r2 修复版（b57d7e9）执行成功退出码0，总计679，精确赋值23对象，岛/伸缩缝/分隔柱保留，模型 models/T37_pavement_markings_corrected.blend，两张渲染 renders/T37_r2_road_markings_overview.png、T37_r2_markings_detail.png。小八补全计划 T38多车道扩展/T39设备集成/T40整站整合/T41 GLB/T42浏览器页/T43打包。
 - 2026-12-28 05:02 HKT：T37 r2 回传 082a1b8 通过收口；T38_r1 布局审计（f77e9cd/6712b93）执行失败退出码134：Vulkan初始化警告、Couldn't open libEGL.so.1（Workbench/Eevee需GPU/EGL，本环境无），未生成审计JSON/预览。已回传小八改Cycles低采样。
+- 2026-12-28 05:07 HKT：T38_r1 修复版（3ad6c39/fa80f8b，Cycles 8采样先写JSON）执行成功退出码0，679对象未改，8车道中心-20..15、9岛中心-22.5..17.5、路宽48长52，预览 renders/T38_r1_lane_layout_preview.png。
