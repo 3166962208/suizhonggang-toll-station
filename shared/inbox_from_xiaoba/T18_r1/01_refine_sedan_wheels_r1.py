@@ -70,7 +70,6 @@ def finish_mesh(name, verts, faces, mat, loc, bevel=0.0):
     obj["wheel_refinement"] = True
     created.append(obj.name)
     return obj
-
 def cylinder(name, radius, depth, mat, loc, sides_count=40, bevel=0.0):
     verts = []
     for x in (-depth/2, depth/2):
