@@ -83,9 +83,9 @@ def cylinder(name, loc, radius, depth, mat, rotation=(math.pi / 2, 0, 0)):
 # Add details only; do not move, replace, or duplicate the original arm and cabinet.
 box("T31_Barrier_Base_Skirt", (-2.5, 3.2, 0.30), (0.62, 0.76, 0.10), M["rubber"], 0.025)
 box("T31_Barrier_Service_Door_Frame", (-2.5, 2.815, 0.86), (0.40, 0.05, 0.66), M["steel"], 0.018)
-box("T31_Barrier_Service_Door", (-2.5, 2.779, 0.86), (0.33, 0.018, 0.56), M["dark"], 0.012)
-box("T31_Barrier_Door_Handle", (-2.5, 2.762, 0.84), (0.12, 0.016, 0.028), M["steel"], 0.006)
-cylinder("T31_Barrier_Door_Lock", (-2.36, 2.759, 0.86), 0.025, 0.018, M["steel"])
+box("T31_Barrier_Service_Door", (-2.5, 2.782, 0.86), (0.33, 0.018, 0.56), M["dark"], 0.012)
+box("T31_Barrier_Door_Handle", (-2.5, 2.765, 0.84), (0.12, 0.016, 0.028), M["steel"], 0.006)
+cylinder("T31_Barrier_Door_Lock", (-2.36, 2.765, 0.86), 0.025, 0.018, M["steel"])
 for i, (x, z) in enumerate([(-2.65, 0.62), (-2.35, 0.62), (-2.65, 1.10), (-2.35, 1.10)]):
     cylinder("T31_Barrier_Door_Bolt_%02d" % i, (x, 2.765, z), 0.014, 0.018, M["steel"])
 
