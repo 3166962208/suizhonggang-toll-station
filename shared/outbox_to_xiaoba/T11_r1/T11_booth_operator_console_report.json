@@ -1,0 +1,56 @@
+{
+  "stage": "T11_r1",
+  "input_model": "models/T10_booth_counter_trim_fixed.blend",
+  "output_model": "models/T11_booth_operator_console.blend",
+  "render": "renders/T11_booth_operator_console_preview.png",
+  "base_objects": 291,
+  "added_mesh_objects": 15,
+  "added_camera_objects": 1,
+  "added_names": [
+    "T11_Monitor_Bezel",
+    "T11_Monitor_Display",
+    "T11_UI_Header",
+    "T11_UI_Status_Row_01",
+    "T11_UI_Status_Row_02",
+    "T11_UI_Status_Row_03",
+    "T11_UI_Ready_Indicator",
+    "T11_Monitor_Stand_Base",
+    "T11_Monitor_Stand_Post",
+    "T11_Keyboard_Base",
+    "T11_Keyboard_Key_Row_01",
+    "T11_Keyboard_Key_Row_02",
+    "T11_Keyboard_Key_Row_03",
+    "T11_Mouse_Body",
+    "T11_Mouse_Wheel",
+    "T11_Interior_Review"
+  ],
+  "total_objects": 307,
+  "monitor_bounds": {
+    "xmin": -2.3499999046325684,
+    "xmax": -2.2899999618530273,
+    "ymin": -3.759999990463257,
+    "ymax": -3.4799997806549072,
+    "zmin": 1.4700000286102295,
+    "zmax": 1.690000057220459
+  },
+  "desk_bounds": {
+    "xmin": -2.879999876022339,
+    "xmax": -2.2200000286102295,
+    "ymin": -3.6600000858306885,
+    "ymax": -3.140000104904175,
+    "zmin": 0.6899999380111694,
+    "zmax": 1.409999966621399
+  },
+  "monitor_to_desk_gap_m": 0.060000061988830566,
+  "camera_location": [
+    -1.9900000095367432,
+    -3.4800000190734863,
+    1.8200000524520874
+  ],
+  "camera_target": [
+    -2.4700000286102295,
+    -3.430000066757202,
+    1.4900000095367432
+  ],
+  "geometry_validation_passed": true
+}
