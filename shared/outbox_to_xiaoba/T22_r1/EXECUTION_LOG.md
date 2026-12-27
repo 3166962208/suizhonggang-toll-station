@@ -56,3 +56,4 @@
 - 2026-12-28 02:17 HKT：T19 回传 d0926fc 小八仍不通过（轮胎封死）；T20 对话脚本重建车轮执行成功退出码0，删84新增92总计446，模型 models/T20_silver_sedan_wheels_rebuilt.blend，渲染 renders/T20_silver_sedan_wheels_rebuilt_preview.png。
 - 2026-12-28 02:24 HKT：T20 回传 c11dfe4 小八结构通过；T21（5be3d36）前脸执行成功退出码0，删6新增30总计470，模型 models/T21_silver_sedan_front_refined.blend，渲染 renders/T21_silver_sedan_front_preview.png。
 - 2026-12-28 02:32 HKT：T21 回传 9da936e 小八结构通过；T22（e83330d，370行）执行失败退出码1：Expected 86 new objects, created 84，未生成模型/渲染，已回传小八修正。
+- 2026-12-28 02:38 HKT：T22 修正版（f115063）重跑成功退出码0，删92新增86总计464，模型 models/T22_silver_sedan_wheels_refined.blend，渲染 renders/T22_silver_sedan_wheel_preview.png。
