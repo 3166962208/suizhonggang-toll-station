@@ -1,0 +1,6 @@
+00:02.728  blend            | Read blend: "/home/hatch/workspace/suizhonggang-toll-station/models/T29_silver_sedan_materials_refined.blend"
+00:49.805  render           | Saved: '/home/hatch/workspace/suizhonggang-toll-station/renders/T30_station_overview.png'
+T30 AUDIT COMPLETED {"objects": 490, "meshes": 451, "category_counts": {"ats_terminal": 14, "barrier_gate": 11, "canopy_structure": 58, "etc_reader": 7, "fee_display": 4, "island_safety": 26, "lane_signal": 6, "lpr_camera": 6, "other": 125, "road_marking": 8, "road_surface": 1, "toll_booth": 44, "vehicle": 180}, "render_ok": true, "validation_passed": true}
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit
