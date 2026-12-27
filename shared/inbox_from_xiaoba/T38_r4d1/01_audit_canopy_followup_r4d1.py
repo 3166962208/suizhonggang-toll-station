@@ -48,6 +48,10 @@ support_x=sorted(round((bounds(o)[0][0]+bounds(o)[1][0])/2,3) for o in heads)
 expected=[-22.5,-17.5,-12.5,-7.5,-2.5,2.5,7.5,12.5,17.5]
 if support_x!=expected: raise RuntimeError("Unexpected canopy support head centers: "+str(support_x))
 walkway={n:bounds(bpy.data.objects[n]) for n in names if n.startswith("Walkway_")}
+walkway_columns=[o for o in scene.objects if o.type=="MESH" and o.name.startswith("Walkway_Column_")]
+walkway_feet=[o for o in scene.objects if o.type=="MESH" and o.name.startswith("Walkway_Foot_")]
+walkway_column_centers=sorted(round((bounds(o)[0][0]+bounds(o)[1][0])/2,3) for o in walkway_columns)
+walkway_foot_centers=sorted(round((bounds(o)[0][0]+bounds(o)[1][0])/2,3) for o in walkway_feet)
 walkway_components=components(bpy.data.objects["Walkway_Rails"])
 left_overhang=round(support_x[0]-lb[0][0],5)
 right_overhang=round(lb[1][0]-support_x[-1],5)
@@ -62,7 +66,7 @@ audit={"stage":"T38_r4d1","purpose":"Read-only lower chord endpoint and rear wal
  "lower_chord_left_gap_to_roof_edge_m":round(lb[0][0]-roof[0][0],5),
  "lower_chord_right_gap_to_roof_edge_m":round(roof[1][0]-lb[1][0],5),
  "lower_chord_end_asymmetry_m":round(abs(left_overhang-right_overhang),5),
- "walkway_bounds":walkway,"walkway_rail_component_count":len(walkway_components),
+ "walkway_bounds":walkway,"walkway_column_centers_x_m":walkway_column_centers,\n "walkway_footing_centers_x_m":walkway_foot_centers,"walkway_rail_component_count":len(walkway_components),
  "walkway_rail_components_near_ends":walkway_components[:6]+walkway_components[-6:],
  "walkway_target_x_bounds":[-24.5,19.5],
  "walkway_expansion_required":round(walkway["Walkway_Deck"][1][0]-walkway["Walkway_Deck"][0][0],3)<43.9,
@@ -80,7 +84,7 @@ old={"filepath":scene.render.filepath,"rx":scene.render.resolution_x,"ry":scene.
 visibility={o.name:o.hide_render for o in scene.objects}
 cam_data=bpy.data.cameras.new("T38R4D1_Camera_Data"); cam_data.type="ORTHO"; cam_data.ortho_scale=57
 cam=bpy.data.objects.new("T38R4D1_Camera",cam_data); scene.collection.objects.link(cam)
-cam.location=(35,-38,13); cam.rotation_euler=(Vector((-2.5,1.5,4.0))-cam.location).to_track_quat("-Z","Y").to_euler()
+cam.location=(35,-38,2.4); cam.rotation_euler=(Vector((-2.5,1.5,5.65))-cam.location).to_track_quat("-Z","Y").to_euler()
 sun_data=bpy.data.lights.new("T38R4D1_Sun_Data","SUN"); sun_data.energy=1.7
 sun=bpy.data.objects.new("T38R4D1_Sun",sun_data); scene.collection.objects.link(sun); sun.rotation_euler=(.12,-.28,-.35)
 world=bpy.data.worlds.new("T38R4D1_World"); world.use_nodes=True
