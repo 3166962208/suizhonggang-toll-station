@@ -112,7 +112,7 @@ box("T11_UI_Ready_Indicator", (ui_x, my + sy * 0.35, mz - 0.052), (0.003, 0.016,
 # A short support joins the existing monitor to the measured desk top.
 box("T11_Monitor_Stand_Base", (mx, my, desk_top + 0.008), (0.10, 0.060, 0.016), STEEL, 0.004)
 box("T11_Monitor_Stand_Post", (mx, my, (desk_top + mb["zmin"]) / 2),
-    (0.035, 0.035, max(0.025, gap - 0.012)), STEEL, 0.003)
+    (0.035, 0.035, gap + 0.004), STEEL, 0.003)
 
 # Place the keyboard and mouse within the existing desk footprint.
 dx, dy = (db["xmin"] + db["xmax"]) / 2, (db["ymin"] + db["ymax"]) / 2
