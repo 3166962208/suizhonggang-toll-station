@@ -1,0 +1,12 @@
+00:02.448  blend            | Read blend: "/home/hatch/workspace/suizhonggang-toll-station/models/T08_booth_hardware.blend"
+/home/hatch/workspace/suizhonggang-toll-station/shared/inbox_from_xiaoba/T09_r1/01_fix_counter_trim_r1.py:71: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+Info: Saved as "T09_booth_counter_trim.blend"
+T09 MODEL SAVED {"stage": "T09_r1", "input_model": "models/T08_booth_hardware.blend", "output_model": "models/T09_booth_counter_trim.blend", "render": "renders/T09_booth_counter_trim_preview.png", "base_objects": 293, "removed_objects": ["T08_Counter_Front_Trim", "T08_Counter_Return_Left", "T08_Counter_Return_Right"], "added_objects": 1, "total_objects": 291, "counter_bounds": {"xmin": -1.9500000476837158, "xmax": -1.5899999141693115, "ymin": -4.239999771118164, "ymax": -2.759999990463257, "zmin": 1.3224999904632568, "zmax": 1.3975000381469727}, "trim_location": [-1.5909999141693114, -3.4999998807907104, 1.5024999904632568], "trim_dimensions": [0.03, 1.3799997806549071, 0.05], "required_missing": []}
+T09 RENDER START
+02:12.019  render           | Saved: '/home/hatch/workspace/suizhonggang-toll-station/renders/T09_booth_counter_trim_preview.png'
+T09 RENDER SAVED /home/hatch/workspace/suizhonggang-toll-station/renders/T09_booth_counter_trim_preview.png
+T09 COMPLETED
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit
