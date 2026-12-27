@@ -1,0 +1,10 @@
+00:02.333  blend            | Read blend: "/home/hatch/workspace/suizhonggang-toll-station/models/T23_silver_sedan_body_lines.blend"
+/home/hatch/workspace/suizhonggang-toll-station/shared/inbox_from_xiaoba/T24_r1/01_refine_sedan_window_trim_r1.py:15: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.get(name) or bpy.data.materials.new(name); m.use_nodes=True; b=m.node_tree.nodes.get("Principled BSDF"); b.inputs["Base Color"].default_value=(*color,1.0); b.inputs["Roughness"].default_value=rough; b.inputs["Metallic"].default_value=metal; return m
+01:46.802  render           | Saved: '/home/hatch/workspace/suizhonggang-toll-station/renders/T24_silver_sedan_window_trim_preview.png'
+Info: Saved as "T24_silver_sedan_window_trim.blend"
+Info: Saved as "T24_silver_sedan_window_trim.blend"
+T24 COMPLETED {"stage": "T24_r1", "input_model": "models/T23_silver_sedan_body_lines.blend", "output_model": "models/T24_silver_sedan_window_trim.blend", "render": "renders/T24_silver_sedan_window_trim_preview.png", "base_objects": 478, "added_count": 14, "added_objects": ["T24_FrontWindow_Upper_-1", "T24_FrontWindow_Lower_-1", "T24_FrontWindow_A_-1", "T24_RearWindow_Upper_-1", "T24_RearWindow_Lower_-1", "T24_RearWindow_C_-1", "T24_FrontWindow_Upper_1", "T24_FrontWindow_Lower_1", "T24_FrontWindow_A_1", "T24_RearWindow_Upper_1", "T24_RearWindow_Lower_1", "T24_RearWindow_C_1", "T24_Windshield_Lower_Seal", "T24_RearGlass_Lower_Seal"], "total_objects": 492, "validation_passed": true}
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit
