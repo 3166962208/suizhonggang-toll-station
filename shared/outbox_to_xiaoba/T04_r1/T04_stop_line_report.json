@@ -1,0 +1,23 @@
+{
+  "stage": "T04_r1",
+  "input_model": "models/T03_lane_equipment.blend",
+  "output_model": "models/T04_stop_line.blend",
+  "render": "renders/T04_stop_line_preview.png",
+  "base_objects": 265,
+  "added_objects": 1,
+  "total_objects": 266,
+  "stop_line": {
+    "object": "T04_Vehicle_Stop_Line",
+    "center_x_m": 0.0,
+    "center_y_m": 2.0,
+    "surface_z_m": 0.0,
+    "length_m": 3.3,
+    "width_m": 0.18,
+    "paint_thickness_m": 0.006,
+    "distance_to_barrier_m": 1.2,
+    "lane_width_m": 3.5,
+    "side_clearance_m": 0.1,
+    "material": "Worn_White_Paint"
+  },
+  "dimension_status": "provisional, no surveyed dimensions"
+}
