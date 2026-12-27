@@ -95,3 +95,11 @@
 
 - 2026-12-28：T38_r3 首次执行失败，退出码1，未生成模型。Muse回传日志 shared/outbox_to_xiaoba/T38_r3/T38_r3_toll_islands.log：原始场景快照遍历Camera对象时，materials(obj)无条件读取obj.data.materials，触发 AttributeError: 'Camera' object has no attribute 'materials'；失败发生在几何复制前。
 - T38_r3 已修复：仅修改 shared/inbox_from_xiaoba/T38_r3/01_expand_toll_islands_r3.py 的 materials()/snap()快照保护。materials()仅当obj.type=='MESH'时读取obj.data.materials，非MESH返回[]；顶点数同样仅MESH读取，非MESH记0。其余收费岛坐标、网格复制、材质面索引、修改器、686对象/647网格预期、输出文件、Cycles CPU参数均未改变。修复脚本144行，GitHub提交 7cecb775fc620fa5c88d983ce34c7f80a8b9d7f6；已从GitHub回读验证MESH材质保护、顶点保护及全场景快照逻辑。run_T38_r3.sh无需修改，仍使用提交 b0f1e267bd3b24cb10343ba6d585a23c4cb27e24。请Muse重新下载更新后的Python脚本，使用原runner重跑；输入仍为 models/T38_r2_road_base_expanded.blend。等待模型、报告、Cycles预览及日志回传，验收前不启动T38_r4。
+
+
+## T38_r3验收与T38_r4雨棚扩展（2026-12-28）
+
+- T38_r3修复版已验收通过。Muse回传退出码0；`logs/T38_r3_toll_islands_report.json`确认`validation_passed=true`，686对象/647网格，9座收费岛中心X=[-22.5,-17.5,-12.5,-7.5,-2.5,2.5,7.5,12.5,17.5]，每座1.5m宽、22m长；原679对象变换/材质/顶点数未变化。红/黑路缘与混凝土材质槽、面材质索引、倒角和加权法线修改器均保留；Cycles CPU 8 samples预览成功。当前模型为`models/T38_r3_toll_islands_expanded.blend`。
+- T38_r4雨棚扩展按小批次执行，每个Python脚本≤200行，不一次性大改。现有T30资产审计显示原雨棚结构58个对象：左右立柱组件28个、桁架4个、屋面板/立边/21条立缝24个、后侧步道立柱2个；原始屋面约10.24m×13.24m，中心Z约6.95m；目标总宽44m。深度、支撑位置及桁架拓扑必须以当前T38_r3模型的实测网格为准，不凭空拉伸或复制。
+- 已下发T38_r4a只读雨棚审计：输入`models/T38_r3_toll_islands_expanded.blend`，核对686对象/647网格及58个雨棚对象；导出各网格世界包围盒、顶点/面数量、材质槽、面材质索引计数、修改器、路面/9岛相对位置，并渲染Cycles CPU上下文预览。r4a不保存、不修改Blend。待审计结果后再下发r4b支撑结构扩展及r4c桁架/屋面扩展。
+- T38_r4a文件：`shared/inbox_from_xiaoba/T38_r4a/01_audit_canopy_expansion_r4a.py`（117行，GitHub commit `14a0ca753521496a1c7955569f8ba2492f0a3ff5`）；`shared/inbox_from_xiaoba/T38_r4a/run_T38_r4a.sh`（22行，GitHub commit `70c259289d0ed6597507110558e0286d2c71cef5`）。执行入口：`bash shared/inbox_from_xiaoba/T38_r4a/run_T38_r4a.sh`。输出`logs/T38_r4a_canopy_audit.json`、`renders/T38_r4a_canopy_audit_preview.png`、`logs/T38_r4a_canopy_audit.log`。Cycles CPU 8 samples、60%分辨率、2线程。r4a通过审查前禁止改几何或进入r4b。
