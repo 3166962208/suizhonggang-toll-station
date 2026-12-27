@@ -107,3 +107,8 @@
 
 - T38_r4a首次执行失败（2026-12-28）：Blender退出码1，日志`shared/outbox_to_xiaoba/T38_r4a/T38_r4a_canopy_audit.log`显示对象清单校验失败；实际扫描62个对象，expected集合58个，缺少项为空，额外4个均为合法步道结构：`Walkway_Deck`、`Walkway_Foot_L`、`Walkway_Foot_R`、`Walkway_Rails`。失败发生在几何审计/渲染之前，未改模型、未保存Blend。
 - T38_r4a修复：expected清单加入上述4个对象，总数改为62；步道分组由宽泛的`Walkway_`拆分为`walkway_columns`、`walkway_deck`、`walkway_footings`、`walkway_rails`，确保报告分类准确。更新`shared/inbox_from_xiaoba/T38_r4a/01_audit_canopy_expansion_r4a.py`（120行，GitHub commit `c70e47fac91f1f70a1c80a257489749b9d204bda`）。执行入口`run_T38_r4a.sh`不变（21行，commit `70c259289d0ed6597507110558e0286d2c71cef5`）。请Muse重新下载更新后的Python脚本，使用原runner重跑；输入仍为`models/T38_r3_toll_islands_expanded.blend`。本批仍为只读审计，不保存/修改Blend，等待审计JSON、Cycles CPU预览及日志回传。
+
+
+- T38_r4a 验收通过（2026-12-28）：只读审计成功，686对象/647网格对象未变；雨棚62对象，整体Bounds X[-5.16,5.16]、Y[-6.62,10.19]、Z[0.25,7.08]。主支撑Column_L/Column_R各14个网格对象，中心X=-2.5/+2.5、Y=0，基础宽0.94m，可落入1.5m岛体。步道结构单独统计，不参与主立柱复制。
+- T38_r4b 已下发：按9个岛中心布置9组主支撑，保留原有X=-2.5/+2.5两组，在X=-22.5、-17.5、-12.5、-7.5、7.5、12.5、17.5新增7组，每组14对象，共新增98个网格对象；总计预计784对象/745网格对象。复制对象但共享原始网格数据，保留材质、Bevel/Weighted Normal修改器；校验基础完全落在对应岛体、原686对象不变。步道平台/立柱/基础/栏杆不扩展。本批仅扩展支撑，桁架与屋面仍保持原宽，待r4c处理。
+- T38_r4b Python：`shared/inbox_from_xiaoba/T38_r4b/01_expand_canopy_supports_r4b.py`，163行，最新提交`4dba597738e8c1b729eb47ca57eb24c5db891769`；Runner：`shared/inbox_from_xiaoba/T38_r4b/run_T38_r4b.sh`，23行，提交`5a68f3ed85a64c3e1eecec75315025a0b92cddb5`。Cycles CPU 8 samples、55%分辨率、2线程。输入`models/T38_r3_toll_islands_expanded.blend`，输出`models/T38_r4b_canopy_supports_expanded.blend`，报告`logs/T38_r4b_supports_report.json`，预览`renders/T38_r4b_supports_preview.png`。等待Muse执行和审查，r4b验收前不得开始r4c。
