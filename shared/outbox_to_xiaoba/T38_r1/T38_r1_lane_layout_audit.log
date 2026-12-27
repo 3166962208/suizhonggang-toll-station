@@ -1,0 +1,3 @@
+00:01.988  blend            | Read blend: "/home/hatch/workspace/suizhonggang-toll-station/models/T37_pavement_markings_corrected.blend"
+00:02.769  gpu.vulkan       | WARNING Unable to initialize a Vulkan 1.1 instance.
+Couldn't open libEGL.so.1: libEGL.so.1: cannot open shared object file: No such file or directory
