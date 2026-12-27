@@ -1,0 +1,15 @@
+00:02.601  blend            | Read blend: "/home/hatch/workspace/suizhonggang-toll-station/models/T38_r2_road_base_expanded.blend"
+Traceback (most recent call last):
+  File "/home/hatch/workspace/suizhonggang-toll-station/shared/inbox_from_xiaoba/T38_r3/01_expand_toll_islands_r3.py", line 59, in <module>
+    original={o.name:snap(o) for o in scene.objects}
+                     ~~~~^^^
+  File "/home/hatch/workspace/suizhonggang-toll-station/shared/inbox_from_xiaoba/T38_r3/01_expand_toll_islands_r3.py", line 39, in snap
+    "materials":materials(obj),"vertices":len(obj.data.vertices) if obj.type=="MESH" else 0}
+                ~~~~~~~~~^^^^^
+  File "/home/hatch/workspace/suizhonggang-toll-station/shared/inbox_from_xiaoba/T38_r3/01_expand_toll_islands_r3.py", line 27, in materials
+    def materials(obj): return [m.name if m else None for m in obj.data.materials]
+                                                               ^^^^^^^^^^^^^^^^^^
+AttributeError: 'Camera' object has no attribute 'materials'
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit
