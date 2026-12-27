@@ -1,0 +1,10 @@
+00:02.434  blend            | Read blend: "/home/hatch/workspace/suizhonggang-toll-station/models/T22_silver_sedan_wheels_refined.blend"
+/home/hatch/workspace/suizhonggang-toll-station/shared/inbox_from_xiaoba/T23_r1/01_refine_sedan_body_lines_r1.py:20: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.get(name) or bpy.data.materials.new(name); m.use_nodes = True
+01:44.115  render           | Saved: '/home/hatch/workspace/suizhonggang-toll-station/renders/T23_silver_sedan_body_lines_preview.png'
+Info: Saved as "T23_silver_sedan_body_lines.blend"
+Info: Saved as "T23_silver_sedan_body_lines.blend"
+T23 COMPLETED {"stage": "T23_r1", "input_model": "models/T22_silver_sedan_wheels_refined.blend", "output_model": "models/T23_silver_sedan_body_lines.blend", "render": "renders/T23_silver_sedan_body_lines_preview.png", "base_objects": 464, "added_count": 14, "added_objects": ["T23_FrontDoor_Gap_L", "T23_RearDoor_Gap_L", "T23_HoodSide_Gap_L", "T23_B_Pillar_L", "T23_FrontHandle_L", "T23_RearHandle_L", "T23_FrontDoor_Gap_R", "T23_RearDoor_Gap_R", "T23_HoodSide_Gap_R", "T23_B_Pillar_R", "T23_FrontHandle_R", "T23_RearHandle_R", "T23_Hood_Front_Gap", "T23_Trunk_Gap"], "total_objects": 478, "validation_passed": true}
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit

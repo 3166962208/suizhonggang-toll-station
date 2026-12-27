@@ -1,0 +1,26 @@
+{
+  "stage": "T23_r1",
+  "input_model": "models/T22_silver_sedan_wheels_refined.blend",
+  "output_model": "models/T23_silver_sedan_body_lines.blend",
+  "render": "renders/T23_silver_sedan_body_lines_preview.png",
+  "base_objects": 464,
+  "added_count": 14,
+  "added_objects": [
+    "T23_FrontDoor_Gap_L",
+    "T23_RearDoor_Gap_L",
+    "T23_HoodSide_Gap_L",
+    "T23_B_Pillar_L",
+    "T23_FrontHandle_L",
+    "T23_RearHandle_L",
+    "T23_FrontDoor_Gap_R",
+    "T23_RearDoor_Gap_R",
+    "T23_HoodSide_Gap_R",
+    "T23_B_Pillar_R",
+    "T23_FrontHandle_R",
+    "T23_RearHandle_R",
+    "T23_Hood_Front_Gap",
+    "T23_Trunk_Gap"
+  ],
+  "total_objects": 478,
+  "validation_passed": true
+}
