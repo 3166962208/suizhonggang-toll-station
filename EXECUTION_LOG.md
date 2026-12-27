@@ -130,3 +130,11 @@
 - T38_r4c3 已下发屋面扩展：将`Roof_Deck`由10.24m扩展至44m，中心X=-2.5，目标X[-24.5,19.5]，Y/Z保持原值；左右侧边梁分别移至X=-24.5/19.5边界；将原21个直立锁边对象分配承载88条锁边，沿宽度均匀排布，节距约0.503m。保留原24个屋面对象、场景784对象/745网格、材质槽、Bevel/Weighted Normal修改器和对象变换，不新增对象。输入`models/T38_r4c2_canopy_truss_expanded.blend`；输出`models/T38_r4c3_canopy_roof_expanded.blend`、报告`logs/T38_r4c3_roof_report.json`、预览`renders/T38_r4c3_roof_preview.png`、日志`logs/T38_r4c3_roof.log`。Python`shared/inbox_from_xiaoba/T38_r4c3/01_expand_canopy_roof_r4c3.py`（164行，最新提交`05fa951a4be53dc0448a51f0c3ae247ed40362a8`）；Runner`shared/inbox_from_xiaoba/T38_r4c3/run_T38_r4c3.sh`（21行，提交`ed13dc7a68f2ae8cc4879b3f3fd311af5693fc77`）。Cycles CPU 8 samples/50%/2线程。等待Muse执行与预览验收。
 
 - T38_r4c2后续观察项：报告中`Truss_Lower_Chords`最终X范围[-24.423,17.548]，相对雨棚中心-2.5m略显不对称；`Truss_Upper_Chords`范围[-23.797,18.797]则基本对称。九组立柱对齐误差均为0，整批几何验证通过，因此不阻塞r4c3；屋面预览验收时重点观察右侧外端下弦杆终止位置，如确认缺少悬挑/连接段，再单独下发小修复批次。
+
+
+## T38_r4c3屋面验收与T38_r4d1复核（2026-12-28）
+
+- T38_r4c3屋面主体几何验收通过。用户回传预览显示44m屋面完整覆盖8条车道。GitHub报告`shared/outbox_to_xiaoba/T38_r4c3/T38_r4c3_roof_report.json`：`validation_passed=true`；屋面X[-24.5,19.5]、Y[-6.62,6.62]、Z[6.87,7.03]；88条直立锁边、间距0.50299m；左右侧边梁分别位于目标边界；原材质、修改器及对象变换保留；场景784对象/745网格不变；Cycles CPU预览成功。当前模型`models/T38_r4c3_canopy_roof_expanded.blend`。
+- 结构复核发现T38_r4c2报告中`Truss_Lower_Chords`的X范围[-24.423,17.548]，而最外侧支撑中心为-22.5/17.5，因此左侧下弦杆超出支撑约1.923m，右侧仅约0.048m；两侧悬挑差约1.875m。上弦杆范围[-23.797,18.797]。这可能与末端模块裁剪有关，暂不直接修改，先做组件级审计与仰视预览。
+- 下发T38_r4d1只读复核，输入`models/T38_r4c3_canopy_roof_expanded.blend`；检查下弦杆左右端组件边界/连通分量、九个外侧支撑中心、下弦杆两侧悬挑差；同时审计后侧步道现状（甲板、栏杆、立柱、基础尺寸/连通分量/支撑位置），渲染隐藏屋面的桁架仰视图。只读，不保存或修改Blend。输出`logs/T38_r4d1_canopy_followup_audit.json`、`renders/T38_r4d1_canopy_underside_preview.png`、`logs/T38_r4d1_canopy_followup_audit.log`。Cycles CPU 8 samples、50%分辨率、2线程。
+- T38_r4d1 GitHub：`shared/inbox_from_xiaoba/T38_r4d1/01_audit_canopy_followup_r4d1.py`（123行，最新提交`594e3d81c06faca8074f16ceae957bcae8df0241`）；`shared/inbox_from_xiaoba/T38_r4d1/run_T38_r4d1.sh`（21行，提交`029c0fce327835095e9b93e42e379fe73bce72ae`）。执行：`bash shared/inbox_from_xiaoba/T38_r4d1/run_T38_r4d1.sh`。等待Muse回传审计报告/仰视图/日志；审计通过后再设计步道扩展、檐口收边/排水沟及结构连接件，完成雨棚后进入T39设备集成。
