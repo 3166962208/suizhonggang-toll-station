@@ -66,7 +66,7 @@ for name,loc,dims in (
  ("Frame_Right",(2.87,-6.121,2.12),(0.018,0.032,0.37))):
     box("T34_Fee_"+name,loc,dims,M["steel"])
 for i,(x,z) in enumerate(((2.14,1.95),(2.14,2.29),(2.86,1.95),(2.86,2.29))):
-    cylinder("T34_Fee_Front_Screw_%02d"%i,(x,-6.143,z),0.006,0.006,M["steel"])
+    cylinder("T34_Fee_Front_Screw_%02d"%i,(x,-6.140,z),0.006,0.006,M["steel"])
 def digit(prefix,cx,value):
     seg={"A":((0,2.235),(0.075,0.012)),"G":((0,2.120),(0.075,0.012)),
          "D":((0,2.005),(0.075,0.012)),"F":((-0.040,2.1775),(0.012,0.105)),
@@ -75,25 +75,25 @@ def digit(prefix,cx,value):
     pattern={"5":"AFGCD","0":"ABCDEF"}
     for key in pattern[value]:
         off,dims=seg[key]
-        box("T34_Fee_Digit_%s_%s"%(prefix,key),(cx+off[0],-6.119,off[1]),
+        box("T34_Fee_Digit_%s_%s"%(prefix,key),(cx+off[0],-6.111,off[1]),
             (dims[0],0.012,dims[1]),M["green"],0.001)
 digit("5",2.30,"5"); digit("0A",2.52,"0"); digit("0B",2.70,"0")
-box("T34_Fee_Decimal_Point",(2.415,-6.12,2.005),(0.018,0.012,0.018),M["green"],0.003)
-box("T34_Fee_Status_Green",(2.91,-6.119,2.19),(0.022,0.012,0.022),M["green"],0.004)
-box("T34_Fee_Status_Amber",(2.91,-6.119,2.08),(0.022,0.012,0.022),M["amber"],0.004)
+box("T34_Fee_Decimal_Point",(2.415,-6.111,2.005),(0.018,0.012,0.018),M["green"],0.003)
+box("T34_Fee_Status_Green",(2.91,-6.096,2.19),(0.022,0.012,0.022),M["green"],0.004)
+box("T34_Fee_Status_Amber",(2.91,-6.096,2.08),(0.022,0.012,0.022),M["amber"],0.004)
 for i,z in enumerate((1.99,2.03,2.07,2.11)):
     box("T34_Fee_Side_Vent_%02d"%i,(2.966,-6.00,z),(0.012,0.055,0.008),M["dark"],0.001)
 box("T34_Fee_Rear_Service_Panel",(2.50,-5.923,2.12),(0.54,0.025,0.34),M["dark"],0.004)
 for i,(x,z) in enumerate(((2.27,1.99),(2.73,1.99),(2.27,2.25),(2.73,2.25))):
-    cylinder("T34_Fee_Rear_Screw_%02d"%i,(x,-5.905,z),0.006,0.005,M["steel"])
+    cylinder("T34_Fee_Rear_Screw_%02d"%i,(x,-5.9075,z),0.006,0.005,M["steel"])
 for i,z in enumerate((1.78,1.86)):
     bpy.ops.mesh.primitive_torus_add(major_segments=32,minor_segments=8,
-        location=(2.50,-6.00,z),major_radius=0.067,minor_radius=0.006)
+        location=(2.50,-6.00,z),major_radius=0.060,minor_radius=0.006)
     link_mesh(bpy.context.object,"T34_Fee_Pole_Collar_%02d"%i,M["steel"])
 tube("T34_Fee_Cable_Conduit",(2.80,-5.90,1.96),(2.80,-5.90,1.78),0.010,M["steel"])
 cylinder("T34_Fee_Cable_Gland",(2.80,-5.90,1.96),0.018,0.025,M["dark"])
-tube("T34_Fee_Visor_Brace_L",(2.20,-6.10,2.39),(2.20,-6.13,2.34),0.009,M["steel"])
-tube("T34_Fee_Visor_Brace_R",(2.80,-6.10,2.39),(2.80,-6.13,2.34),0.009,M["steel"])
+box("T34_Fee_Visor_Clip_L",(2.12,-6.13,2.42),(0.02,0.035,0.04),M["steel"],0.002)
+box("T34_Fee_Visor_Clip_R",(2.88,-6.13,2.42),(0.02,0.035,0.04),M["steel"],0.002)
 if len(created)!=43 or any(o.type!="MESH" for o in created):
     raise RuntimeError("Expected exactly 43 new mesh objects; got %d"%len(created))
 REPORT.parent.mkdir(parents=True,exist_ok=True); RENDER.parent.mkdir(parents=True,exist_ok=True)
@@ -124,7 +124,7 @@ model_saved=OUTPUT.is_file() and OUTPUT.stat().st_size>0
 report={"stage":"T34_r1","input_model":str(INPUT.relative_to(ROOT)),
  "output_model":str(OUTPUT.relative_to(ROOT)),"preview":str(RENDER.relative_to(ROOT)),
  "base_objects":base_objects,"added_objects":len(created),"added_mesh_objects":len(created),
- "total_objects":total_objects,"created_names":[o.name for o in created],
+ "total_objects":total_objects,"total_mesh_objects":sum(o.type=="MESH" for o in scene.objects),"created_names":[o.name for o in created],
  "render_ok":render_ok,"render_error":render_error,"model_saved":model_saved,
  "original_fee_components_preserved":all(bpy.data.objects.get(n) for n in required),
  "validation_passed":total_objects==base_objects+43 and render_ok and model_saved}
