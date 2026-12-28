@@ -213,16 +213,19 @@ try:
     scene.view_settings.gamma = 1.0
 
     if scene.world is None:
-        scene.world = bpy.data.worlds.new("T41_AUDIT_WORLD")
+        temporary_world = bpy.data.worlds.new("T41_AUDIT_WORLD")
+        scene.world = temporary_world
     scene.world.use_nodes = True
     background = scene.world.node_tree.nodes.get("Background")
     if background:
         background.inputs["Color"].default_value = (0.12, 0.14, 0.17, 1.0)
         background.inputs["Strength"].default_value = 0.65
 
-    # Device-only orthographic views.
+    # Device-only orthographic views. Keep parent empties untouched.
     for obj in scene.objects:
-        if obj not in target_objects and obj not in temp_collection.objects[:]:
+        if obj.type == "MESH" and obj not in target_objects:
+            obj.hide_render = True
+        elif obj.type in {"CAMERA", "LIGHT"} and obj not in temp_objects:
             obj.hide_render = True
         else:
             obj.hide_render = False
@@ -266,6 +269,20 @@ finally:
     if hasattr(scene, "cycles"):
         scene.cycles.samples = saved_samples
         scene.cycles.use_denoising = saved_denoising
+        scene.cycles.device = saved_cycles_device
+    if saved_world is None:
+        scene.world = None
+        if temporary_world is not None:
+            bpy.data.worlds.remove(temporary_world)
+    else:
+        scene.world = saved_world
+        saved_world.use_nodes = saved_world_use_nodes
+        saved_world.color = saved_world_color
+        if saved_world_use_nodes and saved_world_bg_color is not None:
+            saved_bg = saved_world.node_tree.nodes.get("Background")
+            if saved_bg:
+                saved_bg.inputs["Color"].default_value = saved_world_bg_color
+                saved_bg.inputs["Strength"].default_value = saved_world_bg_strength
     for obj in list(temp_collection.objects):
         bpy.data.objects.remove(obj, do_unlink=True)
     bpy.data.collections.remove(temp_collection)
