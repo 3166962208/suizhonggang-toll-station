@@ -30,3 +30,8 @@ AGENTS.md → 本文件 → shared/state.json → REQUIREMENTS.md / DESIGN.md（
 ## V02A 实施记录（2026-12-28）
 - 已提交 `scripts/V02A_rebuild_booth.py`（commit `6df4d697ad3679f1df92b17be6a28ae2ca5c0333`），通过本地 MCP 启动 Job `3ad58fe10a72`。原始模型保留。目标：重建蓝色收费亭外壳、大面积玻璃、金属框、圆管黑黄防撞架；自制世界尺度混凝土纹理、天空与临时地形。未采购或引入第三方资产。
 - 计划输出 `D:/software/blender/projects/models/V02A_booth_realism.blend` 和 `renders/V02A/01_lane_comparison.png`、`02_booth_closeup.png`。同视角对照加收费亭近景。任务已启动，完成状态需查询 MCP job；车辆/ATS/其余设备尚未重建，不将这一批视为写实整站完成。
+
+## V02A 执行完成，视觉验收待确认
+- 本地 Job `3ad58fe10a72` 退出码0，原始基线哈希不变。新模型 `D:/software/blender/projects/models/V02A_booth_realism.blend`，SHA-256 `7275714add625a9df1dff9e8b76be9e90e12a834bd790029133aa90f959e9581`，1587841 bytes，835对象/793网格，替换41个旧外壳对象。
+- 两张渲染均已生成：`D:/software/blender/projects/renders/V02A/01_lane_comparison.png`、`02_booth_closeup.png`。哈希见 shared/state.json。无采购、无第三方模型。Blender仅报告未来版本节点API弃用警告，不影响本次执行。
+- 当前待用户查看实际图像，尚未验证写实效果，不提前启动V02B。新模型为候选版本，不替换原始基线。
