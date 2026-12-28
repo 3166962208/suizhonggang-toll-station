@@ -138,3 +138,10 @@
 - 结构复核发现T38_r4c2报告中`Truss_Lower_Chords`的X范围[-24.423,17.548]，而最外侧支撑中心为-22.5/17.5，因此左侧下弦杆超出支撑约1.923m，右侧仅约0.048m；两侧悬挑差约1.875m。上弦杆范围[-23.797,18.797]。这可能与末端模块裁剪有关，暂不直接修改，先做组件级审计与仰视预览。
 - 下发T38_r4d1只读复核，输入`models/T38_r4c3_canopy_roof_expanded.blend`；检查下弦杆左右端组件边界/连通分量、九个外侧支撑中心、下弦杆两侧悬挑差；同时审计后侧步道现状（甲板、栏杆、立柱、基础尺寸/连通分量/支撑位置），渲染隐藏屋面的桁架仰视图。只读，不保存或修改Blend。输出`logs/T38_r4d1_canopy_followup_audit.json`、`renders/T38_r4d1_canopy_underside_preview.png`、`logs/T38_r4d1_canopy_followup_audit.log`。Cycles CPU 8 samples、50%分辨率、2线程。
 - T38_r4d1 GitHub：`shared/inbox_from_xiaoba/T38_r4d1/01_audit_canopy_followup_r4d1.py`（123行，最新提交`574cdf0855b991f4572af8ea1d0673b839ec3603`）；`shared/inbox_from_xiaoba/T38_r4d1/run_T38_r4d1.sh`（21行，提交`029c0fce327835095e9b93e42e379fe73bce72ae`）。执行：`bash shared/inbox_from_xiaoba/T38_r4d1/run_T38_r4d1.sh`。等待Muse回传审计报告/仰视图/日志；审计通过后再设计步道扩展、檐口收边/排水沟及结构连接件，完成雨棚后进入T39设备集成。
+
+## 2026-12-28 本地 Windows 接管（用户确认）
+- GitHub 为唯一项目文档、资料来源、脚本、执行记录和断点真源；不再同步本地项目文档或建立 Git 工作副本。本地仅承担 Blender 执行及用户查看成果，Muse 暂停。
+- Workstation MCP ping 成功，PowerShell 已验证 Blender 路径 D:/software/blender/blender.exe，实际版本5.3.1。只读打开 D:/software/blender/projects/T38_r4c3_canopy_roof_expanded.blend，退出码0，784对象/745网格、62186个网格数据顶点、85材质、未打包外部文件图片0。文件985266字节；本地 SHA-256 cc7db6f910c72f9a3dd95280bf78ac79ab253e0387c840d002e82270088106c1。未独立比对 Muse 原件哈希；本次未修改基线。
+- 新增 AGENTS.md、REQUIREMENTS.md、DESIGN.md、PROGRESS.md；更新 README、通信协议、state；参考 manifest 从 T02_r1 回传的已验证版本恢复（PNG实际文件名、大小、哈希）。资料本体历史存于 Muse，未验证本地存在。
+- 取消 Muse 每批200行硬限制，按完整功能、简洁代码和实际验收推进；预览 Cycles CPU 为默认，Windows GPU 能力未验证。
+- 暂停原 T38_r4d1（已下发但未找到结果），切换唯一当前任务 V01：只读现有基线，渲染 Y-/Y+ 正反面、侧面、斜俯视、参考车道近景。V01 尚未执行。依据用户视觉验收再处理右下弦、步道、收边/连接、T39设备及标线、T40视觉、T41 GLB、T42网页、T43交付。GitHub 不存模型本体，建议关键版本独立备份。
