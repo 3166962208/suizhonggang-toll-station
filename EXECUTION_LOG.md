@@ -227,3 +227,15 @@
 - 非目标对象变换未改变；R1 输入文件 SHA-256 前后不变；T40 派生基线未覆盖。
 - Cycles CPU 24 samples、900×1200，生成5张检查图：正面、服务侧门、侧面标识、背面、正面近景。路径及哈希记录在 `shared/state.json` 与本地 `renders/T41_r2/T41_geometry_r2_audit.json`。
 - 尚未完成1:1验收。R3重点：把正面简单横槽改为照片中的斜向箭头/人字形通风孔，精确还原右上 logo 和“辽宁交投”字样；继续核对屏幕 UI 和功能件尺寸。
+
+
+## 2026-12-28 T41 R3 正面通风孔与品牌标识修正
+
+- 执行脚本：`scripts/T41_white_terminal_geometry_r3.py`，commit `c3ddd671d391af149759cc7f53b59fee3edc6866`；本地 Job `b8c5efbd0f12`，退出码 0。
+- 从 R2 派生新模型 `D:/software/blender/projects/models/T41_white_terminal_geometry_r3.blend`，2,217,843 bytes，SHA-256 `c7e6c90bdaa70d59e8babe3c946db87bc408e10cc650649a4a6645bb9422b8b6`。
+- 正面两组简化横槽按用户照片 10 重建为人字形箭头通风孔，每组6列×3行，共36个箭头、72根斜向槽条。
+- 删除原有两个矩形 logo 和独立品牌文字对象，改用用户照片10裁切的蓝/青色 logo 与“辽宁交投”文字透明贴图；图像已打包进 Blend，源照片 SHA-256 `045796cdfc2ff6993dd4298dac3a0c2352a65f1cc09536623ed7b98586b4f6c0`，未上传 GitHub。
+- 重新打开验证通过：1,992 objects、1,346 Mesh、405 materials；目标机器人98 Mesh；品牌贴图已打包，旧横槽对象已移除，临时渲染集合未残留。
+- R2 输入 SHA-256 前后不变；非目标对象变换未改变；T40 派生基线未覆盖。
+- Cycles CPU 24 samples、900×1200，生成正面、服务侧门、侧面标识、背面和正面近景五张图，并输出品牌贴图检查 PNG。路径及哈希记录在 `shared/state.json` 与本地 `renders/T41_r3/T41_geometry_r3_audit.json`。
+- 1:1 尚未验收。R4 继续补齐上下屏幕、读卡/ETC/二维码/求助模块、摄像头、警示灯、底座和后部五金几何。
