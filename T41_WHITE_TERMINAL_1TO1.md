@@ -254,3 +254,14 @@
 - R6目标车道设备清理和车辆位置保持：车窗至机器人正面1.055m，纵向中心偏差小于0.001mm，车道宽3.860m，车辆在车道内，距收费亭模型边界1.323m；9座收费亭完整保留。
 - 审计报告：`reports/T41_R9_geometry_audit.md`，commit `0446b9d91f5dde223a14aa126e4c6b9b7ec539f2`。本地JSON、Markdown及四视角检查图位于`renders/T41_r9/`和`deliverables/T41_R9_*`。
 - 重要边界：主要可见外部几何可进入PBR阶段，但绝对尺寸无厂家图纸/现场测量，内部机构不可见，因此物理1:1验收仍未通过。R9未开始PBR或Cycles。
+
+
+## T41 R10 白色机器人PBR材质阶段（2026-12-28）
+
+- R10脚本：`scripts/T41_white_terminal_pbr_r10.py`，GitHub commit `6b4e52367d49bee4389c4ef714eeca58457dcd65`。从R8独立派生；本地构建Job `716eed1f00af`退出码0，独立重新打开及材质复核Job `ce4ddef0ec25`退出码0。
+- 新模型：`D:/software/blender/projects/models/T41_white_terminal_pbr_r10.blend`，6,949,010 bytes，SHA-256 `aed927c9c5062a0ccddf0a82f0d2fa7ee57d7755107f9214585067ff6b98d04c`。R8输入哈希保持不变；场景1,576 objects，机器人集合144 objects / 138 Mesh，非目标对象和材质槽未改变。
+- 机器人专属PBR材质：白色粉末喷涂金属、白色工程塑料、石墨面板、拉丝/阳极氧化铝、低粗糙度屏幕玻璃、发光屏幕UI、蓝色LED、红色半透明警示灯、独立红色反光条、橡胶底座。品牌/二维码/中文贴图保留原图像。
+- 屏幕UI平面向玻璃后方移动8mm，确保玻璃反射层位于UI前方。白色喷涂金属增加极弱微表面纹理。
+- CUDA测试成功：NVIDIA GeForce 940MX可用CUDA；OptiX因驱动过旧不可用。R10保存默认Cycles参数为GPU/CUDA、128 samples、OpenImageDenoise。两张材质测试图使用48 samples、900×1200，路径`D:/software/blender/projects/renders/T41_r10_material_test/`。
+- 本地材质测试：`01_front_pbr_test.png`、`02_service_pbr_test.png`；审计记录`T41_R10_material_audit.json`。GitHub审计报告：`reports/T41_R10_pbr_material_audit.md`，commit `0e02f6a8321c9d9f2f71602b129b42470a2403bd`。
+- R10是PBR材质节点检查，不是最终灯光/全站渲染。R11继续校准白色外壳曝光、红色警示灯饱和度、屏幕玻璃反射，并建立收费站Cycles灯光与最终相机。物理1:1仍未验收。
