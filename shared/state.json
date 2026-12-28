@@ -5,12 +5,12 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_white_terminal_geometry_r4",
-  "last_completed_batch": "T41_white_terminal_geometry_r4",
-  "status": "T41_R4_front_function_geometry_complete_review_pending",
-  "current_model": "D:/software/blender/projects/models/T41_white_terminal_geometry_r4.blend",
-  "model_size_bytes": 7296049,
-  "model_sha256": "10a95f01667ecf983cf038d52f20275e7e6fe455a47c2e1b0523c80553a92e34",
+  "current_batch": "T41_white_terminal_geometry_r5",
+  "last_completed_batch": "T41_white_terminal_geometry_r5",
+  "status": "T41_R5_geometry_correction_complete_review_pending",
+  "current_model": "D:/software/blender/projects/models/T41_white_terminal_geometry_r5.blend",
+  "model_size_bytes": 7330638,
+  "model_sha256": "1b918522002f1abf4b17342d5597d22958789a5543863830b4b3ba2d0206fce9",
   "model_binary_location": "local_only",
   "baseline": {
     "objects": 784,
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "Continue R5 geometry on the same selected lane and same single white terminal. Verify and refine the rear upper/lower service doors, seams, hinges, locks and fasteners; service-side door frame/handle/blue LED; opposite-side marking; base feet and mounting details; top cap and round beacon. Recheck R4 front screen/card/ETC/QR geometry against photo 10. Do not ask the user to select a lane, do not duplicate the device, and do not start final material/lighting polish before geometry review.",
+  "next_action": "Continue geometry review against user photos 10–13, check actual front texture and screen/card/QR placements with diagnostic render, check vehicle-window alignment and lane location. Remove redundant non-target lane devices only after inventory; preserve every lane, road, island and canopy. Do not claim physical 1:1 or start final lighting polish before geometry review.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -30,10 +30,10 @@
   },
   "note": "Current summary: PROGRESS.md. Geometry: DESIGN.md. Requirements: REQUIREMENTS.md. History: EXECUTION_LOG.md and prior Git revisions. No local project document synchronization. A/B direction not established; canopy end asymmetry and rear walkway pending; T39 equipment integration not completed.",
   "current_script": {
-    "path": "scripts/T41_white_terminal_geometry_r4.py",
-    "commit": "dd1fb7f6081f17474ef9da828f758826bd5bd0a8"
+    "path": "scripts/T41_white_terminal_geometry_r5.py",
+    "commit": "e1c554255e6816dd15aeb449bba37a27b6801560"
   },
-  "local_job_id": "2c43ec45a5b3",
+  "local_job_id": "070542896495",
   "local_render_result": {
     "baseline_sha256": "21d84bda80f86497a2caa4925a0c22b9db33b7c28377ece5762d8bce16a3aabd",
     "baseline_unchanged": true,
@@ -538,6 +538,50 @@
         "file": "03_front_right_column.png",
         "bytes": 867165,
         "sha256": "502282a58b1a22e80ce8a1e85a1c4273caa6a1981e560ac693a48e77ce46b8a1"
+      }
+    ]
+  },
+  "t41_r5_result": {
+    "output_blend": "D:/software/blender/projects/models/T41_white_terminal_geometry_r5.blend",
+    "output_sha256": "1b918522002f1abf4b17342d5597d22958789a5543863830b4b3ba2d0206fce9",
+    "output_bytes": 7330638,
+    "input_sha256": "10a95f01667ecf983cf038d52f20275e7e6fe455a47c2e1b0523c80553a92e34",
+    "input_unchanged": true,
+    "scene_objects": 2047,
+    "scene_meshes": 1395,
+    "target_objects": 153,
+    "target_meshes": 147,
+    "non_target_signature_unchanged_before_save": true,
+    "geometry_1to1_accepted": false,
+    "final_material_lighting_polish": false,
+    "render_directory": "D:/software/blender/projects/renders/T41_r5",
+    "render_engine": "BLENDER_WORKBENCH",
+    "reopen_job": "211acb730ce2",
+    "renders": [
+      {
+        "file": "01_front.png",
+        "bytes": 407355,
+        "sha256": "c5ebb9ebd29d12333932c35402d9252d660bd19b0b53b7953f7c48132890cd12"
+      },
+      {
+        "file": "02_rear.png",
+        "bytes": 381544,
+        "sha256": "84a87ef17fe921635c735ec7d469bca1093a427841fc21ca30d10e462a201b0c"
+      },
+      {
+        "file": "03_service.png",
+        "bytes": 371521,
+        "sha256": "6b8e108d5c16e75b04519100b6d72d743d58c391a9d7ebc187872539da244087"
+      },
+      {
+        "file": "04_marking.png",
+        "bytes": 371110,
+        "sha256": "bc42fdfeb03ebadeaa2f9f8fa6197bb49f1227e49b7705f956732feeb94165b9"
+      },
+      {
+        "file": "05_three_quarter.png",
+        "bytes": 437069,
+        "sha256": "0fe4b5222b5f0c21f0e59abfedad465d6394656ca33d88b305dee68dfaf8e64a"
       }
     ]
   }
