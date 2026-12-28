@@ -5,12 +5,12 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_white_terminal_geometry_r1",
-  "last_completed_batch": "T41_white_terminal_geometry_r1_orientation",
-  "status": "T41_orientation_corrected_geometry_review_pending",
-  "current_model": "D:/software/blender/projects/models/T41_white_terminal_geometry_r1.blend",
-  "model_size_bytes": 2177578,
-  "model_sha256": "23d25900683756eafacd559981b01d8b4bf418a8571007e43dcaf4bfbda201a9",
+  "current_batch": "T41_white_terminal_geometry_r2",
+  "last_completed_batch": "T41_white_terminal_geometry_r2",
+  "status": "T41_R2_photo_geometry_corrections_complete_review_pending",
+  "current_model": "D:/software/blender/projects/models/T41_white_terminal_geometry_r2.blend",
+  "model_size_bytes": 2189082,
+  "model_sha256": "6c0d15d4844af9a8f20a7f3d6b8ae78e3cf33e18c9910b5a34a155804ad392fb",
   "model_binary_location": "local_only",
   "baseline": {
     "objects": 784,
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "Ask the user to confirm that the target lane is between island_04 and island_05. Once confirmed, continue photo-based geometry completion on this single white terminal only: front ventilation grilles, screens, card/ETC/QR recesses, buttons/speaker/camera details, rear and side door hardware, base and top details. Do not duplicate the robot on other lanes or begin final material/lighting polish before geometry review.",
+  "next_action": "Continue R3 geometry on the same selected lane and same single white terminal. Rebuild the right-column ventilation pattern as the photo's repeated chevron/arrow-shaped slots; refine the front logo and the '辽宁交投' brand text using the user photo; then continue checking screen UI, function labels, camera and beacon. Do not ask the user to select a lane, do not duplicate the device, and do not start final material/lighting polish before geometry review.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -30,10 +30,10 @@
   },
   "note": "Current summary: PROGRESS.md. Geometry: DESIGN.md. Requirements: REQUIREMENTS.md. History: EXECUTION_LOG.md and prior Git revisions. No local project document synchronization. A/B direction not established; canopy end asymmetry and rear walkway pending; T39 equipment integration not completed.",
   "current_script": {
-    "path": "scripts/T41_white_terminal_geometry_r1.py",
-    "commit": "aed1922ede1b109f0139d4f91851a8fafcd543db"
+    "path": "scripts/T41_white_terminal_geometry_r2.py",
+    "commit": "b71d6bc3c9657790817a8efcb6895b442b4c8712"
   },
-  "local_job_id": "8ffc6657d450",
+  "local_job_id": "5489469e2c32",
   "local_render_result": {
     "baseline_sha256": "21d84bda80f86497a2caa4925a0c22b9db33b7c28377ece5762d8bce16a3aabd",
     "baseline_unchanged": true,
@@ -134,7 +134,8 @@
     "reference": "Use user-provided project photos as the sole source for appearance and color.",
     "priority": "Complete geometry and functional details before material, lighting, grading or final render.",
     "geometry_acceptance": "Do not claim 1:1 physical dimensions until supported by actual dimensions or a known scale reference.",
-    "previous_T41_GLb": "Deferred; latest user instruction redefines current T41 as robot 1:1 modeling."
+    "previous_T41_GLb": "Deferred; latest user instruction redefines current T41 as robot 1:1 modeling.",
+    "lane_selection": "User delegated selection to assistant; use the existing robot installation on the lane between island_04 and island_05. Do not ask for lane selection again."
   },
   "preflight_inventory": {
     "checked_at": "2026-12-28",
@@ -311,6 +312,92 @@
         "file": "05_driver_eye_alignment.png",
         "bytes": 552928,
         "sha256": "4dd6c9fedd0664ef256fc1f870166061103c1d1d73a5d01ad363ace740ed43a7"
+      }
+    ]
+  },
+  "selected_lane": {
+    "selection_authority": "user delegated lane selection to assistant",
+    "chosen_lane": "between island_04 and island_05",
+    "rationale": "reuse the existing white terminal installation and avoid unnecessary repositioning",
+    "lane_center_x": -2.525,
+    "vehicle_direction_assumption": "+Y",
+    "terminal_location": "island_04",
+    "terminal_front_normal_world": [
+      1,
+      0,
+      0
+    ],
+    "user_confirmation_required": false
+  },
+  "t41_r2_result": {
+    "output_blend": "D:/software/blender/projects/models/T41_white_terminal_geometry_r2.blend",
+    "output_sha256": "6c0d15d4844af9a8f20a7f3d6b8ae78e3cf33e18c9910b5a34a155804ad392fb",
+    "output_bytes": 2189082,
+    "input_blend": "D:/software/blender/projects/models/T41_white_terminal_geometry_r1.blend",
+    "input_sha256": "23d25900683756eafacd559981b01d8b4bf418a8571007e43dcaf4bfbda201a9",
+    "input_unchanged": true,
+    "source_baseline_sha256": "21d84bda80f86497a2caa4925a0c22b9db33b7c28377ece5762d8bce16a3aabd",
+    "blender_version": "5.3.1",
+    "scene_objects": 1994,
+    "scene_meshes": 1348,
+    "materials": 404,
+    "target_terminal_meshes": 100,
+    "service_side": {
+      "old_white_double_doors_removed": true,
+      "new_single_dark_door": true,
+      "dimensions_xyz": [
+        0.535,
+        0.012,
+        1.6
+      ],
+      "outer_frame_material": "white_shell",
+      "door_material": "black",
+      "blue_edge_led_retained": true,
+      "handle": "compact vertical pull",
+      "fasteners": 4
+    },
+    "front": {
+      "card_slot_frame_material": "yellow",
+      "card_slot_aperture_material": "slot_black",
+      "screen_corner_fasteners": 8,
+      "workstation_corner_fasteners": 8
+    },
+    "side_marking_material": "T41_graphite_side_panel",
+    "non_target_object_transforms_unchanged": true,
+    "geometry_1to1_accepted": false,
+    "render_directory": "D:/software/blender/projects/renders/T41_r2",
+    "render_engine": "CYCLES",
+    "render_device": "CPU",
+    "samples": 24,
+    "resolution": [
+      900,
+      1200
+    ],
+    "renders": [
+      {
+        "file": "01_front_detail.png",
+        "bytes": 942755,
+        "sha256": "8d09d9606ca38fb01f23997ad5473ec2eab87c8870243e3988eb1ad0024baea4"
+      },
+      {
+        "file": "02_service_side_door.png",
+        "bytes": 948402,
+        "sha256": "661bad5c4a89bca80799f79eec4cdcdd2edb03783a264b000e1096196439877c"
+      },
+      {
+        "file": "03_side_marking.png",
+        "bytes": 986657,
+        "sha256": "39e27a72aeb4daab6329e53b82a10b4343d7f9b5623177b637d816bf8acb5d48"
+      },
+      {
+        "file": "04_rear.png",
+        "bytes": 742722,
+        "sha256": "bc6c41e874ca4ef8fa80b1c6cf6a7a53b106a68014946d750b084328e9714e"
+      },
+      {
+        "file": "05_front_closeup.png",
+        "bytes": 915687,
+        "sha256": "826e8ed4dd583c7bf46da1880dddbe23171d64177a72dc32d667366b86074f70"
       }
     ]
   }
