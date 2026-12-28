@@ -263,6 +263,7 @@ def render_view(filename, location, target, scale, resolution, roi=None):
     }
 
 roi_lane = (-6.5, 1.0, -12.0, 6.0, -0.5, 9.0)
+roi_top = (-6.5, 1.0, -12.0, 6.0, -0.5, 6.2)  # Hide the canopy deck so the vehicle/robot alignment is visible from above.
 renders = []
 renders.append(render_view(
     '01_target_lane_interaction.png',
@@ -270,7 +271,7 @@ renders.append(render_view(
 ))
 renders.append(render_view(
     '02_driver_window_top_alignment.png',
-    (-2.525, -7.25, 18.0), (-2.525, -7.25, 0.0), 10.0, (1000, 1000), roi_lane
+    (-2.525, -7.25, 18.0), (-2.525, -7.25, 0.0), 10.0, (1000, 1000), roi_top
 ))
 renders.append(render_view(
     '03_full_station_overview.png',
