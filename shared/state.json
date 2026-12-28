@@ -5,12 +5,12 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_white_terminal_1to1_preflight",
-  "last_completed_batch": "V02A_geometry_candidate_only",
-  "status": "T40_recovered_blender_import_baseline_ready",
-  "current_model": "D:/software/blender/projects/T38_r4c3_canopy_roof_expanded.blend",
-  "model_size_bytes": 985266,
-  "model_sha256": "cc7db6f910c72f9a3dd95280bf78ac79ab253e0387c840d002e82270088106c1",
+  "current_batch": "T41_white_terminal_geometry_r1",
+  "last_completed_batch": "T41_white_terminal_geometry_r1_orientation",
+  "status": "T41_orientation_corrected_geometry_review_pending",
+  "current_model": "D:/software/blender/projects/models/T41_white_terminal_geometry_r1.blend",
+  "model_size_bytes": 2177578,
+  "model_sha256": "23d25900683756eafacd559981b01d8b4bf418a8571007e43dcaf4bfbda201a9",
   "model_binary_location": "local_only",
   "baseline": {
     "objects": 784,
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "Inspect the white terminal standalone GLB and four original white-terminal photos; audit dimensions, front/rear/side details, orientation, placement relative to the driver window and existing lane. Select one target lane only for detailed work. Preserve all lanes, canopy, roads and islands; do not duplicate detailed work across all lanes. Create a separate T41 working copy after read-only audit; do not modify imported baseline.",
+  "next_action": "Ask the user to confirm that the target lane is between island_04 and island_05. Once confirmed, continue photo-based geometry completion on this single white terminal only: front ventilation grilles, screens, card/ETC/QR recesses, buttons/speaker/camera details, rear and side door hardware, base and top details. Do not duplicate the robot on other lanes or begin final material/lighting polish before geometry review.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -30,96 +30,53 @@
   },
   "note": "Current summary: PROGRESS.md. Geometry: DESIGN.md. Requirements: REQUIREMENTS.md. History: EXECUTION_LOG.md and prior Git revisions. No local project document synchronization. A/B direction not established; canopy end asymmetry and rear walkway pending; T39 equipment integration not completed.",
   "current_script": {
-    "path": "scripts/V02A_rebuild_booth.py",
-    "commit": "6df4d697ad3679f1df92b17be6a28ae2ca5c0333"
+    "path": "scripts/T41_white_terminal_geometry_r1.py",
+    "commit": "aed1922ede1b109f0139d4f91851a8fafcd543db"
   },
-  "local_job_id": "3ad58fe10a72",
+  "local_job_id": "8ffc6657d450",
   "local_render_result": {
-    "baseline_sha256": "cc7db6f910c72f9a3dd95280bf78ac79ab253e0387c840d002e82270088106c1",
+    "baseline_sha256": "21d84bda80f86497a2caa4925a0c22b9db33b7c28377ece5762d8bce16a3aabd",
     "baseline_unchanged": true,
+    "non_target_object_transforms_unchanged": true,
     "engine": "CYCLES",
     "device": "CPU",
-    "samples": 8,
+    "samples": 16,
     "resolution": [
-      1200,
-      720
+      720,
+      960
     ],
-    "hidden_meshes_in_input": [],
+    "target_meshes": 87,
+    "rotation_degrees_z": 90,
+    "front_normal_world": [
+      1,
+      0,
+      0
+    ],
     "renders": [
       {
-        "file": "D:\\software\\blender\\projects\\renders\\V01\\01_front_Y_negative.png",
-        "bytes": 760035,
-        "sha256": "edd7bd1362316781d29ae55a6d6eff45cad67353ea6061913849a7c3313ea91a",
-        "camera_position": [
-          -2.5,
-          -52,
-          3.8
-        ],
-        "camera_target": [
-          -2.5,
-          0,
-          3
-        ]
+        "file": "01_front_driver_side.png",
+        "bytes": 627297,
+        "sha256": "00f6bee820c56f352a04774b895bcd9898450ac404de617b0f161a3fd00ad4c3"
       },
       {
-        "file": "D:\\software\\blender\\projects\\renders\\V01\\02_reverse_Y_positive.png",
-        "bytes": 748000,
-        "sha256": "036f3d03ad8ff01badc45ad59ff320d758204573857c9c258450b2160fc8a605",
-        "camera_position": [
-          -2.5,
-          52,
-          3.8
-        ],
-        "camera_target": [
-          -2.5,
-          0,
-          3
-        ]
+        "file": "02_back.png",
+        "bytes": 519768,
+        "sha256": "077e48b15df80612dcc0a0d08486b056d2c3b8f3e0f65e26aad3c1f1ec191877"
       },
       {
-        "file": "D:\\software\\blender\\projects\\renders\\V01\\03_side_X_positive.png",
-        "bytes": 726824,
-        "sha256": "5378d2096f72d5a486b9a2e8706fb5467372125f53fff2e6eabaaffa404e7f86",
-        "camera_position": [
-          58,
-          -4,
-          8
-        ],
-        "camera_target": [
-          -2.5,
-          -4,
-          3
-        ]
+        "file": "03_approach_side_marking.png",
+        "bytes": 640172,
+        "sha256": "beb9fffc792e0adbf7a7ae6173bc457a12a1d80b4fbfa95527eb102e35b6414d"
       },
       {
-        "file": "D:\\software\\blender\\projects\\renders\\V01\\04_oblique_overview.png",
-        "bytes": 816126,
-        "sha256": "18435dd5aebec4aee1436918550d6c935e3d71529d3b058f8f8ce540ac2dfde6",
-        "camera_position": [
-          43,
-          -58,
-          34
-        ],
-        "camera_target": [
-          -2.5,
-          -3,
-          2
-        ]
+        "file": "04_service_side.png",
+        "bytes": 631439,
+        "sha256": "0f5bb36bd65739aff85339960443a3fb5ea69553f49bfa463593166e39d45fef"
       },
       {
-        "file": "D:\\software\\blender\\projects\\renders\\V01\\05_reference_lane.png",
-        "bytes": 1000304,
-        "sha256": "1758695bef9d47b4176c2476c54fff31b39ae4e2204e77063e85abaae46b5457",
-        "camera_position": [
-          4,
-          -23,
-          3.2
-        ],
-        "camera_target": [
-          0,
-          -3,
-          2
-        ]
+        "file": "05_driver_eye_alignment.png",
+        "bytes": 552928,
+        "sha256": "4dd6c9fedd0664ef256fc1f870166061103c1d1d73a5d01ad363ace740ed43a7"
       }
     ]
   },
@@ -215,5 +172,146 @@
       },
       "note": "T40 package contains GLB, not an original .blend. The .blend is a new Blender import working baseline; original GLB and ZIP packages remain unchanged."
     }
+  },
+  "v01_render_result": {
+    "baseline_sha256": "cc7db6f910c72f9a3dd95280bf78ac79ab253e0387c840d002e82270088106c1",
+    "baseline_unchanged": true,
+    "engine": "CYCLES",
+    "device": "CPU",
+    "samples": 8,
+    "resolution": [
+      1200,
+      720
+    ],
+    "hidden_meshes_in_input": [],
+    "renders": [
+      {
+        "file": "D:\\software\\blender\\projects\\renders\\V01\\01_front_Y_negative.png",
+        "bytes": 760035,
+        "sha256": "edd7bd1362316781d29ae55a6d6eff45cad67353ea6061913849a7c3313ea91a",
+        "camera_position": [
+          -2.5,
+          -52,
+          3.8
+        ],
+        "camera_target": [
+          -2.5,
+          0,
+          3
+        ]
+      },
+      {
+        "file": "D:\\software\\blender\\projects\\renders\\V01\\02_reverse_Y_positive.png",
+        "bytes": 748000,
+        "sha256": "036f3d03ad8ff01badc45ad59ff320d758204573857c9c258450b2160fc8a605",
+        "camera_position": [
+          -2.5,
+          52,
+          3.8
+        ],
+        "camera_target": [
+          -2.5,
+          0,
+          3
+        ]
+      },
+      {
+        "file": "D:\\software\\blender\\projects\\renders\\V01\\03_side_X_positive.png",
+        "bytes": 726824,
+        "sha256": "5378d2096f72d5a486b9a2e8706fb5467372125f53fff2e6eabaaffa404e7f86",
+        "camera_position": [
+          58,
+          -4,
+          8
+        ],
+        "camera_target": [
+          -2.5,
+          -4,
+          3
+        ]
+      },
+      {
+        "file": "D:\\software\\blender\\projects\\renders\\V01\\04_oblique_overview.png",
+        "bytes": 816126,
+        "sha256": "18435dd5aebec4aee1436918550d6c935e3d71529d3b058f8f8ce540ac2dfde6",
+        "camera_position": [
+          43,
+          -58,
+          34
+        ],
+        "camera_target": [
+          -2.5,
+          -3,
+          2
+        ]
+      },
+      {
+        "file": "D:\\software\\blender\\projects\\renders\\V01\\05_reference_lane.png",
+        "bytes": 1000304,
+        "sha256": "1758695bef9d47b4176c2476c54fff31b39ae4e2204e77063e85abaae46b5457",
+        "camera_position": [
+          4,
+          -23,
+          3.2
+        ],
+        "camera_target": [
+          0,
+          -3,
+          2
+        ]
+      }
+    ]
+  },
+  "t41_r1_result": {
+    "output_blend": "D:/software/blender/projects/models/T41_white_terminal_geometry_r1.blend",
+    "output_sha256": "23d25900683756eafacd559981b01d8b4bf418a8571007e43dcaf4bfbda201a9",
+    "source_blend": "D:/software/blender/projects/_T40_source/T40/T40_imported_base.blend",
+    "source_blend_sha256": "21d84bda80f86497a2caa4925a0c22b9db33b7c28377ece5762d8bce16a3aabd",
+    "source_glb_sha256": "6dee3454b11503c2de126982319f6501e4e86080104ee46d4a1f530b1fab8ba7",
+    "blender_version": "5.3.1",
+    "scene_objects": 1981,
+    "scene_meshes": 1335,
+    "materials": 403,
+    "target_terminal_meshes": 87,
+    "rotation_degrees_z": 90,
+    "front_normal_world": [
+      1,
+      0,
+      0
+    ],
+    "inferred_lane": "between island_04 and island_05",
+    "inferred_lane_center_x": -2.525,
+    "estimated_driver_window_clearance_m": 1.0463,
+    "non_target_object_transforms_unchanged": true,
+    "source_baseline_unchanged": true,
+    "geometry_1to1_accepted": false,
+    "render_directory": "D:/software/blender/projects/renders/T41_r1",
+    "renders": [
+      {
+        "file": "01_front_driver_side.png",
+        "bytes": 627297,
+        "sha256": "00f6bee820c56f352a04774b895bcd9898450ac404de617b0f161a3fd00ad4c3"
+      },
+      {
+        "file": "02_back.png",
+        "bytes": 519768,
+        "sha256": "077e48b15df80612dcc0a0d08486b056d2c3b8f3e0f65e26aad3c1f1ec191877"
+      },
+      {
+        "file": "03_approach_side_marking.png",
+        "bytes": 640172,
+        "sha256": "beb9fffc792e0adbf7a7ae6173bc457a12a1d80b4fbfa95527eb102e35b6414d"
+      },
+      {
+        "file": "04_service_side.png",
+        "bytes": 631439,
+        "sha256": "0f5bb36bd65739aff85339960443a3fb5ea69553f49bfa463593166e39d45fef"
+      },
+      {
+        "file": "05_driver_eye_alignment.png",
+        "bytes": 552928,
+        "sha256": "4dd6c9fedd0664ef256fc1f870166061103c1d1d73a5d01ad363ace740ed43a7"
+      }
+    ]
   }
 }
