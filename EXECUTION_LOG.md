@@ -201,3 +201,16 @@
 - T40 源照片包中目前记录并找到 20 张唯一照片：整体车道 9 张、白色终端 4 张、橙色 ATS 7 张。此前用户提到 21 张，当前包内清单为 20 张，需后续核对是否还有 1 张未纳入。
 - 下一步以白色终端 4 张照片和独立资产 `assets/T40_white_terminal.glb` 为重点，检查其几何、比例、朝向、细节和在整站 GLB 中的实际安装位置。严格保留所有车道及大棚，只围绕一个目标车道精修；不得把 9 个车道设备重复精修成多份。
 - 本轮仅解压、只读检查和 GLB 导入另存，没有改动 T40 场景几何。
+
+
+## 2026-12-28 T41 R1 白色机器人朝向校正
+
+- 执行依据：用户已明确要求完整保留收费站所有车道与大棚，只精细制作一个目标车道的白色机器人；机器人应位于车道左侧，正面朝向车道并正对司机窗口。
+- 原始 T40 交付包经重新盘点后确认只有 GLB 场景源，没有原生 Blend。T40 GLB 已导入 Blender 5.3.1，生成派生基线 `D:/software/blender/projects/_T40_source/T40/T40_imported_base.blend`。基线 SHA-256：`21d84bda80f86497a2caa4925a0c22b9db33b7c28377ece5762d8bce16a3aabd`。
+- 脚本 `scripts/T41_white_terminal_geometry_r1.py` 提交 commit `aed1922ede1b109f0139d4f91851a8fafcd543db`，本地 Job `8ffc6657d450`，退出码 0。
+- 输出完整场景工作副本 `D:/software/blender/projects/models/T41_white_terminal_geometry_r1.blend`，2,177,578 bytes，SHA-256 `23d25900683756eafacd559981b01d8b4bf418a8571007e43dcaf4bfbda201a9`。
+- Blender 重新打开验证通过：1,981 objects、1,335 Mesh、403 materials；目标白色机器人 87 个 Mesh，整理到 `T41_WHITE_TERMINAL` collection。
+- 白色机器人整体绕 Z 轴 +90°，正面法线由 -Y 改为 +X。目标车道暂按 island_04 与 island_05 之间推断，车道中心 X≈-2.525；按 +Y 行车假设，司机左侧为 -X。估算司机窗口到机器人最外侧操作面约 1.046m，非实测。
+- 非目标对象变换保持不变；T40 派生基线 SHA-256 前后相同。未修改原始 T40 GLB、ZIP 或 T38 基线。
+- Cycles CPU 16 samples、720×960，生成 5 张 PNG：前视、背视、侧标识、侧检修门和驾驶员视角。渲染路径及哈希记录在 `shared/state.json` 与 `renders/T41_r1/T41_geometry_r1_audit.json`。
+- 当前仅完成朝向校正；几何仍未达到 1:1。后续需逐项补齐前部格栅、上下功能模块凹位、读卡/扫码结构、后门五金、侧门五金、底座和标识。先由用户确认目标车道，再继续细化。不得提前做最终材质/灯光精修。
