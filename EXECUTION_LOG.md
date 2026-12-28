@@ -297,3 +297,14 @@
 - R8场景1,576 objects；机器人集合144 objects / 138 Mesh。除机器人集合外的场景对象签名保持不变，R7模型未被覆盖。
 - 背面/服务侧检查渲染：`D:/software/blender/projects/renders/T41_r8/`（01_rear_hardware、02_service_hardware PNG及`T41_R8_audit.json`）；本地对照页：`D:/software/blender/projects/deliverables/T41_R8_review.html`。
 - 本批为可见五金几何补充，不代表实物1:1验收；螺钉尺寸仍按照片比例估算，未开始最终PBR、灯光或Cycles精修。
+
+
+## T41 R9 四视角几何总审查（2026-12-28）
+
+- 审查脚本：`scripts/T41_white_terminal_geometry_r9_audit.py`，GitHub commit `169770b0c611306e189d560263fffcc5d1b3855d`；本地执行Job `c3cc983a7d79`退出码0。R9只读R8模型，未修改或另存模型。
+- 审查基线：`models/T41_white_terminal_geometry_r8.blend`，SHA-256 `1933ea72e0d74a51d4834bc1977258a1296f37256174584b3dd6091b7c173109`；1,576 scene objects，机器人集合144 objects / 138 Mesh。
+- 四视角对照照片10–13：正面屏幕/操作区、背面上下门/铰链、服务侧深色门/蓝色灯条/五金、标识侧散热网格/文字/反光条/箭头均已建立。审查结论为主要可见外部几何可以进入PBR材质阶段。
+- 机器人模型外部包络（含顶部警示灯）约0.847 × 0.992 × 2.335m；柜体外壳0.720 × 0.900 × 2.080m。屏幕玻璃各0.450 × 0.320m；背面上/下门分别0.713 × 1.070m、0.713 × 0.696m；服务门0.530 × 1.781m；蓝色灯条0.024 × 1.620m。
+- R6目标车道设备清理和车辆位置保持：车窗至机器人正面1.055m，纵向中心偏差小于0.001mm，车道宽3.860m，车辆在车道内，距收费亭模型边界1.323m；9座收费亭完整保留。
+- 审计报告：`reports/T41_R9_geometry_audit.md`，commit `0446b9d91f5dde223a14aa126e4c6b9b7ec539f2`。本地JSON、Markdown及四视角检查图位于`renders/T41_r9/`和`deliverables/T41_R9_*`。
+- 重要边界：主要可见外部几何可进入PBR阶段，但绝对尺寸无厂家图纸/现场测量，内部机构不可见，因此物理1:1验收仍未通过。R9未开始PBR或Cycles。
