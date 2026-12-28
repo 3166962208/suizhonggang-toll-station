@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "V02A-R1_photorealism_redesign",
+  "current_batch": "T41_white_terminal_1to1_preflight",
   "last_completed_batch": "V02A_geometry_candidate_only",
-  "status": "V02A_visual_acceptance_rejected_redesign_required",
+  "status": "T41_scope_confirmed_source_model_reconciliation_required",
   "current_model": "D:/software/blender/projects/T38_r4c3_canopy_roof_expanded.blend",
   "model_size_bytes": 985266,
   "model_sha256": "cc7db6f910c72f9a3dd95280bf78ac79ab253e0387c840d002e82270088106c1",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "Redesign V02A as a photorealistic-focused revision before any V02B. Build actual booth construction details, improve glass and metal, realistic concrete/asphalt/paint, site context and camera composition; improve CPU Cycles quality and lighting. Preserve baseline and produce close-up + lane-wide renders. No paid assets. Ask user to review revised output before continuing.",
+  "next_action": "Locate and verify the actual editable T40 .blend and the original user-provided robot photo set. Perform a read-only geometry audit first. Then build the white self-service payment robot as a high-fidelity standalone asset and integrate it into one target lane while preserving every lane, road, island and canopy; remove only surplus equipment from non-target lanes. Do not perform final material, lighting or render polish until geometry is reviewed and accepted. Keep all source models unchanged.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -169,5 +169,32 @@
       "Existing vehicle remains low-poly and contributes strongly to the cartoon appearance.",
       "Cycles render used only 16 samples; lighting/material response and camera treatment need revision."
     ]
+  },
+  "latest_user_scope": {
+    "scene": "Preserve all lanes, roads, islands and canopy; remove only surplus equipment from non-target lanes; concentrate detailed work on one target lane.",
+    "device": "White self-service payment robot only for this stage; orange ATS is not a focus.",
+    "placement": "Left side of target lane; front faces lane and driver window.",
+    "reference": "Use user-provided project photos as the sole source for appearance and color.",
+    "priority": "Complete geometry and functional details before material, lighting, grading or final render.",
+    "geometry_acceptance": "Do not claim 1:1 physical dimensions until supported by actual dimensions or a known scale reference.",
+    "previous_T41_GLb": "Deferred; latest user instruction redefines current T41 as robot 1:1 modeling."
+  },
+  "preflight_inventory": {
+    "checked_at": "2026-12-28",
+    "project_root": "D:/software/blender/projects/",
+    "found_blend_files": [
+      "T38_r4c3_canopy_roof_expanded.blend",
+      "models/V02A_booth_realism.blend"
+    ],
+    "t40_blend_found": false,
+    "candidate_model": {
+      "path": "D:/software/blender/projects/models/V02A_booth_realism.blend",
+      "blender_version": "5.3.1",
+      "objects": 835,
+      "mesh_objects": 793,
+      "has_ATS_and_barrier": true,
+      "t40_named_objects": 0
+    },
+    "note": "T40 screenshot files exist in the current conversation, but an editable T40 .blend has not yet been located. Do not modify the baseline or assume V02A is the T40 source."
   }
 }
