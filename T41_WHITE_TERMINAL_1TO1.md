@@ -90,7 +90,7 @@
 
 ## 8. T41 R1 执行结果（2026-12-28）
 
-<badge color="warning">尚未通过 1:1 验收</badge>
+状态：尚未通过 1:1 验收。
 
 - 已提交可复现脚本：`scripts/T41_white_terminal_geometry_r1.py`，commit `aed1922ede1b109f0139d4f91851a8fafcd543db`。
 - 新建完整场景工作副本：`D:/software/blender/projects/models/T41_white_terminal_geometry_r1.blend`。
