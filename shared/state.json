@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "V02",
+  "current_batch": "V02A",
   "last_completed_batch": "V01_render",
-  "status": "self_modeling_realism_plan_ready",
+  "status": "local_rebuild_job_running",
   "current_model": "D:/software/blender/projects/T38_r4c3_canopy_roof_expanded.blend",
   "model_size_bytes": 985266,
   "model_sha256": "cc7db6f910c72f9a3dd95280bf78ac79ab253e0387c840d002e82270088106c1",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "V02 自主写实样板：在原 T38_r4c3 基线副本中先针对 X=0 车道的可见部分，依据实景参考完善收费亭比例、玻璃、金属窗框、蓝色外饰及防撞护架，改进真实尺度的混凝土和环境光。利用同一 V01 近景视角做对照，先验证视觉提升，再处理 ATS、车辆曲面及其他设备；禁止直接复制低质量资产扩站。原模型保持不变。",
+  "next_action": "Query job 3ad58fe10a72 before further execution. V02A rebuilds booth exterior and procedural materials, adds review sky/terrain, outputs new Blend and 2 PNGs. Check exit and hashes, then user visual review; do not assume photorealism. No purchased assets.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -30,10 +30,10 @@
   },
   "note": "Current summary: PROGRESS.md. Geometry: DESIGN.md. Requirements: REQUIREMENTS.md. History: EXECUTION_LOG.md and prior Git revisions. No local project document synchronization. A/B direction not established; canopy end asymmetry and rear walkway pending; T39 equipment integration not completed.",
   "current_script": {
-    "path": "scripts/V01_render_existing_station.py",
-    "commit": "dd9dd6a4c440c97a1a78f949c64c6ed1db7d8e34"
+    "path": "scripts/V02A_rebuild_booth.py",
+    "commit": "6df4d697ad3679f1df92b17be6a28ae2ca5c0333"
   },
-  "local_job_id": "9064984d81ac",
+  "local_job_id": "3ad58fe10a72",
   "local_render_result": {
     "baseline_sha256": "cc7db6f910c72f9a3dd95280bf78ac79ab253e0387c840d002e82270088106c1",
     "baseline_unchanged": true,
