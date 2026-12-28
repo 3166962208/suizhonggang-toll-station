@@ -19,7 +19,7 @@ T01-T37：参考准备、单车道及收费亭、车辆、收费设备精细化�
 - 2026-12-28 用户查看V01正面及车道近景，明确反馈像动画片、不写实。AI已检查用户发来的两张实际渲染图：车辆及设备几何过于方正简化、玻璃与漆面缺少真实光学表现，路面/立柱/棚顶缺少可信尺度纹理和细节，照明背景为空旷灰色、场景边界突兀，整站缺少其他车道设备与站名/檐口等标识。8采样仅是预览条件，增加采样不能解决资产质量问题。V01渲染生成通过，视觉验收不通过。保留原始基线，不直接将低质量设备复制到其他车道。
 ## 当前唯一下一任务
 
-从R6模型继续逐项复核白色机器人的正面、背面、服务侧和标识侧，对照用户照片10–13补齐可确认的几何细节，并标注照片无法确认的内部结构和绝对尺寸。R6已完成目标车道设备清理及驾驶员窗口交互对齐；保留完整车道、道路、收费岛、收费亭和雨棚。机器人几何未通过实物照片验收前，不进入最终PBR材质、灯光和Cycles精修。
+从R7模型继续复核照片11、12：重点检查背面上下检修门的比例、门缝、锁具/铰链，以及服务侧单扇深色检修门、蓝色竖向灯条和五金位置；只补照片能够确认的结构。R6已完成目标车道设备清理和驾驶员窗口对齐，R7已修正正面屏幕比例及标识侧散热网格。不得重复已完成的车道、车辆和正面屏幕工作；机器人几何未通过实物照片验收前，不进入最终PBR材质、灯光和Cycles精修。
 
 ## 待处理（不提前标为完成）
 1. T38_r4d1 已在 Muse 时代下发但无回传，暂停，待 V01 后视需要在 Windows 执行/合并；原脚本 shared/inbox_from_xiaoba/T38_r4d1/01_audit_canopy_followup_r4d1.py。
@@ -93,3 +93,14 @@ AGENTS.md → 本文件 → shared/state.json → REQUIREMENTS.md / DESIGN.md（
 - R6场景共1,585对象；除明确移除的设备组和移动的`vehicle_01`外，其余对象变换/数据/集合归属签名未改变。重新打开R6文件并完成诊断渲染，验证通过。
 - 检查图：`D:/software/blender/projects/renders/T41_r6/`（`01_target_lane_interaction.png`、`02_driver_window_top_alignment.png`、`03_full_station_overview.png`及`T41_R6_audit.json`）。本地检查页：`D:/software/blender/projects/deliverables/T41_R6_review.html`。
 - 当前仍未通过机器人实物1:1验收：绝对尺寸缺少厂家尺寸图/现场测量，部分格栅数量和内部结构仍待确认。R6未开始最终PBR材质、灯光或Cycles精修；下一步继续对照片10–13逐项补齐几何差异，不提前进入最终渲染。
+
+
+## T41 R7 正面屏幕与标识侧格栅修正（2026-12-28）
+
+- R7脚本：`scripts/T41_white_terminal_geometry_r7.py`，GitHub commit `fe707161f26d4f56751b524e5247fa35c44a76f9`。从R6独立派生；本地构建Job `ba9942a938be`退出码0，独立重新打开及复核渲染Job `4655fc9af7ab`退出码0。
+- 新模型：`D:/software/blender/projects/models/T41_white_terminal_geometry_r7.blend`，6,929,924 bytes，SHA-256 `c849c02f9a1e3355b2b6ba7213011c52b1aaf3126eb9462d1ba46573e463c690`。R6输入SHA保持不变。
+- 根据用户照片10放大正面上下显示屏：玻璃面均调整为0.450m × 0.320m，重新调整UI网格以保持原图材质，几何断言确认UI位于玻璃范围内。
+- 根据照片13，将标识侧原13条水平散热片替换为单一细网格Mesh（16条竖向、22条横向），保留原黑色背板、文字贴图、红色反光条和箭头；在下部浅色模块增加银灰边框及暗色感应窗。
+- R7场景1,575 objects；机器人集合143 objects / 137 Mesh。除机器人集合外的对象名称、变换、数据名称、隐藏标记和集合归属签名保持不变。R6模型未被覆盖。
+- 四视角纹理检查渲染：`D:/software/blender/projects/renders/T41_r7/`（01_front、02_rear、03_service、04_marking PNG及`T41_R7_audit.json`）；本地对照页：`D:/software/blender/projects/deliverables/T41_R7_review.html`。
+- 本批仅为照片驱动的几何调整和Workbench纹理检查，不是最终PBR或Cycles渲染；机器人绝对尺寸仍未取得厂家图纸/现场实测，1:1验收未通过。
