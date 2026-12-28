@@ -275,3 +275,14 @@
 - R6场景共1,585对象；除明确移除的设备组和移动的`vehicle_01`外，其余对象变换/数据/集合归属签名未改变。重新打开R6文件并完成诊断渲染，验证通过。
 - 检查图：`D:/software/blender/projects/renders/T41_r6/`（`01_target_lane_interaction.png`、`02_driver_window_top_alignment.png`、`03_full_station_overview.png`及`T41_R6_audit.json`）。本地检查页：`D:/software/blender/projects/deliverables/T41_R6_review.html`。
 - 当前仍未通过机器人实物1:1验收：绝对尺寸缺少厂家尺寸图/现场测量，部分格栅数量和内部结构仍待确认。R6未开始最终PBR材质、灯光或Cycles精修；下一步继续对照片10–13逐项补齐几何差异，不提前进入最终渲染。
+
+
+## T41 R7 正面屏幕与标识侧格栅修正（2026-12-28）
+
+- R7脚本：`scripts/T41_white_terminal_geometry_r7.py`，GitHub commit `fe707161f26d4f56751b524e5247fa35c44a76f9`。从R6独立派生；本地构建Job `ba9942a938be`退出码0，独立重新打开及复核渲染Job `4655fc9af7ab`退出码0。
+- 新模型：`D:/software/blender/projects/models/T41_white_terminal_geometry_r7.blend`，6,929,924 bytes，SHA-256 `c849c02f9a1e3355b2b6ba7213011c52b1aaf3126eb9462d1ba46573e463c690`。R6输入SHA保持不变。
+- 根据用户照片10放大正面上下显示屏：玻璃面均调整为0.450m × 0.320m，重新调整UI网格以保持原图材质，几何断言确认UI位于玻璃范围内。
+- 根据照片13，将标识侧原13条水平散热片替换为单一细网格Mesh（16条竖向、22条横向），保留原黑色背板、文字贴图、红色反光条和箭头；在下部浅色模块增加银灰边框及暗色感应窗。
+- R7场景1,575 objects；机器人集合143 objects / 137 Mesh。除机器人集合外的对象名称、变换、数据名称、隐藏标记和集合归属签名保持不变。R6模型未被覆盖。
+- 四视角纹理检查渲染：`D:/software/blender/projects/renders/T41_r7/`（01_front、02_rear、03_service、04_marking PNG及`T41_R7_audit.json`）；本地对照页：`D:/software/blender/projects/deliverables/T41_R7_review.html`。
+- 本批仅为照片驱动的几何调整和Workbench纹理检查，不是最终PBR或Cycles渲染；机器人绝对尺寸仍未取得厂家图纸/现场实测，1:1验收未通过。
