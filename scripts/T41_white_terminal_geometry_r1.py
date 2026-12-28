@@ -194,7 +194,20 @@ saved_exposure = scene.view_settings.exposure
 saved_gamma = scene.view_settings.gamma
 saved_samples = scene.cycles.samples if hasattr(scene, "cycles") else 0
 saved_denoising = scene.cycles.use_denoising if hasattr(scene, "cycles") else False
-saved_hide_render = {o.name: o.hide_render for o in scene.objects if o not in temp_collection.objects[:]}
+saved_cycles_device = scene.cycles.device if hasattr(scene, "cycles") else "CPU"
+saved_world = scene.world
+saved_world_use_nodes = scene.world.use_nodes if scene.world else None
+saved_world_color = tuple(scene.world.color) if scene.world else None
+saved_world_bg_color = None
+saved_world_bg_strength = None
+if scene.world and scene.world.use_nodes:
+    saved_bg = scene.world.node_tree.nodes.get("Background")
+    if saved_bg:
+        saved_world_bg_color = tuple(saved_bg.inputs["Color"].default_value)
+        saved_world_bg_strength = saved_bg.inputs["Strength"].default_value
+temporary_world = None
+temp_objects = list(temp_collection.objects)
+saved_hide_render = {o.name: o.hide_render for o in scene.objects if o not in temp_objects}
 
 try:
     scene.render.engine = "CYCLES"
