@@ -106,3 +106,11 @@ Blender 5.3.1 + bpy，GitHub 管理脚本；本地 Windows 通过 Workstation MC
 - 服务侧蓝色灯条使用独立蓝色发光材质；顶部红色警示灯使用半透明红色灯罩和弱自发光，侧面红色反光条单独使用反射材质。
 - CUDA可用设备为NVIDIA GeForce 940MX；OptiX因驱动过旧不可用。Cycles使用CUDA和OpenImageDenoise，最终采样数将在R11根据渲染耗时/显存调整。
 - R10仅为材质测试，不代表最终全站灯光效果。
+
+ 
+## T41 R11/R12 Cycles灯光方案（2026-12-28）
+
+- 使用NVIDIA GeForce 940MX CUDA GPU；OptiX因驱动过旧不可用；采用OpenImageDenoise降噪。
+- R11创建独立渲染Rig，包含Sun、Area软箱和五个相机。首轮全站曝光偏高，服务侧近景被收费亭/场景遮挡。
+- R12降低Sun/Area能量、World strength及Exposure；全站/车道视图保留完整场景，机器人正面/服务侧/标识侧改为隔离产品近景，临时地面仅用于渲染。
+- R12模型默认128 samples；最终高分辨率渲染采样数按显存和实际耗时确定。
