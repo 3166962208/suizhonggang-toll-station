@@ -3,14 +3,15 @@ GitHub 是唯一项目资料与开发记录真源；2026-12-28 起使用本地 W
 ## 接管入口
 - [AGENTS.md](AGENTS.md)：AI 接管规范与执行约束。
 - [PROGRESS.md](PROGRESS.md)：当前断点、基线及唯一下一任务。
+- [T41_WHITE_TERMINAL_1TO1.md](T41_WHITE_TERMINAL_1TO1.md)：T41 白色自助缴费机器人 1:1 还原要求。
 - [REQUIREMENTS.md](REQUIREMENTS.md)：项目需求、视觉及交付验收。
 - [DESIGN.md](DESIGN.md)：坐标、尺寸、建模设计及参考入口。
 - [shared/state.json](shared/state.json)：机器可读断点。
 - [EXECUTION_LOG.md](EXECUTION_LOG.md)：历史执行记录，按需查阅。
 - [shared/PROTOCOL.md](shared/PROTOCOL.md)：GitHub 与本地执行协议。
 - [assets/references/manifest.json](assets/references/manifest.json)：参考来源及历史验证哈希。
-## 路线
-T38_r4c3 已完成屋面主体；当前 V01 为现有模型多视角视觉验收。之后按实际效果处理 T38 遗留结构及 T39 多车道设备、T40 场景视觉、T41 GLB、T42 浏览器交互页、T43 成果包。
+## 当前路线（以用户最新确认优先）
+T38_r4c3 屋面主体保留为当前结构基线。用户已将当前 T41 明确调整为白色自助缴费机器人 1:1 还原：完整保留所有车道、道路、收费岛和收费站大棚，只清理非目标车道多余设备，集中精力完成一条目标车道的机器人。机器人位于车道左侧，正面朝向车道并正对司机窗口，外观和配色严格依据项目实物照片。先完成几何结构验收，再做材质、灯光和渲染；旧路线中的 T41 GLB 导出顺延。详见 T41_WHITE_TERMINAL_1TO1.md。
 ## 文件管理
 - scripts/ 与 shared/inbox_from_xiaoba/：可复现脚本及历史批次；shared/outbox_to_xiaoba/ 和 logs/：历史结果及验证记录。
 - 本地成果根目录 D:/software/blender/projects/，当前模型文件见 PROGRESS.md。不向公开仓库上传未获许可的素材本体、凭据或私人数据；模型二进制仅本地保存，关键版本另备份建议由用户决定。
