@@ -5,12 +5,12 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_white_terminal_geometry_r3",
-  "last_completed_batch": "T41_white_terminal_geometry_r3",
-  "status": "T41_R3_front_vent_and_brand_geometry_complete_review_pending",
-  "current_model": "D:/software/blender/projects/models/T41_white_terminal_geometry_r3.blend",
-  "model_size_bytes": 2217843,
-  "model_sha256": "c7e6c90bdaa70d59e8babe3c946db87bc408e10cc650649a4a6645bb9422b8b6",
+  "current_batch": "T41_white_terminal_geometry_r4",
+  "last_completed_batch": "T41_white_terminal_geometry_r4",
+  "status": "T41_R4_front_function_geometry_complete_review_pending",
+  "current_model": "D:/software/blender/projects/models/T41_white_terminal_geometry_r4.blend",
+  "model_size_bytes": 7296049,
+  "model_sha256": "10a95f01667ecf983cf038d52f20275e7e6fe455a47c2e1b0523c80553a92e34",
   "model_binary_location": "local_only",
   "baseline": {
     "objects": 784,
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "Continue R4 geometry on the same selected lane and same single white terminal. Refine and verify the upper/lower screen recesses, card/ETC/QR modules, help buttons and their exact relative dimensions from the user's photos; then inspect camera, beacon, base and rear service hardware. Do not ask the user to select a lane, do not duplicate the device, and do not start final material/lighting polish before geometry review.",
+  "next_action": "Continue R5 geometry on the same selected lane and same single white terminal. Verify and refine the rear upper/lower service doors, seams, hinges, locks and fasteners; service-side door frame/handle/blue LED; opposite-side marking; base feet and mounting details; top cap and round beacon. Recheck R4 front screen/card/ETC/QR geometry against photo 10. Do not ask the user to select a lane, do not duplicate the device, and do not start final material/lighting polish before geometry review.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -30,10 +30,10 @@
   },
   "note": "Current summary: PROGRESS.md. Geometry: DESIGN.md. Requirements: REQUIREMENTS.md. History: EXECUTION_LOG.md and prior Git revisions. No local project document synchronization. A/B direction not established; canopy end asymmetry and rear walkway pending; T39 equipment integration not completed.",
   "current_script": {
-    "path": "scripts/T41_white_terminal_geometry_r3.py",
-    "commit": "c3ddd671d391af149759cc7f53b59fee3edc6866"
+    "path": "scripts/T41_white_terminal_geometry_r4.py",
+    "commit": "dd1fb7f6081f17474ef9da828f758826bd5bd0a8"
   },
-  "local_job_id": "b8c5efbd0f12",
+  "local_job_id": "2c43ec45a5b3",
   "local_render_result": {
     "baseline_sha256": "21d84bda80f86497a2caa4925a0c22b9db33b7c28377ece5762d8bce16a3aabd",
     "baseline_unchanged": true,
@@ -462,6 +462,82 @@
         "file": "T41_R3_brand_decal.png",
         "bytes": 22490,
         "sha256": "0adf7891c3d876031bd83319a9c31370a9ae825c69c88e9f16dc8aefd7eb128c"
+      }
+    ]
+  },
+  "t41_r4_result": {
+    "output_blend": "D:/software/blender/projects/models/T41_white_terminal_geometry_r4.blend",
+    "output_sha256": "10a95f01667ecf983cf038d52f20275e7e6fe455a47c2e1b0523c80553a92e34",
+    "output_bytes": 7296049,
+    "input_blend": "D:/software/blender/projects/models/T41_white_terminal_geometry_r3.blend",
+    "input_sha256": "c7e6c90bdaa70d59e8babe3c946db87bc408e10cc650649a4a6645bb9422b8b6",
+    "input_unchanged": true,
+    "source_photo": "D:/software/blender/projects/_T40_source/T40/source/user_photos/02_白色自助缴费终端/10_white_terminal_front.jpg",
+    "source_photo_sha256": "045796cdfc2ff6993dd4298dac3a0c2352a65f1cc09536623ed7b98586b4f6c0",
+    "blender_version": "5.3.1",
+    "scene_objects": 2024,
+    "scene_meshes": 1372,
+    "materials": 404,
+    "target_terminal_meshes_before": 98,
+    "target_terminal_meshes_after": 124,
+    "chinese_font_labels": 6,
+    "font_packed": true,
+    "temp_render_collection_removed": true,
+    "front_panel": {
+      "main_panel_width": 0.66,
+      "right_column_width": 0.24,
+      "workstation_panel_dimensions": [
+        0.028,
+        0.47,
+        0.34
+      ],
+      "screen_bezel_dimensions": [
+        0.028,
+        0.43,
+        0.33
+      ],
+      "screens_shifted_to_photo_positions": true,
+      "screen_label_text": "临时车牌",
+      "screen_labels": 2,
+      "card_instruction_text": "投卡",
+      "vertical_card_instruction_labels": 2
+    },
+    "function_modules": {
+      "workstations": 2,
+      "card_slot_guides": 2,
+      "narrow_vertical_etc_readers": 2,
+      "round_etc_sensor_assemblies": 2,
+      "framed_qr_modules": 2,
+      "round_card_indicators": 2
+    },
+    "camera": "reduced silver housing with concentric round lens",
+    "beacon": "round red cylinder",
+    "non_target_object_transforms_unchanged": true,
+    "geometry_1to1_accepted": false,
+    "final_material_lighting_polish": false,
+    "render_directory": "D:/software/blender/projects/renders/T41_r4",
+    "render_engine": "CYCLES",
+    "render_device": "CPU",
+    "samples": 32,
+    "resolution": [
+      900,
+      1200
+    ],
+    "renders": [
+      {
+        "file": "01_front_overview.png",
+        "bytes": 992917,
+        "sha256": "d61d4d971fb52c90c7b7a352e8760bccf26a4e89b103f221845c70254ca356eb"
+      },
+      {
+        "file": "02_front_function_detail.png",
+        "bytes": 877481,
+        "sha256": "f1917c7fd08bb0f1e74b9a77fe49ad65578d7d0f5b0b3dec78e62fb4fcc96dd4"
+      },
+      {
+        "file": "03_front_right_column.png",
+        "bytes": 867165,
+        "sha256": "502282a58b1a22e80ce8a1e85a1c4273caa6a1981e560ac693a48e77ce46b8a1"
       }
     ]
   }
