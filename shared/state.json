@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "V02A_review",
-  "last_completed_batch": "V02A_build",
-  "status": "model_and_renders_complete_visual_review_pending",
+  "current_batch": "V02A-R1_photorealism_redesign",
+  "last_completed_batch": "V02A_geometry_candidate_only",
+  "status": "V02A_visual_acceptance_rejected_redesign_required",
   "current_model": "D:/software/blender/projects/T38_r4c3_canopy_roof_expanded.blend",
   "model_size_bytes": 985266,
   "model_sha256": "cc7db6f910c72f9a3dd95280bf78ac79ab253e0387c840d002e82270088106c1",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "User views V02A lane comparison and booth closeup. Review actual renders before accepting V02A or starting V02B. Baseline remains T38_r4c3; V02A is candidate model. No paid assets.",
+  "next_action": "Redesign V02A as a photorealistic-focused revision before any V02B. Build actual booth construction details, improve glass and metal, realistic concrete/asphalt/paint, site context and camera composition; improve CPU Cycles quality and lighting. Preserve baseline and produce close-up + lane-wide renders. No paid assets. Ask user to review revised output before continuing.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -157,5 +157,17 @@
     "path": "D:\\software\\blender\\projects\\models\\V02A_booth_realism.blend",
     "sha256": "7275714add625a9df1dff9e8b76be9e90e12a834bd790029133aa90f959e9581",
     "bytes": 1587841
+  },
+  "acceptance": {
+    "status": "rejected",
+    "reason": "User compared generated booth and lane renders against the supplied real toll-plaza reference. Current result remains stylized/cartoon-like and is not photorealistic; do not proceed to V02B.",
+    "findings": [
+      "Single-booth scene composition is not comparable to the multi-lane reference scene.",
+      "Booth geometry remains blocky with insufficient real construction details, glazing seals, mullions, interior equipment and signage.",
+      "Protective frame is oversized/stylized; roof and structural details lack realistic fabrication detail.",
+      "Road, surrounding terrain, background and traffic context are too sparse and uniform.",
+      "Existing vehicle remains low-poly and contributes strongly to the cartoon appearance.",
+      "Cycles render used only 16 samples; lighting/material response and camera treatment need revision."
+    ]
   }
 }
