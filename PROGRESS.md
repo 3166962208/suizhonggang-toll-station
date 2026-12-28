@@ -19,7 +19,7 @@ T01-T37：参考准备、单车道及收费亭、车辆、收费设备精细化�
 - 2026-12-28 用户查看V01正面及车道近景，明确反馈像动画片、不写实。AI已检查用户发来的两张实际渲染图：车辆及设备几何过于方正简化、玻璃与漆面缺少真实光学表现，路面/立柱/棚顶缺少可信尺度纹理和细节，照明背景为空旷灰色、场景边界突兀，整站缺少其他车道设备与站名/檐口等标识。8采样仅是预览条件，增加采样不能解决资产质量问题。V01渲染生成通过，视觉验收不通过。保留原始基线，不直接将低质量设备复制到其他车道。
 ## 当前唯一下一任务
 
-从R7模型继续复核照片11、12：重点检查背面上下检修门的比例、门缝、锁具/铰链，以及服务侧单扇深色检修门、蓝色竖向灯条和五金位置；只补照片能够确认的结构。R6已完成目标车道设备清理和驾驶员窗口对齐，R7已修正正面屏幕比例及标识侧散热网格。不得重复已完成的车道、车辆和正面屏幕工作；机器人几何未通过实物照片验收前，不进入最终PBR材质、灯光和Cycles精修。
+执行R9白色机器人四视角几何总审查：以用户照片10–13逐项核对R8正面屏幕、背面双门、服务侧蓝色灯条/五金、标识侧散热网格/文字/箭头；列出仍无法从照片确认的尺寸、内部结构和细节。只修正有照片证据的差异，不重复R6–R8已完成工作。未完成几何审查前不进入最终PBR材质、灯光和Cycles精修。
 
 ## 待处理（不提前标为完成）
 1. T38_r4d1 已在 Muse 时代下发但无回传，暂停，待 V01 后视需要在 Windows 执行/合并；原脚本 shared/inbox_from_xiaoba/T38_r4d1/01_audit_canopy_followup_r4d1.py。
@@ -104,3 +104,14 @@ AGENTS.md → 本文件 → shared/state.json → REQUIREMENTS.md / DESIGN.md（
 - R7场景1,575 objects；机器人集合143 objects / 137 Mesh。除机器人集合外的对象名称、变换、数据名称、隐藏标记和集合归属签名保持不变。R6模型未被覆盖。
 - 四视角纹理检查渲染：`D:/software/blender/projects/renders/T41_r7/`（01_front、02_rear、03_service、04_marking PNG及`T41_R7_audit.json`）；本地对照页：`D:/software/blender/projects/deliverables/T41_R7_review.html`。
 - 本批仅为照片驱动的几何调整和Workbench纹理检查，不是最终PBR或Cycles渲染；机器人绝对尺寸仍未取得厂家图纸/现场实测，1:1验收未通过。
+
+
+## T41 R8 背面与服务侧五金细节（2026-12-28）
+
+- R8脚本：`scripts/T41_white_terminal_geometry_r8.py`，GitHub commit `f6dedc019b7b920cc8014e083bfa428a5f90e961`。从R7独立派生；本地构建Job `e6d73f5a6133`退出码0，独立重新打开及复核渲染Job `a5a490b4be95`退出码0。
+- 新模型：`D:/software/blender/projects/models/T41_white_terminal_geometry_r8.blend`，6,936,832 bytes，SHA-256 `1933ea72e0d74a51d4834bc1977258a1296f37256174584b3dd6091b7c173109`。R7输入SHA保持不变。
+- 根据照片11/12，在背面四处铰链叶片增加8个紧固件，在上下门锁板增加4个紧固件，在服务侧拉手固定板增加2个紧固件；14个紧固件合并为单一Mesh，避免产生大量零散对象。
+- 服务侧蓝色灯条保持原1.62m高度，宽度由0.017m调整为0.024m，保留原蓝色发光材质和位置方向。
+- R8场景1,576 objects；机器人集合144 objects / 138 Mesh。除机器人集合外的场景对象签名保持不变，R7模型未被覆盖。
+- 背面/服务侧检查渲染：`D:/software/blender/projects/renders/T41_r8/`（01_rear_hardware、02_service_hardware PNG及`T41_R8_audit.json`）；本地对照页：`D:/software/blender/projects/deliverables/T41_R8_review.html`。
+- 本批为可见五金几何补充，不代表实物1:1验收；螺钉尺寸仍按照片比例估算，未开始最终PBR、灯光或Cycles精修。
