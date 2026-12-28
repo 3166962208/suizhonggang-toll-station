@@ -19,3 +19,11 @@ Blender 5.3.1 + bpy，GitHub 管理脚本；本地 Windows 通过 Workstation MC
 - shared/outbox_to_xiaoba/T38_r1/T38_r1_lane_layout_audit.json：布局基准。
 - shared/outbox_to_xiaoba/T38_r4c2/T38_r4c2_truss_report.json、T38_r4c3/T38_r4c3_roof_report.json（同 outbox 目录）：桁架和屋面验收数据。
 - 原始照片图集：https://www.xinhuanet.com/photo/20250927/912ef4a3a20242e9976e83ffaff456f1/c.html
+
+
+## T41 白色机器人安装方向（2026-12-28，待用户确认）
+- T40 导入场景中白色机器人原位置位于 island_04，世界坐标约 X=-5、Y=-7.08。
+- 结合岛体几何，当前将 island_04 与 island_05 之间的车道暂定为目标车道，中心 X≈-2.525；此为模型坐标推断，需用户确认。
+- 由 vehicle_01 车头灯/尾灯位置推断车流方向为 +Y；若该方向成立，司机左侧为 -X。机器人放在 island_04，正面朝 +X，面向车道。
+- T41 R1 仅将白色机器人绕 Z 轴 +90°，其他场景对象变换保持不变。估算司机窗口间距约 1.046m，使用 1.86m 车宽代理值，非现场测量。
+- 机器人外观绝对尺寸仍为照片比例估算；未取得厂家尺寸图或现场测量前不得称物理 1:1 已验收。
