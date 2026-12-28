@@ -145,3 +145,17 @@
 - 新增 AGENTS.md、REQUIREMENTS.md、DESIGN.md、PROGRESS.md；更新 README、通信协议、state；参考 manifest 从 T02_r1 回传的已验证版本恢复（PNG实际文件名、大小、哈希）。资料本体历史存于 Muse，未验证本地存在。
 - 取消 Muse 每批200行硬限制，按完整功能、简洁代码和实际验收推进；预览 Cycles CPU 为默认，Windows GPU 能力未验证。
 - 暂停原 T38_r4d1（已下发但未找到结果），切换唯一当前任务 V01：只读现有基线，渲染 Y-/Y+ 正反面、侧面、斜俯视、参考车道近景。V01 尚未执行。依据用户视觉验收再处理右下弦、步道、收边/连接、T39设备及标线、T40视觉、T41 GLB、T42网页、T43交付。GitHub 不存模型本体，建议关键版本独立备份。
+
+## V01 本地五视角渲染执行完成（2026-12-28）
+- GitHub 脚本 scripts/V01_render_existing_station.py，提交 dd9dd6a4c440c97a1a78f949c64c6ed1db7d8e34。初次多行命令被拒，Invoke-WebRequest 下载失败；随后 curl 下载固定提交脚本到临时目录、Blender 后台执行成功（Job 9064984d81ac，exit 0）。临时脚本由命令 finally 清理。
+- 基线 SHA-256 不变：cc7db6f910c72f9a3dd95280bf78ac79ab253e0387c840d002e82270088106c1；隐藏网格0。Cycles CPU，1200×720，8 samples，渲染全部生成。输出 D:/software/blender/projects/renders/V01/。
+
+| 文件 | 字节 | SHA-256 |
+|---|---:|---|
+| 01_front_Y_negative.png | 760035 | edd7bd1362316781d29ae55a6d6eff45cad67353ea6061913849a7c3313ea91a |
+| 02_reverse_Y_positive.png | 748000 | 036f3d03ad8ff01badc45ad59ff320d758204573857c9c258450b2160fc8a605 |
+| 03_side_X_positive.png | 726824 | 5378d2096f72d5a486b9a2e8706fb5467372125f53fff2e6eabaaffa404e7f86 |
+| 04_oblique_overview.png | 816126 | 18435dd5aebec4aee1436918550d6c935e3d71529d3b058f8f8ce540ac2dfde6 |
+| 05_reference_lane.png | 1000304 | 1758695bef9d47b4176c2476c54fff31b39ae4e2204e77063e85abaae46b5457 |
+
+- 当前只完成渲染生成与校验，未直接读取图像内容，待用户查看正面、背面、侧面、鸟瞰和参考车道近景，反馈后再修改模型。前后仅为Y方向，不声称真实进出口。
