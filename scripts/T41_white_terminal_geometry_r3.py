@@ -75,9 +75,10 @@ def create_chevron_mesh(collection, name, old_vent_obj, columns=6, rows=3):
     half_height = (arm_length * math.sin(math.radians(30.0))) * 0.5
 
     total_y = (columns - 1) * pitch_y + 2.0 * half_width
-    total_z = (rows - 1) * pitch_z + 2.0 * half_height
+    arrow_half_height = 2.0 * half_height
+    total_z = (rows - 1) * pitch_z + 2.0 * arrow_half_height
     start_y = (y_min + y_max) * 0.5 - total_y * 0.5 + half_width
-    start_z = (z_min + z_max) * 0.5 - total_z * 0.5 + half_height
+    start_z = (z_min + z_max) * 0.5 - total_z * 0.5 + arrow_half_height
     x_center = x_front - bar_depth * 0.5
 
     vertices = []
@@ -125,8 +126,8 @@ def create_chevron_mesh(collection, name, old_vent_obj, columns=6, rows=3):
             cy = start_y + col * pitch_y
             # The apex points toward +Y, which reads as right-facing ">" in
             # the front view looking from +X.
-            upper_center_z = cz + half_height * 0.5
-            lower_center_z = cz - half_height * 0.5
+            upper_center_z = cz + half_height
+            lower_center_z = cz - half_height
             append_bar(cy, upper_center_z, -30.0)
             append_bar(cy, lower_center_z, 30.0)
 
@@ -326,11 +327,12 @@ if vent0 is None or vent1 is None:
 vent0_bounds = bounds_for(vent0)
 vent1_bounds = bounds_for(vent1)
 
-# Remove the old horizontal slats and replace them with photo-matched chevrons.
-remove_object(PREFIX + "front_vents_0")
-remove_object(PREFIX + "front_vents_1")
+# Build replacement chevron meshes from the original vent bounds, then remove
+# the old horizontal slat meshes.
 vent0_obj, vent0_spec = create_chevron_mesh(collection, "T41_R3_front_chevrons_upper", vent0, 6, 3)
 vent1_obj, vent1_spec = create_chevron_mesh(collection, "T41_R3_front_chevrons_lower", vent1, 6, 3)
+remove_object(PREFIX + "front_vents_0")
+remove_object(PREFIX + "front_vents_1")
 
 # Replace the placeholder blue/cyan rectangles and separate text plane with
 # one accurate photo-derived decal. The user's photo remains local and is not
