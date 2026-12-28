@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "V02A",
-  "last_completed_batch": "V01_render",
-  "status": "local_rebuild_job_running",
+  "current_batch": "V02A_review",
+  "last_completed_batch": "V02A_build",
+  "status": "model_and_renders_complete_visual_review_pending",
   "current_model": "D:/software/blender/projects/T38_r4c3_canopy_roof_expanded.blend",
   "model_size_bytes": 985266,
   "model_sha256": "cc7db6f910c72f9a3dd95280bf78ac79ab253e0387c840d002e82270088106c1",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "Query job 3ad58fe10a72 before further execution. V02A rebuilds booth exterior and procedural materials, adds review sky/terrain, outputs new Blend and 2 PNGs. Check exit and hashes, then user visual review; do not assume photorealism. No purchased assets.",
+  "next_action": "User views V02A lane comparison and booth closeup. Review actual renders before accepting V02A or starting V02B. Baseline remains T38_r4c3; V02A is candidate model. No paid assets.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -128,5 +128,34 @@
     "status": "not_accepted",
     "feedback": "2026-12-28 用户查看V01正面及车道近景，明确反馈像动画片、不写实。AI已检查用户发来的两张实际渲染图：车辆及设备几何过于方正简化、玻璃与漆面缺少真实光学表现，路面/立柱/棚顶缺少可信尺度纹理和细节，照明背景为空旷灰色、场景边界突兀，整站缺少其他车道设备与站名/檐口等标识。8采样仅是预览条件，增加采样不能解决资产质量问题。V01渲染生成通过，视觉验收不通过。保留原始基线，不直接将低质量设备复制到其他车道。"
   },
-  "asset_policy": "用户明确要求零付费模型：不购买商业模型、付费贴图、插件或其他资产，不产生额外采购费用。参考公开实景照片、设备手册、合法公开的建模展示和教程，自行使用 Blender/bpy 重建模型；不下载或提取未授权模型，不照搬他人专有网格。默认核心及通用几何（含车辆）自主建模。免费且明确许可可用于项目的纹理、HDRI等辅助素材可作为候选，记录来源、许可及再分发条件；不确定许可时采用自制程序化材质。未经用户确认不引入第三方现成模型。"
+  "asset_policy": "用户明确要求零付费模型：不购买商业模型、付费贴图、插件或其他资产，不产生额外采购费用。参考公开实景照片、设备手册、合法公开的建模展示和教程，自行使用 Blender/bpy 重建模型；不下载或提取未授权模型，不照搬他人专有网格。默认核心及通用几何（含车辆）自主建模。免费且明确许可可用于项目的纹理、HDRI等辅助素材可作为候选，记录来源、许可及再分发条件；不确定许可时采用自制程序化材质。未经用户确认不引入第三方现成模型。",
+  "v02a_result": {
+    "baseline_unchanged": true,
+    "baseline_sha256": "cc7db6f910c72f9a3dd95280bf78ac79ab253e0387c840d002e82270088106c1",
+    "model": "D:\\software\\blender\\projects\\models\\V02A_booth_realism.blend",
+    "model_sha256": "7275714add625a9df1dff9e8b76be9e90e12a834bd790029133aa90f959e9581",
+    "model_bytes": 1587841,
+    "objects": 835,
+    "meshes": 793,
+    "removed_shell_objects": 41,
+    "label_added": true,
+    "sky_type": "MULTIPLE_SCATTERING",
+    "renders": [
+      {
+        "file": "D:\\software\\blender\\projects\\renders\\V02A\\01_lane_comparison.png",
+        "bytes": 1047872,
+        "sha256": "c02455d6697785f6bc7cedc058c705823ce387057b401e2bf4c3e827731e7f77"
+      },
+      {
+        "file": "D:\\software\\blender\\projects\\renders\\V02A\\02_booth_closeup.png",
+        "bytes": 977231,
+        "sha256": "b548cb90faefd16843cc57eb9e5b2d361abf6de7d029387bcbdd9422a47b64d3"
+      }
+    ]
+  },
+  "candidate_model": {
+    "path": "D:\\software\\blender\\projects\\models\\V02A_booth_realism.blend",
+    "sha256": "7275714add625a9df1dff9e8b76be9e90e12a834bd790029133aa90f959e9581",
+    "bytes": 1587841
+  }
 }
