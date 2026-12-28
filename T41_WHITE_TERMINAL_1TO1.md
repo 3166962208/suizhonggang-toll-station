@@ -232,3 +232,14 @@
 - R7场景1,575 objects；机器人集合143 objects / 137 Mesh。除机器人集合外的对象名称、变换、数据名称、隐藏标记和集合归属签名保持不变。R6模型未被覆盖。
 - 四视角纹理检查渲染：`D:/software/blender/projects/renders/T41_r7/`（01_front、02_rear、03_service、04_marking PNG及`T41_R7_audit.json`）；本地对照页：`D:/software/blender/projects/deliverables/T41_R7_review.html`。
 - 本批仅为照片驱动的几何调整和Workbench纹理检查，不是最终PBR或Cycles渲染；机器人绝对尺寸仍未取得厂家图纸/现场实测，1:1验收未通过。
+
+
+## T41 R8 背面与服务侧五金细节（2026-12-28）
+
+- R8脚本：`scripts/T41_white_terminal_geometry_r8.py`，GitHub commit `f6dedc019b7b920cc8014e083bfa428a5f90e961`。从R7独立派生；本地构建Job `e6d73f5a6133`退出码0，独立重新打开及复核渲染Job `a5a490b4be95`退出码0。
+- 新模型：`D:/software/blender/projects/models/T41_white_terminal_geometry_r8.blend`，6,936,832 bytes，SHA-256 `1933ea72e0d74a51d4834bc1977258a1296f37256174584b3dd6091b7c173109`。R7输入SHA保持不变。
+- 根据照片11/12，在背面四处铰链叶片增加8个紧固件，在上下门锁板增加4个紧固件，在服务侧拉手固定板增加2个紧固件；14个紧固件合并为单一Mesh，避免产生大量零散对象。
+- 服务侧蓝色灯条保持原1.62m高度，宽度由0.017m调整为0.024m，保留原蓝色发光材质和位置方向。
+- R8场景1,576 objects；机器人集合144 objects / 138 Mesh。除机器人集合外的场景对象签名保持不变，R7模型未被覆盖。
+- 背面/服务侧检查渲染：`D:/software/blender/projects/renders/T41_r8/`（01_rear_hardware、02_service_hardware PNG及`T41_R8_audit.json`）；本地对照页：`D:/software/blender/projects/deliverables/T41_R8_review.html`。
+- 本批为可见五金几何补充，不代表实物1:1验收；螺钉尺寸仍按照片比例估算，未开始最终PBR、灯光或Cycles精修。
