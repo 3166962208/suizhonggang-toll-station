@@ -70,8 +70,10 @@ def side_window_bounds():
     assert obj and obj.type == 'MESH'
     verts = [obj.matrix_world @ v.co for v in obj.data.vertices]
     x_min = min(v.x for v in verts)
-    driver_side = [v for v in verts if v.x <= x_min + 0.05]
-    assert len(driver_side) >= 4
+    x_max = max(v.x for v in verts)
+    x_mid = (x_min + x_max) / 2
+    driver_side = [v for v in verts if v.x < x_mid]
+    assert len(driver_side) == 4
     return {
         'x': sum(v.x for v in driver_side) / len(driver_side),
         'y_min': min(v.y for v in driver_side),
@@ -172,9 +174,9 @@ if not review_only:
         0.0,
     ))
     vehicle_objects = group_objects('vehicle_01')
-    assert all(o.parent is None for o in vehicle_objects)
     for obj in vehicle_objects:
-        obj.location += delta
+        local_delta = obj.parent.matrix_world.inverted().to_3x3() @ delta if obj.parent else delta
+        obj.location += local_delta
     bpy.context.view_layer.update()
 
     alignment = measure_alignment()
@@ -193,7 +195,10 @@ if not review_only:
     bpy.ops.wm.save_as_mainfile(filepath=DST)
     move_delta = [delta.x, delta.y, delta.z]
 else:
-    assert sha(DST) == sha(bpy.data.filepath)
+    assert os.path.exists(AUDIT), 'R6 audit missing; cannot verify saved checkpoint.'
+    with open(AUDIT, 'r', encoding='utf-8') as f:
+        previous = json.load(f)
+    assert sha(DST) == previous.get('output_sha256'), 'R6 model hash differs from its saved audit.'
     for group in REMOVE_GROUPS:
         assert len(group_objects(group)) == 0, group
     for group, expected in KEEP_GROUPS.items():
@@ -202,13 +207,8 @@ else:
     assert abs(alignment['window_to_robot_gap_m'] - DESIRED_WINDOW_GAP) < 0.002
     assert abs(alignment['longitudinal_center_error_m']) < 0.002
     assert alignment['vehicle_fits_lane']
-    move_delta = None
-    removed_summary = {}
-    if os.path.exists(AUDIT):
-        with open(AUDIT, 'r', encoding='utf-8') as f:
-            previous = json.load(f)
-        removed_summary = previous.get('removed_groups', {})
-        move_delta = previous.get('vehicle_move_delta_m')
+    move_delta = previous.get('vehicle_move_delta_m')
+    removed_summary = previous.get('removed_groups', {})
 
 # Diagnostic renders are temporary: never save the review camera or render-only visibility changes.
 old_camera = scene.camera
