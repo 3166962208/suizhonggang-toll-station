@@ -7,8 +7,9 @@ GitHub 是唯一项目资料与开发记录真源；2026-12-28 起使用本地 W
 - T40 可编辑工作基线：本地 `D:/software/blender/projects/_T40_source/T40/T40_imported_base.blend`（由 T40 GLB 导入 Blender 5.3.1 生成；原始 GLB 与交付包保持不变）。
 - T41 R1 工作副本：本地 `D:/software/blender/projects/models/T41_white_terminal_geometry_r1.blend`；完成机器人朝向校正。
 - T41 R2 历史工作副本：本地 `D:/software/blender/projects/models/T41_white_terminal_geometry_r2.blend`；完成服务侧检修门和前部细节修正。
-- T41 R3 当前工作副本：本地 `D:/software/blender/projects/models/T41_white_terminal_geometry_r3.blend`；完成正面斜向箭头通风孔和用户照片品牌贴图，仍未通过 1:1 几何验收。
-- [T41 R1 几何脚本](scripts/T41_white_terminal_geometry_r1.py)；[T41 R2 照片驱动几何修正脚本](scripts/T41_white_terminal_geometry_r2.py)；[T41 R3 通风孔与品牌贴图脚本](scripts/T41_white_terminal_geometry_r3.py)。
+- T41 R3 历史工作副本：本地 `D:/software/blender/projects/models/T41_white_terminal_geometry_r3.blend`；完成正面斜向箭头通风孔和用户照片品牌贴图。
+- T41 R4 当前工作副本：本地 `D:/software/blender/projects/models/T41_white_terminal_geometry_r4.blend`；重建上下屏幕和两组投卡/ETC/二维码功能区，仍未通过 1:1 几何验收。
+- [T41 R1 几何脚本](scripts/T41_white_terminal_geometry_r1.py)；[T41 R2 照片驱动几何修正脚本](scripts/T41_white_terminal_geometry_r2.py)；[T41 R3 通风孔与品牌贴图脚本](scripts/T41_white_terminal_geometry_r3.py)；[T41 R4 正面功能区重建脚本](scripts/T41_white_terminal_geometry_r4.py)。
 - [REQUIREMENTS.md](REQUIREMENTS.md)：项目需求、视觉及交付验收。
 - [DESIGN.md](DESIGN.md)：坐标、尺寸、建模设计及参考入口。
 - [shared/state.json](shared/state.json)：机器可读断点。
