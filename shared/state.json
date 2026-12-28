@@ -5,12 +5,12 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_white_terminal_geometry_r6",
-  "last_completed_batch": "T41_white_terminal_geometry_r6",
-  "status": "T41_R6_lane_cleanup_and_driver_alignment_complete_geometry_review_pending",
-  "current_model": "D:/software/blender/projects/models/T41_white_terminal_geometry_r6.blend",
-  "model_size_bytes": 6997001,
-  "model_sha256": "ddc77e2551a11018a3b8efbf76dea478540a94382bf81a1cbf54cfceeee42c26",
+  "current_batch": "T41_white_terminal_geometry_r7",
+  "last_completed_batch": "T41_white_terminal_geometry_r7",
+  "status": "T41_R7_front_screen_and_marking_grille_refinement_complete_rear_service_review_pending",
+  "current_model": "D:/software/blender/projects/models/T41_white_terminal_geometry_r7.blend",
+  "model_size_bytes": 6929924,
+  "model_sha256": "c849c02f9a1e3355b2b6ba7213011c52b1aaf3126eb9462d1ba46573e463c690",
   "model_binary_location": "local_only",
   "baseline": {
     "objects": 784,
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "Continue photo-by-photo geometry gap closure on the R6 white robot using user photos 10–13. Do not begin final PBR/material/lighting/Cycles polish until visible geometry is reviewed. Keep the complete station and the R6 target-lane cleanup/alignment; do not repeat lane selection, device cleanup, or vehicle positioning.",
+  "next_action": "Continue photo-by-photo geometry review of rear and service side using user photos 11–12. Inspect rear upper/lower door proportions, seams, locks/hinges, and the service-side dark single door, blue vertical LED strip and hardware. Do not repeat R6 lane cleanup/vehicle alignment or R7 front screen/marking grille work. Do not start final PBR/material/lighting/Cycles until visible robot geometry is reviewed.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -30,35 +30,39 @@
   },
   "note": "Current summary: PROGRESS.md. Geometry: DESIGN.md. Requirements: REQUIREMENTS.md. History: EXECUTION_LOG.md and prior Git revisions. No local project document synchronization. A/B direction not established; canopy end asymmetry and rear walkway pending; T39 equipment integration not completed.",
   "current_script": {
-    "path": "scripts/T41_white_terminal_geometry_r6.py",
-    "commit": "9e5d4069803e873c608331be476e152c94017720"
+    "path": "scripts/T41_white_terminal_geometry_r7.py",
+    "commit": "fe707161f26d4f56751b524e5247fa35c44a76f9"
   },
-  "local_job_id": "4a539e4a66ab",
+  "local_job_id": "4655fc9af7ab",
   "local_render_result": {
-    "baseline_sha256": "1b918522002f1abf4b17342d5597d22958789a5543863830b4b3ba2d0206fce9",
+    "baseline_sha256": "ddc77e2551a11018a3b8efbf76dea478540a94382bf81a1cbf54cfceeee42c26",
     "baseline_unchanged": true,
-    "non_target_object_transforms_unchanged": true,
     "engine": "BLENDER_WORKBENCH",
-    "scene_objects": 1585,
-    "removed_device_objects": 462,
-    "target_objects": 153,
-    "target_meshes": 147,
-    "resolution": "1100x760; 1000x1000; 1400x850",
+    "shading_color_type": "TEXTURE",
+    "scene_objects": 1575,
+    "target_objects": 143,
+    "target_meshes": 137,
+    "non_target_objects_unchanged": true,
     "renders": [
       {
-        "file": "01_target_lane_interaction.png",
-        "bytes": 919541,
-        "sha256": "c4bec42498b884a58d300f528982890749dddc4908aeac1a2bc66fca479e7c13"
+        "file": "01_front.png",
+        "bytes": 720695,
+        "sha256": "70f865885320f6c84adaf83039b3cf2917f27b7abcbed281b1bd00963e6b13ca"
       },
       {
-        "file": "02_driver_window_top_alignment.png",
-        "bytes": 943067,
-        "sha256": "102ee67e7ec6834f8911962402d821872fa571301af2214331dcc4550e222adb"
+        "file": "02_rear.png",
+        "bytes": 658595,
+        "sha256": "ac51376769e09cb3b000ec9f795a0eaae7f6674679402f2c1e2d8b97730dd1c1"
       },
       {
-        "file": "03_full_station_overview.png",
-        "bytes": 1587344,
-        "sha256": "f9d6e2bf32b4c79cc92b37299e4476a236a677763dd382ca11ad29f5d7c42692"
+        "file": "03_service.png",
+        "bytes": 640245,
+        "sha256": "f871799764c729e9b300fd543c9b77ad489c80e2d8d4bae390689b2816bb45f4"
+      },
+      {
+        "file": "04_marking.png",
+        "bytes": 651285,
+        "sha256": "6f437b3f805089b7021332aa16b6e3a1d33bbd7c3b8b31c7718148ce6a01f480"
       }
     ]
   },
@@ -568,20 +572,21 @@
     ]
   },
   "handoff_20261228": {
-    "current_verified_checkpoint": "T41 R6; model reopened and verified; driver-window alignment and non-target device cleanup complete; robot geometry 1:1 acceptance still pending",
+    "current_verified_checkpoint": "T41 R7; model reopened and verified; R6 lane/device cleanup and driver-window alignment retained; front screen proportions and marking-side grille refined; rear/service geometry review pending",
     "technical_decisions_delegated": true,
     "user_focus": "Final visual quality and practical acceptance; assistant independently selects technical methods and routine modeling/rendering decisions.",
     "scope": "Preserve all lanes, roads, islands and canopy. Detail only the already selected lane and white robot; remove redundant devices on other lanes after inventory. Robot on driver-left, front faces driver window. Use only user's original equipment photos, preserve original colors.",
     "proposed_followup_batches": [
-      "R7 close remaining white-robot geometry gaps against user photos 10–13; no PBR until geometry review passes",
-      "R8 photo-faithful PBR materials and textures after geometry review",
-      "R9 Cycles daylight, lighting, exposure and color management",
-      "R10 GLB export and browser interactive validation"
+      "R8 photo-driven rear and service-side geometry review against user photos 11–12",
+      "R9 final robot geometry gap audit across photos 10–13; keep 1:1 acceptance pending until evidence is sufficient",
+      "R10 photo-faithful PBR materials and textures after geometry review",
+      "R11 Cycles daylight, lighting, exposure and color management",
+      "R12 GLB export and browser interactive validation"
     ],
     "batch_count_fixed": false,
     "rendering": "Use Cycles for final photorealistic stills and visual validation, GPU if supported; choose samples and lighting based on evidence. Use PBR and baked lighting as appropriate for real-time web model. No claim that Cycles alone guarantees realism.",
     "review_delivery": "Avoid failed inline tool-image previews and unrelated web reference images. Keep actual local renders; use a verified accessible file or local review page for milestone review. User does not need to approve routine technical choices; geometry and final visual acceptance remain distinct.",
-    "limitations": "R6 alignment is based on existing model geometry, not surveyed real-world measurements. Robot absolute dimensions remain estimated; grille count and internal hardware are not confirmed. Final materials, lighting and Cycles rendering have not started."
+    "limitations": "R7 screen proportions and grille pattern are photo-derived estimates, not manufacturer measurements. Robot absolute dimensions and internal hardware remain unverified. Final PBR, lighting and Cycles rendering have not started."
   },
   "t41_r6_result": {
     "build_job_id": "f47532e52818",
@@ -658,5 +663,44 @@
     "render_directory": "D:/software/blender/projects/renders/T41_r6",
     "audit": "D:/software/blender/projects/renders/T41_r6/T41_R6_audit.json",
     "html_review_page": "D:/software/blender/projects/deliverables/T41_R6_review.html"
+  },
+  "t41_r7_result": {
+    "build_job_id": "ba9942a938be",
+    "reopen_validation_job_id": "4655fc9af7ab",
+    "script_commit": "fe707161f26d4f56751b524e5247fa35c44a76f9",
+    "input_model": "D:/software/blender/projects/models/T41_white_terminal_geometry_r6.blend",
+    "input_sha256": "ddc77e2551a11018a3b8efbf76dea478540a94382bf81a1cbf54cfceeee42c26",
+    "input_unchanged": true,
+    "output_model": "D:/software/blender/projects/models/T41_white_terminal_geometry_r7.blend",
+    "output_sha256": "c849c02f9a1e3355b2b6ba7213011c52b1aaf3126eb9462d1ba46573e463c690",
+    "output_bytes": 6929924,
+    "scene_objects": 1575,
+    "target_objects": 143,
+    "target_meshes": 137,
+    "non_target_objects_unchanged": true,
+    "screen_glass_dimensions_m": {
+      "upper": [
+        0.45,
+        0.32
+      ],
+      "lower": [
+        0.45,
+        0.32
+      ]
+    },
+    "screen_ui_within_glass": true,
+    "removed_horizontal_grille_slats": 13,
+    "fine_grille_mesh": {
+      "vertical_bars": 16,
+      "horizontal_bars": 22
+    },
+    "marking_side_sensor_added": true,
+    "geometry_1to1_accepted": false,
+    "final_pbr_material_polish": false,
+    "cycles_final_render_started": false,
+    "render_directory": "D:/software/blender/projects/renders/T41_r7",
+    "audit": "D:/software/blender/projects/renders/T41_r7/T41_R7_audit.json",
+    "html_review_page": "D:/software/blender/projects/deliverables/T41_R7_review.html",
+    "limitations": "Screen proportions and grille pattern are estimated from photos 10 and 13. Robot absolute dimensions and internal hardware remain unverified."
   }
 }
