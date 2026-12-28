@@ -5,12 +5,12 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_white_terminal_geometry_r2",
-  "last_completed_batch": "T41_white_terminal_geometry_r2",
-  "status": "T41_R2_photo_geometry_corrections_complete_review_pending",
-  "current_model": "D:/software/blender/projects/models/T41_white_terminal_geometry_r2.blend",
-  "model_size_bytes": 2189082,
-  "model_sha256": "6c0d15d4844af9a8f20a7f3d6b8ae78e3cf33e18c9910b5a34a155804ad392fb",
+  "current_batch": "T41_white_terminal_geometry_r3",
+  "last_completed_batch": "T41_white_terminal_geometry_r3",
+  "status": "T41_R3_front_vent_and_brand_geometry_complete_review_pending",
+  "current_model": "D:/software/blender/projects/models/T41_white_terminal_geometry_r3.blend",
+  "model_size_bytes": 2217843,
+  "model_sha256": "c7e6c90bdaa70d59e8babe3c946db87bc408e10cc650649a4a6645bb9422b8b6",
   "model_binary_location": "local_only",
   "baseline": {
     "objects": 784,
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "Continue R3 geometry on the same selected lane and same single white terminal. Rebuild the right-column ventilation pattern as the photo's repeated chevron/arrow-shaped slots; refine the front logo and the '辽宁交投' brand text using the user photo; then continue checking screen UI, function labels, camera and beacon. Do not ask the user to select a lane, do not duplicate the device, and do not start final material/lighting polish before geometry review.",
+  "next_action": "Continue R4 geometry on the same selected lane and same single white terminal. Refine and verify the upper/lower screen recesses, card/ETC/QR modules, help buttons and their exact relative dimensions from the user's photos; then inspect camera, beacon, base and rear service hardware. Do not ask the user to select a lane, do not duplicate the device, and do not start final material/lighting polish before geometry review.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -30,10 +30,10 @@
   },
   "note": "Current summary: PROGRESS.md. Geometry: DESIGN.md. Requirements: REQUIREMENTS.md. History: EXECUTION_LOG.md and prior Git revisions. No local project document synchronization. A/B direction not established; canopy end asymmetry and rear walkway pending; T39 equipment integration not completed.",
   "current_script": {
-    "path": "scripts/T41_white_terminal_geometry_r2.py",
-    "commit": "b71d6bc3c9657790817a8efcb6895b442b4c8712"
+    "path": "scripts/T41_white_terminal_geometry_r3.py",
+    "commit": "c3ddd671d391af149759cc7f53b59fee3edc6866"
   },
-  "local_job_id": "5489469e2c32",
+  "local_job_id": "b8c5efbd0f12",
   "local_render_result": {
     "baseline_sha256": "21d84bda80f86497a2caa4925a0c22b9db33b7c28377ece5762d8bce16a3aabd",
     "baseline_unchanged": true,
@@ -398,6 +398,70 @@
         "file": "05_front_closeup.png",
         "bytes": 915687,
         "sha256": "826e8ed4dd583c7bf46da1880dddbe23171d64177a72dc32d667366b86074f70"
+      }
+    ]
+  },
+  "t41_r3_result": {
+    "output_blend": "D:/software/blender/projects/models/T41_white_terminal_geometry_r3.blend",
+    "output_sha256": "c7e6c90bdaa70d59e8babe3c946db87bc408e10cc650649a4a6645bb9422b8b6",
+    "output_bytes": 2217843,
+    "input_blend": "D:/software/blender/projects/models/T41_white_terminal_geometry_r2.blend",
+    "input_sha256": "6c0d15d4844af9a8f20a7f3d6b8ae78e3cf33e18c9910b5a34a155804ad392fb",
+    "input_unchanged": true,
+    "source_photo": "D:/software/blender/projects/_T40_source/T40/source/user_photos/02_白色自助缴费终端/10_white_terminal_front.jpg",
+    "source_photo_sha256": "045796cdfc2ff6993dd4298dac3a0c2352a65f1cc09536623ed7b98586b4f6c0",
+    "source_photo_publicly_uploaded": false,
+    "blender_version": "5.3.1",
+    "scene_objects": 1992,
+    "scene_meshes": 1346,
+    "materials": 405,
+    "target_terminal_meshes": 98,
+    "vent_fields": 2,
+    "chevrons_per_field": 18,
+    "total_chevrons": 36,
+    "total_vent_bars": 72,
+    "brand_decal": "blue/cyan logo and 辽宁交投 text cropped from user photo 10 and packed into Blend",
+    "brand_decal_image_packed": true,
+    "non_target_object_transforms_unchanged": true,
+    "geometry_1to1_accepted": false,
+    "render_directory": "D:/software/blender/projects/renders/T41_r3",
+    "render_engine": "CYCLES",
+    "render_device": "CPU",
+    "samples": 24,
+    "resolution": [
+      900,
+      1200
+    ],
+    "renders": [
+      {
+        "file": "01_front_detail.png",
+        "bytes": 943308,
+        "sha256": "e58ff94f51b1327e7b89f170e765c09e2bbd02772a24c86e431a8102ea083ca5"
+      },
+      {
+        "file": "02_service_side_door.png",
+        "bytes": 947553,
+        "sha256": "e8b1c2294757a730a45516c9b223ce24de34573c5539bacca5674bd2ddb847ab"
+      },
+      {
+        "file": "03_side_marking.png",
+        "bytes": 986599,
+        "sha256": "76f10840d3d56e36cf1ff47b415c54b2754a55e1e66667023c43c9e56c17d6b7"
+      },
+      {
+        "file": "04_rear.png",
+        "bytes": 742722,
+        "sha256": "cc432b1e5ec6e98c73480ba8ae8fea1326801600eed33b2438cc1878a573bdaa"
+      },
+      {
+        "file": "05_front_closeup.png",
+        "bytes": 918306,
+        "sha256": "de09e200688dad15c6e9a7930cb6805245c7977fa225d4481adf77f0ebce3a4c"
+      },
+      {
+        "file": "T41_R3_brand_decal.png",
+        "bytes": 22490,
+        "sha256": "0adf7891c3d876031bd83319a9c31370a9ae825c69c88e9f16dc8aefd7eb128c"
       }
     ]
   }
