@@ -391,7 +391,12 @@ os.makedirs(RENDER_DIR, exist_ok=True)
 
 # Chinese font is used only for legible labels already present in photo 10.
 font_path = r"C:\Windows\Fonts\simhei.ttf"
-font = bpy.data.fonts.load(font_path) if os.path.isfile(font_path) else None
+font = None
+if os.path.isfile(font_path):
+    try:
+        font = bpy.data.fonts.load(font_path, check_existing=True)
+    except Exception:
+        font = None
 
 # 1) Correct the front-panel proportions and the narrow white right column.
 resize_existing(PREFIX + "front_main_panel",
@@ -487,7 +492,7 @@ beacon_c, beacon_d = center_dims(beacon)
 beacon_base_c, _ = center_dims(beacon_base)
 remove_object(PREFIX + "beacon")
 add_cylinder(collection, "T41_R4_round_red_beacon",
-             (beacon_c[0], beacon_c[1], beacon_base_c[2] + 0.050 + 0.080),
+             (beacon_c[0], beacon_c[1], beacon_base_c[2] + 0.025 + 0.080),
              0.043, 0.160, "red", 64, 0.004)
 add_bevel(beacon_base, 0.006, 4)
 
