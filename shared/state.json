@@ -5,12 +5,12 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_white_terminal_geometry_r9_audit",
-  "last_completed_batch": "T41_white_terminal_geometry_r9_audit",
-  "status": "T41_visible_exterior_geometry_review_ready_for_PBR_physical_1to1_pending",
-  "current_model": "D:/software/blender/projects/models/T41_white_terminal_geometry_r8.blend",
-  "model_size_bytes": 6936832,
-  "model_sha256": "1933ea72e0d74a51d4834bc1977258a1296f37256174584b3dd6091b7c173109",
+  "current_batch": "T41_white_terminal_pbr_r10",
+  "last_completed_batch": "T41_white_terminal_pbr_r10",
+  "status": "T41_R10_PBR_materials_complete_cycles_lighting_pending",
+  "current_model": "D:/software/blender/projects/models/T41_white_terminal_pbr_r10.blend",
+  "model_size_bytes": 6949010,
+  "model_sha256": "aed927c9c5062a0ccddf0a82f0d2fa7ee57d7755107f9214585067ff6b98d04c",
   "model_binary_location": "local_only",
   "baseline": {
     "objects": 784,
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "Start R10 PBR material pass on a separate copy of R8, affecting only the T41 white robot collection. Preserve all supplied UI/brand decal textures and all non-target station geometry. Assign realistic white powder-coated metal, graphite panels, screen glass, brushed aluminum, blue LED, red beacon and rubber-base materials. Produce close-up material tests before the R11 Cycles lighting/render pass. Keep physical 1:1 acceptance pending because manufacturer dimensions/site measurements are not available.",
+  "next_action": "Start R11 Cycles lighting and final realistic rendering from R10. Refine the red beacon saturation and screen-glass reflections based on the R10 material test. Set up toll-station daylight, canopy shadows, fill/rim lights and cameras. Render at least the target-lane interaction close-up, robot detail views and a full-station overview. Use CUDA GPU with OpenImageDenoise; tune samples and resolution to the GeForce 940MX memory/runtime. Preserve all lanes, roads, islands, booths and canopy. Physical 1:1 remains pending.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -30,54 +30,38 @@
   },
   "note": "Current summary: PROGRESS.md. Geometry: DESIGN.md. Requirements: REQUIREMENTS.md. History: EXECUTION_LOG.md and prior Git revisions. No local project document synchronization. A/B direction not established; canopy end asymmetry and rear walkway pending; T39 equipment integration not completed.",
   "current_script": {
-    "path": "scripts/T41_white_terminal_geometry_r9_audit.py",
-    "commit": "169770b0c611306e189d560263fffcc5d1b3855d"
+    "path": "scripts/T41_white_terminal_pbr_r10.py",
+    "commit": "6b4e52367d49bee4389c4ef714eeca58457dcd65"
   },
-  "local_job_id": "c3cc983a7d79",
+  "local_job_id": "ce4ddef0ec25",
   "local_render_result": {
     "baseline_sha256": "1933ea72e0d74a51d4834bc1977258a1296f37256174584b3dd6091b7c173109",
     "baseline_unchanged": true,
-    "engine": "BLENDER_WORKBENCH",
+    "engine": "CYCLES",
+    "device": "CUDA",
+    "gpu": "NVIDIA GeForce 940MX",
+    "optix_available": false,
+    "samples_saved": 128,
+    "denoiser": "OPENIMAGEDENOISE",
+    "preview_samples": 48,
+    "resolution": [
+      900,
+      1200
+    ],
     "scene_objects": 1576,
     "target_objects": 144,
     "target_meshes": 138,
-    "all_nine_booths_preserved": true,
-    "target_lane_device_counts": {
-      "T40_ATS_01": 66,
-      "T40_BARRIER_04": 18,
-      "T40_BARRIER_05": 18,
-      "T40_GUARDRAIL_01": 18
-    },
-    "vehicle_driver_window_alignment": {
-      "vehicle_heading": "+Y",
-      "driver_side": "-X",
-      "window_to_robot_gap_m": 1.055000126361847,
-      "longitudinal_center_error_m": -2.384185791015625e-7,
-      "vertical_overlap_with_lower_screen_m": 0.31999993324279785,
-      "lane_width_m": 3.859999895095825,
-      "vehicle_fits_lane": true,
-      "vehicle_to_booth_clearance_m": 1.323000431060791
-    },
+    "non_target_objects_unchanged": true,
     "renders": [
       {
-        "file": "01_front_texture.png",
-        "bytes": 822349,
-        "sha256": "b1d29881aadf9cfdcc75903db2e1e702b16bdb84dca55efc12d75d1b7a32593c"
+        "file": "01_front_pbr_test.png",
+        "bytes": 1028773,
+        "sha256": "72d7ee46af72527bd82bf68514fbc570714a5c8c8e2dc3ad63b98644dcca8ec0"
       },
       {
-        "file": "02_rear_material.png",
-        "bytes": 755074,
-        "sha256": "a415f3159d302e44459e1ce14dfb492f454d8958578b90538b403a5b71463409"
-      },
-      {
-        "file": "03_service_material.png",
-        "bytes": 734799,
-        "sha256": "775034355c03b3e281f027c23406f4d85b2b1b03ab186cb9f95bb3bad306b701"
-      },
-      {
-        "file": "04_marking_texture.png",
-        "bytes": 745069,
-        "sha256": "da978d54bd49431cabc7e242859b57436a4996d3ac7a825c9da31a28df536e99"
+        "file": "02_service_pbr_test.png",
+        "bytes": 912621,
+        "sha256": "fad39a49e34ffa504fd118d6d4b09dc5e06575abda7fb7adeb00991570508487"
       }
     ]
   },
@@ -587,19 +571,18 @@
     ]
   },
   "handoff_20261228": {
-    "current_verified_checkpoint": "T41 R9 geometry audit complete on R8; visible exterior geometry is ready for PBR; physical 1:1 acceptance remains pending",
+    "current_verified_checkpoint": "T41 R10; PBR materials applied to white robot only, R8 geometry retained, CUDA GPU test and two Cycles material renders validated; final station lighting pending",
     "technical_decisions_delegated": true,
     "user_focus": "Final visual quality and practical acceptance; assistant independently selects technical methods and routine modeling/rendering decisions.",
     "scope": "Preserve all lanes, roads, islands and canopy. Detail only the already selected lane and white robot; remove redundant devices on other lanes after inventory. Robot on driver-left, front faces driver window. Use only user's original equipment photos, preserve original colors.",
     "proposed_followup_batches": [
-      "R10 PBR material pass on the white robot collection only; preserve existing UI/brand textures",
-      "R11 Cycles lighting, camera, exposure and final photorealistic rendering",
+      "R11 Cycles daylight/station lighting, camera setup and final target-lane/full-station renders",
       "R12 GLB export and browser interactive validation"
     ],
     "batch_count_fixed": false,
     "rendering": "Use Cycles for final photorealistic stills and visual validation, GPU if supported; choose samples and lighting based on evidence. Use PBR and baked lighting as appropriate for real-time web model. No claim that Cycles alone guarantees realism.",
     "review_delivery": "Avoid failed inline tool-image previews and unrelated web reference images. Keep actual local renders; use a verified accessible file or local review page for milestone review. User does not need to approve routine technical choices; geometry and final visual acceptance remain distinct.",
-    "limitations": "R9 confirms major visible exterior geometry against photos 10–13, but does not prove physical 1:1 dimensions. Manufacturer drawings or site measurements are still needed for absolute scale; internal mechanisms remain unknown."
+    "limitations": "Physical 1:1 acceptance remains pending because manufacturer dimensions/site measurements are unavailable. R10 PBR material pass is complete but final station lighting, exposure and Cycles hero renders remain."
   },
   "t41_r6_result": {
     "build_job_id": "f47532e52818",
@@ -806,5 +789,53 @@
       "Exact grille pitch and small hardware dimensions estimated from image pixels.",
       "UI/brand decal pixel-level print fidelity not independently measured."
     ]
+  },
+  "t41_r10_result": {
+    "build_job_id": "716eed1f00af",
+    "reopen_validation_job_id": "ce4ddef0ec25",
+    "script_commit": "6b4e52367d49bee4389c4ef714eeca58457dcd65",
+    "report_commit": "0e02f6a8321c9d9f2f71602b129b42470a2403bd",
+    "input_model": "D:/software/blender/projects/models/T41_white_terminal_geometry_r8.blend",
+    "input_sha256": "1933ea72e0d74a51d4834bc1977258a1296f37256174584b3dd6091b7c173109",
+    "input_unchanged": true,
+    "output_model": "D:/software/blender/projects/models/T41_white_terminal_pbr_r10.blend",
+    "output_sha256": "aed927c9c5062a0ccddf0a82f0d2fa7ee57d7755107f9214585067ff6b98d04c",
+    "output_bytes": 6949010,
+    "scene_objects": 1576,
+    "target_objects": 144,
+    "target_meshes": 138,
+    "non_target_objects_unchanged": true,
+    "materials_created": [
+      "T41_PBR_White_PowderCoat",
+      "T41_PBR_White_Polymer",
+      "T41_PBR_Graphite_Fascia",
+      "T41_PBR_Graphite_SidePanel",
+      "T41_PBR_White_Sensor_Insert",
+      "T41_PBR_Brushed_Aluminum",
+      "T41_PBR_Bright_Aluminum",
+      "T41_PBR_Dark_Anodized_Aluminum",
+      "T41_PBR_Black_Polymer",
+      "T41_PBR_Base_Rubber",
+      "T41_PBR_Screen_Bezel",
+      "T41_PBR_Tinted_Screen_Glass",
+      "T41_PBR_Blue_LED_Emissive",
+      "T41_PBR_Red_Beacon_Lens",
+      "T41_PBR_Red_Reflector",
+      "T41_PBR_Screen_UI_Emissive"
+    ],
+    "original_decals_and_ui_textures_preserved": true,
+    "screen_ui_planes_shifted_behind_glass_m": 0.008,
+    "cycles_device": "CUDA",
+    "gpu": "NVIDIA GeForce 940MX",
+    "optix_available": false,
+    "cycles_samples_saved": 128,
+    "denoiser": "OPENIMAGEDENOISE",
+    "preview_samples": 48,
+    "physical_1to1_accepted": false,
+    "final_lighting_complete": false,
+    "render_directory": "D:/software/blender/projects/renders/T41_r10_material_test",
+    "audit": "D:/software/blender/projects/renders/T41_r10_material_test/T41_R10_material_audit.json",
+    "report": "reports/T41_R10_pbr_material_audit.md",
+    "limitations": "Material preview used temporary studio lighting; final station lighting and camera work remain. Absolute robot dimensions remain photo-estimated."
   }
 }
