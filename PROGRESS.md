@@ -85,6 +85,6 @@ AGENTS.md → 本文件 → shared/state.json → REQUIREMENTS.md / DESIGN.md（
 ## 2026-12-28 T41 R1 朝向校正执行记录
 
 - 已从 T40 导入基线创建独立工作副本 `models/T41_white_terminal_geometry_r1.blend`，不覆盖 T40。
-- 机器人 87 个 Mesh 已集中到 `T41_WHITE_TERMINAL` 集合，绕 Z 轴 +90°，正面法线为 +X。当前推断目标车道为 island_04 与 island_05 之间；需用户确认。
+- 机器人 87 个 Mesh 已集中到 `T41_WHITE_TERMINAL` 集合，绕 Z 轴 +90°，正面法线为 +X。目标车道已由助手自行选择，沿用机器人原位置的 island_04 与 island_05 之间车道；不再要求用户确认。
 - 重新打开模型验证通过；非目标对象变换未改变；T40 派生基线 SHA-256 前后相同。
 - 生成 5 张 R1 预览图及 `T41_geometry_r1_audit.json`。当前仅朝向校正，仍需几何补齐，不得标记 1:1 验收通过。
