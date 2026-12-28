@@ -4,6 +4,7 @@ GitHub 是唯一项目资料与开发记录真源；2026-12-28 起使用本地 W
 - [AGENTS.md](AGENTS.md)：AI 接管规范与执行约束。
 - [PROGRESS.md](PROGRESS.md)：当前断点、基线及唯一下一任务。
 - [T41_WHITE_TERMINAL_1TO1.md](T41_WHITE_TERMINAL_1TO1.md)：T41 白色自助缴费机器人 1:1 还原要求。
+- T40 可编辑工作基线：本地 `D:/software/blender/projects/_T40_source/T40/T40_imported_base.blend`（由 T40 GLB 导入 Blender 5.3.1 生成；原始 GLB 与交付包保持不变）。
 - [REQUIREMENTS.md](REQUIREMENTS.md)：项目需求、视觉及交付验收。
 - [DESIGN.md](DESIGN.md)：坐标、尺寸、建模设计及参考入口。
 - [shared/state.json](shared/state.json)：机器可读断点。
