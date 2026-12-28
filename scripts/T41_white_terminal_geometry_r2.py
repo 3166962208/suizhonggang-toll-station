@@ -331,6 +331,7 @@ lights = [
     add_area_light(temp_collection, "T41_R2_FILL", target_center + Vector((2.0, 3.5, 1.8)), target_center, 500, 3.0),
     add_area_light(temp_collection, "T41_R2_RIM", target_center + Vector((-3.0, 0.0, 3.0)), target_center, 600, 2.5),
 ]
+temp_objects = list(temp_collection.objects)
 
 saved_camera = scene.camera
 saved_engine = scene.render.engine
@@ -347,7 +348,7 @@ saved_samples = scene.cycles.samples
 saved_denoising = scene.cycles.use_denoising
 saved_cycles_device = scene.cycles.device
 saved_world = scene.world
-saved_hide_render = {o.name: o.hide_render for o in scene.objects if o not in temp_collection.objects[:]}
+saved_hide_render = {o.name: o.hide_render for o in scene.objects if o not in temp_objects}
 
 temporary_world = bpy.data.worlds.new("T41_R2_TEMP_WORLD")
 temporary_world.use_nodes = True
@@ -376,7 +377,7 @@ try:
     for obj in scene.objects:
         if obj.type == "MESH" and obj not in target_after:
             obj.hide_render = True
-        elif obj.type in {"CAMERA", "LIGHT"} and obj not in temp_collection.objects[:]:
+        elif obj.type in {"CAMERA", "LIGHT"} and obj not in temp_objects:
             obj.hide_render = True
         else:
             obj.hide_render = False
