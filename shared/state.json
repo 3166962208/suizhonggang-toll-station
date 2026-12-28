@@ -584,5 +584,21 @@
         "sha256": "0fe4b5222b5f0c21f0e59abfedad465d6394656ca33d88b305dee68dfaf8e64a"
       }
     ]
+  },
+  "handoff_20261228": {
+    "current_verified_checkpoint": "T41 R5; R6 not started",
+    "technical_decisions_delegated": true,
+    "user_focus": "Final visual quality and practical acceptance; assistant independently selects technical methods and routine modeling/rendering decisions.",
+    "scope": "Preserve all lanes, roads, islands and canopy. Detail only the already selected lane and white robot; remove redundant devices on other lanes after inventory. Robot on driver-left, front faces driver window. Use only user's original equipment photos, preserve original colors.",
+    "proposed_followup_batches": [
+      "R6 geometry/photo comparison, interaction placement, redundant equipment removal",
+      "R7 photo-faithful PBR materials/textures after geometry review",
+      "R8 Cycles final daylight, lighting and color management",
+      "R9 GLB export and interactive web validation"
+    ],
+    "batch_count_fixed": false,
+    "rendering": "Use Cycles for final photorealistic stills and visual validation, GPU if supported; choose samples and lighting based on evidence. Use PBR and baked lighting as appropriate for real-time web model. No claim that Cycles alone guarantees realism.",
+    "review_delivery": "Avoid failed inline tool-image previews and unrelated web reference images. Keep actual local renders; use a verified accessible file or local review page for milestone review. User does not need to approve routine technical choices; geometry and final visual acceptance remain distinct.",
+    "limitations": "Physical dimensions remain estimated from photographs; no physical 1:1 claim without measurements. Non-target redundant devices not yet removed. Final materials/lighting not started."
   }
 }
