@@ -200,3 +200,14 @@
 已目视核对原始正面照片 `10_white_terminal_front.jpg`、背面照片 `11_white_terminal_rear.webp`、服务侧门照片 `12_white_terminal_side_door.webp` 和侧面标识照片 `13_white_terminal_side_marking.jpg`。正面品牌字样可辨认为“辽宁交投”。当前源照片包共 20 张，用户此前提及 21 张，仍需查找缺少的 1 张。
 
 目标车道已由用户授权助手自行选择，当前沿用机器人原位置对应的 island_04 与 island_05 之间车道；后续不再向用户询问选择哪条车道。
+
+## T41 R5 几何修正（2026-12-28）
+
+- 当前候选模型：`D:/software/blender/projects/models/T41_white_terminal_geometry_r5.blend`，7,330,638 bytes，SHA-256 `1b918522002f1abf4b17342d5597d22958789a5543863830b4b3ba2d0206fce9`。
+- 脚本 `scripts/T41_white_terminal_geometry_r5.py`，commit `e1c554255e6816dd15aeb449bba37a27b6801560`。首次本地 Job `ac994d4e0d57` 已保存模型，但渲染集合成员检查报错；修正脚本后使用 review-only 重新打开同一模型并生成五张检查图（Job `070542896495`，退出码0）；独立重开检查 Job `211acb730ce2` 退出码0。
+- 场景 2047 objects / 1395 Mesh，目标集合153 objects / 147 Mesh；R4输入哈希不变，非目标对象名称、变换、数据名称和隐藏渲染标记在保存前一致；未保存临时渲染集合。所有车道和大棚保持不变，本轮未复制机器人或清理非目标车道设备。
+- 依据用户照片10–13：正面连续灰色面板与右上弧形边缘、内嵌屏幕与镂空框、投卡槽凹位、背部上下门比例与缝隙、侧面门框/蓝灯条/连接件、另一侧顶部格栅模块，纠正红色警示灯轴向（实测模型顶灯包围盒Z 2.505–2.665m）。WebP照片11/12经本地浏览器解码预览，不上传原始照片。
+- 本地检查图及审计：`D:/software/blender/projects/renders/T41_r5/`（01_front、02_rear、03_service、04_marking、05_three_quarter PNG；T41_geometry_r5_audit.json）。Workbench几何检查图不代表贴图、材质和最终灯光效果。
+- 仍未通过1:1验收：尺寸为照片比例估计，格栅数量暂定，内部机构未知；需复核正面纹理及设备交互位置、各视角形态与真实照片，且后续应清理非目标车道重复设备而保留全部车道/棚体。不能因批次完成宣称实物复刻完成。
+- 用户已表示不再要求在聊天中展示中间图，后续不重复尝试无效图片展示；本地留存真实检查图。不将此视为用户验收通过。
+
