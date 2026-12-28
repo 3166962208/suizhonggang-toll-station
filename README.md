@@ -5,6 +5,8 @@ GitHub 是唯一项目资料与开发记录真源；2026-12-28 起使用本地 W
 - [PROGRESS.md](PROGRESS.md)：当前断点、基线及唯一下一任务。
 - [T41_WHITE_TERMINAL_1TO1.md](T41_WHITE_TERMINAL_1TO1.md)：T41 白色自助缴费机器人 1:1 还原要求。
 - T40 可编辑工作基线：本地 `D:/software/blender/projects/_T40_source/T40/T40_imported_base.blend`（由 T40 GLB 导入 Blender 5.3.1 生成；原始 GLB 与交付包保持不变）。
+- T41 R1 工作副本：本地 `D:/software/blender/projects/models/T41_white_terminal_geometry_r1.blend`；仅完成白色机器人朝向校正，未通过 1:1 几何验收。
+- [T41 R1 几何脚本](scripts/T41_white_terminal_geometry_r1.py)：从 T40 派生基线生成独立工作副本及多视角审查渲染。
 - [REQUIREMENTS.md](REQUIREMENTS.md)：项目需求、视觉及交付验收。
 - [DESIGN.md](DESIGN.md)：坐标、尺寸、建模设计及参考入口。
 - [shared/state.json](shared/state.json)：机器可读断点。
