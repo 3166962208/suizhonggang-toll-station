@@ -19,7 +19,7 @@ T01-T37：参考准备、单车道及收费亭、车辆、收费设备精细化�
 - 2026-12-28 用户查看V01正面及车道近景，明确反馈像动画片、不写实。AI已检查用户发来的两张实际渲染图：车辆及设备几何过于方正简化、玻璃与漆面缺少真实光学表现，路面/立柱/棚顶缺少可信尺度纹理和细节，照明背景为空旷灰色、场景边界突兀，整站缺少其他车道设备与站名/檐口等标识。8采样仅是预览条件，增加采样不能解决资产质量问题。V01渲染生成通过，视觉验收不通过。保留原始基线，不直接将低质量设备复制到其他车道。
 ## 当前唯一下一任务
 
-进入R11 Cycles灯光与最终写实渲染：以R10 PBR模型为基础，微调红色警示灯和屏幕玻璃表现，建立符合收费站场景的自然日光、雨棚阴影、补光和相机。至少输出目标车道交互近景、机器人正面/侧面细节及全站总览；优先CUDA GPU，使用降噪，按实际显存和耗时调整采样。保留全部车道、道路、收费岛、收费亭和雨棚。物理1:1尺寸仍标记为未验收。
+执行R13最终高分辨率Cycles检查与GLB导出：从R12模型继续使用CUDA和OpenImageDenoise，建立更自然的程序化天空/日光环境，输出全站总览、目标车道交互和机器人正面主视图；随后导出完整收费站GLB（不导出相机/灯光Rig），并创建可在浏览器打开的HTML交互查看页。保留全部车道、道路、收费岛、收费亭和雨棚。物理1:1尺寸仍标记为未验收。
 
 ## 待处理（不提前标为完成）
 1. T38_r4d1 已在 Muse 时代下发但无回传，暂停，待 V01 后视需要在 Windows 执行/合并；原脚本 shared/inbox_from_xiaoba/T38_r4d1/01_audit_canopy_followup_r4d1.py。
@@ -137,3 +137,21 @@ AGENTS.md → 本文件 → shared/state.json → REQUIREMENTS.md / DESIGN.md（
 - CUDA测试成功：NVIDIA GeForce 940MX可用CUDA；OptiX因驱动过旧不可用。R10保存默认Cycles参数为GPU/CUDA、128 samples、OpenImageDenoise。两张材质测试图使用48 samples、900×1200，路径`D:/software/blender/projects/renders/T41_r10_material_test/`。
 - 本地材质测试：`01_front_pbr_test.png`、`02_service_pbr_test.png`；审计记录`T41_R10_material_audit.json`。GitHub审计报告：`reports/T41_R10_pbr_material_audit.md`，commit `0e02f6a8321c9d9f2f71602b129b42470a2403bd`。
 - R10是PBR材质节点检查，不是最终灯光/全站渲染。R11继续校准白色外壳曝光、红色警示灯饱和度、屏幕玻璃反射，并建立收费站Cycles灯光与最终相机。物理1:1仍未验收。
+
+
+## T41 R11 Cycles首轮全站灯光（2026-12-28）
+
+- R11脚本：`scripts/T41_white_terminal_cycles_r11.py`，commit `e1d915c4d99627ab19e5c4159193582eb2ae5f38`。从R10独立派生，模型`T41_white_terminal_cycles_r11.blend`，6,982,242 bytes，SHA-256 `69e98d53953f78ec50454ef718875c75939fc3e3659c2b16307840eff618b061`。
+- 建立独立渲染Rig：1个Sun、4个Area软箱、5个相机；全站、目标车道、机器人正面、服务侧和标识侧五个Cycles视图。场景1,586 objects，机器人集合144 objects / 138 Mesh。
+- 使用GeForce 940MX CUDA GPU和OpenImageDenoise；保存默认128 samples，首轮渲染24–32 samples。
+- 首轮检查发现全站曝光偏高，服务侧细节相机被收费亭/周边场景遮挡，输出接近黑屏。保留R11为首轮灯光节点，不覆盖。
+
+## T41 R12 Cycles灯光平衡与隔离细节（2026-12-28）
+
+- R12脚本：`scripts/T41_white_terminal_cycles_r12.py`，commit `c4fd9c1e9eac7f98daa9eea7fb316be904ec3117`。从R11独立派生，输入哈希保持不变。
+- 新模型：`D:/software/blender/projects/models/T41_white_terminal_cycles_r12.blend`，6,982,241 bytes，SHA-256 `185284c625de64942df0b62bc2b780d59f02905c62663046e80ee8e339816ac0`。
+- 灯光调整：Sun 1.35；Key 1600W；Fill 800W；Rim 1000W；Lane 600W；World strength 0.28；Exposure -0.55。
+- 全站和目标车道视图保留完整站点；机器人正面、服务侧和标识侧采用隔离式产品近景，临时中性地面仅用于渲染，渲染后清理，不写入模型。
+- R12五张Cycles检查图：`D:/software/blender/projects/renders/T41_r12_cycles/`；HTML：`D:/software/blender/projects/deliverables/T41_R12_cycles_review.html`。
+- R12保存默认Cycles参数GPU/CUDA、128 samples、OpenImageDenoise；本批输出分辨率1280×720至1280×960，16–24 samples。R12已修正首轮过曝和服务侧遮挡。
+- 物理1:1仍未验收；站点其他设备仍沿用原材质，机器人是本轮重点PBR对象。
