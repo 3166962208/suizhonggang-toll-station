@@ -55,3 +55,16 @@ AGENTS.md → 本文件 → shared/state.json → REQUIREMENTS.md / DESIGN.md（
 - 旧路线中的 T41 GLB 导出顺延；当前 T41 定义以用户最新指令为准。详细要求见 `T41_WHITE_TERMINAL_1TO1.md`。
 - 本轮本地只读盘点：`D:/software/blender/projects/` 下仅发现 `T38_r4c3_canopy_roof_expanded.blend` 和 `models/V02A_booth_realism.blend`；尚未找到单独的 T40 .blend 文件。V02A 候选模型为 835 对象/793 网格，包含 ATS、道闸及收费亭读卡/对讲组件；不能据此认定其就是 T40 源文件或白色机器人已完成。下一步先定位并校验实际 T40 可编辑模型，再做只读设备几何审计，原始基线不覆盖。
 - 本轮未修改任何 Blend 模型；已完成 T41 范围记录和本地只读盘点。
+
+
+## 2026-12-28 找回 T40 交付包并建立 Blender 可编辑基线
+
+用户指出 T40 文件位于 `D:/software/blender/projects/`。重新盘点后确认此前检查漏看了交付包：
+- `T40_delivery.zip` 内含完整 T40 交付内容，包括 `suizhong_port_T40.glb`、`build_t40.py`、`render_t40.py`、独立设备 GLB、渲染图、验收 HTML、差异表、照片映射和源照片。
+- `T40_review.zip` 是评审材料包。
+- T40 交付包本身没有原生 `.blend` 文件，完整场景原件是 GLB。
+- 已将交付包解压到 `D:/software/blender/projects/_T40_source/T40/`，未覆盖原有文件。
+- 已用 Blender 5.3.1 将 `suizhong_port_T40.glb` 导入并另存为 `T40_imported_base.blend`。导入结果 1,981 个对象、1,335 个 Mesh、404 个材质。该文件是新建的可编辑工作基线，不是原生建模源文件；原始 GLB、ZIP 和 T38 基线均保持不变。
+- T40 源照片包中目前记录并找到 20 张唯一照片：整体车道 9 张、白色终端 4 张、橙色 ATS 7 张。此前用户提到 21 张，当前包内清单为 20 张，需后续核对是否还有 1 张未纳入。
+- 下一步以白色终端 4 张照片和独立资产 `assets/T40_white_terminal.glb` 为重点，检查其几何、比例、朝向、细节和在整站 GLB 中的实际安装位置。严格保留所有车道及大棚，只围绕一个目标车道精修；不得把 9 个车道设备重复精修成多份。
+- 本轮仅解压、只读检查和 GLB 导入另存，没有改动 T40 场景几何。
