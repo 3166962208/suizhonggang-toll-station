@@ -5,12 +5,12 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_white_terminal_pbr_r10",
-  "last_completed_batch": "T41_white_terminal_pbr_r10",
-  "status": "T41_R10_PBR_materials_complete_cycles_lighting_pending",
-  "current_model": "D:/software/blender/projects/models/T41_white_terminal_pbr_r10.blend",
-  "model_size_bytes": 6949010,
-  "model_sha256": "aed927c9c5062a0ccddf0a82f0d2fa7ee57d7755107f9214585067ff6b98d04c",
+  "current_batch": "T41_white_terminal_cycles_r12",
+  "last_completed_batch": "T41_white_terminal_cycles_r12",
+  "status": "T41_R12_cycles_lighting_review_complete_glb_export_pending",
+  "current_model": "D:/software/blender/projects/models/T41_white_terminal_cycles_r12.blend",
+  "model_size_bytes": 6982241,
+  "model_sha256": "185284c625de64942df0b62bc2b780d59f02905c62663046e80ee8e339816ac0",
   "model_binary_location": "local_only",
   "baseline": {
     "objects": 784,
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "Start R11 Cycles lighting and final realistic rendering from R10. Refine the red beacon saturation and screen-glass reflections based on the R10 material test. Set up toll-station daylight, canopy shadows, fill/rim lights and cameras. Render at least the target-lane interaction close-up, robot detail views and a full-station overview. Use CUDA GPU with OpenImageDenoise; tune samples and resolution to the GeForce 940MX memory/runtime. Preserve all lanes, roads, islands, booths and canopy. Physical 1:1 remains pending.",
+  "next_action": "Run R13 final high-resolution Cycles renders from R12 using a procedural Nishita sky/daylight environment and CUDA/OIDN, then export the complete station to GLB with cameras/lights excluded. Create a browser HTML viewer for the GLB and render gallery. Preserve all lanes, roads, islands, booths and canopy. Physical 1:1 remains pending.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -30,12 +30,12 @@
   },
   "note": "Current summary: PROGRESS.md. Geometry: DESIGN.md. Requirements: REQUIREMENTS.md. History: EXECUTION_LOG.md and prior Git revisions. No local project document synchronization. A/B direction not established; canopy end asymmetry and rear walkway pending; T39 equipment integration not completed.",
   "current_script": {
-    "path": "scripts/T41_white_terminal_pbr_r10.py",
-    "commit": "6b4e52367d49bee4389c4ef714eeca58457dcd65"
+    "path": "scripts/T41_white_terminal_cycles_r12.py",
+    "commit": "c4fd9c1e9eac7f98daa9eea7fb316be904ec3117"
   },
-  "local_job_id": "ce4ddef0ec25",
+  "local_job_id": "7e2de652e498",
   "local_render_result": {
-    "baseline_sha256": "1933ea72e0d74a51d4834bc1977258a1296f37256174584b3dd6091b7c173109",
+    "baseline_sha256": "69e98d53953f78ec50454ef718875c75939fc3e3659c2b16307840eff618b061",
     "baseline_unchanged": true,
     "engine": "CYCLES",
     "device": "CUDA",
@@ -43,25 +43,69 @@
     "optix_available": false,
     "samples_saved": 128,
     "denoiser": "OPENIMAGEDENOISE",
-    "preview_samples": 48,
-    "resolution": [
-      900,
-      1200
-    ],
-    "scene_objects": 1576,
+    "lighting": {
+      "sun_energy": 1.35,
+      "key_softbox_energy": 1600,
+      "fill_softbox_energy": 800,
+      "rim_softbox_energy": 1000,
+      "lane_softbox_energy": 600,
+      "world_strength": 0.28,
+      "exposure": -0.55
+    },
+    "scene_objects": 1586,
     "target_objects": 144,
     "target_meshes": 138,
-    "non_target_objects_unchanged": true,
+    "render_rig_objects": 10,
     "renders": [
       {
-        "file": "01_front_pbr_test.png",
-        "bytes": 1028773,
-        "sha256": "72d7ee46af72527bd82bf68514fbc570714a5c8c8e2dc3ad63b98644dcca8ec0"
+        "file": "01_station_overview.png",
+        "resolution": [
+          1280,
+          720
+        ],
+        "samples": 16,
+        "bytes": 1120490,
+        "sha256": "ec6d9157b92a29fd413d6ea3d7a6010d492127d8d118df051ff65a29281ab517"
       },
       {
-        "file": "02_service_pbr_test.png",
-        "bytes": 912621,
-        "sha256": "fad39a49e34ffa504fd118d6d4b09dc5e06575abda7fb7adeb00991570508487"
+        "file": "02_target_lane_interaction.png",
+        "resolution": [
+          1280,
+          960
+        ],
+        "samples": 24,
+        "bytes": 1332893,
+        "sha256": "333414a8693706b24f8da497639c8ee4fb4083df0079a2d7963b96317ede2cc9"
+      },
+      {
+        "file": "03_robot_front_hero.png",
+        "resolution": [
+          900,
+          1200
+        ],
+        "samples": 24,
+        "bytes": 988445,
+        "sha256": "859137e5e5c418e4516c46034c1fdb3d3a4644a28b5c2a0bd8e0f38d976d89c1"
+      },
+      {
+        "file": "04_service_side_detail.png",
+        "resolution": [
+          900,
+          1200
+        ],
+        "samples": 24,
+        "bytes": 868078,
+        "sha256": "8d50a354ce59f1639565d99033530bcee579c0084c2b54a48661c337958e0d30"
+      },
+      {
+        "file": "05_marking_side_detail.png",
+        "resolution": [
+          900,
+          1200
+        ],
+        "samples": 24,
+        "bytes": 895689,
+        "sha256": "31d4bc168a64eb0645354d5c105eb9a6f8e5696f83d4dd1c169b3c0335d9eaac"
       }
     ]
   },
@@ -571,18 +615,18 @@
     ]
   },
   "handoff_20261228": {
-    "current_verified_checkpoint": "T41 R10; PBR materials applied to white robot only, R8 geometry retained, CUDA GPU test and two Cycles material renders validated; final station lighting pending",
+    "current_verified_checkpoint": "T41 R12; PBR materials and Cycles lighting balanced; five render views generated, service/marking details isolated; complete station preserved; GLB export pending",
     "technical_decisions_delegated": true,
     "user_focus": "Final visual quality and practical acceptance; assistant independently selects technical methods and routine modeling/rendering decisions.",
     "scope": "Preserve all lanes, roads, islands and canopy. Detail only the already selected lane and white robot; remove redundant devices on other lanes after inventory. Robot on driver-left, front faces driver window. Use only user's original equipment photos, preserve original colors.",
     "proposed_followup_batches": [
-      "R11 Cycles daylight/station lighting, camera setup and final target-lane/full-station renders",
-      "R12 GLB export and browser interactive validation"
+      "R13 final high-resolution Cycles render with procedural daylight sky and GLB export",
+      "R14 browser HTML viewer validation and deliverable packaging"
     ],
     "batch_count_fixed": false,
     "rendering": "Use Cycles for final photorealistic stills and visual validation, GPU if supported; choose samples and lighting based on evidence. Use PBR and baked lighting as appropriate for real-time web model. No claim that Cycles alone guarantees realism.",
     "review_delivery": "Avoid failed inline tool-image previews and unrelated web reference images. Keep actual local renders; use a verified accessible file or local review page for milestone review. User does not need to approve routine technical choices; geometry and final visual acceptance remain distinct.",
-    "limitations": "Physical 1:1 acceptance remains pending because manufacturer dimensions/site measurements are unavailable. R10 PBR material pass is complete but final station lighting, exposure and Cycles hero renders remain."
+    "limitations": "Physical 1:1 acceptance remains pending because manufacturer drawings/site measurements are unavailable. Other station assets retain their original materials; white robot has dedicated PBR treatment. CUDA works; OptiX unavailable with current driver."
   },
   "t41_r6_result": {
     "build_job_id": "f47532e52818",
@@ -837,5 +881,116 @@
     "audit": "D:/software/blender/projects/renders/T41_r10_material_test/T41_R10_material_audit.json",
     "report": "reports/T41_R10_pbr_material_audit.md",
     "limitations": "Material preview used temporary studio lighting; final station lighting and camera work remain. Absolute robot dimensions remain photo-estimated."
+  },
+  "t41_r11_result": {
+    "build_job_id": "0a97862c0166",
+    "script_commit": "e1d915c4d99627ab19e5c4159193582eb2ae5f38",
+    "report_commit": "c485d938fd6aed879674de66a087c0bd3485b38c",
+    "input_model": "D:/software/blender/projects/models/T41_white_terminal_pbr_r10.blend",
+    "input_sha256": "aed927c9c5062a0ccddf0a82f0d2fa7ee57d7755107f9214585067ff6b98d04c",
+    "input_unchanged": true,
+    "output_model": "D:/software/blender/projects/models/T41_white_terminal_cycles_r11.blend",
+    "output_sha256": "69e98d53953f78ec50454ef718875c75939fc3e3659c2b16307840eff618b061",
+    "output_bytes": 6982242,
+    "scene_objects": 1586,
+    "target_objects": 144,
+    "target_meshes": 138,
+    "render_rig_objects": 10,
+    "gpu": "NVIDIA GeForce 940MX",
+    "compute_backend": "CUDA",
+    "optix_available": false,
+    "saved_samples": 128,
+    "denoiser": "OPENIMAGEDENOISE",
+    "first_pass_findings": [
+      "Full station exposure too high.",
+      "Service-side detail camera occluded by surrounding toll-station geometry."
+    ],
+    "preserved_as_first_pass": true
+  },
+  "t41_r12_result": {
+    "build_job_id": "7e2de652e498",
+    "script_commit": "c4fd9c1e9eac7f98daa9eea7fb316be904ec3117",
+    "report_commit": "608d2758aeae0376a7cbbb17898b4a971786f6b2",
+    "input_model": "D:/software/blender/projects/models/T41_white_terminal_cycles_r11.blend",
+    "input_sha256": "69e98d53953f78ec50454ef718875c75939fc3e3659c2b16307840eff618b061",
+    "input_unchanged": true,
+    "output_model": "D:/software/blender/projects/models/T41_white_terminal_cycles_r12.blend",
+    "output_sha256": "185284c625de64942df0b62bc2b780d59f02905c62663046e80ee8e339816ac0",
+    "output_bytes": 6982241,
+    "scene_objects": 1586,
+    "target_objects": 144,
+    "target_meshes": 138,
+    "render_rig_objects": 10,
+    "non_target_geometry_preserved": true,
+    "gpu": "NVIDIA GeForce 940MX",
+    "compute_backend": "CUDA",
+    "optix_available": false,
+    "saved_samples": 128,
+    "denoiser": "OPENIMAGEDENOISE",
+    "lighting": {
+      "sun_energy": 1.35,
+      "key_softbox_energy": 1600,
+      "fill_softbox_energy": 800,
+      "rim_softbox_energy": 1000,
+      "lane_softbox_energy": 600,
+      "world_strength": 0.28,
+      "exposure": -0.55
+    },
+    "renders": [
+      {
+        "file": "01_station_overview.png",
+        "resolution": [
+          1280,
+          720
+        ],
+        "samples": 16,
+        "bytes": 1120490,
+        "sha256": "ec6d9157b92a29fd413d6ea3d7a6010d492127d8d118df051ff65a29281ab517"
+      },
+      {
+        "file": "02_target_lane_interaction.png",
+        "resolution": [
+          1280,
+          960
+        ],
+        "samples": 24,
+        "bytes": 1332893,
+        "sha256": "333414a8693706b24f8da497639c8ee4fb4083df0079a2d7963b96317ede2cc9"
+      },
+      {
+        "file": "03_robot_front_hero.png",
+        "resolution": [
+          900,
+          1200
+        ],
+        "samples": 24,
+        "bytes": 988445,
+        "sha256": "859137e5e5c418e4516c46034c1fdb3d3a4644a28b5c2a0bd8e0f38d976d89c1"
+      },
+      {
+        "file": "04_service_side_detail.png",
+        "resolution": [
+          900,
+          1200
+        ],
+        "samples": 24,
+        "bytes": 868078,
+        "sha256": "8d50a354ce59f1639565d99033530bcee579c0084c2b54a48661c337958e0d30"
+      },
+      {
+        "file": "05_marking_side_detail.png",
+        "resolution": [
+          900,
+          1200
+        ],
+        "samples": 24,
+        "bytes": 895689,
+        "sha256": "31d4bc168a64eb0645354d5c105eb9a6f8e5696f83d4dd1c169b3c0335d9eaac"
+      }
+    ],
+    "render_directory": "D:/software/blender/projects/renders/T41_r12_cycles",
+    "audit": "D:/software/blender/projects/renders/T41_r12_cycles/T41_R12_cycles_audit.json",
+    "html_review_page": "D:/software/blender/projects/deliverables/T41_R12_cycles_review.html",
+    "physical_1to1_accepted": false
   }
 }
