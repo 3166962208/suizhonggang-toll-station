@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_ROBOT_ONLY_P08_LEGACY_AUDIT_COMPLETE_PLAN_V3_MIGRATION",
+  "current_batch": "T41_EXTERNAL_ASSEMBLY_WORKFLOW_V3_0_APPROVED",
   "last_completed_batch": "T41_ROBOT_ONLY_P08_REAR_SERVICE_PHOTO_REVIEW_R04_COMPLETE",
-  "status": "P08_LEGACY_AUDIT_COMPLETE_PLAN_V3_A01_PENDING",
+  "status": "EXTERNAL_ASSEMBLY_WORKFLOW_V3_APPROVED_A01_PENDING",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r04_p07_reflector_ratio_fix.blend",
   "model_size_bytes": 5362578,
   "model_sha256": "7ddf1ea3b6033e2444d4d32762a57e57bc2ebfe06579b6a53fb704bf7ebf001a",
@@ -21,16 +21,16 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "A01: complete the robot's main external shell assembly from R04, including evidence review, required geometry/detail, final materials/textures, Cycles renders, installation-state review and explicit user acceptance. Do not start A02 until A01 is accepted.",
+  "next_action": "A01 主体外壳总成：从R04开始，按用户原始照片完成主体外壳总成的外部几何与细节、最终材质/贴图、装配适配、实际Cycles高质量渲染和用户验收。用户明确认可A01前不得开始A02。机器人内部结构全部不做；旧P08任务已被新流程取代。",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
     "script": "shared/inbox_from_xiaoba/T38_r4d1/01_audit_canopy_followup_r4d1.py",
     "commit": "574cdf0855b991f4572af8ea1d0673b839ec3603"
   },
-  "note": "Plan v3.0 and T41_EXTERNAL_ASSEMBLY_COMPLETION_RULES.md supersede the old P00-P17 phase workflow. The P08 rear/service audit is retained as historical evidence only; it does not count as a v3.0 assembly acceptance. New-workflow accepted assembly count remains 0. A01 is the only next task.",
-  "current_script": "D:/software/blender/projects/scripts/T41_P08_rear_service_photo_audit.py",
-  "local_job_id": "P08 read-only Blender audits R02=21a2890e69d6, R03=f6fae485ef0b, R04=7b517875bb31; all exit_code=0",
+  "note": "User approved T41 v3.0 external-only assembly workflow. One external assembly must be fully completed including geometry/details, final materials/textures, fit, high-quality Cycles renders and explicit user acceptance before the next assembly starts. No robot interior modeling. Current R04 is a working baseline only; no assembly has been accepted under v3.0. Next A01 main outer shell.",
+  "current_script": null,
+  "local_job_id": null,
   "local_render_result": {
     "status": "six_views_rendered_and_compared",
     "render_directory": "D:/software/blender/projects/renders/T41_robot_only",
@@ -224,14 +224,14 @@
     ]
   },
   "latest_user_scope": {
-    "scene": "Current scope is one standalone white self-service toll payment robot only. Do not target a lane or full station.",
-    "device": "Exactly one white self-service toll payment robot; no duplicate robot instances.",
-    "placement": "Standalone asset. Do not model or validate lane placement, vehicle clearance, driver-window interaction, booths, roads or canopy in this stage.",
-    "reference": "Use the user's original robot photos as the sole source for appearance, color and visible construction. Audit all accessible photos; project records show 20 while the user previously mentioned 21.",
-    "priority": "Audit references and existing geometry, extract one standalone editable robot asset, complete geometry and functional details, then PBR materials and neutral studio presentation. Iterate until user accepts the robot itself.",
-    "geometry_acceptance": "Match all photo-visible sides and components. Do not claim physical 1:1 dimensions without manufacturer dimensions, a reliable scale reference or site measurement.",
-    "deliverables": "One robot-only Blender file, one robot-only GLB, multi-view renders, browser viewer, photo-to-model coverage matrix, validation report and SHA-256 manifest.",
-    "integration": "Any future lane/station integration is a separate task after explicit user acceptance of the robot asset."
+    "scene": "Exactly one standalone white self-service toll payment robot, external appearance only.",
+    "device": "One robot exterior; all internal structure and hidden mechanisms are out of scope.",
+    "placement": "Standalone robot asset only; no lane, vehicle, booth, island, road, canopy, full station or other station equipment.",
+    "reference": "Use the user's original robot photographs as the primary evidence for visible exterior geometry, color and surface appearance. Do not invent unsupported details.",
+    "priority": "Complete one exterior assembly at a time. Each assembly must reach finished geometry, details, final materials/textures, assembly fit, high-quality Cycles rendering and explicit user acceptance before the next assembly.",
+    "geometry_acceptance": "Check all visible exterior parts and proportions against photo evidence. Do not claim physical 1:1 without manufacturer dimensions or site measurement.",
+    "deliverables": "Per assembly: finished Blender geometry/materials, close-up and installed-state Cycles renders, validation report and user acceptance record. After all assemblies pass: final robot-only Blend/GLB, viewer and delivery package.",
+    "integration": "No toll-station integration in this task. No interior modeling."
   },
   "preflight_inventory": {
     "checked_at": "2026-12-28",
@@ -1539,8 +1539,8 @@
     "no_full_station_render_for_local_detail_change": true,
     "use_low_sample_preview_to_keep_jobs_short": true,
     "report_real_exit_codes_and_file_hashes": true,
-    "policy_file": "SHORT_TASK_EXECUTION_POLICY.md",
-    "policy_version": "2026-12-29",
+    "policy_file": "T41_EXTERNAL_ASSEMBLY_COMPLETION_RULES.md",
+    "policy_version": "3.0",
     "one_verifiable_objective_per_task": true,
     "target_seconds_per_job": 60,
     "target_seconds_is_soft_planning_target": true,
@@ -1562,7 +1562,17 @@
       "current next_action related script or report"
     ],
     "no_full_station_rerender_for_local_detail_change": true,
-    "physical_1to1_requires_manufacturer_drawings_or_site_measurements": true
+    "physical_1to1_requires_manufacturer_drawings_or_site_measurements": true,
+    "assembly_level_acceptance_gate": true,
+    "one_assembly_at_a_time": true,
+    "next_assembly_requires_explicit_user_acceptance": true,
+    "geometry_material_texture_and_cycles_render_completed_per_assembly": true,
+    "no_deferred_global_material_phase_for_assembly_work": true,
+    "interior_modeling": false,
+    "final_assembly_render_quality": "High-quality Cycles render chosen by technical lead; low-sample previews may be used only for internal iteration, never as final acceptance output.",
+    "current_assembly": "A01_MAIN_OUTER_SHELL",
+    "user_accepted_assembly_count": 0,
+    "no_assembly_accepted_under_v3": true
   },
   "r17_job_ids": {
     "material_audit": "5ed0cb0bfe91",
@@ -2299,8 +2309,8 @@
   },
   "planning_checkpoint": {
     "plan_file": "T41_R21_REALISM_REWORK_PLAN.md",
-    "plan_version": "1.4",
-    "status": "execution_in_progress",
+    "plan_version": "3.0",
+    "status": "superseded_by_user_approved_external_assembly_workflow_v3",
     "blender_started": true,
     "workstation_mcp_called": true,
     "local_model_modified": true,
@@ -2313,7 +2323,7 @@
       "P03 standalone robot Blend extraction and reopen validation",
       "P04 six-view Cycles CUDA renders generated; Blend not saved"
     ],
-    "next_execution_task": "P04 photo-to-render discrepancy matrix",
+    "next_execution_task": "A01 main outer shell assembly complete refinement and user acceptance",
     "preflight_required_checks": [
       "Compare photo 10 front to front render and map mismatches to exact Blender objects",
       "Compare photo 11 rear to rear render: door panels, seams, handles and hinges",
@@ -2323,7 +2333,10 @@
       "Add bottom view if underside/cable inspection requires it",
       "Do not modify geometry before discrepancy matrix is complete",
       "Then create R02 for one evidence-backed component group; preserve R01 and R18"
-    ]
+    ],
+    "prior_phase_plan_superseded": true,
+    "assembly_acceptance_gate": true,
+    "interior_modeling": false
   },
   "model_size_discrepancy": {
     "scope": "historical R21c full-scene record; not part of current robot-only work",
@@ -2341,8 +2354,8 @@
     "robot_collection_objects": 149,
     "existing_robot_glb": "D:/software/blender/projects/exports/T41_white_terminal_robot_r18.glb",
     "existing_robot_glb_sha256": "e5aaf8bbe8e31998e4b3ba14b3938af7b4aea44b3013ca203bed2d32e07c3e25",
-    "status": "p08_legacy_audit_complete; plan_v3_a01_pending",
-    "next_task": "A01: complete the robot's main external shell assembly from R04, including evidence review, required geometry/detail, final materials/textures, Cycles renders, installation-state review and explicit user acceptance. Do not start A02 until A01 is accepted.",
+    "status": "EXTERNAL_ASSEMBLY_WORKFLOW_V3_APPROVED_A01_PENDING",
+    "next_task": "A01 主体外壳总成：从R04开始，按用户原始照片完成主体外壳总成的外部几何与细节、最终材质/贴图、装配适配、实际Cycles高质量渲染和用户验收。用户明确认可A01前不得开始A02。机器人内部结构全部不做；旧P08任务已被新流程取代。",
     "excluded_scope": [
       "lane",
       "vehicle",
@@ -2352,9 +2365,22 @@
       "canopy",
       "full station",
       "driver-window interaction",
-      "lane overview"
+      "lane overview",
+      "robot_internal_frame",
+      "hidden_supports",
+      "internal_electronics",
+      "PCB",
+      "power_supply",
+      "controller",
+      "internal_wiring",
+      "card_reader_internal_mechanism",
+      "card_issuer_internal_mechanism",
+      "printer_internal_mechanism",
+      "internal_fans",
+      "internal_air_ducts",
+      "equipment_behind_service_doors"
     ],
-    "no_local_execution": true,
+    "no_local_execution": false,
     "source_dimensions_estimated_m": {
       "x": 0.906,
       "y": 0.992,
@@ -3135,6 +3161,44 @@
       "current_assembly_status": "PENDING",
       "old_P08_no_longer_next": true,
       "old_P09_superseded": true
+    },
+    "assembly_workflow": {
+      "version": "3.0",
+      "approved_by_user": true,
+      "scope": "external_only",
+      "interior_modeling": false,
+      "current_assembly": "A01_MAIN_OUTER_SHELL",
+      "accepted_assembly_count": 0,
+      "next_assembly_gate": "Explicit user visual approval of the complete current assembly",
+      "completion_requirements": [
+        "photo-evidenced exterior geometry and details",
+        "final materials and textures",
+        "fit with robot body and adjacent exterior parts",
+        "actual high-quality Cycles close-up render",
+        "actual installed-state Cycles render",
+        "technical inspection",
+        "explicit user acceptance"
+      ],
+      "assembly_order": [
+        "A01_MAIN_OUTER_SHELL",
+        "A02_FRONT_DISPLAY_AND_CONTROL_PANEL",
+        "A03_FRONT_EXTERNAL_FUNCTION_INTERFACES",
+        "A04_SERVICE_SIDE_ACCESS_DOOR",
+        "A05_MARKING_SIDE_FUNCTION_PANEL",
+        "A06_REAR_SHELL_AND_ACCESS_DOORS",
+        "A07_TOP_EXTERIOR",
+        "A08_BASE_AND_VISIBLE_EXTERNAL_CABLES"
+      ],
+      "legacy_tasks_superseded": [
+        "P08 broad rear/service-side audit",
+        "P09 top/base phase",
+        "P10 global geometry-only phase",
+        "P11 deferred global PBR phase",
+        "P12 separate studio phase",
+        "P13 later multiview phase"
+      ],
+      "current_model_is_baseline_only": true,
+      "no_assembly_accepted_under_v3": true
     }
   },
   "r21_phase16_scope_status": "SUPERSEDED_NOT_TO_BE_EXECUTED_DRIVER_EYE_LANE_DIAGNOSTIC",
@@ -3948,5 +4012,13 @@
     "user_acceptance": false,
     "physical_1_to_1_verified": false,
     "comparison_scope_note": "42 non-target entries from the R03 audit selection were compared; the selection includes side panels, doors, grilles and cable-related objects, not exclusively side-facing objects."
+  },
+  "robot_assembly_acceptance": {
+    "workflow_version": "3.0",
+    "accepted_assemblies": [],
+    "current_assembly": "A01_MAIN_OUTER_SHELL",
+    "current_assembly_status": "PENDING",
+    "user_acceptance_required_before_next": true,
+    "no_internal_modeling": true
   }
 }
