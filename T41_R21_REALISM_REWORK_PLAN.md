@@ -303,7 +303,7 @@ P04 照片—模型差异矩阵已完成。没有生成底视图：四张用户�
 
 - 从R03另存R04：D:/software/blender/projects/models/T41_white_terminal_standalone_r04_p07_reflector_ratio_fix.blend，5,362,578 bytes，SHA-256 7ddf1ea3b6033e2444d4d32762a57e57bc2ebfe06579b6a53fb704bf7ebf001a。
 - 修正脚本 scripts/T41_P07_reflector_length_correction_r04.py，commit 38227839e22ed964c97c106f04ab67f15f114884，Job d62ce2d10974，exit_code=0。
-- 独立验证脚本 scripts/T41_P07_verify_r04.py，commit 0f2039cccbb068e2511236d2c7ddfd2dad61b224，Job 3a1aa0022325，exit_code=0，PASS；重新打开R04核验反光条尺寸/位置、材质槽、R01/R02/R03哈希，并与R03审查报告比对42个非目标侧面对象，均无变化。
+- 独立验证脚本 scripts/T41_P07_verify_r04.py，commit 0f2039cccbb068e2511236d2c7ddfd2dad61b224，Job 3a1aa0022325，exit_code=0，PASS；重新打开R04核验反光条尺寸/位置、材质槽、R01/R02/R03哈希，并与R03审查报告比对42个非目标审查对象（审查集合包含侧面、门板、格栅及线缆等相关部件），均无变化。
 - R01/R02/R03均未覆盖，SHA-256保持原值。没有新渲染、没有材质或贴图修改，也没有付费资产。
 - 报告：reports/T41_P07_side_panel_marking_review_20261229.md/json；照片对照图保存在本地 D:/software/blender/projects/reports/T41_P07_photo13_reflector_ratio_comparison.jpg。
 - 用户验收和物理1:1实测仍未完成。
