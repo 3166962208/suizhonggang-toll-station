@@ -246,7 +246,8 @@
       "path": "D:/software/blender/projects/reports/T41_P07_verify_r04.json",
       "bytes": 1411,
       "sha256": "2f34f333cfc83a11207b5ca4d21f13089c6d05b5fee25b5b573182ff5d6b3923"
-    }
+    },
+    "comparison_scope_note": "42 non-target entries from the R03 audit selection were compared; the selection includes side panels, doors, grilles and cable-related objects, not exclusively side-facing objects."
   },
   "local_machine_report": {
     "path": "D:/software/blender/projects/reports/T41_P07_side_reflector_fix_r04.json",
