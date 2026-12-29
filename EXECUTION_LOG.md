@@ -773,3 +773,17 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 报告：reports/T41_P04_multiview_render_audit_20261229.md/json。
 - 新窗口提示词：handover/T41_ROBOT_ONLY_NEXT_SESSION_PROMPT_20261229.md。
 - **下一步唯一任务：P04完成照片—模型差异矩阵。矩阵完成前不修改几何。**
+
+
+## 2026-12-29 — T41 Robot-only P04 照片差异矩阵
+
+- 输入：`models/T41_white_terminal_standalone_r01.blend`，5,367,723 bytes，SHA-256 `2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076`。
+- P04 六视角渲染：正面、背面、服务侧、标识侧、三分之四、顶部；Cycles GPU/CUDA，768×1024，16 samples。六个原始 Job 均退出码0，文件SHA-256已复核。
+- 逐张对照用户原始照片10–13；照片文件及渲染文件的大小、SHA-256记录在 `reports/T41_P04_photo_discrepancy_matrix_20261229.md` 和同名JSON中。
+- 新增只读清点脚本 `scripts/T41_P04_robot_object_inventory_r01.py`，最终提交 `db398ff67fca5a633a60b4281b8f38f289e5f125`。Job `725ceb67af1b`，退出码0。集合150对象（含根Empty），149个设备部件：142 Mesh、6 Font、1 Curve；36种材质。清点报告本地路径 `D:/software/blender/projects/reports/T41_P04_robot_object_inventory_r01.json`，113,268 bytes，SHA-256 `ab910c6dc9931e40b90fedabc5de02752c71c027b7bfa1407827c33a927100c8`。
+- 对照结果：正面双屏/交互区、背面上下检修门、服务侧单扇门/蓝灯带、标识侧格栅/文字/箭头/线缆均有对应对象。唯一确认的几何差异是 `T41_R5_marking_red_reflector` 过短，当前Z向长度0.273m；照片比例估算约需0.50–0.60m，中心高度约Z=0.70m。
+- 服务侧门板偏灰、蓝色LED偏暗、标识侧面板/反光条颜色偏淡，列入后续PBR材质校准，不混入R02。
+- 未生成底视图：照片无设备底面证据，当前不需要；不添加未经照片证明的脚轮/支脚。
+- R01未修改；复核SHA-256仍为原值。用户验收与物理1:1验收均未通过。
+- 报告提交：Markdown `ddcd61a5b71336061cc556f891aee42f6d634126`；JSON `d779ad63ccb6b9d2ed1a116c9af90911ff057891`。
+- 下一任务：从R01另存R02，只调整红色反光条长度/垂直范围；保留R01。建模与标识侧近景渲染分开执行。
