@@ -1,0 +1,16 @@
+{
+  "model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+  "render": "D:\\software\\blender\\projects\\renders\\T41_r18_detail\\01_power_cable_detail_r18.png",
+  "bytes": 893264,
+  "sha256": "806b97ef384e6bcf2073342ef84dec39074774ed380d09d91be2949638019728",
+  "resolution": [
+    1200,
+    900
+  ],
+  "samples": 32,
+  "engine": "Cycles",
+  "device": "CUDA",
+  "gpu": "NVIDIA GeForce 940MX",
+  "denoiser": "OPENIMAGEDENOISE",
+  "render_only_temporary_ground_and_camera": true
+}
