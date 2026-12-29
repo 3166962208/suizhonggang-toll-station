@@ -1,0 +1,57 @@
+{
+  "batch": "T41_R21_PHASE3_CAMERA_V2_PREVIEW",
+  "date": "2026-12-29",
+  "source_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
+  "source_model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+  "source_model_modified": false,
+  "saved_blend": false,
+  "script": "scripts/T41_R21_phase3_lane05_camera_v2.py",
+  "script_commit": "442b4eab5bc376b679204ce890374209f1403d50",
+  "job": {
+    "id": "7d22ea44915d",
+    "exit_code": 0,
+    "elapsed_seconds": 30.17
+  },
+  "camera": {
+    "name": "T41_R21_LANE05_CAMERA_V2_TEMP",
+    "location_m": [
+      -0.5,
+      -16,
+      12
+    ],
+    "target_m": [
+      -4.1,
+      -7.2,
+      2.1
+    ],
+    "lens_mm": 35
+  },
+  "render": {
+    "path": "D:/software/blender/projects/renders/T41_R21/02_lane05_camera_v2.png",
+    "bytes": 1110150,
+    "sha256": "382036857c7e29f0ba7282934d65fb6c733720fdc72ae13125f73c33cf25afef",
+    "engine": "Cycles",
+    "resolution": [
+      1280,
+      720
+    ],
+    "samples": 8,
+    "device": "GPU",
+    "denoising": true
+  },
+  "isolation": {
+    "kept_objects": 286,
+    "temporarily_hidden_objects": 1306
+  },
+  "visual_review": {
+    "improvement": "Wider, elevated composition now shows the lane, vehicle and robot together and reduces the foreground column obstruction.",
+    "not_final": true,
+    "remaining_issues": [
+      "Camera is too high for a clear view of the driver-window interaction and robot operation panel.",
+      "Robot and vehicle occupy too little of the frame for detail acceptance.",
+      "Current materials/lighting still appear flat and stylized."
+    ],
+    "user_acceptance": false
+  },
+  "next": "R21 Phase 4: make a separate driver-side interaction close-up preview with a temporary camera that clearly shows the robot control face and vehicle_01 driver-side window together. Do not alter geometry/materials or save the Blend."
+}
