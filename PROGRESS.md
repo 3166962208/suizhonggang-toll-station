@@ -381,3 +381,18 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 ## 当前唯一下一任务
 
 执行 **T41 R21 Phase 7：创建R21单车道样板副本并优化目标车辆/收费亭材质与样板照明**。从R18另存新Blend，不覆盖R18。只为vehicle_01和island_04/island_05两侧收费亭复制材质并调整汽车漆、透射玻璃、金属饰件、橡胶和灯具；机器人现有PBR保持不动。设置样板专用的平衡日光/环境照明。暂不修改共享道路/雨棚材质，不触碰其他车道。完成后只渲染一次短时Cycles测试。
+
+
+## T41 R21 Phase 7：lane_05目标材质与样板照明更新（2026-12-29）
+
+- 从R18新建R21副本：D:/software/blender/projects/models/T41_lane05_prototype_r21.blend，7,026,338 bytes，SHA-256 de80baff26deff525e99bb023301e19da903172c2218ed6f1b9e232e37fd8f84。R18源文件未修改。
+- 完整场景保留1,593 objects、10条车道及全部道路/收费岛/收费亭/雨棚。
+- 仅vehicle_01复制12种材质；island_04/island_05复制19种材质。机器人PBR、其他车道材质、共享道路/雨棚材质均未修改。
+- 样板专用照明调整；Cycles GPU测试图 D:/software/blender/projects/renders/T41_R21/05_lane05_material_test.png，1280×720/8 samples，29.49秒，1,114,447 bytes，SHA-256 008c9b615101c55f2ea22edf1dc64e636810a011a90b2fd80b06520ba71e0723。
+- 当前总览镜头仍太高太远，主体细节不足；材质效果需要更近视角评估。此图不是最终成片。
+- 报告 reports/T41_R21_phase7_material_test.md/json。
+
+
+## 当前唯一下一任务
+
+执行 **T41 R21 Phase 8：低机位三分之四近景构图**。从已保存的R21样板副本加载，使用临时相机让机器人正面、vehicle_01驾驶员侧车窗及island_04/island_05两侧收费亭同框且主体足够大。只改临时相机，做一次短时Cycles预览；不改几何/材质、不覆盖R21模型。
