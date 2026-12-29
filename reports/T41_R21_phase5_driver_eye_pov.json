@@ -1,0 +1,48 @@
+{
+  "batch": "T41_R21_PHASE5_DRIVER_EYE_POV",
+  "date": "2026-12-29",
+  "source_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
+  "source_model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+  "source_model_modified": false,
+  "saved_blend": false,
+  "script": "scripts/T41_R21_phase5_driver_eye_pov.py",
+  "script_commit": "4746518acd4ec3bd52c266fa3c142b5216f4cb9c",
+  "job": {
+    "id": "f7b82212d4bf",
+    "exit_code": 0,
+    "elapsed_seconds": 31.96
+  },
+  "camera": {
+    "location_m": [
+      -3.2,
+      -7.2,
+      1.45
+    ],
+    "target_m": [
+      -4.65,
+      -7.25,
+      1.55
+    ],
+    "lens_mm": 18
+  },
+  "render": {
+    "path": "D:/software/blender/projects/renders/T41_R21/04_lane05_driver_eye_pov.png",
+    "bytes": 181241,
+    "sha256": "d3b26f3999d0a66f2dc8c76cbb12d7a68ba4369904b14abe66193fe33a7a0605",
+    "engine": "Cycles",
+    "resolution": [
+      1024,
+      768
+    ],
+    "samples": 8,
+    "device": "GPU",
+    "denoising": true
+  },
+  "visual_review": {
+    "result": "Black/fully occluded image.",
+    "likely_cause": "Camera placed inside vehicle_01 geometry; vehicle body/window assembly blocks the view.",
+    "useful_for_acceptance": false,
+    "source_model_modified": false
+  },
+  "next": "R21 Phase 6: read-only PBR material and lighting audit for lane_05 only (white robot, vehicle_01, island_04/island_05 booths, road surface, curb and canopy). Identify concrete shader/light causes of the flat gray preview and list evidence-based adjustments. Do not modify or render in this task."
+}
