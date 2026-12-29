@@ -107,7 +107,7 @@ X/Y 位置、宽度、厚度和材质槽不变。没有修改侧板、格栅、�
 - GitHub commit：`0f2039cccbb068e2511236d2c7ddfd2dad61b224`
 - 本地 SHA-256：`7f2aef32e2e5e12ef895818aa0354a8c0547b03d690fdb1d1e904cc1eba63c0b`
 - 独立 Blender Job：`3a1aa0022325`，退出码0，状态 **PASS**。
-- 重新打开 R04 后核对反光条尺寸、中心位置、材质槽、R01/R02/R03 基线 SHA；与 R03 侧面审查报告比对42个非目标侧面对象，几何和材质均无变化。
+- 重新打开 R04 后核对反光条尺寸、中心位置、材质槽、R01/R02/R03 基线 SHA；与 R03 审查报告比对42个非目标审查对象（审查集合包含侧面、门板、格栅及线缆等相关部件），几何和材质均无变化。
 - 验证报告：`D:/software/blender/projects/reports/T41_P07_verify_r04.json`，1,411 bytes，SHA-256 `2f34f333cfc83a11207b5ca4d21f13089c6d05b5fee25b5b573182ff5d6b3923`。
 
 ## 6. 本轮边界
