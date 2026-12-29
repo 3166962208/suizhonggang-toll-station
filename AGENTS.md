@@ -1,10 +1,18 @@
 # AI 接管规范（当前有效）
 本仓库是绥中港收费站三维建模的唯一项目管理、需求、设计、脚本和进度来源。2026-12-28 起，执行环境由 Muse 切换为用户本地 Windows Blender，Muse 暂停。
 ## 新窗口接管
-1. 先读本文件、PROGRESS.md、shared/state.json；随后按任务查阅 REQUIREMENTS.md、DESIGN.md、assets/references/manifest.json。历史细节才查 EXECUTION_LOG.md 和 shared/outbox_to_xiaoba/，不要每次通读全部历史。
+1. 先读本文件、PROGRESS.md、shared/state.json、SHORT_TASK_EXECUTION_POLICY.md 和 shared/PROTOCOL.md；随后只按当前任务查阅 REQUIREMENTS.md、DESIGN.md、assets/references/manifest.json。历史细节才查 EXECUTION_LOG.md 和 shared/outbox_to_xiaoba/，不要每次通读全部历史。
 2. 使用 GitHub 连接器读取和写入本仓库；使用已获用户授权的 Workstation MCP ping 检查本地连接。MCP 不可用则如实报告，禁止擅自改用其他电脑或 Muse。
 3. 检查 PROGRESS.md 指定的本地模型是否存在、SHA-256 是否一致，确认 Blender 版本和当前批次。不得假定 GitHub 存有 Blend 二进制。
 4. 优先执行唯一当前任务；如状态不一致，核对真实文件/执行报告，不凭空标记完成。用户最新明确要求优先。
+5. 强制采用短任务：一个 MCP Job 只做一个阶段，单个 Job 目标运行时间约 60 秒以内，同一时间只运行一个重型 Blender Job；连接中断先查原 Job 和输出文件，不得直接重跑。详细规则以 SHORT_TASK_EXECUTION_POLICY.md 为准。
+## 短任务执行规范
+- 一个任务只交付一个明确结果；建模、渲染、导出、验证、打包和 GitHub 同步分开执行，不把完整流水线塞进一个 Job。
+- 每个阶段结束立即核验退出码、产物、哈希并同步断点；完成当前阶段后再决定下一阶段，不自动连续执行整个大目标。
+- 连接中断后先查 Job 状态和目标文件，确认失败且产物缺失/损坏后才重跑。
+- 新对话只读取接管入口和当前任务所需文件，不通读全部历史。
+- 完整规范见 [SHORT_TASK_EXECUTION_POLICY.md](SHORT_TASK_EXECUTION_POLICY.md)。
+
 ## 环境及文件
 - Blender: D:/software/blender/blender.exe，实测 5.3.1。
 - 本地成果根目录: D:/software/blender/projects/。现有基线直接位于该目录；后续成果可按 models、renders、exports、web 分类，不移动或覆盖基线。
