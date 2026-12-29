@@ -806,3 +806,15 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - Workstation Job `de2ac711223f`，exit_code=0；Test-Path/Get-Item/Get-FileHash 确认文件存在，5,367,733 bytes，SHA-256 `7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c`。
 - 此检查只验证文件存在、大小与哈希，**不等同于 Blender 独立重开验证**；没有运行 Blender，也没有渲染。
 - 下一步唯一任务：独立重开 R02，检查149个设备部件、目标反光条尺寸/中心位置、非目标对象相对R01未变化以及R01哈希不变。不得重建或覆盖R02/R01。
+
+
+## 2026-12-29 — T41 R02 标识侧红色反光条几何修正
+
+- 发现本地已有 `T41_white_terminal_standalone_r02.blend`，未覆盖。只读审计 Job `c9fb5322b63d` 退出码0：该文件仅147个设备部件，且 `T41_R5_marking_red_reflector` 仍为0.273m，不适用于本轮。
+- 从R01另存新文件 `T41_white_terminal_standalone_r02_reflector_fix.blend`，保留R01和原有R02候选。
+- 建模脚本 `scripts/T41_R02_extend_marking_reflector.py`，commit `71406b28e2b6ea2c073c680496aff0c844fbc64e`；Job `3a60b71874df` 退出码0。
+- 仅修改 `T41_R5_marking_red_reflector`：Z向长度0.273m→0.550m，中心Z=0.700m；X/Y尺寸、横向位置、材质不变。输出5,367,733 bytes，SHA-256 `7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c`。
+- 独立验证脚本 `scripts/T41_R02_reflector_fix_verify.py`，commit `aac222b4ace2f3c3381d895e1ffc65971fb3cd51`；Job `1f2de93ea9a5` 退出码0。重开Blend成功，149个设备部件完整；逐对象对照R01清点报告，非目标对象全部一致；R01哈希不变。
+- 本轮未渲染，未进行材质调整，用户验收和物理1:1实测仍未完成。
+- 报告：`reports/T41_R02_reflector_fix_report_20261229.md` 和同名JSON。
+- 下一任务：从已验证R02执行一次标识侧近景 Cycles/CUDA 渲染，检查反光条端点及与竖排文字/箭头的相对关系；单独Job，不修改Blend。
