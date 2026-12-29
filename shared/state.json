@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_R21_phase3_lane05_camera_v2",
-  "last_completed_batch": "T41_R21_phase3_lane05_camera_v2",
-  "status": "R21_PHASE3_CAMERA_OVERVIEW_IMPROVED_INTERACTION_VIEW_PENDING",
+  "current_batch": "T41_R21_phase4_driver_interaction_preview",
+  "last_completed_batch": "T41_R21_phase4_driver_interaction_preview",
+  "status": "R21_PHASE4_ROBOT_FRONT_VISIBLE_DRIVER_WINDOW_NOT_CLEAR",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
   "model_size_bytes": 6997616,
   "model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "T41 R21 Phase 4: create a separate driver-side interaction close-up preview using a temporary camera that clearly shows the white robot operation face and vehicle_01 driver-side window together. Verify relative position and sightline. Camera-only change; do not alter geometry/materials or save the Blend. Render one short low-sample Cycles preview.",
+  "next_action": "T41 R21 Phase 5: create a temporary camera near vehicle_01's driver-eye/side-window position, looking toward the robot operation panel, to verify the driver's sightline and face-to-window alignment. Camera-only; no geometry/material changes and no Blend save. Render one short Cycles preview.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -1935,7 +1935,7 @@
     ],
     "approval_status": "NOT_YET_PRESENTED",
     "full_site_replication_authorized": false,
-    "current_phase": "R21 Phase 4 driver interaction close-up",
+    "current_phase": "R21 Phase 5 driver-eye view",
     "deferred_work": "R20 Phase 2 toll-island audit deferred until the single-lane prototype reaches user review.",
     "target_lane_id": "lane_05",
     "vehicle": "vehicle_01",
@@ -2005,6 +2005,17 @@
     "lens_mm": 35,
     "elapsed_seconds": 30.17,
     "visual_review": "Wider elevated overview improved lane/vehicle/robot framing and reduced column occlusion, but too high for driver-window interaction and subjects too small. Not final.",
+    "source_model_modified": false
+  },
+  "r21_phase4": {
+    "complete": true,
+    "job_id": "51a6583c5e82",
+    "exit_code": 0,
+    "render": "D:/software/blender/projects/renders/T41_R21/03_lane05_driver_interaction_preview.png",
+    "render_bytes": 1158781,
+    "render_sha256": "23685cf9977fcc3d39b665ae204d5e169770a7e1dc5901e5bc61ccaef0416031",
+    "elapsed_seconds": 32.11,
+    "visual_review": "Robot operation face is clear, but driver-side window relationship is cropped/not demonstrated. Not accepted.",
     "source_model_modified": false
   }
 }
