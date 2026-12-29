@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_R21_phase1_single_lane_audit",
-  "last_completed_batch": "T41_R21_phase1_single_lane_audit",
-  "status": "R21_PHASE1_COMPLETE_TARGET_LANE_IDENTIFIED",
+  "current_batch": "T41_R21_phase2_lane05_cycles_preview",
+  "last_completed_batch": "T41_R21_phase2_lane05_cycles_preview",
+  "status": "R21_PHASE2_PREVIEW_REVIEWED_CAMERA_NOT_ACCEPTED",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
   "model_size_bytes": 6997616,
   "model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "T41 R21 Phase 2: create a short, non-destructive Cycles preview of lane_05 using T41_R11_CAMERA_TARGET_LANE. Check robot-to-driver-window interaction, vehicle_01, booths on island_04/island_05, markings and canopy composition. Temporarily isolate non-target lane/vehicle objects only for rendering; do not delete objects or save/overwrite the R18 source model. Inspect the actual preview before deciding changes.",
+  "next_action": "T41 R21 Phase 3: iterate only the temporary camera position, lens and framing for lane_05. Clearly show the white robot front, vehicle_01 driver-side window, both adjacent islands/booths and a useful canopy slice; avoid vehicle occlusion of the interaction area and foreground column blockage. Render one short low-sample Cycles preview. Do not modify geometry/materials or save the Blend.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -1935,7 +1935,7 @@
     ],
     "approval_status": "NOT_YET_PRESENTED",
     "full_site_replication_authorized": false,
-    "current_phase": "R21 Phase 2 preview",
+    "current_phase": "R21 Phase 3 camera composition iteration",
     "deferred_work": "R20 Phase 2 toll-island audit deferred until the single-lane prototype reaches user review.",
     "target_lane_id": "lane_05",
     "vehicle": "vehicle_01",
@@ -1962,6 +1962,27 @@
     "report_md": "reports/T41_R21_phase1_single_lane_audit.md",
     "report_json": "reports/T41_R21_phase1_single_lane_audit.json",
     "local_report_sha256": "ddb88f3a4d1428620645e240095d7fc25ae6a2db7a55eef7c378896289c41a3c",
+    "source_model_modified": false
+  },
+  "r21_phase2": {
+    "complete": true,
+    "job_id": "1b2b4cc322d6",
+    "exit_code": 0,
+    "elapsed_seconds": 57.87,
+    "source_model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+    "render": "D:/software/blender/projects/renders/T41_R21/01_lane05_cycles_preview.png",
+    "render_bytes": 1110110,
+    "render_sha256": "105d7188fc30704fa388af419c4106e9cf9030044719d9c7bc673bbf3eaf666e",
+    "camera": "T41_R11_CAMERA_TARGET_LANE",
+    "settings": {
+      "resolution": "1280x720",
+      "samples": 16,
+      "device": "GPU",
+      "denoising": true
+    },
+    "kept_objects": 286,
+    "temporarily_hidden_objects": 1306,
+    "visual_review": "Camera not accepted: car obscures robot/driver interaction, foreground canopy column blocks frame, materials/lighting appear flat and gray. Preview only; not user acceptance.",
     "source_model_modified": false
   }
 }
