@@ -576,3 +576,13 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 视觉检查：lane_05、vehicle_01、机器人同框，柱体遮挡改善；俯视角过高，司机窗口交互不清楚，主体偏小；材质/灯光仍偏平。非最终图。
 - 报告 reports/T41_R21_phase3_lane05_camera_v2.md/json。源R18未修改。
 - 下一任务 R21 Phase 4：司机侧交互近景相机预览。
+
+
+## 2026-12-29 T41 R21 Phase 4：司机侧交互近景预览
+
+- 脚本 scripts/T41_R21_phase4_driver_interaction_preview.py，commit ea4fca3ba3dd8033c682473ccf6bf4499fce0aaf。
+- Job 51a6583c5e82，退出码0，32.11秒；Cycles GPU 1280×720 / 8 samples。
+- PNG D:/software/blender/projects/renders/T41_R21/03_lane05_driver_interaction_preview.png，1,158,781 bytes，SHA-256 23685cf9977fcc3d39b665ae204d5e169770a7e1dc5901e5bc61ccaef0416031。
+- 机器人操作面清楚，但驾驶员侧车窗与操作面关系没有清楚呈现；此图不作为交互验收。
+- 报告 reports/T41_R21_phase4_driver_interaction_preview.md/json；R18源模型未修改。
+- 下一任务 R21 Phase 5：驾驶员眼点/侧窗视角预览。
