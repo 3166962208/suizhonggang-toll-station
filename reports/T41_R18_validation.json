@@ -1,0 +1,110 @@
+{
+  "batch": "T41_R18_POWER_CABLE_DETAIL",
+  "date": "2026-12-29",
+  "source_model": {
+    "path": "models/T41_white_terminal_detail_r16.blend",
+    "sha256": "ff062ee81c0be464d23c11dedce13785fdb7b501091f2a959855eedab0525f28",
+    "unchanged": true
+  },
+  "model": {
+    "path": "models/T41_white_terminal_detail_r18.blend",
+    "bytes": 6997616,
+    "sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+    "robot_objects": 149,
+    "new_objects": [
+      "T41_R18_power_cable_loop",
+      "T41_R18_power_cable_grommet_01",
+      "T41_R18_power_cable_grommet_02"
+    ],
+    "other_scene_objects_unchanged": true
+  },
+  "reference_evidence": {
+    "photos": [
+      "12_white_terminal_side_door.webp",
+      "13_white_terminal_side_marking.jpg"
+    ],
+    "visible_cable_loop": true,
+    "visible_casters_or_wheels": false,
+    "visible_independent_leveling_feet": false
+  },
+  "geometry": {
+    "cable_diameter_m": 0.015,
+    "grommet_diameter_m": 0.038,
+    "dimensions_photo_estimated": true
+  },
+  "render": {
+    "path": "renders/T41_r18_detail/01_power_cable_detail_r18.png",
+    "bytes": 893264,
+    "sha256": "806b97ef384e6bcf2073342ef84dec39074774ed380d09d91be2949638019728",
+    "resolution": [
+      1200,
+      900
+    ],
+    "samples": 32,
+    "engine": "Cycles",
+    "device": "CUDA",
+    "gpu": "NVIDIA GeForce 940MX",
+    "denoiser": "OPENIMAGEDENOISE",
+    "elapsed_seconds": 72
+  },
+  "glb": {
+    "full_station": {
+      "path": "exports/T41_suizhonggang_full_station_r18.glb",
+      "bytes": 16215168,
+      "sha256": "c3f2f4c6e82882d5b669f2077505799ebfa114ae40efcfd6674dee36f394bd70",
+      "nodes": 1579,
+      "meshes": 935,
+      "materials": 372,
+      "textures": 27,
+      "images": 25,
+      "normal_textures": 0,
+      "tangent_attributes": 0,
+      "cameras": 0,
+      "lights": 0
+    },
+    "robot": {
+      "path": "exports/T41_white_terminal_robot_r18.glb",
+      "bytes": 5584592,
+      "sha256": "e5aaf8bbe8e31998e4b3ba14b3938af7b4aea44b3013ca203bed2d32e07c3e25",
+      "nodes": 149,
+      "meshes": 149,
+      "materials": 36,
+      "textures": 15,
+      "images": 14,
+      "normal_textures": 0,
+      "tangent_attributes": 0,
+      "cameras": 0,
+      "lights": 0
+    }
+  },
+  "reimport_validation": {
+    "blender_version": "5.3.1",
+    "full_station": {
+      "objects": 1579,
+      "mesh_objects": 935
+    },
+    "robot": {
+      "objects": 149,
+      "mesh_objects": 149
+    },
+    "power_cable_objects_present": 3,
+    "passed": true
+  },
+  "viewer": {
+    "path": "deliverables/T41_R18_viewer.html",
+    "bytes": 6398,
+    "sha256": "63747ac96b9757f49c8f63f261d027d2e7ed483d067a04030a91ecd99c0f3dab",
+    "http_200": true,
+    "full_glb_http_200": true,
+    "robot_glb_http_200": true,
+    "cable_render_http_200": true,
+    "browser_screenshot": {
+      "path": "deliverables/T41_R18_browser_robot.png",
+      "bytes": 139282,
+      "sha256": "c72a3b9571615a702f1e8a28444c124e927558ab96149b9f324e9e9b69c43afb"
+    }
+  },
+  "physical_1to1_accepted": false,
+  "paid_assets_introduced": false,
+  "next_action": "R19: continue photo-based visible-detail audit of robot rear/service side, one discrete detail per task. Preserve R14/R16 and R18; do not add unverified wheels or supports."
+}
