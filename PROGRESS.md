@@ -673,3 +673,15 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - R02哈希未变；未保存Blend、未改几何或材质。小字/二维码清晰度和材料外观留后续处理。
 - 报告：`reports/T41_P06B_card_etc_qr_review_20261229.md/json`；机器报告SHA-256 `58257268999e27980406600239f9568c6f2f41ab066a7ea547310302c0b0fc7b`。
 - **下一任务唯一为P06-C：正面摄像头、品牌标识、扬声器和通风孔审查。**
+
+
+## 2026-12-29 T41 P06-C 中断检查点
+
+- P06-C 三张近景渲染完成：品牌/扬声器条带、摄像头微距、扬声器微距；Job `544a410ac9f7`退出码0，Cycles GPU，NVIDIA GeForce 940MX，总耗时92.38秒。
+- 三张图路径：`renders/T41_robot_only_p06/front_brand_speaker_strip_r02.png`（885,681 bytes，SHA-256 `3880836b4113c12ef31de49238341ad758b36430a9bbbed6b644e268bb1fea1b`）；`front_camera_macro_r02.png`（545,780 bytes，SHA-256 `33ab3cb990bcd1b188343f07db27702ff5bc2383ef4200aae91044394ef3a755`）；`front_speaker_macro_r02.png`（584,787 bytes，SHA-256 `c80ea95e0ac8d660bb6144768d9790529d56acbcd158eddf89cbd5212e0b5e50`）。
+- 机器报告 `D:/software/blender/projects/reports/T41_P06C_front_camera_brand_speaker_r02.json`，7,530 bytes，SHA-256 `c0375342f0696c0928af134ff349c4c71149821044f732832588cb0f71057663`。
+- 摄像头三层镜头/装饰圈、品牌贴花/图形/文字、上下扬声器网格、上下chevron网格均有对象。每个扬声器网格672 vertices/56 polygons；每个chevron网格288 vertices/216 polygons。拓扑连通组件数尚未检查。
+- 照片10放大局部约有三排、每排七个箭头形开口（约21个），待与模型拓扑核验。
+- 已建立 `scripts/T41_P06C_vent_geometry_inspect.py`，但未复制到工作站、未执行。**P06-C仅渲染完成，不能标记审查完成。**
+- R02哈希前后不变；未保存Blend、未改几何/材质。详细检查点见 `reports/T41_P06C_interruption_checkpoint_20261229.md/json`。
+- **恢复后的唯一第一步：执行只读拓扑审查，再完成照片10对照。**
