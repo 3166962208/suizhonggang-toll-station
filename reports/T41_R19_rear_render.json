@@ -1,0 +1,14 @@
+{
+  "model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+  "render": "D:\\software\\blender\\projects\\renders\\T41_r19_audit\\01_robot_rear_compare.png",
+  "bytes": 907029,
+  "sha256": "ae837e7d40b359d8c410f5be5bfae0dba025a982dfb554f35538188b90b0a6fd",
+  "resolution": [
+    900,
+    1200
+  ],
+  "samples": 16,
+  "engine": "Cycles",
+  "device": "CUDA",
+  "denoiser": "OPENIMAGEDENOISE"
+}
