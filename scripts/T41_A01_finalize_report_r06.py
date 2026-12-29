@@ -80,6 +80,16 @@ for item in RENDERS:
     })
     render_records.append(record)
 
+r06_report["status"] = "PASS_A01_R06_STUDIO_MODEL_RENDERED_PENDING_USER_ACCEPTANCE"
+r06_report["render_views"] = render_records
+r06_report["acceptance"] = {
+    "user_visual_acceptance": False,
+    "physical_1_to_1_verified": False,
+    "A02_started": False,
+}
+with open(R06_REPORT, "w", encoding="utf-8") as handle:
+    json.dump(r06_report, handle, ensure_ascii=False, indent=2)
+
 report = {
     "workflow_version": "3.0",
     "assembly": "A01_MAIN_OUTER_SHELL",
