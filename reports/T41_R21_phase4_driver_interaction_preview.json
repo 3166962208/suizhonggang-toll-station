@@ -1,0 +1,54 @@
+{
+  "batch": "T41_R21_PHASE4_DRIVER_INTERACTION_PREVIEW",
+  "date": "2026-12-29",
+  "source_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
+  "source_model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+  "source_model_modified": false,
+  "saved_blend": false,
+  "script": "scripts/T41_R21_phase4_driver_interaction_preview.py",
+  "script_commit": "ea4fca3ba3dd8033c682473ccf6bf4499fce0aaf",
+  "job": {
+    "id": "51a6583c5e82",
+    "exit_code": 0,
+    "elapsed_seconds": 32.11
+  },
+  "camera": {
+    "name": "T41_R21_LANE05_DRIVER_CAMERA_TEMP",
+    "location_m": [
+      -2.2,
+      -10.5,
+      4.5
+    ],
+    "target_m": [
+      -4.5,
+      -7.25,
+      1.5
+    ],
+    "lens_mm": 50
+  },
+  "render": {
+    "path": "D:/software/blender/projects/renders/T41_R21/03_lane05_driver_interaction_preview.png",
+    "bytes": 1158781,
+    "sha256": "23685cf9977fcc3d39b665ae204d5e169770a7e1dc5901e5bc61ccaef0416031",
+    "engine": "Cycles",
+    "resolution": [
+      1280,
+      720
+    ],
+    "samples": 8,
+    "device": "GPU",
+    "denoising": true
+  },
+  "isolation": {
+    "kept_objects": 286,
+    "temporarily_hidden_objects": 1306
+  },
+  "visual_review": {
+    "robot_front_visible": true,
+    "driver_window_clear": false,
+    "finding": "The robot operation face is large and readable, but the vehicle body/window is cropped into the right foreground; the actual driver-window-to-panel relationship is not clearly demonstrated.",
+    "not_final": true,
+    "user_acceptance": false
+  },
+  "next": "R21 Phase 5: test a temporary driver-eye/side-window camera from the vehicle_01 driver position, looking through the driver-side window toward the robot operation panel. Keep geometry/materials unchanged; render a short preview only."
+}
