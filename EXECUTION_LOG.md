@@ -519,3 +519,15 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 中部可见矩形板块/铺装网格。尚不能确定两块道路面实际多边形是否共面重叠；需只读检查 polygon footprint。
 - 临时对象颜色仅用于诊断图，未修改材质或保存模型。报告 reports/T41_R20_phase1C_lane_road_colorcheck.md/json。
 - 下一任务 R20 Phase 1D：只读核对两块 road surface、伸缩缝及25块 slab 的真实多边形轮廓和世界坐标，不修改、不渲染、不导出。
+
+
+## 2026-12-29 T41 R20 Phase 1D：道路多边形与共面重叠核验
+
+- 脚本：scripts/T41_R20_phase1D_road_polygon_audit.py，commit 438de54eac0fa0afc413eec39f3c952c779aed28。
+- Job：8bfc7f0a08a8，退出码0；只读检查30个对象，0组共面多边形重叠，0个三角化失败面。
+- road_surface_17：6面，Z=0.005，XY面积3564m²；road_surface_19：8面，Z=0.005，XY面积5292m²。两者包围盒交叠，但多边形实际相交面积为0。
+- 25块 road slab 均位于 Z=0.014，未检测到共面多边形重叠；joint/edge line/centerline 分别位于 Z=0.021/0.022/0.028。
+- 本地报告：D:/software/blender/projects/reports/T41_R20_phase1D_road_polygon_audit.json，15,691 bytes，SHA-256 5dbcd7942d213d6dce24d219d16edf392edef95638e956b45ea57011c2eafec4。
+- GitHub报告：reports/T41_R20_phase1D_road_polygon_audit.md/json。
+- R20 Phase 1 车道/道路审计完成：10组车道存在，顶视图可辨认5箭头车道+5 chevron车道；9条内部虚线；道路面与板块没有共面重叠证据。未修改R18模型。
+- 下一任务 R20 Phase 2：只读审计9个收费岛，不同时检查收费亭/雨棚，不做无证据修改。
