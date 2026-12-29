@@ -19,8 +19,22 @@ T01-T37：参考准备、单车道及收费亭、车辆、收费设备精细化�
 - 2026-12-28 用户查看V01正面及车道近景，明确反馈像动画片、不写实。AI已检查用户发来的两张实际渲染图：车辆及设备几何过于方正简化、玻璃与漆面缺少真实光学表现，路面/立柱/棚顶缺少可信尺度纹理和细节，照明背景为空旷灰色、场景边界突兀，整站缺少其他车道设备与站名/檐口等标识。8采样仅是预览条件，增加采样不能解决资产质量问题。V01渲染生成通过，视觉验收不通过。保留原始基线，不直接将低质量设备复制到其他车道。
 ## 当前唯一下一任务
 
-执行 R20 Phase 1D：只读检查两块 road surface、伸缩缝及25块 road slab 的真实多边形轮廓和世界坐标，判断顶视图中部矩形接缝是否为预期铺装分区，是否存在实际共面重叠。只读取几何，不修改模型、不渲染、不导出。
+执行 R20 Phase 2：**只读审计9个收费岛**，检查岛体数量、相对位置、宽度/长度、路缘、黑黄警示条及岛头收口。只审计收费岛，不同时审计收费亭或雨棚；不因对象数量或估算尺寸直接修改。只有找到照片/结构证据明确的缺口，才单独规划后续建模任务。
 
+## T41 R20 Phase 1：车道与道路审计完成（2026-12-29）
+
+- 只读检查 R18 源模型，SHA-256 \`e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d\`；模型未修改。
+- 场景1,592 objects / 928 meshes；10组 lane_01 至 lane_10。
+- 车道顶视诊断图可辨认5条箭头车道、5条 speed-chevron 车道、9条内部虚线和一条纵向黄色中心线；中部收费广场比两端接线道路更宽并渐变收口。
+- 道路命名对象33个：2个road surface、1个edge line、1个joint、25个slab、1个centerline、1个highway dash、1个guardrail、1个guardpost。
+- 对30个道路面/板块/伸缩缝/中心线/边缘线对象进行世界坐标多边形核验：0组共面重叠，0个三角化失败。两块道路面虽包围盒相交，但实际多边形没有检测到交叠；不据此误判为Z-fighting。
+- 无明确证据支持修改车道或道路几何，本阶段没有创建新Blend。
+- 报告：reports/T41_R20_phase1_lane_road_inventory.md、T41_R20_phase1B_lane_road_preview.md、T41_R20_phase1C_lane_road_colorcheck.md、T41_R20_phase1D_road_polygon_audit.md；结构化结果均有对应JSON。
+- 检查图：D:/software/blender/projects/renders/T41_r20_audit/01_lane_road_topdown.png、02_lane_road_colorcheck.png。
+- 物理1:1未验收。
+
+
+## 强制执行方式
 ## 强制执行方式
 
 后续所有工作按 [SHORT_TASK_EXECUTION_POLICY.md](SHORT_TASK_EXECUTION_POLICY.md) 执行：一个 MCP Job 只做一个阶段；单 Job 目标约60秒；同一时间只运行一个重型 Blender Job；建模、渲染、导出、验证、打包和同步分开；连接中断先查原 Job 和产物，确认失败后才重跑。新对话仅读取接管入口和当前任务相关材料，不重复通读历史。
