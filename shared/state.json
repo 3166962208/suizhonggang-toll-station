@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_ROBOT_ONLY_P04_DISCREPANCY_MATRIX_COMPLETE",
+  "current_batch": "T41_ROBOT_ONLY_R02_REFLECTOR_FIX_BUILT",
   "last_completed_batch": "T41_ROBOT_ONLY_P04_DISCREPANCY_MATRIX_COMPLETE",
-  "status": "R02_EXISTING_CANDIDATE_REJECTED_NEW_OUTPUT_PENDING",
+  "status": "R02_BUILD_SAVED_VERIFICATION_PENDING",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend",
   "model_size_bytes": 5367723,
   "model_sha256": "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "The pre-existing T41_white_terminal_standalone_r02.blend is not suitable: it contains only 147 asset parts (R01 has 149) and the reflector remains 0.273m. Do not overwrite or reuse it. Create a separate T41_white_terminal_standalone_r02_reflector_fix.blend from R01, changing only T41_R5_marking_red_reflector; preserve both R01 and the existing R02.",
+  "next_action": "Independently reopen T41_white_terminal_standalone_r02_reflector_fix.blend; verify SHA-256, 149 asset parts, target reflector dimensions 0.036×0.008×0.55m centered at Z=0.70m, all non-target objects unchanged against the R01 inventory, and R01 hash unchanged. Do not render in this verification job.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -30,7 +30,7 @@
   },
   "note": "Current summary: PROGRESS.md. Geometry: DESIGN.md. Requirements: REQUIREMENTS.md. History: EXECUTION_LOG.md and prior Git revisions. No local project document synchronization. A/B direction not established; canopy end asymmetry and rear walkway pending; T39 equipment integration not completed.",
   "current_script": "D:/software/blender/projects/scripts/T41_P04_robot_object_inventory_r01.py",
-  "local_job_id": "P04 read-only inventory Job 725ceb67af1b (exit_code=0); original six render Jobs remain completed",
+  "local_job_id": "R02 build Job 3a60b71874df (exit_code=0); independent reopen verification pending",
   "local_render_result": {
     "status": "six_views_rendered_and_compared",
     "render_directory": "D:/software/blender/projects/renders/T41_robot_only",
@@ -2670,9 +2670,16 @@
     "planned_path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
     "source_path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend",
     "source_sha256": "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076",
+    "output_bytes": 5367733,
+    "output_sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+    "build_job_id": "3a60b71874df",
+    "script": "scripts/T41_R02_extend_marking_reflector.py",
+    "script_commit": "71406b28e2b6ea2c073c680496aff0c844fbc64e",
+    "script_sha256": "4ac0191791be9e96d42b3d0d92576c352f175e94ab42d0d1a19c7e9498ea15c1",
     "target_object": "T41_R5_marking_red_reflector",
-    "target_length_m": 0.55,
-    "target_center_z_m": 0.7,
-    "status": "not_started"
+    "target_length_after_m": 0.55,
+    "target_center_z_after_m": 0.7,
+    "non_target_objects_unchanged_reported_by_build_script": true,
+    "status": "built_verification_pending"
   }
 }
