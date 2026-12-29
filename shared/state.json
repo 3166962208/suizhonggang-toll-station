@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_white_terminal_detail_r16",
-  "last_completed_batch": "T41_white_terminal_detail_r16",
-  "status": "T41_R16_front_speaker_grille_detail_and_delivery_validated",
+  "current_batch": "T41_R17_material_texture_glb_export",
+  "last_completed_batch": "T41_R17_material_texture_glb_export",
+  "status": "T41_R17_material_audit_glb_reimport_browser_and_delivery_validated",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r16.blend",
   "model_size_bytes": 6995207,
   "model_sha256": "ff062ee81c0be464d23c11dedce13785fdb7b501091f2a959855eedab0525f28",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "Run R17 GLB PBR material/texture binding audit from R16: inspect materials with multiple image-node warnings (screen UI, brand decal, QR code and labels), verify Principled BSDF Base Color/Alpha/Normal connections and Blender/browser appearance, remove redundant image nodes, and resolve non-fatal tangent warnings without changing the accepted appearance. Preserve R14 and R16 as independent rollback baselines. Physical 1:1 remains pending manufacturer drawings or site measurements.",
+  "next_action": "R18: continue photo-based white terminal visible-detail review in isolated batches. One clearly defined detail gap per task; separate audit, modeling, render, export, browser validation and packaging. Preserve all lanes, roads, islands, booths and canopy. Physical 1:1 remains pending manufacturer drawings or site measurements.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -30,8 +30,8 @@
   },
   "note": "Current summary: PROGRESS.md. Geometry: DESIGN.md. Requirements: REQUIREMENTS.md. History: EXECUTION_LOG.md and prior Git revisions. No local project document synchronization. A/B direction not established; canopy end asymmetry and rear walkway pending; T39 equipment integration not completed.",
   "current_script": {
-    "path": "scripts/T41_white_terminal_detail_r16.py",
-    "commit": "6fa43152108bb7e434602c64beb58251ed680b1e"
+    "path": "scripts/T41_R17_material_audit.py",
+    "commit": "e481b6d405ea2bab72c7d9eca43c0e7a5aa15a20"
   },
   "local_job_id": "bc73cc53e6f0",
   "local_render_result": {
@@ -1152,13 +1152,15 @@
     "note": "R14 renders and both browser modes were generated and checked; no user acceptance has yet been recorded. Do not mark photorealism or physical 1:1 as accepted."
   },
   "handoff_20261229": {
-    "current_verified_checkpoint": "R16 added two front speaker/vent perforation arrays (112 holes), exported full-station and robot GLBs, validated reimport and browser viewer, and produced a 25-file ZIP with 24 passing checksums; R14 remains unchanged.",
-    "next_batch": "R17 GLB PBR texture binding and tangent compatibility audit",
+    "current_verified_checkpoint": "R17 material graph audit, tangent warning analysis, full station/robot GLB reimport, Chrome robot viewer and 41-file delivery package all validated. R16 source Blend unchanged.",
+    "next_batch": "R18 photo-based white robot detail gap review; one visible gap per short isolated task.",
     "binary_delivery": "D:/software/blender/projects/delivery/T41_R14_delivery.zip",
     "binary_sha256": "94e5e0b6fdde10f2c50aa63ee7544ecd7829541af49ef1e1ca01c0dc39a232cd",
     "physical_1to1_accepted": false,
     "binary_delivery_r16": "D:/software/blender/projects/delivery/T41_R16_delivery.zip",
-    "binary_sha256_r16": "d85589b408dc2c905e2271131423fb50e3ee13a48a4898b95ff81f28fb355f2f"
+    "binary_sha256_r16": "d85589b408dc2c905e2271131423fb50e3ee13a48a4898b95ff81f28fb355f2f",
+    "binary_delivery_r17": "D:/software/blender/projects/delivery/T41_R17_delivery.zip",
+    "binary_sha256_r17": "6cdbfaa2f737731c58e6bac10423f4c7a00cfb1ea34c0c77b56f1feea410eb66"
   },
   "t41_r15_result": {
     "audit_job_id": "9318ac90c3b4",
@@ -1378,5 +1380,102 @@
   "visual_review_r16": {
     "status": "technical_validation_passed_user_visual_acceptance_pending",
     "note": "R16 geometry, GLB reimport and both browser modes validated; no user visual acceptance recorded. Physical 1:1 remains unaccepted."
+  },
+  "t41_r17_result": {
+    "source_model_unchanged": true,
+    "source_model_sha256": "ff062ee81c0be464d23c11dedce13785fdb7b501091f2a959855eedab0525f28",
+    "material_audit": {
+      "materials_inspected": 371,
+      "image_texture_nodes": 26,
+      "materials_with_image_nodes": 26,
+      "multi_image_materials": 0,
+      "unconnected_image_nodes": 0,
+      "robot_image_materials": 14,
+      "robot_base_color_textures": 14,
+      "robot_emissive_textures": 1,
+      "normal_textures": 0
+    },
+    "exporter_warning": "The warning is triggered by multiple shader sockets referencing the same Image Texture node (Base Color/Alpha; screen UI also Emission), not multiple distinct images. Preserve alpha links.",
+    "tangent_audit": {
+      "screw_meshes": 8,
+      "faces_per_source_mesh": 26,
+      "tangent_calc_failed_due_to_ngons": true,
+      "triangulate_modifier_test_passed": true,
+      "triangulated_faces_per_mesh": 308,
+      "geometry_modified": false,
+      "export_tangents": false,
+      "glb_tangent_attributes": 0,
+      "normal_textures": 0
+    },
+    "glb": {
+      "full_station": {
+        "path": "D:/software/blender/projects/exports/T41_suizhonggang_full_station_r17.glb",
+        "bytes": 16066124,
+        "sha256": "49f4fcf80a5e9b293207c02727f691c8ebbe159cc7a7be75263fcf4738b4d7e1",
+        "nodes": 1576,
+        "meshes": 932,
+        "materials": 371,
+        "textures": 27,
+        "images": 25,
+        "tangent_attributes": 0,
+        "cameras": 0,
+        "lights": 0
+      },
+      "robot": {
+        "path": "D:/software/blender/projects/exports/T41_white_terminal_robot_r17.glb",
+        "bytes": 5435596,
+        "sha256": "c8c3bcf6bdcb2abf8435683d6d06c194cdf3d5d0e50808cb49a61168df3fbf5a",
+        "nodes": 146,
+        "meshes": 146,
+        "materials": 35,
+        "textures": 15,
+        "images": 14,
+        "base_color_textures": 14,
+        "emissive_textures": 1,
+        "tangent_attributes": 0,
+        "cameras": 0,
+        "lights": 0
+      }
+    },
+    "glb_reimport_validation_passed": true,
+    "viewer": {
+      "path": "D:/software/blender/projects/deliverables/T41_R17_viewer.html",
+      "sha256": "afaa228122cb54254e1e8b063ce5bbcb1d3cb8565c2c28f32cc252b5096f1821",
+      "http_200": true,
+      "robot_browser_screenshot_sha256": "5c2c66b9ac5ec10566b044ee4ed6570b4bf2960941771f82db9cb9b018f80e88"
+    },
+    "delivery_package": {
+      "path": "D:/software/blender/projects/delivery/T41_R17_delivery.zip",
+      "bytes": 26184683,
+      "sha256": "6cdbfaa2f737731c58e6bac10423f4c7a00cfb1ea34c0c77b56f1feea410eb66",
+      "files": 41,
+      "checksums_verified": 40
+    },
+    "physical_1to1_accepted": false,
+    "paid_assets_introduced": false
+  },
+  "delivery_package_r17": {
+    "path": "D:/software/blender/projects/delivery/T41_R17_delivery.zip",
+    "bytes": 26184683,
+    "sha256": "6cdbfaa2f737731c58e6bac10423f4c7a00cfb1ea34c0c77b56f1feea410eb66",
+    "files": 41,
+    "checksums_verified": 40
+  },
+  "execution_policy": {
+    "max_target_seconds_per_job": 60,
+    "one_job_one_stage": true,
+    "separate_modeling_render_export_validation_packaging": true,
+    "render_only_when_geometry_or_material_changes": true,
+    "never_combine_full_cycles_render_with_export_and_zip": true,
+    "report_real_exit_codes_and_file_hashes": true
+  },
+  "r17_job_ids": {
+    "material_audit": "5ed0cb0bfe91",
+    "tangent_probe": "538b7f9a806a",
+    "robot_export_test": "09c48900eec3",
+    "glb_reimport": "40f55ec28700",
+    "browser_viewer": "5644c6193bca",
+    "package": "0fea4f869ff3",
+    "package_validation": "2f5354a37c9e"
   }
 }
