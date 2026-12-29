@@ -450,3 +450,19 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 ## 当前唯一下一任务
 
 执行 **T41 R21 Phase 12：lane_05完整单车道总览最终渲染**。基于R21b，设置较低三分之四总览镜头，确保车道、vehicle_01、白色机器人、island_04/island_05两侧收费亭和雨棚环境同框且主体清晰。只渲染lane_05上下文，使用最终质量Cycles参数；驾驶员眼点图作为交互细节图配套。不得向其他车道复制/铺开。
+
+
+## T41 R21 Phase 12B：lane_05完整总览Cycles渲染（2026-12-29）
+
+- 脚本 scripts/T41_R21_phase12b_lane05_overview_final.py，commit b91d3fe425e4b694cab78be2c01792c3c4ff8438。
+- Job 2a75db21dd78，退出码0，350.11秒；Cycles GPU 1920×1080/48 samples/denoise。
+- 输出 D:/software/blender/projects/renders/T41_R21/11_lane05_overview_final.png，2,367,176 bytes，SHA-256 6df169899d482128676f06dfe9894b0234dc2e7549c38294f297b14d0b84a247。
+- 基于R21b渲染，模型未修改；完整Blend保留全部10条车道/全站对象，渲染时临时保留286个目标对象。
+- 视觉复核：车道、车辆、机器人、道路和雨棚上下文可见，但整体仍偏卡通/偏平；车辆低多边形、道路/雨棚材质过于均匀，总览机器人偏小。**未通过最终视觉验收**。
+- 配套驾驶员眼点图 D:/software/blender/projects/renders/T41_R21/09_lane05_driver_eye_clear_glass.png，1200×900/24 samples，SHA-256 788acc0bcf7c3b6feded86491ae2d065c20280505244d1589d8e5394a6418141，确认操作面透过车窗可见。
+- 报告 reports/T41_R21_phase12b_overview_final.md/json。
+
+
+## 当前唯一下一任务
+
+执行 **T41 R21 Phase 13：lane_05局部表面/几何对象空间盘点**。只读检查25块道路板、2个道路主体面、雨棚构件、island_04/island_05收费亭构件和vehicle_01几何的世界坐标包围盒、网格复杂度及材质分配，确定哪些对象真正局限于lane_05，避免精修影响其他车道。只生成审计报告，不修改模型/材质、不渲染。
