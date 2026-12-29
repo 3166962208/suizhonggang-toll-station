@@ -481,3 +481,18 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 ## 当前唯一下一任务
 
 执行 **T41 R21 Phase 14：道路板块/雨棚逐面局部性审计**。逐个计算25块road slab和17个canopy对象每个polygon的世界坐标中心点及包围范围，筛选完全落在lane_05净宽X[-4.3,-0.75]、Y[-42,1.245]的面，判断能否局部赋材质而不影响其他车道；同时只读列出vehicle_01及island_04/05收费亭的Modifier。只生成报告，不修改、不渲染。
+
+
+## T41 R21 Phase 14：道路/雨棚逐面局部性审计（2026-12-29）
+
+- 脚本 scripts/T41_R21_phase14_face_locality_audit.py，commit d643682346314851755b326fb242fdae03953e33。
+- Job 807e8352e792，退出码0；只读检查R21b，未修改模型。
+- 25个road slab共330面，lane_05完全包含面0、跨边界相交面20；不允许局部赋材质，避免影响其他车道。
+- 17个canopy对象共22,324面；排除全站站名、全宽屋面板、全局立柱后，找到220个可局部赋材质的结构面：standing_seam72、fascia_joint24、diagonal28、vertical56、cross_chord2、cross_brace38。
+- vehicle_01有12对象、island_04/05有42个Mesh对象，均无Modifier；目标Mesh data users=1。车身56顶点/108面，亭壳8顶点/12面，可通过小幅Bevel/Weighted Normal改善。
+- 报告 reports/T41_R21_phase14_face_locality_audit.md/json；本地JSON1,844,916 bytes，SHA-256 8d540d09ad76cc0d4e4de0ba7515604f6508bba28d13d678196776c8733034bf。
+
+
+## 当前唯一下一任务
+
+执行 **T41 R21 Phase 15：R21c局部几何/雨棚材质精修**。从R21b另存R21c，不覆盖R18/R21/R21b。只给vehicle_01车身和island_04/05收费亭壳体、屋顶、门板添加小幅Bevel + Weighted Normal；只给已证明属于lane_05的220个雨棚结构面分配新的金属材质。道路板块/道路主体面及其他车道完全不动。生成一次短时Cycles预览，检查后再决定下一轮。
