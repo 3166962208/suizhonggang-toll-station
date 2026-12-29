@@ -1,0 +1,112 @@
+{
+  "batch": "T41_R16_FRONT_SPEAKER_GRILLE_DETAIL",
+  "input_model": "D:\\software\\blender\\projects\\models\\T41_white_terminal_detail_r16.blend",
+  "input_sha256": "ff062ee81c0be464d23c11dedce13785fdb7b501091f2a959855eedab0525f28",
+  "input_unchanged": true,
+  "r14_baseline_model": "D:\\software\\blender\\projects\\models\\T41_white_terminal_final_r14.blend",
+  "r14_baseline_sha256": "bdfa9e53fa3251d9f5e13d20ff35ad885a7df66ce23545463f33166b79038e34",
+  "r14_baseline_unchanged": true,
+  "geometry_change": {
+    "added_objects": [
+      "T41_R16_front_speaker_grille_upper",
+      "T41_R16_front_speaker_grille_lower"
+    ],
+    "added_holes_per_grille": 56,
+    "total_added_holes": 112,
+    "hole_diameter_m": 0.0056,
+    "grid": "8 columns x 7 rows per grille",
+    "source_reference": "10_white_terminal_front.jpg"
+  },
+  "scene_objects": 1589,
+  "target_objects": 146,
+  "target_meshes": 140,
+  "gpu": "NVIDIA GeForce 940MX",
+  "compute_backend": "CUDA",
+  "denoiser": "OPENIMAGEDENOISE",
+  "render_results": [
+    {
+      "file": "01_station_overview_r16.png",
+      "reused_from": "T41_r14_final/01_station_overview_final.png",
+      "resolution": [
+        1600,
+        900
+      ],
+      "samples": 24,
+      "rendered_by_r16": false,
+      "bytes": 1655721,
+      "sha256": "d43fc86650ef5fd498a58efd049a0eb28721797ff45c1c3463f52eb48c78d2d8"
+    },
+    {
+      "file": "02_target_lane_r16.png",
+      "camera": "target",
+      "resolution": [
+        1600,
+        1200
+      ],
+      "samples": 20,
+      "device": "CUDA",
+      "detail_isolated": false,
+      "rendered_by_r16": true,
+      "bytes": 2015472,
+      "sha256": "e88d5c326da876054ba6cec1d29c66885601b4a47096b13a1716cbbc2e6653c3"
+    },
+    {
+      "file": "03_robot_front_r16.png",
+      "camera": "front",
+      "resolution": [
+        1200,
+        1600
+      ],
+      "samples": 20,
+      "device": "CUDA",
+      "detail_isolated": true,
+      "rendered_by_r16": true,
+      "bytes": 1774023,
+      "sha256": "9314013e8b68a246190b2c8ed772af2700359ce51d530787d6ef0ed83c5acd6c"
+    },
+    {
+      "file": "04_front_speaker_grilles_closeup_r16.png",
+      "camera": "closeup",
+      "resolution": [
+        1000,
+        1000
+      ],
+      "samples": 24,
+      "device": "CUDA",
+      "detail_isolated": true,
+      "rendered_by_r16": true,
+      "bytes": 957520,
+      "sha256": "b6f1e19f9e6a2c8a5d51a97bede8db0a3b34bed7b604022190da15ccf5ed84c3"
+    }
+  ],
+  "full_station_glb": {
+    "path": "D:\\software\\blender\\projects\\exports\\T41_suizhonggang_full_station_r16.glb",
+    "bytes": 16759596,
+    "nodes": 1576,
+    "meshes": 932,
+    "materials": 371,
+    "textures": 27,
+    "images": 25,
+    "cameras": 0,
+    "lights": 0,
+    "sha256": "1b185a31d1407cd10d22897b0225587f8820328a6830668335286e293f4bc6b4"
+  },
+  "robot_glb": {
+    "path": "D:\\software\\blender\\projects\\exports\\T41_white_terminal_robot_r16.glb",
+    "bytes": 6125680,
+    "nodes": 146,
+    "meshes": 146,
+    "materials": 35,
+    "textures": 15,
+    "images": 14,
+    "cameras": 0,
+    "lights": 0,
+    "sha256": "5df91c82e2b92ec08490ad4dfa7c7c8ef1932f557240973027e45e6d67e7ffff"
+  },
+  "viewer_html": "D:\\software\\blender\\projects\\deliverables\\T41_R16_viewer.html",
+  "physical_1to1_accepted": false,
+  "limitations": [
+    "Perforation arrays are photo-estimated detail geometry, not manufacturer fabrication dimensions.",
+    "Robot absolute dimensions remain photo-estimated until manufacturer drawings or site measurements are available."
+  ]
+}
