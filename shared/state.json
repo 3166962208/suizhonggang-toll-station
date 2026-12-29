@@ -7,7 +7,7 @@
   "muse_status": "paused",
   "current_batch": "T41_ROBOT_ONLY_P04_DISCREPANCY_MATRIX_COMPLETE",
   "last_completed_batch": "T41_ROBOT_ONLY_P04_DISCREPANCY_MATRIX_COMPLETE",
-  "status": "R02_EXISTING_CANDIDATE_AUDIT_PENDING",
+  "status": "R02_EXISTING_CANDIDATE_REJECTED_NEW_OUTPUT_PENDING",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend",
   "model_size_bytes": 5367723,
   "model_sha256": "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "A pre-existing local file models/T41_white_terminal_standalone_r02.blend was found (5,365,767 bytes, SHA-256 d9dbd7edd0019c5e340e70367f425ef99becda6085d122a8200f2da1e1635fbd, modified 2026-12-29 16:44:55). Do not overwrite it. Finish read-only audit using scripts/T41_R02_existing_file_audit.py, then decide whether it already contains the P04 reflector fix or whether a distinct new version is required.",
+  "next_action": "The pre-existing T41_white_terminal_standalone_r02.blend is not suitable: it contains only 147 asset parts (R01 has 149) and the reflector remains 0.273m. Do not overwrite or reuse it. Create a separate T41_white_terminal_standalone_r02_reflector_fix.blend from R01, changing only T41_R5_marking_red_reflector; preserve both R01 and the existing R02.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -2643,6 +2643,36 @@
     "audit_script": "scripts/T41_R02_existing_file_audit.py",
     "audit_script_commit": "82c15c01fc38e5e7340df5564125e4914e0cb33d",
     "audit_download_job": "296692272dc0",
-    "audit_download_state": "queued"
+    "audit_download_state": "queued",
+    "audit": {
+      "script": "scripts/T41_R02_existing_file_audit.py",
+      "script_commit": "82c15c01fc38e5e7340df5564125e4914e0cb33d",
+      "script_sha256": "37af30b4b55d08eea90c96420254c50313b5a30016d8ff827e06cb880596bb66",
+      "job_id": "c9fb5322b63d",
+      "exit_code": 0,
+      "report_path": "D:/software/blender/projects/reports/T41_R02_existing_file_audit.json",
+      "model_sha256": "d9dbd7edd0019c5e340e70367f425ef99becda6085d122a8200f2da1e1635fbd",
+      "collection_objects_including_root": 148,
+      "asset_parts": 147,
+      "type_counts": {
+        "CURVE": 1,
+        "EMPTY": 1,
+        "FONT": 6,
+        "MESH": 140
+      },
+      "materials": 36,
+      "reflector_length_m": 0.273,
+      "suitable_for_reuse": false,
+      "reason": "Asset part count differs from R01 and the photo-confirmed reflector gap remains unchanged."
+    }
+  },
+  "r02_new_output": {
+    "planned_path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
+    "source_path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend",
+    "source_sha256": "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076",
+    "target_object": "T41_R5_marking_red_reflector",
+    "target_length_m": 0.55,
+    "target_center_z_m": 0.7,
+    "status": "not_started"
   }
 }
