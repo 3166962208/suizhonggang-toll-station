@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_R21_phase2_lane05_cycles_preview",
-  "last_completed_batch": "T41_R21_phase2_lane05_cycles_preview",
-  "status": "R21_PHASE2_PREVIEW_REVIEWED_CAMERA_NOT_ACCEPTED",
+  "current_batch": "T41_R21_phase3_lane05_camera_v2",
+  "last_completed_batch": "T41_R21_phase3_lane05_camera_v2",
+  "status": "R21_PHASE3_CAMERA_OVERVIEW_IMPROVED_INTERACTION_VIEW_PENDING",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
   "model_size_bytes": 6997616,
   "model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "T41 R21 Phase 3: iterate only the temporary camera position, lens and framing for lane_05. Clearly show the white robot front, vehicle_01 driver-side window, both adjacent islands/booths and a useful canopy slice; avoid vehicle occlusion of the interaction area and foreground column blockage. Render one short low-sample Cycles preview. Do not modify geometry/materials or save the Blend.",
+  "next_action": "T41 R21 Phase 4: create a separate driver-side interaction close-up preview using a temporary camera that clearly shows the white robot operation face and vehicle_01 driver-side window together. Verify relative position and sightline. Camera-only change; do not alter geometry/materials or save the Blend. Render one short low-sample Cycles preview.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -1935,7 +1935,7 @@
     ],
     "approval_status": "NOT_YET_PRESENTED",
     "full_site_replication_authorized": false,
-    "current_phase": "R21 Phase 3 camera composition iteration",
+    "current_phase": "R21 Phase 4 driver interaction close-up",
     "deferred_work": "R20 Phase 2 toll-island audit deferred until the single-lane prototype reaches user review.",
     "target_lane_id": "lane_05",
     "vehicle": "vehicle_01",
@@ -1983,6 +1983,28 @@
     "kept_objects": 286,
     "temporarily_hidden_objects": 1306,
     "visual_review": "Camera not accepted: car obscures robot/driver interaction, foreground canopy column blocks frame, materials/lighting appear flat and gray. Preview only; not user acceptance.",
+    "source_model_modified": false
+  },
+  "r21_phase3": {
+    "complete": true,
+    "job_id": "7d22ea44915d",
+    "exit_code": 0,
+    "render": "D:/software/blender/projects/renders/T41_R21/02_lane05_camera_v2.png",
+    "render_bytes": 1110150,
+    "render_sha256": "382036857c7e29f0ba7282934d65fb6c733720fdc72ae13125f73c33cf25afef",
+    "camera_location_m": [
+      -0.5,
+      -16,
+      12
+    ],
+    "camera_target_m": [
+      -4.1,
+      -7.2,
+      2.1
+    ],
+    "lens_mm": 35,
+    "elapsed_seconds": 30.17,
+    "visual_review": "Wider elevated overview improved lane/vehicle/robot framing and reduced column occlusion, but too high for driver-window interaction and subjects too small. Not final.",
     "source_model_modified": false
   }
 }
