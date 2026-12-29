@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "phase": "P04",
-  "status": "RENDERS_COMPLETE_VISUAL_AUDIT_PENDING",
+  "status": "P04_AUDIT_COMPLETE_BOTTOM_VIEW_SUPPLEMENTED",
   "blender_version": "5.3.1",
   "render_engine": "CYCLES",
   "device": "GPU",
@@ -115,6 +115,25 @@
       "device": "GPU",
       "compute_device_type": "CUDA",
       "exit_code": 0
+    },
+    {
+      "view": "bottom",
+      "job": "57a5ecc1a6f0",
+      "file": "D:/software/blender/projects/renders/T41_robot_only/bottom_audit_r01.png",
+      "bytes": 740285,
+      "sha256": "86d0866d1e5af2cad53df3085286777094340263ed060c158c10d0adf9fa53a8",
+      "resolution": [
+        768,
+        1024
+      ],
+      "samples": 16,
+      "engine": "CYCLES",
+      "device": "GPU",
+      "compute_device_type": "CUDA",
+      "exit_code": 0,
+      "elapsed_seconds": 14.93,
+      "saved_blend": false,
+      "floor_added": false
     }
   ],
   "photo_evidence": [
@@ -135,16 +154,50 @@
     "Service-side render shows a large dark service door and frame; compare door frame, hinges, handle and blue vertical light strip with photo 12.",
     "Marking-side render shows grille, lower dark inset, vertical Chinese label, red reflective strip and directional arrow; compare dimensions, placement and direction with photo 13.",
     "Three-quarter render helps inspect front/marking-side relationship, overall cabinet proportions, beacon, base and cable.",
-    "Top render exists; detailed photo evidence comparison is pending."
+    "Top render exists; detailed photo evidence comparison is pending.",
+    "Optional bottom audit render confirms the existing cable loop's general underside route; there is no underside reference photo, so no additional underside geometry is inferred."
   ],
   "pending": [
-    "Create evidence-based photo-to-model discrepancy matrix for photos 10-13.",
-    "Render bottom view if needed for cable/underside verification.",
-    "Identify exact Blender object names for each discrepancy.",
-    "Do not edit geometry before discrepancy matrix is complete."
+    "P04 complete. Next task: create R02 from R01 and adjust only T41_R5_marking_red_reflector length/vertical range; preserve R01."
   ],
   "model_modified_during_p04": false,
   "visual_acceptance": false,
   "physical_1_to_1_verified": false,
-  "next_task": "Complete P04 photo-to-render discrepancy matrix; only then select one evidence-backed component group for a new version."
+  "next_task": "Create R02 as an independent copy of R01 and adjust only T41_R5_marking_red_reflector length/vertical range based on photo 13 (estimated target length 0.50–0.60m, center Z about 0.70m); preserve R01. Render a marking-side close-up in a separate job. Do not change other geometry or materials.",
+  "bottom_view_pending": false,
+  "discrepancy_matrix_pending": false,
+  "bottom_view": {
+    "status": "RENDERED",
+    "phase": "P04",
+    "view": "bottom",
+    "model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend",
+    "model_sha256": "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076",
+    "output": "D:/software/blender/projects/renders/T41_robot_only/bottom_audit_r01.png",
+    "output_bytes": 740285,
+    "output_sha256": "86d0866d1e5af2cad53df3085286777094340263ed060c158c10d0adf9fa53a8",
+    "resolution": [
+      768,
+      1024
+    ],
+    "samples": 16,
+    "engine": "CYCLES",
+    "device": "GPU",
+    "compute_device_type": "CUDA",
+    "cuda_devices": [
+      "NVIDIA GeForce 940MX (Display)"
+    ],
+    "elapsed_seconds": 14.93,
+    "saved_blend": false,
+    "floor_added": false,
+    "script": "scripts/T41_P04_robot_only_bottom_render.py",
+    "script_commit": "f747092e6ffb1a8d7e4bf2b54ae0c5e9deb282f9",
+    "script_sha256": "a3d8e57105690acb8b5d0b4442dbd1d0d783853ff5ba18df62df0a1ff56845fa",
+    "job_id": "57a5ecc1a6f0",
+    "exit_code": 0,
+    "local_report_path": "D:/software/blender/projects/reports/T41_P04_bottom_audit_r01.json",
+    "local_report_bytes": 747,
+    "local_report_sha256": "733034a5fcd7ac555749ae472247301b27c57b88fa49ad17abbfbc0ee975d87b",
+    "inspection_result": "The underside render confirms the existing external cable loop is present and its general route is visible. There is no underside reference photograph, so it does not establish 1:1 underside geometry or justify adding feet, wheels, anchors, or other unseen hardware.",
+    "model_modified": false
+  }
 }
