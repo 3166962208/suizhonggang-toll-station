@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_R17_material_texture_glb_export",
-  "last_completed_batch": "T41_R17_material_texture_glb_export",
-  "status": "T41_R17_material_audit_glb_reimport_browser_and_delivery_validated",
+  "current_batch": "T41_R18_base_detail_inventory",
+  "last_completed_batch": "T41_R18_phase1_read_only_base_inventory",
+  "status": "T41_R18_phase1_read_only_base_inventory_complete",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r16.blend",
   "model_size_bytes": 6995207,
   "model_sha256": "ff062ee81c0be464d23c11dedce13785fdb7b501091f2a959855eedab0525f28",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "R18: continue photo-based white terminal visible-detail review in isolated batches. One clearly defined detail gap per task; separate audit, modeling, render, export, browser validation and packaging. Preserve all lanes, roads, islands, booths and canopy. Physical 1:1 remains pending manufacturer drawings or site measurements.",
+  "next_action": "R18 Phase 2: compare the black rubber base and underside against the original front/rear/service-side/marking-side photos. Confirm whether casters, leveling feet, anchors or an extra plinth are actually visible. If photos do not support them, do not add geometry. Keep the task short and read-only until the evidence is clear.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -30,8 +30,8 @@
   },
   "note": "Current summary: PROGRESS.md. Geometry: DESIGN.md. Requirements: REQUIREMENTS.md. History: EXECUTION_LOG.md and prior Git revisions. No local project document synchronization. A/B direction not established; canopy end asymmetry and rear walkway pending; T39 equipment integration not completed.",
   "current_script": {
-    "path": "scripts/T41_R17_material_audit.py",
-    "commit": "e481b6d405ea2bab72c7d9eca43c0e7a5aa15a20"
+    "path": "scripts/T41_R18_base_inventory.py",
+    "commit": "721ab3517584a97a1c68832bfc908923effbee15"
   },
   "local_job_id": "bc73cc53e6f0",
   "local_render_result": {
@@ -1152,8 +1152,8 @@
     "note": "R14 renders and both browser modes were generated and checked; no user acceptance has yet been recorded. Do not mark photorealism or physical 1:1 as accepted."
   },
   "handoff_20261229": {
-    "current_verified_checkpoint": "R17 material graph audit, tangent warning analysis, full station/robot GLB reimport, Chrome robot viewer and 41-file delivery package all validated. R16 source Blend unchanged.",
-    "next_batch": "R18 photo-based white robot detail gap review; one visible gap per short isolated task.",
+    "current_verified_checkpoint": "R18 Phase 1 read-only inventory complete: black rubber base exists (0.925x0.745x0.150m); no caster/wheel/plinth/skirt/mount/leveling-foot objects found. Do not add without photo evidence.",
+    "next_batch": "R18 Phase 2: compare base/underside with original white terminal photos; add no geometry without visible evidence.",
     "binary_delivery": "D:/software/blender/projects/delivery/T41_R14_delivery.zip",
     "binary_sha256": "94e5e0b6fdde10f2c50aa63ee7544ecd7829541af49ef1e1ca01c0dc39a232cd",
     "physical_1to1_accepted": false,
@@ -1477,5 +1477,45 @@
     "browser_viewer": "5644c6193bca",
     "package": "0fea4f869ff3",
     "package_validation": "2f5354a37c9e"
+  },
+  "t41_r18_phase1_result": {
+    "source_model_unchanged": true,
+    "source_model_sha256": "ff062ee81c0be464d23c11dedce13785fdb7b501091f2a959855eedab0525f28",
+    "robot_collection_objects": 146,
+    "base_objects": [
+      {
+        "name": "T41_WHITE_01_black_base",
+        "dimensions_m": [
+          0.925,
+          0.745,
+          0.15
+        ],
+        "world_z_min_m": 0.33,
+        "world_z_max_m": 0.48,
+        "material": "T41_PBR_Base_Rubber"
+      },
+      {
+        "name": "T41_WHITE_01_beacon_base",
+        "dimensions_m": [
+          0.15,
+          0.15,
+          0.05
+        ],
+        "note": "top warning beacon base, not ground support"
+      }
+    ],
+    "caster_objects": 0,
+    "wheel_objects": 0,
+    "plinth_objects": 0,
+    "skirt_objects": 0,
+    "mount_objects": 0,
+    "leveling_foot_objects": 0,
+    "foot_keyword_matches_are_qr_footers": true,
+    "geometry_modified": false,
+    "audit_report": "reports/T41_R18_base_detail_inventory.md",
+    "audit_json": "reports/T41_R18_base_detail_inventory.json"
+  },
+  "r18_job_ids": {
+    "base_inventory": "e4c6472bfd63"
   }
 }
