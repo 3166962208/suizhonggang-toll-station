@@ -1,0 +1,58 @@
+{
+  "batch": "T41_R21_PHASE8_CLOSEUP_CAMERA_V3",
+  "date": "2026-12-29",
+  "prototype_model": "D:/software/blender/projects/models/T41_lane05_prototype_r21.blend",
+  "prototype_model_sha256": "de80baff26deff525e99bb023301e19da903172c2218ed6f1b9e232e37fd8f84",
+  "prototype_model_modified": false,
+  "script": "scripts/T41_R21_phase8_lane05_closeup_camera_v3.py",
+  "script_commit": "61b6f4ca623112e3838caa1915c6c624ff936e89",
+  "job": {
+    "id": "ee402b73ad18",
+    "exit_code": 0,
+    "elapsed_seconds": 36.17
+  },
+  "camera": {
+    "location_m": [
+      -1.5,
+      -11.5,
+      7
+    ],
+    "target_m": [
+      -4.1,
+      -7.2,
+      1.7
+    ],
+    "lens_mm": 40
+  },
+  "render": {
+    "path": "D:/software/blender/projects/renders/T41_R21/06_lane05_camera_closeup_v3.png",
+    "bytes": 1134489,
+    "sha256": "bdcf7a165d2a0652b4daf42b868a3b97f0f395e45e458b7dedb728e65599b2e1",
+    "engine": "Cycles",
+    "resolution": [
+      1280,
+      720
+    ],
+    "samples": 8,
+    "device": "GPU",
+    "denoising": true
+  },
+  "isolation": {
+    "kept_objects": 286,
+    "temporarily_hidden_objects": 1307
+  },
+  "visual_review": {
+    "robot_front_visible": true,
+    "vehicle_visible": true,
+    "driver_window_clear": false,
+    "booths_clear": false,
+    "camera_accepted": false,
+    "findings": [
+      "Robot is larger than in the overview, but the vehicle roof still dominates the foreground.",
+      "Driver-side window/robot interaction remains unclear.",
+      "Adjacent booths are not clearly framed."
+    ],
+    "user_acceptance": false
+  },
+  "next": "R21 Phase 9: test a driver-side oblique camera closer to the window plane, above the vehicle roof, so the robot front and driver-side window can be seen together. Camera-only, no geometry/material edits or model save."
+}
