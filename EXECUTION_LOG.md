@@ -607,3 +607,15 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 本地报告 D:/software/blender/projects/reports/T41_R21_phase6_lane05_material_lighting_audit.json，189,022 bytes，SHA-256 7376921d317f8b02fb3acd366860aa500a1e0a5cb0205dd5fc20a726050b3bde。
 - 结论：车辆/收费亭玻璃透射、汽车漆清漆、道路/雨棚微观材质和环境光是偏平原因。源R18未修改。
 - 下一任务 R21 Phase 7：从R18另存样板副本，只优化vehicle_01与island_04/05收费亭材质，并设置样板专用照明；不触碰其他车道/共享道路雨棚。
+
+
+## 2026-12-29 T41 R21 Phase 7：lane_05目标材质与样板照明更新
+
+- 脚本 scripts/T41_R21_phase7_lane05_material_update.py，commit 38a36de615a9a803f69dd0cec2f24f09b3351a40。
+- Job 3423be974928，退出码0，29.49秒；R18另存R21副本。
+- R21模型 D:/software/blender/projects/models/T41_lane05_prototype_r21.blend，7,026,338 bytes，SHA-256 de80baff26deff525e99bb023301e19da903172c2218ed6f1b9e232e37fd8f84；1,593 objects，完整10车道/站点结构保留。
+- 仅vehicle_01复制12种材质，island_04/05复制19种材质；机器人、其他车道、共享道路/雨棚材质未修改。
+- 测试图 D:/software/blender/projects/renders/T41_R21/05_lane05_material_test.png，1,114,447 bytes，SHA-256 008c9b615101c55f2ea22edf1dc64e636810a011a90b2fd80b06520ba71e0723；Cycles GPU 1280×720/8 samples。
+- 总览镜头仍偏高偏远，主体细节不足，需低机位近景检查。R18未修改。
+- 报告 reports/T41_R21_phase7_material_test.md/json。
+- 下一任务 R21 Phase 8：低机位三分之四近景构图预览。
