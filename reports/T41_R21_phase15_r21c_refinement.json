@@ -1,0 +1,105 @@
+{
+  "batch": "T41_R21_PHASE15_R21C_LOCAL_REFINEMENT",
+  "date": "2026-12-29",
+  "source_model": "D:/software/blender/projects/models/T41_lane05_prototype_r21b.blend",
+  "source_model_sha256": "e5c26232adaca15fff22d673bd76ff46c2e1c6d3023de7dca00955c77d134d82",
+  "source_model_modified": false,
+  "script": "scripts/T41_R21_phase15_r21c_local_refinement.py",
+  "script_commit": "3c77fe0e9e36e6cbcc753ab34616e096cc9ea343",
+  "job": {
+    "id": "8ba70168173c",
+    "exit_code": 0,
+    "elapsed_seconds": 38.9
+  },
+  "prototype_model": {
+    "path": "D:/software/blender/projects/models/T41_lane05_prototype_r21c.blend",
+    "bytes": 7037824,
+    "sha256": "8ff1a1f9bf93bd8d3242fbedd3e6038e4d858fc04654f61ae888cca866827d84",
+    "scene_objects": 1595,
+    "all_10_lanes_preserved": true
+  },
+  "vehicle_modifiers": {
+    "vehicle_01__body__582": [
+      "Bevel(0.035m,3 segments)",
+      "Weighted Normal"
+    ],
+    "vehicle_01__mirror__589": [
+      "Bevel(0.012m,3 segments)",
+      "Weighted Normal"
+    ],
+    "vehicle_01__grille__592": [
+      "Bevel(0.008m,2 segments)",
+      "Weighted Normal"
+    ]
+  },
+  "booth_modifiers": {
+    "island_04__booth_shell__214": [
+      "Bevel(0.018m,3 segments)",
+      "Weighted Normal"
+    ],
+    "island_04__booth_roof__215": [
+      "Bevel(0.012m,3 segments)",
+      "Weighted Normal"
+    ],
+    "island_04__door_panel__219": [
+      "Bevel(0.008m,2 segments)",
+      "Weighted Normal"
+    ],
+    "island_05__booth_shell__237": [
+      "Bevel(0.018m,3 segments)",
+      "Weighted Normal"
+    ],
+    "island_05__booth_roof__238": [
+      "Bevel(0.012m,3 segments)",
+      "Weighted Normal"
+    ],
+    "island_05__door_panel__242": [
+      "Bevel(0.008m,2 segments)",
+      "Weighted Normal"
+    ]
+  },
+  "canopy_local_material_faces": {
+    "standing_seam": 72,
+    "fascia_joint": 24,
+    "diagonal": 28,
+    "vertical": 56,
+    "cross_chord": 2,
+    "cross_brace": 38,
+    "total": 220
+  },
+  "unchanged": {
+    "road_slabs": true,
+    "road_surfaces": true,
+    "other_lanes": true,
+    "robot_materials": true,
+    "station_sign": true,
+    "full_width_roof_panel": true
+  },
+  "render": {
+    "path": "D:/software/blender/projects/renders/T41_R21/12_lane05_r21c_refinement_preview.png",
+    "bytes": 1086134,
+    "sha256": "cc72fe2d15b31f9c0808ac52440f5f8ed269191406e101e8c1ac3db2f340ae02",
+    "engine": "Cycles",
+    "resolution": [
+      1280,
+      720
+    ],
+    "samples": 8,
+    "device": "GPU",
+    "denoising": true,
+    "elapsed_seconds": 32.51
+  },
+  "local_report": {
+    "path": "D:/software/blender/projects/reports/T41_R21_phase15_r21c_refinement.json",
+    "bytes": 6696,
+    "sha256": "9c43e45b4af5c5d5b6bfb1966904f5b7d2565cbc57eeb08a88dd5cc099687652"
+  },
+  "visual_review": {
+    "changes_applied": true,
+    "overview_still_stylized": true,
+    "vehicle_still_appears_boxy_from_high_angle": true,
+    "final_acceptance": false,
+    "next_evaluation": "Use driver-eye view from R21c to inspect the local geometry/material changes at close range before deciding on any body rebuild."
+  },
+  "next": "R21 Phase 16: render a driver-eye interaction view from R21c at 1200x900/24 samples, retaining driver-side window/frame and hiding vehicle shell for diagnostic. Inspect whether bevels and canopy metal changes improve the close-up; then decide if vehicle body needs a more substantial custom rebuild."
+}
