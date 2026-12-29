@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_ROBOT_ONLY_REWORK_PLAN_V1_1",
+  "current_batch": "T41_ROBOT_ONLY_P00_P02_COMPLETE",
   "last_completed_batch": "T41_R21_phase15_r21c_local_refinement",
-  "status": "ROBOT_ONLY_PLAN_SAVED_WAITING_USER_REVIEW",
+  "status": "ROBOT_ONLY_P03_READY",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
   "model_size_bytes": 6997616,
   "model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "WAIT_FOR_USER_REVIEW_OF_T41_R21_REALISM_REWORK_PLAN.md_VERSION_1_1. Do not call Workstation MCP or start Blender. After explicit approval, run P00 read-only preflight on the R18 source, robot collection, existing robot GLB, Blender environment and accessible original robot photos. Then audit dependencies and create a standalone robot-only Blend.",
+  "next_action": "P03: Extract only T41_WHITE_TERMINAL from the verified R18 source into D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend. Create a dedicated T41_WHITE_01_ROOT, reparent all 149 robot objects while preserving matrix_world, normalize the robot origin to the footprint center and bottom, retain all used materials/images/fonts, exclude the global world empty and all station objects/render rig. Then reopen the new Blend in a separate Blender process and verify counts, bounds, dependencies, source hash unchanged.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -2229,20 +2229,25 @@
   },
   "planning_checkpoint": {
     "plan_file": "T41_R21_REALISM_REWORK_PLAN.md",
-    "plan_version": "1.1",
-    "status": "saved_waiting_user_review",
-    "blender_started": false,
-    "workstation_mcp_called": false,
+    "plan_version": "1.2",
+    "status": "execution_in_progress",
+    "blender_started": true,
+    "workstation_mcp_called": true,
     "local_model_modified": false,
     "local_render_created": false,
-    "last_completed_execution_batch": "T41_R21_phase15_r21c_local_refinement",
-    "next_execution_task": "P00 read-only preflight of R18 robot source",
+    "completed_tasks": [
+      "P00 read-only preflight",
+      "P01 source photo inventory",
+      "P02 robot collection dependency audit"
+    ],
+    "next_execution_task": "P03 create standalone robot-only Blend from R18",
     "preflight_required_checks": [
-      "R18 source Blend exists and SHA-256 matches e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
-      "Actual robot collection object count and dependency graph",
-      "Existing robot-only GLB hash and importability",
-      "Accessible original user robot photo inventory; reconcile 20 vs 21 photo records",
-      "Blender version and local execution environment"
+      "P03: exclude global world Empty and all unrelated station objects",
+      "P03: preserve matrix_world while reparenting 149 robot objects to dedicated root",
+      "P03: retain 36 materials, 14 packed images and packed SimHei font",
+      "P03: normalize local origin to footprint center and bottom",
+      "P03: reopen output in a separate Blender process and verify counts/bounds/dependencies",
+      "P03: confirm R18 source SHA-256 unchanged"
     ]
   },
   "model_size_discrepancy": {
@@ -2261,8 +2266,8 @@
     "robot_collection_objects": 149,
     "existing_robot_glb": "D:/software/blender/projects/exports/T41_white_terminal_robot_r18.glb",
     "existing_robot_glb_sha256": "e5aaf8bbe8e31998e4b3ba14b3938af7b4aea44b3013ca203bed2d32e07c3e25",
-    "status": "plan_saved_waiting_user_review",
-    "next_task": "P00 read-only preflight",
+    "status": "p00_p02_complete",
+    "next_task": "P03 create standalone robot-only Blend",
     "excluded_scope": [
       "lane",
       "vehicle",
@@ -2274,7 +2279,85 @@
       "driver-window interaction",
       "lane overview"
     ],
-    "no_local_execution": true
+    "no_local_execution": true,
+    "source_dimensions_estimated_m": {
+      "x": 0.906,
+      "y": 0.992,
+      "z": 2.335
+    },
+    "photo_inventory": {
+      "total": 20,
+      "white_robot": 4,
+      "mentioned_by_user": 21,
+      "unlocated_photo": 1
+    }
   },
-  "r21_phase16_scope_status": "SUPERSEDED_NOT_TO_BE_EXECUTED_DRIVER_EYE_LANE_DIAGNOSTIC"
+  "r21_phase16_scope_status": "SUPERSEDED_NOT_TO_BE_EXECUTED_DRIVER_EYE_LANE_DIAGNOSTIC",
+  "robot_only_preflight": {
+    "completed_at": "2026-12-29",
+    "p00": {
+      "status": "passed",
+      "source_blend": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
+      "source_bytes": 6997616,
+      "source_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+      "blender_version": "5.3.1",
+      "blender_exe": "D:/software/blender/blender.exe",
+      "existing_robot_glb": "D:/software/blender/projects/exports/T41_white_terminal_robot_r18.glb",
+      "existing_robot_glb_bytes": 5584592,
+      "existing_robot_glb_sha256": "e5aaf8bbe8e31998e4b3ba14b3938af7b4aea44b3013ca203bed2d32e07c3e25"
+    },
+    "p01": {
+      "status": "completed_with_reference_gap",
+      "all_user_photos": 20,
+      "white_robot_photos": 4,
+      "files": [
+        "10_white_terminal_front.jpg",
+        "11_white_terminal_rear.webp",
+        "12_white_terminal_side_door.webp",
+        "13_white_terminal_side_marking.jpg"
+      ],
+      "user_mentioned_total": 21,
+      "missing_photo_21": "not present in local user_photos directory or manifest; do not invent or substitute"
+    },
+    "p02": {
+      "status": "passed",
+      "collection": "T41_WHITE_TERMINAL",
+      "objects": 149,
+      "object_types": {
+        "MESH": 142,
+        "FONT": 6,
+        "CURVE": 1
+      },
+      "used_materials": 36,
+      "used_packed_images": 14,
+      "used_font": "SimHei Regular (packed)",
+      "external_libraries": 0,
+      "shared_mesh_datablocks": 0,
+      "instances": 0,
+      "external_constraint_targets": 0,
+      "external_modifier_object_targets": 0,
+      "hidden_objects": 0,
+      "global_parent": {
+        "name": "world",
+        "type": "EMPTY",
+        "identity_transform": true,
+        "robot_children": 29,
+        "unrelated_children": 1428,
+        "total_children": 1457,
+        "extraction_rule": "Do not include global world empty; create T41_WHITE_01_ROOT and preserve matrix_world while reparenting."
+      },
+      "bounds_m": {
+        "x": 0.906,
+        "y": 0.992,
+        "z": 2.335
+      },
+      "bounds_are_estimates": true
+    },
+    "cycles_device_discovery": {
+      "cuda_device": "NVIDIA GeForce 940MX",
+      "optix_initialization": "failed due old driver",
+      "default_compute_device_type": "NONE",
+      "next_step": "explicit CUDA selection and short render test"
+    }
+  }
 }
