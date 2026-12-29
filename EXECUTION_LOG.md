@@ -639,3 +639,14 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 机器人正面清楚，但车顶占主体、驾驶员侧车窗未显示；外部机位不适合交互验收。
 - R21模型未修改；报告 reports/T41_R21_phase9_driver_side_oblique_v4.md/json。
 - 下一任务 R21 Phase 10：驾驶员眼点POV透窗诊断，临时隐藏车身外壳、保留玻璃/窗框。
+
+
+## 2026-12-29 T41 R21 Phase 10：驾驶员眼点透窗诊断
+
+- 脚本 scripts/T41_R21_phase10_driver_eye_window_test.py，commit 56a50c497fdb7bb7c0b6af75a3e5302d0097261c。
+- Job 8d734d7aaee9，退出码0，31.17秒；Cycles GPU 1024×768/8 samples。
+- PNG D:/software/blender/projects/renders/T41_R21/08_lane05_driver_eye_window_test.png，949,390 bytes，SHA-256 06771ecc266e943d2f0fd52b52f5f4f633aac711125a1ba0c02d0fd74cd3ff1e。
+- 临时隐藏车辆车身/车顶/轮胎/灯具，保留驾驶员侧玻璃/窗框/后视镜；机器人操作面可从驾驶员眼点透过车窗看到，朝向关系正向验证。
+- 玻璃偏蓝雾、左侧窗框遮挡较多；仅诊断预览，不是最终成片。
+- R21模型未修改；报告 reports/T41_R21_phase10_driver_eye_window_test.md/json。
+- 下一任务 R21 Phase 11：另存R21b，优化驾驶员侧玻璃材质和视点。
