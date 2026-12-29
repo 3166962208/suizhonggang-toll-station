@@ -5,12 +5,12 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_R18_base_detail_inventory",
-  "last_completed_batch": "T41_R18_phase1_read_only_base_inventory",
-  "status": "T41_R18_phase1_read_only_base_inventory_complete",
-  "current_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r16.blend",
-  "model_size_bytes": 6995207,
-  "model_sha256": "ff062ee81c0be464d23c11dedce13785fdb7b501091f2a959855eedab0525f28",
+  "current_batch": "T41_R18_power_cable_loop",
+  "last_completed_batch": "T41_R18_power_cable_loop",
+  "status": "T41_R18_power_cable_geometry_cycles_glb_browser_and_delivery_validated",
+  "current_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
+  "model_size_bytes": 6997616,
+  "model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
   "model_binary_location": "local_only",
   "baseline": {
     "objects": 784,
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "R18 Phase 2: compare the black rubber base and underside against the original front/rear/service-side/marking-side photos. Confirm whether casters, leveling feet, anchors or an extra plinth are actually visible. If photos do not support them, do not add geometry. Keep the task short and read-only until the evidence is clear.",
+  "next_action": "R19: compare the robot rear and service-side original photos against the R18 model. Identify one clearly visible missing structure at a time; do not add casters, feet, anchors or hardware without photo evidence. Keep modeling, rendering, GLB export, browser validation and packaging as separate short jobs. Physical 1:1 remains pending manufacturer drawings or site measurements.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -30,8 +30,8 @@
   },
   "note": "Current summary: PROGRESS.md. Geometry: DESIGN.md. Requirements: REQUIREMENTS.md. History: EXECUTION_LOG.md and prior Git revisions. No local project document synchronization. A/B direction not established; canopy end asymmetry and rear walkway pending; T39 equipment integration not completed.",
   "current_script": {
-    "path": "scripts/T41_R18_base_inventory.py",
-    "commit": "721ab3517584a97a1c68832bfc908923effbee15"
+    "path": "scripts/T41_R18_power_cable_build.py",
+    "commit": "252a689de5519dde909d714675f8fec833bf7973"
   },
   "local_job_id": "bc73cc53e6f0",
   "local_render_result": {
@@ -1152,15 +1152,17 @@
     "note": "R14 renders and both browser modes were generated and checked; no user acceptance has yet been recorded. Do not mark photorealism or physical 1:1 as accepted."
   },
   "handoff_20261229": {
-    "current_verified_checkpoint": "R18 Phase 1 read-only inventory complete: black rubber base exists (0.925x0.745x0.150m); no caster/wheel/plinth/skirt/mount/leveling-foot objects found. Do not add without photo evidence.",
-    "next_batch": "R18 Phase 2: compare base/underside with original white terminal photos; add no geometry without visible evidence.",
+    "current_verified_checkpoint": "R18 complete: photo-supported lower power cable loop and two grommets added; R16 preserved; full station/robot GLBs reimported; Cycles detail render and browser viewer validated; 62-file delivery zip verified.",
+    "next_batch": "R19: audit rear and service-side robot photos for one further visible, verifiable detail gap.",
     "binary_delivery": "D:/software/blender/projects/delivery/T41_R14_delivery.zip",
     "binary_sha256": "94e5e0b6fdde10f2c50aa63ee7544ecd7829541af49ef1e1ca01c0dc39a232cd",
     "physical_1to1_accepted": false,
     "binary_delivery_r16": "D:/software/blender/projects/delivery/T41_R16_delivery.zip",
     "binary_sha256_r16": "d85589b408dc2c905e2271131423fb50e3ee13a48a4898b95ff81f28fb355f2f",
     "binary_delivery_r17": "D:/software/blender/projects/delivery/T41_R17_delivery.zip",
-    "binary_sha256_r17": "6cdbfaa2f737731c58e6bac10423f4c7a00cfb1ea34c0c77b56f1feea410eb66"
+    "binary_sha256_r17": "6cdbfaa2f737731c58e6bac10423f4c7a00cfb1ea34c0c77b56f1feea410eb66",
+    "binary_delivery_r18": "D:/software/blender/projects/delivery/T41_R18_delivery.zip",
+    "binary_sha256_r18": "2019209e48051d3f3f5bcfc1f161ffb79fed38b25e376e314d9a081d21f8722b"
   },
   "t41_r15_result": {
     "audit_job_id": "9318ac90c3b4",
@@ -1466,7 +1468,8 @@
     "one_job_one_stage": true,
     "separate_modeling_render_export_validation_packaging": true,
     "render_only_when_geometry_or_material_changes": true,
-    "never_combine_full_cycles_render_with_export_and_zip": true,
+    "no_full_station_render_for_local_detail_change": true,
+    "use_lower_preview_samples_to_keep_jobs_short": true,
     "report_real_exit_codes_and_file_hashes": true
   },
   "r17_job_ids": {
@@ -1516,6 +1519,114 @@
     "audit_json": "reports/T41_R18_base_detail_inventory.json"
   },
   "r18_job_ids": {
-    "base_inventory": "e4c6472bfd63"
+    "base_inventory": "e4c6472bfd63",
+    "cable_inventory": "3cc787931c8a",
+    "cable_build": "d2a2e4c6a434",
+    "cable_cycles_render": "3c82089b4d06",
+    "glb_export": "1c285741e33f",
+    "glb_reimport": "e077230a9606",
+    "viewer_http": "b1e9ff1491aa",
+    "browser_viewer": "05f64625bb02",
+    "package": "a2e26feeb8b9",
+    "package_validation": "99dd508e3546"
+  },
+  "t41_r18_result": {
+    "source_model_r16_unchanged": true,
+    "source_model_r16_sha256": "ff062ee81c0be464d23c11dedce13785fdb7b501091f2a959855eedab0525f28",
+    "model": {
+      "path": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
+      "bytes": 6997616,
+      "sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+      "robot_objects": 149,
+      "new_objects": [
+        "T41_R18_power_cable_loop",
+        "T41_R18_power_cable_grommet_01",
+        "T41_R18_power_cable_grommet_02"
+      ],
+      "other_scene_objects_unchanged": true
+    },
+    "photo_evidence": {
+      "photos": [
+        "12_white_terminal_side_door.webp",
+        "13_white_terminal_side_marking.jpg"
+      ],
+      "power_cable_loop_visible": true,
+      "casters_visible": false,
+      "independent_feet_visible": false
+    },
+    "geometry": {
+      "cable_diameter_m": 0.015,
+      "grommet_diameter_m": 0.038,
+      "photo_estimated": true
+    },
+    "render": {
+      "path": "D:/software/blender/projects/renders/T41_r18_detail/01_power_cable_detail_r18.png",
+      "bytes": 893264,
+      "sha256": "806b97ef384e6bcf2073342ef84dec39074774ed380d09d91be2949638019728",
+      "resolution": [
+        1200,
+        900
+      ],
+      "samples": 32,
+      "engine": "Cycles",
+      "device": "CUDA",
+      "gpu": "NVIDIA GeForce 940MX",
+      "denoiser": "OPENIMAGEDENOISE",
+      "elapsed_seconds": 72
+    },
+    "glb": {
+      "full_station": {
+        "path": "D:/software/blender/projects/exports/T41_suizhonggang_full_station_r18.glb",
+        "bytes": 16215168,
+        "sha256": "c3f2f4c6e82882d5b669f2077505799ebfa114ae40efcfd6674dee36f394bd70",
+        "nodes": 1579,
+        "meshes": 935,
+        "materials": 372,
+        "textures": 27,
+        "images": 25,
+        "normal_textures": 0,
+        "tangent_attributes": 0,
+        "cameras": 0,
+        "lights": 0
+      },
+      "robot": {
+        "path": "D:/software/blender/projects/exports/T41_white_terminal_robot_r18.glb",
+        "bytes": 5584592,
+        "sha256": "e5aaf8bbe8e31998e4b3ba14b3938af7b4aea44b3013ca203bed2d32e07c3e25",
+        "nodes": 149,
+        "meshes": 149,
+        "materials": 36,
+        "textures": 15,
+        "images": 14,
+        "normal_textures": 0,
+        "tangent_attributes": 0,
+        "cameras": 0,
+        "lights": 0
+      }
+    },
+    "reimport_validation_passed": true,
+    "power_cable_objects_present": 3,
+    "viewer": {
+      "path": "D:/software/blender/projects/deliverables/T41_R18_viewer.html",
+      "sha256": "63747ac96b9757f49c8f63f261d027d2e7ed483d067a04030a91ecd99c0f3dab",
+      "http_200": true,
+      "browser_screenshot_sha256": "c72a3b9571615a702f1e8a28444c124e927558ab96149b9f324e9e9b69c43afb"
+    },
+    "delivery_package": {
+      "path": "D:/software/blender/projects/delivery/T41_R18_delivery.zip",
+      "bytes": 41623179,
+      "sha256": "2019209e48051d3f3f5bcfc1f161ffb79fed38b25e376e314d9a081d21f8722b",
+      "files": 62,
+      "checksums_verified": 61
+    },
+    "physical_1to1_accepted": false,
+    "paid_assets_introduced": false
+  },
+  "delivery_package_r18": {
+    "path": "D:/software/blender/projects/delivery/T41_R18_delivery.zip",
+    "bytes": 41623179,
+    "sha256": "2019209e48051d3f3f5bcfc1f161ffb79fed38b25e376e314d9a081d21f8722b",
+    "files": 62,
+    "checksums_verified": 61
   }
 }
