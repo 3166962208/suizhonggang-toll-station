@@ -283,3 +283,29 @@
 - R12五张Cycles检查图：`D:/software/blender/projects/renders/T41_r12_cycles/`；HTML：`D:/software/blender/projects/deliverables/T41_R12_cycles_review.html`。
 - R12保存默认Cycles参数GPU/CUDA、128 samples、OpenImageDenoise；本批输出分辨率1280×720至1280×960，16–24 samples。R12已修正首轮过曝和服务侧遮挡。
 - 物理1:1仍未验收；站点其他设备仍沿用原材质，机器人是本轮重点PBR对象。
+
+
+## T41 R13 高分辨率 Cycles 与 GLB 导出（2026-12-29）
+
+- 脚本：scripts/T41_white_terminal_final_r13.py，GitHub commit f5b0f75cc63bcde161fc892a3e638d1ad27c4eb4；从 R12 独立派生，R12 输入 SHA-256 185284c625de64942df0b62bc2b780d59f02905c62663046e80ee8e339816ac0，执行后输入保持不变。
+- 输出 Blender：models/T41_white_terminal_final_r13.blend，6,983,425 bytes，SHA-256 da9e0a0067db9762d2e326622d9b0af4859952c6b8903cce7ec0d517df3b39cd。
+- 场景 1,586 objects；白色机器人集合 144 objects / 138 Mesh；非目标场景几何签名保持不变。Cycles/CUDA（NVIDIA GeForce 940MX）/OpenImageDenoise。
+- 输出三张高分辨率图：全站 1600×900、目标车道 1600×1200、机器人正面 1200×1600，均 32 samples。
+- 完整站点 GLB：16,722,068 bytes，SHA-256 25706f9f7de2b71385ad478addacaccc0c6baf14ffe30b189986f36e2b206e36；1,574 nodes、930 meshes、370 materials、27 textures、25 images。
+- 白色机器人 GLB：6,088,164 bytes，SHA-256 7de9355c7c1010b52541d709410da9bde24b839ca82b326677318b4d713b1428；144 nodes、144 meshes、34 materials、15 textures、14 images。
+- 两个 GLB 均未导出 camera/light，随后由 Blender 5.3.1 分别重新导入成功。
+
+## T41 R14 曝光修正、浏览器交互和成果包（2026-12-29）
+
+- 脚本：scripts/T41_white_terminal_final_r14.py，GitHub commit 96450eaf2b9120e794cc51862829df6bd5c552a1；R13 输入 SHA-256 da9e0a0067db9762d2e326622d9b0af4859952c6b8903cce7ec0d517df3b39cd，输入保持不变。
+- 输出模型：models/T41_white_terminal_final_r14.blend，6,983,262 bytes，SHA-256 bdfa9e53fa3251d9f5e13d20ff35ad885a7df66ce23545463f33166b79038e34。R14 只修正程序化天空、灯光能量及曝光，不改动场景几何。
+- R14 渲染：全站 1600×900 / 24 samples；目标车道 1600×1200 / 32 samples；机器人正面 1200×1600 / 32 samples。Cycles/CUDA/OIDN。
+- 交互查看器：deliverables/T41_R14_viewer.html；附 Node.js 本地静态服务和 Windows 启动脚本。通过 Chrome Headless 对完整站点和机器人两种模式生成截图；HTML、GLB、PNG 请求均 HTTP 200。机器人视图使用 glTF 自动包围盒定位并调整至正面相机角度。
+- 成果包：D:/software/blender/projects/delivery/T41_R14_delivery.zip，19,845,978 bytes，SHA-256 94e5e0b6fdde10f2c50aa63ee7544ecd7829541af49ef1e1ca01c0dc39a232cd。ZIP 解压验证 21 个文件，20 项 SHA-256 校验全部通过。
+- 验证 JSON：reports/T41_R14_validation.json，SHA-256 6feada3af37c7443afc4a954c1a3e85e29f9c1f805f8e61e6f8c3fcf0f3117c6；校验清单：reports/T41_R14_SHA256SUMS.txt。二进制模型、渲染图及 ZIP 保存在本地交付包，GitHub 保存脚本、HTML、报告和校验清单。
+
+## 当前边界与下一步
+
+- 全部车道、道路、收费岛、收费亭和雨棚均保留；未引入付费模型、贴图或插件。
+- 机器人绝对尺寸仍缺少厂家尺寸图或现场实测，物理 1:1 尚未验收。其他站点资产沿用源场景材质，本批不代表全站设备均达到照片级写实验收。
+- 下一步 R15：对 R14 工作文件和 GLB 做独立结构/安装关系审计，核对完整站点资产保留、机器人正面朝向、驾驶员窗口对齐、车道边界和导出节点完整性；尺寸仍按照片估算并明确待测，不得宣称物理 1:1。
