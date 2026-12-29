@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-29",
+  "phase": "P04",
+  "status": "RENDERS_COMPLETE_VISUAL_AUDIT_PENDING",
+  "blender_version": "5.3.1",
+  "render_engine": "CYCLES",
+  "device": "GPU",
+  "compute_device_type": "CUDA",
+  "gpu": "NVIDIA GeForce 940MX (Display)",
+  "samples": 16,
+  "resolution": [
+    768,
+    1024
+  ],
+  "saved_blend": false,
+  "source_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend",
+  "source_model_bytes": 5367723,
+  "source_model_sha256": "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076",
+  "render_script": "D:/software/blender/projects/scripts/T41_P04_robot_only_multiview_render.py",
+  "render_script_bytes": 7383,
+  "render_script_sha256": "19ed5e3e4131cdef1484c72dc53f9d832d291459bb5e8370e11e295114e89cce",
+  "views": [
+    {
+      "view": "front",
+      "job": "ce6f4c4e1524",
+      "file": "D:/software/blender/projects/renders/T41_robot_only/front_r01.png",
+      "bytes": 863741,
+      "sha256": "f0396c73b446e1bb526e30503fbc5e9f23d7737e2114ab2d1d059c193300a4f2",
+      "resolution": [
+        768,
+        1024
+      ],
+      "samples": 16,
+      "engine": "CYCLES",
+      "device": "GPU",
+      "compute_device_type": "CUDA",
+      "exit_code": 0
+    },
+    {
+      "view": "rear",
+      "job": "d9d3ebab3899",
+      "file": "D:/software/blender/projects/renders/T41_robot_only/rear_r01.png",
+      "bytes": 803600,
+      "sha256": "7059fc27bf1ca8e0f3f2e08cabaf9a3a8775f8277a7eb1b50f49168f8c5603c3",
+      "resolution": [
+        768,
+        1024
+      ],
+      "samples": 16,
+      "engine": "CYCLES",
+      "device": "GPU",
+      "compute_device_type": "CUDA",
+      "exit_code": 0
+    },
+    {
+      "view": "service",
+      "job": "0106b4de4a33",
+      "file": "D:/software/blender/projects/renders/T41_robot_only/service_r01.png",
+      "bytes": 755207,
+      "sha256": "0c39abc934a619f54a90c8868b236ee2ea14563de8d33258fba0ff4e7786139e",
+      "resolution": [
+        768,
+        1024
+      ],
+      "samples": 16,
+      "engine": "CYCLES",
+      "device": "GPU",
+      "compute_device_type": "CUDA",
+      "exit_code": 0
+    },
+    {
+      "view": "marking",
+      "job": "0cb5da216467",
+      "file": "D:/software/blender/projects/renders/T41_robot_only/marking_r01.png",
+      "bytes": 839973,
+      "sha256": "865d47b42689c42633336d14024028e22939928e45cb2cbed2bf20a286cdfa6c",
+      "resolution": [
+        768,
+        1024
+      ],
+      "samples": 16,
+      "engine": "CYCLES",
+      "device": "GPU",
+      "compute_device_type": "CUDA",
+      "exit_code": 0
+    },
+    {
+      "view": "three_quarter",
+      "job": "ea02c1572b67",
+      "file": "D:/software/blender/projects/renders/T41_robot_only/three_quarter_r01.png",
+      "bytes": 907149,
+      "sha256": "5103e10a174340cfd48f654725a156dc3a64938cba071387f05c768fa45760c6",
+      "resolution": [
+        768,
+        1024
+      ],
+      "samples": 16,
+      "engine": "CYCLES",
+      "device": "GPU",
+      "compute_device_type": "CUDA",
+      "exit_code": 0
+    },
+    {
+      "view": "top",
+      "job": "596d5096277c",
+      "file": "D:/software/blender/projects/renders/T41_robot_only/top_r01.png",
+      "bytes": 695091,
+      "sha256": "3ed9780e1a19626c96ae4833c90fc16233964a3f2aa17dffa6c8c791df8ad39c",
+      "resolution": [
+        768,
+        1024
+      ],
+      "samples": 16,
+      "engine": "CYCLES",
+      "device": "GPU",
+      "compute_device_type": "CUDA",
+      "exit_code": 0
+    }
+  ],
+  "photo_evidence": [
+    "10_white_terminal_front.jpg",
+    "11_white_terminal_rear.webp",
+    "12_white_terminal_side_door.webp",
+    "13_white_terminal_side_marking.jpg"
+  ],
+  "photo_inventory": {
+    "total": 20,
+    "white_robot": 4,
+    "user_mentioned_total": 21,
+    "missing_photo_21": true
+  },
+  "visual_notes": [
+    "Front render shows two stacked display/interaction modules; exact screen, bezel, slot, reader and scanner dimensions require photo 10 comparison.",
+    "Rear render shows two stacked access panels; compare door split, gaps, handles and hinges with photo 11.",
+    "Service-side render shows a large dark service door and frame; compare door frame, hinges, handle and blue vertical light strip with photo 12.",
+    "Marking-side render shows grille, lower dark inset, vertical Chinese label, red reflective strip and directional arrow; compare dimensions, placement and direction with photo 13.",
+    "Three-quarter render helps inspect front/marking-side relationship, overall cabinet proportions, beacon, base and cable.",
+    "Top render exists; detailed photo evidence comparison is pending."
+  ],
+  "pending": [
+    "Create evidence-based photo-to-model discrepancy matrix for photos 10-13.",
+    "Render bottom view if needed for cable/underside verification.",
+    "Identify exact Blender object names for each discrepancy.",
+    "Do not edit geometry before discrepancy matrix is complete."
+  ],
+  "model_modified_during_p04": false,
+  "visual_acceptance": false,
+  "physical_1_to_1_verified": false,
+  "next_task": "Complete P04 photo-to-render discrepancy matrix; only then select one evidence-backed component group for a new version."
+}
