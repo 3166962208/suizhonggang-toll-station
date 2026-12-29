@@ -450,3 +450,17 @@ R18 Phase 2：对照白色机器人正面、背面、服务侧、标识侧原始
 ## 下一阶段
 
 R19：继续对照白色机器人背面/服务侧原始照片，审计尚未覆盖的可见结构；每轮只处理一个照片能证实的缺口，单独建模、验证和记录。禁止凭空添加照片中无法确认的脚轮、支脚或锚固件。
+
+
+## T41 R19 Phase 1：背面/服务侧结构只读审计（2026-12-29）
+
+- 只读审计 R18 源模型，SHA-256 e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d；机器人集合149 objects，未修改模型。
+- 对象计数：rear 17、service 12、door 4、hinge 8、handle 4、lock 2、grille 4、panel 1、screw 8。
+- 未发现独立 vent/fan/connector/port/latch/bolt 对象。照片11可见上下检修门、铰链和把手，模型已有对应对象；照片12可见黑色服务门、铰链、把手和蓝色侧灯带，模型已有对应对象。
+- 没有照片证据要求新增风扇、通风口或外露接口，不凭空补建。
+- 审计脚本 scripts/T41_R19_rear_service_inventory.py；报告 reports/T41_R19_rear_service_inventory.md/json。
+- 后视Cycles核对作业 f290507ed6fa 已提交，但 Workstation MCP 随后连接中断，作业结果尚未读取；不得将其记为成功。
+
+## 下一阶段
+
+R19 Phase 2：Workstation MCP 恢复后先检查 f290507ed6fa 和后视PNG是否存在；若未完成，以800×1000、12 samples单独重跑后视核对图。只核验照片已有的后门/铰链/把手，不做无证据几何修改。
