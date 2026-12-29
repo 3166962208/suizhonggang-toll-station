@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_ROBOT_ONLY_P08_REAR_SERVICE_PHOTO_REVIEW_R04",
+  "current_batch": "T41_ROBOT_ONLY_P08_LEGACY_AUDIT_COMPLETE_PLAN_V3_MIGRATION",
   "last_completed_batch": "T41_ROBOT_ONLY_P08_REAR_SERVICE_PHOTO_REVIEW_R04_COMPLETE",
-  "status": "P08_REAR_SERVICE_PHOTO_REVIEW_COMPLETE_NO_GEOMETRY_CHANGE",
+  "status": "P08_LEGACY_AUDIT_COMPLETE_PLAN_V3_A01_PENDING",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r04_p07_reflector_ratio_fix.blend",
   "model_size_bytes": 5362578,
   "model_sha256": "7ddf1ea3b6033e2444d4d32762a57e57bc2ebfe06579b6a53fb704bf7ebf001a",
@@ -21,14 +21,14 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "P08 rear and service-side photo review completed with no evidence-supported geometry changes. R04 remains the current working model; R01-R04 are preserved. Next: P09 top cover, beacon, base trim and cable routing review on the single robot only. No toll-station facilities, no paid assets.",
+  "next_action": "A01: complete the robot's main external shell assembly from R04, including evidence review, required geometry/detail, final materials/textures, Cycles renders, installation-state review and explicit user acceptance. Do not start A02 until A01 is accepted.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
     "script": "shared/inbox_from_xiaoba/T38_r4d1/01_audit_canopy_followup_r4d1.py",
     "commit": "574cdf0855b991f4572af8ea1d0673b839ec3603"
   },
-  "note": "P08 compared original photo 11 rear and photo 12 service side against the robot model. The two rear doors, handles/lock plates, hinges, service door/frame, blue strip, handle and edge fittings already match visible evidence. No distinct I/O port is clearly shown; no connector geometry was invented. Rear/service geometry signatures are identical across R02/R03/R04, so existing P05 R02 rear/service renders were reused. No geometry, material, texture or Blend changes. R04 remains current; next P09.",
+  "note": "Plan v3.0 and T41_EXTERNAL_ASSEMBLY_COMPLETION_RULES.md supersede the old P00-P17 phase workflow. The P08 rear/service audit is retained as historical evidence only; it does not count as a v3.0 assembly acceptance. New-workflow accepted assembly count remains 0. A01 is the only next task.",
   "current_script": "D:/software/blender/projects/scripts/T41_P08_rear_service_photo_audit.py",
   "local_job_id": "P08 read-only Blender audits R02=21a2890e69d6, R03=f6fae485ef0b, R04=7b517875bb31; all exit_code=0",
   "local_render_result": {
@@ -2334,15 +2334,15 @@
   },
   "robot_only_scope": {
     "plan_file": "T41_R21_REALISM_REWORK_PLAN.md",
-    "plan_version": "2.4",
+    "plan_version": "3.0",
     "source_blend": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
     "source_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
     "source_bytes": 6997616,
     "robot_collection_objects": 149,
     "existing_robot_glb": "D:/software/blender/projects/exports/T41_white_terminal_robot_r18.glb",
     "existing_robot_glb_sha256": "e5aaf8bbe8e31998e4b3ba14b3938af7b4aea44b3013ca203bed2d32e07c3e25",
-    "status": "p08_rear_service_photo_review_complete_no_geometry_change",
-    "next_task": "P08 rear and service-side photo review completed with no evidence-supported geometry changes. R04 remains the current working model; R01-R04 are preserved. Next: P09 top cover, beacon, base trim and cable routing review on the single robot only. No toll-station facilities, no paid assets.",
+    "status": "p08_legacy_audit_complete; plan_v3_a01_pending",
+    "next_task": "A01: complete the robot's main external shell assembly from R04, including evidence review, required geometry/detail, final materials/textures, Cycles renders, installation-state review and explicit user acceptance. Do not start A02 until A01 is accepted.",
     "excluded_scope": [
       "lane",
       "vehicle",
@@ -3118,7 +3118,23 @@
       "new_model_revision_created": false,
       "user_acceptance": false,
       "physical_1_to_1_verified": false,
-      "next_action": "P08 rear and service-side photo review completed with no evidence-supported geometry changes. R04 remains the current working model; R01-R04 are preserved. Next: P09 top cover, beacon, base trim and cable routing review on the single robot only. No toll-station facilities, no paid assets."
+      "next_action": "A01: complete the robot's main external shell assembly from R04, including evidence review, required geometry/detail, final materials/textures, Cycles renders, installation-state review and explicit user acceptance. Do not start A02 until A01 is accepted.",
+      "superseded_as_next_task_by_plan_v3": true,
+      "counts_as_v3_assembly_acceptance": false,
+      "new_workflow_accepted_assemblies": 0
+    },
+    "workflow_v3": {
+      "plan_path": "T41_R21_REALISM_REWORK_PLAN.md",
+      "plan_version": "3.0",
+      "plan_blob_sha": "9358eff44ddaab389ad0034a95c021ed3b0683e5",
+      "rules_path": "T41_EXTERNAL_ASSEMBLY_COMPLETION_RULES.md",
+      "rules_version": "3.0",
+      "rules_blob_sha": "99d4ca6cc53ff0fe49e9bb1bd82a10053abb21d9",
+      "new_workflow_accepted_assemblies": 0,
+      "current_assembly": "A01",
+      "current_assembly_status": "PENDING",
+      "old_P08_no_longer_next": true,
+      "old_P09_superseded": true
     }
   },
   "r21_phase16_scope_status": "SUPERSEDED_NOT_TO_BE_EXECUTED_DRIVER_EYE_LANE_DIAGNOSTIC",
