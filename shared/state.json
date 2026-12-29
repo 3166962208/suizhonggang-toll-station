@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_R21_phase8_lane05_closeup_camera_v3",
-  "last_completed_batch": "T41_R21_phase8_lane05_closeup_camera_v3",
-  "status": "R21_PHASE8_CAMERA_V3_NOT_ACCEPTED",
+  "current_batch": "T41_R21_phase9_driver_side_oblique_v4",
+  "last_completed_batch": "T41_R21_phase9_driver_side_oblique_v4",
+  "status": "R21_PHASE9_DRIVER_WINDOW_NOT_VISIBLE",
   "current_model": "D:/software/blender/projects/models/T41_lane05_prototype_r21.blend",
   "model_size_bytes": 6997616,
   "model_sha256": "de80baff26deff525e99bb023301e19da903172c2218ed6f1b9e232e37fd8f84",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "T41 R21 Phase 9: test a driver-side oblique camera near the vehicle_01 driver-window plane and above the roof, framing the robot operation face and driver-side window together. Camera-only short Cycles preview; no geometry/material changes and no model save.",
+  "next_action": "T41 R21 Phase 10: create a true driver-eye POV camera inside vehicle_01. Temporarily hide the vehicle body/roof/door shell while retaining the driver-side window glass, window frame and mirror, then inspect whether the robot operation face is visible through the window direction. Diagnostic only; do not change geometry/materials or save the R21 model.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -1935,7 +1935,7 @@
     ],
     "approval_status": "NOT_YET_PRESENTED",
     "full_site_replication_authorized": false,
-    "current_phase": "R21 Phase 9 driver-side oblique camera",
+    "current_phase": "R21 Phase 10 driver-eye POV through window",
     "deferred_work": "R20 Phase 2 toll-island audit deferred until the single-lane prototype reaches user review.",
     "target_lane_id": "lane_05",
     "vehicle": "vehicle_01",
@@ -2079,6 +2079,27 @@
     ],
     "lens_mm": 40,
     "visual_review": "Robot larger but vehicle roof still dominates; driver window interaction and booths unclear. Not accepted.",
+    "prototype_model_modified": false
+  },
+  "r21_phase9": {
+    "complete": true,
+    "job_id": "9377d6d38209",
+    "exit_code": 0,
+    "render": "D:/software/blender/projects/renders/T41_R21/07_lane05_driver_side_oblique_v4.png",
+    "render_bytes": 1164766,
+    "render_sha256": "94f73aba6972aae2ce84b52061e39f5b1e15b31bf50325815d7de9abdbacaeb9",
+    "camera_location_m": [
+      -3,
+      -8.5,
+      4
+    ],
+    "camera_target_m": [
+      -4,
+      -7.2,
+      1.55
+    ],
+    "lens_mm": 28,
+    "visual_review": "Robot face visible but vehicle roof dominates and driver window not shown. Not accepted.",
     "prototype_model_modified": false
   }
 }
