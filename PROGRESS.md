@@ -531,3 +531,17 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 ### 当前唯一下一步
 
 等待用户审阅 T41_R21_REALISM_REWORK_PLAN.md（v1.1）。收到明确开始指令后，先执行P00只读预检；通过后再进行照片清单和机器人集合依赖审计。
+
+
+## 2026-12-29 T41 机器人单体 P00-P02：预检、照片清单与依赖审计完成
+
+- 用户已批准开始执行“只做一台白色自助缴费机器人本体”的任务。
+- P00：R18源文件存在，6,997,616 bytes，SHA-256 e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d，与GitHub记录一致；Blender 5.3.1可启动。已有机器人GLB为5,584,592 bytes，SHA-256 e5aaf8bbe8e31998e4b3ba14b3938af7b4aea44b3013ca203bed2d32e07c3e25。
+- P01：本地原始照片目录和CSV manifest均为20张，其中白色机器人照片4张：10正面、11背面、12服务侧门/蓝色灯带、13标识侧/格栅/箭头/反光条/底部线缆。用户此前提到21张，第21张未出现在当前本地来源目录或manifest，标记为未找到。未使用橙色ATS照片代替白色机型结构依据。
+- P02：T41_WHITE_TERMINAL集合149对象（142 Mesh、6 Font、1 Curve），使用36种材质、14张packed贴图、SimHei字体packed；无外部library、共享Mesh datablock、实例、外部约束目标或外部Modifier对象目标。
+- 关键依赖：29个机器人对象的父级是全站Empty "world"；它还有1,428个非机器人子对象。P03不得把全站Empty带入单体文件，需创建专属root并保持每个对象matrix_world。
+- 当前模型几何包围盒为0.906×0.992×2.335m；为模型估算，不是实测物理尺寸。此前0.847m宽度记录已更正。
+- Blender Cycles枚举到NVIDIA GeForce 940MX CUDA；OptiX因驱动较旧初始化失败。正式渲染前要显式选择CUDA并短时验证。
+- 报告：reports/T41_robot_only_P00-P02_preflight_20261229.md。
+- 本轮只读审计；WebP照片11/12在系统临时目录转换预览，原始照片及R18源模型未修改。
+- **当前唯一下一任务：P03提取机器人集合，创建models/T41_white_terminal_standalone_r01.blend；原R18不覆盖。**
