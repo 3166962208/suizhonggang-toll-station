@@ -683,3 +683,14 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - vehicle_01车身56顶点/108面，车窗8/8、车顶4/2；收费亭壳体8/12面，均较简化；mesh data users=1，可只精修目标车。
 - 本地报告 D:/software/blender/projects/reports/T41_R21_phase13_local_spatial_inventory.json，105,850 bytes，SHA-256 bf8b980b6f3dfbec1bfdab9097208eb035375e5feba1fc741234ca7a4fadf0d7。
 - 下一任务 R21 Phase 14：道路板块/雨棚逐面局部性审计，另检查目标车辆/收费亭Modifier。
+
+
+## 2026-12-29 T41 R21 Phase 14：道路/雨棚逐面局部性审计
+
+- 脚本 scripts/T41_R21_phase14_face_locality_audit.py，commit d643682346314851755b326fb242fdae03953e33。
+- Job 807e8352e792，退出码0；只读审计R21b，未修改模型。
+- 25个road slab共330面，0个完全属于lane_05，20个跨界相交；禁止局部改材质。
+- 17个canopy对象共22,324面，找到220个安全的lane_05局部结构面：standing_seam72、fascia_joint24、diagonal28、vertical56、cross_chord2、cross_brace38。站名标识、全宽屋面板、立柱不动。
+- vehicle_01和island_04/05目标Mesh对象均无Modifier，mesh data users=1；可安全添加目标专属Bevel/Weighted Normal。
+- 本地报告 D:/software/blender/projects/reports/T41_R21_phase14_face_locality_audit.json，1,844,916 bytes，SHA-256 8d540d09ad76cc0d4e4de0ba7515604f6508bba28d13d678196776c8733034bf。
+- 下一任务 R21 Phase 15：R21c目标车辆/收费亭倒角法线精修及220个局部雨棚结构面金属材质。
