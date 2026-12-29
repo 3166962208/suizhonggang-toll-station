@@ -2,7 +2,7 @@
   "project": "suizhonggang-toll-station",
   "batch": "T41_ROBOT_ONLY_R02_MARKING_CLOSEUP_COMPLETE",
   "date": "2026-12-29",
-  "status": "R02_REFLECTOR_GEOMETRY_CLOSEUP_CHECKED_P05_PENDING",
+  "status": "HISTORICAL_CLOSEUP_REVIEW_SUPERSEDED_BY_P07_FULL_HEIGHT_PHOTO_REVIEW",
   "model": {
     "path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
     "bytes": 5367733,
@@ -38,16 +38,27 @@
   },
   "visual_check": {
     "source_photo": "13_white_terminal_side_marking.jpg",
-    "reflector_length_ratio": "R02 0.55m visually close to photo13 proportion",
+    "reflector_length_ratio": "Superseded by P07: 0.55m is too long against the full-height photo 13 ratio; target 0.273m matches.",
     "endpoint_alignment": "visually aligned with vertical text and directional arrow",
-    "geometry_change_required": false,
+    "geometry_change_required": true,
     "material_followups": [
       "Red reflector is too pale/pink versus vivid red in photo13.",
       "Marking-side dark panel is too light/gray versus photo13."
-    ]
+    ],
+    "superseded_by_P07": true
   },
   "model_hash_unchanged_by_render": true,
   "user_acceptance": false,
   "physical_1_to_1_verified": false,
-  "next_action": "P05 outer shell and overall proportion review: compare cabinet outline, top, side panels, base, corner radii, panel thickness and seams to source photos; only modify photo-proven geometry."
+  "next_action": "P07 correction completed in R04; next task P08 rear and service-side hardware/interface review.",
+  "p07_reassessment": {
+    "report": "reports/T41_P07_side_panel_marking_review_20261229.md",
+    "photo13_reflector_height_ratio_estimate": 0.14,
+    "R01_length_m": 0.273,
+    "R02_R03_length_m": 0.55,
+    "R04_length_m": 0.273,
+    "R04_center_z_m": 0.705,
+    "R04_model_sha256": "7ddf1ea3b6033e2444d4d32762a57e57bc2ebfe06579b6a53fb704bf7ebf001a",
+    "explanation": "The prior close-up camera cropped the whole marking panel and was unsuitable for full-panel proportion judgment. The full-height photo/render comparison in P07 supersedes that visual conclusion."
+  }
 }
