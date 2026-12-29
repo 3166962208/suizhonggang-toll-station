@@ -1,0 +1,77 @@
+{
+  "batch": "T41_R20_PHASE1D_ROAD_POLYGON_AUDIT",
+  "date": "2026-12-29",
+  "source_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
+  "source_model_bytes": 6997616,
+  "source_model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+  "job": {
+    "id": "8bfc7f0a08a8",
+    "exit_code": 0
+  },
+  "audit": {
+    "objects": 30,
+    "coplanar_overlap_pairs": 0,
+    "triangulation_failed_faces": 0,
+    "overlap_threshold_m2": 0.0001,
+    "method": "World-space XY polygon extraction, ear-clipping triangulation and convex triangle clipping; only same-Z pairs tested."
+  },
+  "key_geometry": [
+    {
+      "name": "road__road_surface__17",
+      "polygons": 6,
+      "z": 0.005,
+      "xy_area_m2": 3564,
+      "bounds_m": {
+        "x": 48,
+        "y": 240
+      }
+    },
+    {
+      "name": "road__road_surface__19",
+      "polygons": 8,
+      "z": 0.005,
+      "xy_area_m2": 5292,
+      "bounds_m": {
+        "x": 54,
+        "y": 106
+      }
+    },
+    {
+      "name": "road__joint__20",
+      "polygons": 44,
+      "z": 0.021,
+      "xy_area_m2": 19.727376
+    },
+    {
+      "name": "road__centerline__46",
+      "polygons": 4,
+      "z": 0.028,
+      "xy_area_m2": 40
+    },
+    {
+      "name": "road__edge_line__18",
+      "polygons": 28,
+      "z": 0.022,
+      "xy_area_m2": 68.629889
+    },
+    {
+      "name": "road__slab__21 through road__slab__45",
+      "objects": 25,
+      "z": 0.014,
+      "coplanar_overlap_pairs": 0
+    }
+  ],
+  "findings": [
+    "The two road-surface meshes share Z=0.005 and have overlapping axis-aligned bounding boxes, but their actual projected polygon footprints have zero detected intersection area.",
+    "All 25 slab meshes are at Z=0.014; no coplanar polygon overlap was detected among audited objects.",
+    "Expansion joint, centerline and edge line are at separate Z layers (0.021, 0.028 and 0.022 respectively).",
+    "All audited faces were triangulated successfully; no triangulation failures."
+  ],
+  "source_model_modified": false,
+  "local_report": {
+    "path": "D:/software/blender/projects/reports/T41_R20_phase1D_road_polygon_audit.json",
+    "bytes": 15691,
+    "sha256": "5dbcd7942d213d6dce24d219d16edf392edef95638e956b45ea57011c2eafec4"
+  },
+  "physical_1to1_accepted": false
+}
