@@ -5,12 +5,12 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_ROBOT_ONLY_R02_REFLECTOR_FIX_BUILT",
-  "last_completed_batch": "T41_ROBOT_ONLY_P04_DISCREPANCY_MATRIX_COMPLETE",
-  "status": "R02_BUILD_SAVED_VERIFICATION_PENDING",
-  "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend",
-  "model_size_bytes": 5367723,
-  "model_sha256": "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076",
+  "current_batch": "T41_ROBOT_ONLY_R02_REFLECTOR_FIX_VERIFIED",
+  "last_completed_batch": "T41_ROBOT_ONLY_R02_REFLECTOR_FIX_VERIFIED",
+  "status": "R02_GEOMETRY_VERIFIED_RENDER_PENDING",
+  "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
+  "model_size_bytes": 5367733,
+  "model_sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
   "model_binary_location": "local_only",
   "baseline": {
     "objects": 784,
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "Independently reopen T41_white_terminal_standalone_r02_reflector_fix.blend; verify SHA-256, 149 asset parts, target reflector dimensions 0.036×0.008×0.55m centered at Z=0.70m, all non-target objects unchanged against the R01 inventory, and R01 hash unchanged. Do not render in this verification job.",
+  "next_action": "Render one marking-side close-up from T41_white_terminal_standalone_r02_reflector_fix.blend using Cycles/CUDA in a separate Job. Verify reflector length, top/bottom endpoints and alignment with the vertical text/arrow against photo 13. Do not modify the Blend during rendering; do not start material calibration yet.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -29,8 +29,8 @@
     "commit": "574cdf0855b991f4572af8ea1d0673b839ec3603"
   },
   "note": "Current summary: PROGRESS.md. Geometry: DESIGN.md. Requirements: REQUIREMENTS.md. History: EXECUTION_LOG.md and prior Git revisions. No local project document synchronization. A/B direction not established; canopy end asymmetry and rear walkway pending; T39 equipment integration not completed.",
-  "current_script": "D:/software/blender/projects/scripts/T41_P04_robot_object_inventory_r01.py",
-  "local_job_id": "R02 build Job 3a60b71874df (exit_code=0); independent reopen verification pending",
+  "current_script": "D:/software/blender/projects/scripts/T41_R02_reflector_fix_verify.py",
+  "local_job_id": "R02 build Job 3a60b71874df (exit_code=0); independent reopen verification Job 1f2de93ea9a5 (exit_code=0)",
   "local_render_result": {
     "status": "six_views_rendered_and_compared",
     "render_directory": "D:/software/blender/projects/renders/T41_robot_only",
@@ -156,7 +156,7 @@
     "matrix_json": "reports/T41_P04_photo_discrepancy_matrix_20261229.json"
   },
   "visual_review": {
-    "status": "photo_comparison_complete_geometry_gap_identified",
+    "status": "R02_geometry_verified_waiting_marking_closeup",
     "rendered_views": [
       "front",
       "rear",
@@ -176,7 +176,7 @@
       "Marking/photo 13: grille, lower inset, vertical text, arrow and cable broadly match. Confirmed geometry gap: T41_R5_marking_red_reflector is 0.273m long (~11.7% of modeled height), while photo proportion is about one quarter; estimated R02 target 0.50–0.60m.",
       "Top/bottom: no top or underside reference; bottom view is not required and underside components must not be invented."
     ],
-    "next_step": "Create R02 from R01 and adjust only the marking-side red reflector length/vertical range; then render a marking-side close-up in a separate job.",
+    "next_step": "Render and inspect one marking-side close-up from the independently verified R02 file; no model changes during this job.",
     "bottom_view_required": false
   },
   "asset_policy": "用户明确要求零付费模型：不购买商业模型、付费贴图、插件或其他资产，不产生额外采购费用。参考公开实景照片、设备手册、合法公开的建模展示和教程，自行使用 Blender/bpy 重建模型；不下载或提取未授权模型，不照搬他人专有网格。默认核心及通用几何（含车辆）自主建模。免费且明确许可可用于项目的纹理、HDRI等辅助素材可作为候选，记录来源、许可及再分发条件；不确定许可时采用自制程序化材质。未经用户确认不引入第三方现成模型。",
@@ -2744,7 +2744,7 @@
     "target_length_after_m": 0.55,
     "target_center_z_after_m": 0.7,
     "non_target_objects_unchanged_reported_by_build_script": true,
-    "status": "built_verification_pending",
+    "status": "independent_reopen_verification_passed",
     "file_metadata_check": {
       "job_id": "de2ac711223f",
       "exit_code": 0,
@@ -2752,6 +2752,40 @@
       "bytes": 5367733,
       "sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
       "full_blender_reopen_verification": "pending"
-    }
+    },
+    "verification": {
+      "script": "scripts/T41_R02_reflector_fix_verify.py",
+      "script_commit": "aac222b4ace2f3c3381d895e1ffc65971fb3cd51",
+      "script_sha256": "e42be30b437448b1208da8dd34433315f82114ffe15f24a48a142ee92dce5a26",
+      "job_id": "1f2de93ea9a5",
+      "exit_code": 0,
+      "report_path": "D:/software/blender/projects/reports/T41_R02_reflector_fix_verification.json",
+      "report_bytes": 1254,
+      "report_sha256": "f868a2ef653a7200ba794fd264412d708aa11fcea8cd139193748f8ab8536a05",
+      "asset_parts": 149,
+      "target_dimensions_world_m": [
+        0.036,
+        0.008,
+        0.55
+      ],
+      "target_center_z_m": 0.7,
+      "non_target_objects_unchanged": true,
+      "r01_unchanged": true
+    },
+    "reports": {
+      "build_path": "D:/software/blender/projects/reports/T41_R02_reflector_fix_geometry_report.json",
+      "build_bytes": 1287,
+      "build_sha256": "6c66ffe1046e880864eca22c2f1df82d8a74edb9ec4025e97b7536b543f5ad0c",
+      "verification_path": "D:/software/blender/projects/reports/T41_R02_reflector_fix_verification.json",
+      "verification_bytes": 1254,
+      "verification_sha256": "f868a2ef653a7200ba794fd264412d708aa11fcea8cd139193748f8ab8536a05",
+      "markdown": "reports/T41_R02_reflector_fix_report_20261229.md",
+      "json": "reports/T41_R02_reflector_fix_report_20261229.json",
+      "markdown_commit": "48048a7e9a8d2b702c7535800109e1dbffd8f1b6",
+      "json_commit": "d4d7cc9d548c75f45e1ede749ae760f71bee5baa"
+    },
+    "render_complete": false,
+    "user_acceptance": false,
+    "physical_1_to_1_verified": false
   }
 }
