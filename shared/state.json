@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_ROBOT_ONLY_R02_MARKING_CLOSEUP_COMPLETE",
-  "last_completed_batch": "T41_ROBOT_ONLY_R02_MARKING_CLOSEUP_COMPLETE",
-  "status": "R02_REFLECTOR_GEOMETRY_CLOSEUP_CHECKED_P05_PENDING",
+  "current_batch": "T41_ROBOT_ONLY_P05_OUTER_SHELL_REVIEW",
+  "last_completed_batch": "T41_ROBOT_ONLY_P05_OUTER_SHELL_REVIEW_COMPLETE",
+  "status": "P05_OUTER_SHELL_REVIEW_COMPLETE_P06_PENDING",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
   "model_size_bytes": 5367733,
   "model_sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
@@ -21,14 +21,14 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "Start P05 outer-shell and overall-proportion review: compare cabinet outline, top, side panels, base, corner radii, panel thickness and seams against user photos. First identify photo-proven discrepancies; do not modify geometry without evidence. PBR color work remains deferred to P11.",
+  "next_action": "Start P06 front interaction-area review: inspect upper/lower display modules, glass, recess layers, card/ETC readers, QR windows, buttons, labels, speaker and ventilation details against photo 10. Work one component group at a time; only make photo-proven geometry changes. Keep PBR color work deferred to P11.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
     "script": "shared/inbox_from_xiaoba/T38_r4d1/01_audit_canopy_followup_r4d1.py",
     "commit": "574cdf0855b991f4572af8ea1d0673b839ec3603"
   },
-  "note": "Current summary: PROGRESS.md. Geometry: DESIGN.md. Requirements: REQUIREMENTS.md. History: EXECUTION_LOG.md and prior Git revisions. No local project document synchronization. A/B direction not established; canopy end asymmetry and rear walkway pending; T39 equipment integration not completed.",
+  "note": "P05 outer-shell audit completed with six R02 Cycles/CUDA views. No photo-proven shell geometry discrepancy; R02 retained unchanged. Current next task is P06 front interaction-area review. PBR remains deferred to P11.",
   "current_script": "D:/software/blender/projects/scripts/T41_R02_marking_closeup_render.py",
   "local_job_id": "R02 marking close-up render Job 8594c651452a (exit_code=0); output/hash verification Job 27b3e2e9e616 (exit_code=0)",
   "local_render_result": {
@@ -2341,8 +2341,8 @@
     "robot_collection_objects": 149,
     "existing_robot_glb": "D:/software/blender/projects/exports/T41_white_terminal_robot_r18.glb",
     "existing_robot_glb_sha256": "e5aaf8bbe8e31998e4b3ba14b3938af7b4aea44b3013ca203bed2d32e07c3e25",
-    "status": "r02_geometry_verified_render_pending",
-    "next_task": "Render one marking-side close-up from T41_white_terminal_standalone_r02_reflector_fix.blend using Cycles/CUDA in a separate Job. Verify reflector length, top/bottom endpoints and alignment with the vertical text/arrow against photo 13. Do not modify the Blend during rendering; do not start material calibration yet.",
+    "status": "p05_outer_shell_review_complete_p06_pending",
+    "next_task": "Start P06 front interaction-area review: inspect upper/lower display modules, glass, recess layers, card/ETC readers, QR windows, buttons, labels, speaker and ventilation details against photo 10. Work one component group at a time; only make photo-proven geometry changes. Keep PBR color work deferred to P11.",
     "excluded_scope": [
       "lane",
       "vehicle",
@@ -2473,7 +2473,86 @@
       "discrepancy_matrix_json": "reports/T41_P04_photo_discrepancy_matrix_20261229.json",
       "visual_acceptance": false,
       "physical_1_to_1_verified": false,
-      "next_task": "Render one marking-side close-up from T41_white_terminal_standalone_r02_reflector_fix.blend using Cycles/CUDA in a separate Job. Verify reflector length, top/bottom endpoints and alignment with the vertical text/arrow against photo 13. Do not modify the Blend during rendering; do not start material calibration yet."
+      "next_task": "P04 completed; R02 reflector geometry and close-up check completed; P05 outer-shell review completed. Current next task: P06 front interaction-area review."
+    },
+    "p05": {
+      "status": "P05_OUTER_SHELL_REVIEW_COMPLETE_NO_PHOTO_PROVEN_GEOMETRY_CHANGE",
+      "job_id": "d16988866d24",
+      "exit_code": 0,
+      "script": "scripts/T41_P05_outer_shell_audit_render_r02.py",
+      "script_commit": "cdcb8c40c3d6a3512500412d41fb3e821f952e60",
+      "script_sha256": "03a8455aed06cd0ac59c81960ad81274596bac22fd4ac03ac629534a09bb18a8",
+      "machine_report": "D:/software/blender/projects/reports/T41_P05_outer_shell_audit_render_r02.json",
+      "machine_report_bytes": 8271,
+      "machine_report_sha256": "8f9b9f02ccaa0fdc12b5dcee270616f7a605d9c3fd7575562e799a49f78155ec",
+      "markdown_report": "reports/T41_P05_outer_shell_review_20261229.md",
+      "markdown_commit": "e8b774a37b011619fd8b97a3e5266f323de3cbb5",
+      "json_report": "reports/T41_P05_outer_shell_review_20261229.json",
+      "json_commit": "3311a431e9f84c177c6f417714171561c0f8f81b",
+      "model_path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
+      "model_bytes": 5367733,
+      "model_sha256_before": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+      "model_sha256_after": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+      "blender_version": "5.3.1",
+      "engine": "CYCLES",
+      "device": "GPU",
+      "compute_device_type": "CUDA",
+      "cuda_devices": [
+        "NVIDIA GeForce 940MX (Display)"
+      ],
+      "resolution": [
+        768,
+        1024
+      ],
+      "samples": 16,
+      "total_elapsed_seconds": 102.614,
+      "renders": [
+        {
+          "view": "front",
+          "file": "renders/T41_robot_only_p05/front_shell_r02.png",
+          "bytes": 864351,
+          "sha256": "d3ba3d24001278839cc566df7db3c02ca4bcc9a705bf0cfe89372f99451ce1f6"
+        },
+        {
+          "view": "rear",
+          "file": "renders/T41_robot_only_p05/rear_shell_r02.png",
+          "bytes": 803902,
+          "sha256": "8c391399db285af3573c460ace57584e092d14ecc9f50be61976fdff5820af26"
+        },
+        {
+          "view": "service",
+          "file": "renders/T41_robot_only_p05/service_shell_r02.png",
+          "bytes": 755191,
+          "sha256": "7c91f2134b45fc0549248ba554e71bd01e1e3dd9497c34d57cbc8157aa75bfff"
+        },
+        {
+          "view": "marking",
+          "file": "renders/T41_robot_only_p05/marking_shell_r02.png",
+          "bytes": 840550,
+          "sha256": "719ee750e25ecd5e956796f0cd97aea97e442cb5c4b9be1667c72610bf98a433"
+        },
+        {
+          "view": "three_quarter",
+          "file": "renders/T41_robot_only_p05/three_quarter_shell_r02.png",
+          "bytes": 907371,
+          "sha256": "90cdb3b0bf1be36451ce142bf3ade8eee606ba3ff73ea51a772e8efe9d33b29e"
+        },
+        {
+          "view": "top",
+          "file": "renders/T41_robot_only_p05/top_shell_r02.png",
+          "bytes": 697074,
+          "sha256": "2e29e0e3a903ed9b04dd219ee16fa1079fffe9324f2bcd1ddb951b971d2f2140"
+        }
+      ],
+      "geometry_modified": false,
+      "materials_modified": false,
+      "blend_saved": false,
+      "new_model_version_created": false,
+      "decision": "No outer-shell geometry change is sufficiently proven by the available oblique photos. Keep verified R02; do not create R03 from guesses.",
+      "top_photo_available": false,
+      "visual_acceptance": false,
+      "physical_1_to_1_verified": false,
+      "next_action": "Start P06 front interaction-area review: inspect upper/lower display modules, glass, recess layers, card/ETC readers, QR windows, buttons, labels, speaker and ventilation details against photo 10. Work one component group at a time; only make photo-proven geometry changes. Keep PBR color work deferred to P11."
     }
   },
   "r21_phase16_scope_status": "SUPERSEDED_NOT_TO_BE_EXECUTED_DRIVER_EYE_LANE_DIAGNOSTIC",
@@ -2823,6 +2902,85 @@
       "saved_blend": false,
       "model_hash_unchanged": true,
       "geometry_check_against_photo13": "reflector length and endpoints visually align; no further geometry change required"
+    },
+    "p05_review": {
+      "status": "P05_OUTER_SHELL_REVIEW_COMPLETE_NO_PHOTO_PROVEN_GEOMETRY_CHANGE",
+      "job_id": "d16988866d24",
+      "exit_code": 0,
+      "script": "scripts/T41_P05_outer_shell_audit_render_r02.py",
+      "script_commit": "cdcb8c40c3d6a3512500412d41fb3e821f952e60",
+      "script_sha256": "03a8455aed06cd0ac59c81960ad81274596bac22fd4ac03ac629534a09bb18a8",
+      "machine_report": "D:/software/blender/projects/reports/T41_P05_outer_shell_audit_render_r02.json",
+      "machine_report_bytes": 8271,
+      "machine_report_sha256": "8f9b9f02ccaa0fdc12b5dcee270616f7a605d9c3fd7575562e799a49f78155ec",
+      "markdown_report": "reports/T41_P05_outer_shell_review_20261229.md",
+      "markdown_commit": "e8b774a37b011619fd8b97a3e5266f323de3cbb5",
+      "json_report": "reports/T41_P05_outer_shell_review_20261229.json",
+      "json_commit": "3311a431e9f84c177c6f417714171561c0f8f81b",
+      "model_path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
+      "model_bytes": 5367733,
+      "model_sha256_before": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+      "model_sha256_after": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+      "blender_version": "5.3.1",
+      "engine": "CYCLES",
+      "device": "GPU",
+      "compute_device_type": "CUDA",
+      "cuda_devices": [
+        "NVIDIA GeForce 940MX (Display)"
+      ],
+      "resolution": [
+        768,
+        1024
+      ],
+      "samples": 16,
+      "total_elapsed_seconds": 102.614,
+      "renders": [
+        {
+          "view": "front",
+          "file": "renders/T41_robot_only_p05/front_shell_r02.png",
+          "bytes": 864351,
+          "sha256": "d3ba3d24001278839cc566df7db3c02ca4bcc9a705bf0cfe89372f99451ce1f6"
+        },
+        {
+          "view": "rear",
+          "file": "renders/T41_robot_only_p05/rear_shell_r02.png",
+          "bytes": 803902,
+          "sha256": "8c391399db285af3573c460ace57584e092d14ecc9f50be61976fdff5820af26"
+        },
+        {
+          "view": "service",
+          "file": "renders/T41_robot_only_p05/service_shell_r02.png",
+          "bytes": 755191,
+          "sha256": "7c91f2134b45fc0549248ba554e71bd01e1e3dd9497c34d57cbc8157aa75bfff"
+        },
+        {
+          "view": "marking",
+          "file": "renders/T41_robot_only_p05/marking_shell_r02.png",
+          "bytes": 840550,
+          "sha256": "719ee750e25ecd5e956796f0cd97aea97e442cb5c4b9be1667c72610bf98a433"
+        },
+        {
+          "view": "three_quarter",
+          "file": "renders/T41_robot_only_p05/three_quarter_shell_r02.png",
+          "bytes": 907371,
+          "sha256": "90cdb3b0bf1be36451ce142bf3ade8eee606ba3ff73ea51a772e8efe9d33b29e"
+        },
+        {
+          "view": "top",
+          "file": "renders/T41_robot_only_p05/top_shell_r02.png",
+          "bytes": 697074,
+          "sha256": "2e29e0e3a903ed9b04dd219ee16fa1079fffe9324f2bcd1ddb951b971d2f2140"
+        }
+      ],
+      "geometry_modified": false,
+      "materials_modified": false,
+      "blend_saved": false,
+      "new_model_version_created": false,
+      "decision": "No outer-shell geometry change is sufficiently proven by the available oblique photos. Keep verified R02; do not create R03 from guesses.",
+      "top_photo_available": false,
+      "visual_acceptance": false,
+      "physical_1_to_1_verified": false,
+      "next_action": "Start P06 front interaction-area review: inspect upper/lower display modules, glass, recess layers, card/ETC readers, QR windows, buttons, labels, speaker and ventilation details against photo 10. Work one component group at a time; only make photo-proven geometry changes. Keep PBR color work deferred to P11."
     }
   }
 }
