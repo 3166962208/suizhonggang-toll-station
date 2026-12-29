@@ -1,0 +1,92 @@
+{
+  "project": "suizhonggang-toll-station",
+  "batch": "T41_ROBOT_ONLY_R02_REFLECTOR_FIX_VERIFIED",
+  "date": "2026-12-29",
+  "status": "R02_GEOMETRY_VERIFIED_RENDER_PENDING",
+  "prior_candidate": {
+    "path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02.blend",
+    "bytes": 5365767,
+    "sha256": "d9dbd7edd0019c5e340e70367f425ef99becda6085d122a8200f2da1e1635fbd",
+    "asset_parts": 147,
+    "mesh_parts": 140,
+    "font_parts": 6,
+    "curve_parts": 1,
+    "reflector_length_m": 0.273,
+    "reused": false,
+    "reason": "Existing candidate had fewer asset parts than R01 and did not contain the reflector fix."
+  },
+  "input": {
+    "path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend",
+    "bytes": 5367723,
+    "sha256": "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076"
+  },
+  "output": {
+    "path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
+    "bytes": 5367733,
+    "sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+    "build_job": "3a60b71874df",
+    "build_exit_code": 0,
+    "verify_job": "1f2de93ea9a5",
+    "verify_exit_code": 0,
+    "independent_reopen_verified": true,
+    "asset_parts": 149,
+    "mesh_parts": 142,
+    "font_parts": 6,
+    "curve_parts": 1
+  },
+  "change": {
+    "object": "T41_R5_marking_red_reflector",
+    "dimensions_before_m": [
+      0.036,
+      0.008,
+      0.273
+    ],
+    "center_z_before_m": 0.705,
+    "z_bounds_before_m": [
+      0.5685,
+      0.8415
+    ],
+    "dimensions_after_m": [
+      0.036,
+      0.008,
+      0.55
+    ],
+    "center_z_after_m": 0.7,
+    "z_bounds_after_m": [
+      0.425,
+      0.975
+    ],
+    "non_target_objects_unchanged": true,
+    "target_x_y_dimensions_unchanged": true,
+    "target_materials_unchanged": true
+  },
+  "scripts": [
+    {
+      "path": "scripts/T41_R02_extend_marking_reflector.py",
+      "commit": "71406b28e2b6ea2c073c680496aff0c844fbc64e",
+      "sha256": "4ac0191791be9e96d42b3d0d92576c352f175e94ab42d0d1a19c7e9498ea15c1"
+    },
+    {
+      "path": "scripts/T41_R02_reflector_fix_verify.py",
+      "commit": "aac222b4ace2f3c3381d895e1ffc65971fb3cd51",
+      "sha256": "e42be30b437448b1208da8dd34433315f82114ffe15f24a48a142ee92dce5a26"
+    }
+  ],
+  "reports": {
+    "build": {
+      "path": "D:/software/blender/projects/reports/T41_R02_reflector_fix_geometry_report.json",
+      "bytes": 1287,
+      "sha256": "6c66ffe1046e880864eca22c2f1df82d8a74edb9ec4025e97b7536b543f5ad0c"
+    },
+    "verification": {
+      "path": "D:/software/blender/projects/reports/T41_R02_reflector_fix_verification.json",
+      "bytes": 1254,
+      "sha256": "f868a2ef653a7200ba794fd264412d708aa11fcea8cd139193748f8ab8536a05"
+    }
+  },
+  "r01_unchanged": true,
+  "render_complete": false,
+  "user_acceptance": false,
+  "physical_1_to_1_verified": false,
+  "next_action": "Render one marking-side close-up from R02 using Cycles/CUDA in a separate job; do not modify the Blend."
+}
