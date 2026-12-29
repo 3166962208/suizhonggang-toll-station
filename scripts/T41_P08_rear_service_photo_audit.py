@@ -114,7 +114,7 @@ def geometry_signature(obj):
     return hashlib.sha256(raw).hexdigest()
 
 model = Path(bpy.data.filepath).resolve()
-if model not in (R03.resolve(), R04.resolve()):
+if model not in (R02.resolve(), R03.resolve(), R04.resolve()):
     raise RuntimeError("Unexpected model loaded: " + str(model))
 for path, expected in ((R01, EXPECTED[R01.name]), (R02, EXPECTED[R02.name]), (R03, EXPECTED[R03.name]), (R04, EXPECTED[R04.name])):
     if not path.is_file() or sha(path) != expected:
@@ -159,7 +159,7 @@ scope_hashes = {item["name"]: item["geometry_sha256"] for item in records if re.
 scope_payload = json.dumps(scope_hashes, sort_keys=True, separators=(",", ":")).encode("utf-8")
 scope_sha = hashlib.sha256(scope_payload).hexdigest()
 
-report_path = ROOT / "reports" / ("T41_P08_rear_service_audit_" + ("R04" if model == R04.resolve() else "R03") + ".json")
+report_path = ROOT / "reports" / ("T41_P08_rear_service_audit_" + ("R04" if model == R04.resolve() else ("R03" if model == R03.resolve() else "R02")) + ".json")
 report = {
     "status": "P08_READ_ONLY_REAR_SERVICE_AUDIT_COMPLETE",
     "model": str(model),
