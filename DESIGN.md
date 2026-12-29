@@ -114,3 +114,12 @@ Blender 5.3.1 + bpy，GitHub 管理脚本；本地 Windows 通过 Workstation MC
 - R11创建独立渲染Rig，包含Sun、Area软箱和五个相机。首轮全站曝光偏高，服务侧近景被收费亭/场景遮挡。
 - R12降低Sun/Area能量、World strength及Exposure；全站/车道视图保留完整场景，机器人正面/服务侧/标识侧改为隔离产品近景，临时地面仅用于渲染。
 - R12模型默认128 samples；最终高分辨率渲染采样数按显存和实际耗时确定。
+
+ 
+## T41 R13/R14 Cycles 与 glTF 交付方案（2026-12-29）
+
+- R13 使用 Blender 5.3.1、Cycles、GeForce 940MX CUDA、OpenImageDenoise，完成全站、目标车道和机器人正面高分辨率检查图；完整站点和机器人分别导出 GLB。
+- R14 在 R13 基础上降低程序化天空、Sun/Area 灯能量并回调曝光；不改动几何。Blender 工作文件保留渲染 Rig，GLB 排除相机/灯光。
+- 浏览器查看器使用 model-viewer，完整站点与机器人分别设置相机轨道；机器人视图按 glTF 包围盒自动定位，避免将 Blender Z-up 坐标误用于 glTF Y-up camera-target。
+- 本地 Node.js 静态服务只监听 127.0.0.1，提供 HTML、GLB 和渲染图；查看器通过 CDN 加载 model-viewer，首次使用需要联网。
+- GLB 重新导入统计及浏览器截图、HTTP 200 验证记录见 reports/T41_R14_validation.json。
