@@ -69,6 +69,7 @@ housing = bpy.data.objects.new("T41_R7_marking_lower_protrusion", mesh)
 asset.objects.link(housing)
 housing.parent = root
 housing.matrix_world = Matrix.Identity(4)
+housing.data.materials.append(bpy.data.materials['T41_PBR_Black_Polymer'])
 
 # Dedicated dark material for the service access door. Do not darken all black
 # payment modules: their original Black_Polymer material remains unchanged.
