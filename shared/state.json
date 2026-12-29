@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_R21_phase15_r21c_local_refinement",
+  "current_batch": "T41_R21_REALISM_REWORK_PLAN_DRAFT",
   "last_completed_batch": "T41_R21_phase15_r21c_local_refinement",
-  "status": "R21_PHASE15_R21C_REFINEMENT_COMPLETE_VISUAL_REVIEW_PENDING",
+  "status": "REALISM_REWORK_PLAN_SAVED_WAITING_USER_REVIEW",
   "current_model": "D:/software/blender/projects/models/T41_lane05_prototype_r21c.blend",
   "model_size_bytes": 6997616,
   "model_sha256": "8ff1a1f9bf93bd8d3242fbedd3e6038e4d858fc04654f61ae888cca866827d84",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "T41 R21 Phase 16: render a driver-eye close-up from R21c at 1200x900/24 samples, temporarily hiding vehicle body/roof shell but retaining driver-side glass/window frame/mirror. Inspect bevel, transmissive glass and local canopy metal changes. Render only; do not modify/save the model. Decide from the close-up whether vehicle_01 body needs a custom curved rebuild.",
+  "next_action": "WAIT_FOR_USER_REVIEW_OF_T41_R21_REALISM_REWORK_PLAN.md. Do not start Blender, Phase 16, or any local task until the user explicitly approves. After approval, run P00 read-only preflight to verify R21c file existence, SHA-256, actual byte size, Blender/GPU environment and Phase 16 script; only then run the Phase 16 diagnostic render.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -2229,5 +2229,29 @@
     "road_slabs_modified": false,
     "other_lanes_modified": false,
     "visual_review": "Overview remains stylized; close-up evaluation required before further vehicle geometry work."
+  },
+  "planning_checkpoint": {
+    "plan_file": "T41_R21_REALISM_REWORK_PLAN.md",
+    "plan_commit": "34a6e2012a31f55f0d2c7434d63f96a0a58fa1f0",
+    "status": "saved_waiting_user_review",
+    "blender_started": false,
+    "workstation_mcp_called": false,
+    "local_model_modified": false,
+    "local_render_created": false,
+    "last_completed_execution_batch": "T41_R21_phase15_r21c_local_refinement",
+    "next_execution_task": "P00 read-only preflight",
+    "preflight_required_checks": [
+      "R21c exists at the recorded local path",
+      "SHA-256 matches 8ff1a1f9bf93bd8d3242fbedd3e6038e4d858fc04654f61ae888cca866827d84",
+      "Resolve byte-size discrepancy: phase15 report 7037824 vs shared state 6997616",
+      "Blender version and CUDA device availability",
+      "Verify Phase16 script commit and output path"
+    ]
+  },
+  "model_size_discrepancy": {
+    "phase15_report_bytes": 7037824,
+    "shared_state_bytes": 6997616,
+    "resolved": false,
+    "action": "Verify actual local file size during P00; do not overwrite model before verification."
   }
 }
