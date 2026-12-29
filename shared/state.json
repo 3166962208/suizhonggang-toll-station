@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_R21_phase4_driver_interaction_preview",
-  "last_completed_batch": "T41_R21_phase4_driver_interaction_preview",
-  "status": "R21_PHASE4_ROBOT_FRONT_VISIBLE_DRIVER_WINDOW_NOT_CLEAR",
+  "current_batch": "T41_R21_phase5_driver_eye_pov",
+  "last_completed_batch": "T41_R21_phase5_driver_eye_pov",
+  "status": "R21_PHASE5_DRIVER_EYE_VIEW_OCCLUDED",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
   "model_size_bytes": 6997616,
   "model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "T41 R21 Phase 5: create a temporary camera near vehicle_01's driver-eye/side-window position, looking toward the robot operation panel, to verify the driver's sightline and face-to-window alignment. Camera-only; no geometry/material changes and no Blend save. Render one short Cycles preview.",
+  "next_action": "T41 R21 Phase 6: perform a read-only PBR material and lighting audit for lane_05 only: white robot, vehicle_01, island_04/island_05 booths, road/curb and canopy. Inspect shader nodes, textures, roughness, metallic, transparency, light placement/intensity and world environment. Identify concrete causes of the flat gray preview and produce an evidence-based adjustment list. Do not modify, render or save the Blend.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -1935,7 +1935,7 @@
     ],
     "approval_status": "NOT_YET_PRESENTED",
     "full_site_replication_authorized": false,
-    "current_phase": "R21 Phase 5 driver-eye view",
+    "current_phase": "R21 Phase 6 PBR material and lighting audit",
     "deferred_work": "R20 Phase 2 toll-island audit deferred until the single-lane prototype reaches user review.",
     "target_lane_id": "lane_05",
     "vehicle": "vehicle_01",
@@ -2016,6 +2016,16 @@
     "render_sha256": "23685cf9977fcc3d39b665ae204d5e169770a7e1dc5901e5bc61ccaef0416031",
     "elapsed_seconds": 32.11,
     "visual_review": "Robot operation face is clear, but driver-side window relationship is cropped/not demonstrated. Not accepted.",
+    "source_model_modified": false
+  },
+  "r21_phase5": {
+    "complete": true,
+    "job_id": "f7b82212d4bf",
+    "exit_code": 0,
+    "render": "D:/software/blender/projects/renders/T41_R21/04_lane05_driver_eye_pov.png",
+    "render_bytes": 181241,
+    "render_sha256": "d3b26f3999d0a66f2dc8c76cbb12d7a68ba4369904b14abe66193fe33a7a0605",
+    "visual_review": "Black/fully occluded; temporary camera was inside vehicle geometry. Not useful for acceptance.",
     "source_model_modified": false
   }
 }
