@@ -249,5 +249,17 @@
   "no_toll_station_facilities": true,
   "user_acceptance": false,
   "physical_1_to_1_verified": false,
-  "next_action": "P08 rear and service-side photo review completed with no evidence-supported geometry changes. R04 remains the current working model; R01-R04 are preserved. Next: P09 top cover, beacon, base trim and cable routing review on the single robot only. No toll-station facilities, no paid assets."
+  "next_action": "A01: complete the robot's main external shell assembly from R04, including evidence review, required geometry/detail, final materials/textures, Cycles renders, installation-state review and explicit user acceptance. Do not start A02 until A01 is accepted.",
+  "workflow_v3_migration": {
+    "plan": "T41_R21_REALISM_REWORK_PLAN.md",
+    "plan_version": "3.0",
+    "rules": "T41_EXTERNAL_ASSEMBLY_COMPLETION_RULES.md",
+    "rules_version": "3.0",
+    "status": "P08_RETAINED_AS_HISTORICAL_EVIDENCE; A01_IS_NEXT",
+    "old_P09_next_action_superseded": true,
+    "P08_counts_as_new_assembly_acceptance": false,
+    "new_workflow_accepted_assemblies": 0,
+    "next_action": "A01: complete the robot's main external shell assembly from R04, including evidence review, required geometry/detail, final materials/textures, Cycles renders, installation-state review and explicit user acceptance. Do not start A02 until A01 is accepted.",
+    "note": "Plan v3.0 and T41_EXTERNAL_ASSEMBLY_COMPLETION_RULES.md supersede the old P00-P17 phase workflow. The P08 rear/service audit is retained as historical evidence only; it does not count as a v3.0 assembly acceptance. New-workflow accepted assembly count remains 0. A01 is the only next task."
+  }
 }
