@@ -5,12 +5,12 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_R21_REALISM_REWORK_PLAN_DRAFT",
+  "current_batch": "T41_ROBOT_ONLY_REWORK_PLAN_V1_1",
   "last_completed_batch": "T41_R21_phase15_r21c_local_refinement",
-  "status": "REALISM_REWORK_PLAN_SAVED_WAITING_USER_REVIEW",
-  "current_model": "D:/software/blender/projects/models/T41_lane05_prototype_r21c.blend",
+  "status": "ROBOT_ONLY_PLAN_SAVED_WAITING_USER_REVIEW",
+  "current_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
   "model_size_bytes": 6997616,
-  "model_sha256": "8ff1a1f9bf93bd8d3242fbedd3e6038e4d858fc04654f61ae888cca866827d84",
+  "model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
   "model_binary_location": "local_only",
   "baseline": {
     "objects": 784,
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "WAIT_FOR_USER_REVIEW_OF_T41_R21_REALISM_REWORK_PLAN.md. Do not start Blender, Phase 16, or any local task until the user explicitly approves. After approval, run P00 read-only preflight to verify R21c file existence, SHA-256, actual byte size, Blender/GPU environment and Phase 16 script; only then run the Phase 16 diagnostic render.",
+  "next_action": "WAIT_FOR_USER_REVIEW_OF_T41_R21_REALISM_REWORK_PLAN.md_VERSION_1_1. Do not call Workstation MCP or start Blender. After explicit approval, run P00 read-only preflight on the R18 source, robot collection, existing robot GLB, Blender environment and accessible original robot photos. Then audit dependencies and create a standalone robot-only Blend.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -29,10 +29,7 @@
     "commit": "574cdf0855b991f4572af8ea1d0673b839ec3603"
   },
   "note": "Current summary: PROGRESS.md. Geometry: DESIGN.md. Requirements: REQUIREMENTS.md. History: EXECUTION_LOG.md and prior Git revisions. No local project document synchronization. A/B direction not established; canopy end asymmetry and rear walkway pending; T39 equipment integration not completed.",
-  "current_script": {
-    "path": "scripts/T41_R19_rear_service_inventory.py",
-    "commit": "c4c5626a52200e52a6eceabc6d7be0f309b39029"
-  },
+  "current_script": null,
   "local_job_id": "bc73cc53e6f0",
   "local_render_result": {
     "baseline_sha256": "69e98d53953f78ec50454ef718875c75939fc3e3659c2b16307840eff618b061",
@@ -157,14 +154,14 @@
     ]
   },
   "latest_user_scope": {
-    "scene": "Preserve all lanes, roads, islands and canopy; remove only surplus equipment from non-target lanes; concentrate detailed work on one target lane.",
-    "device": "White self-service payment robot only for this stage; orange ATS is not a focus.",
-    "placement": "Left side of target lane; front faces lane and driver window.",
-    "reference": "Use user-provided project photos as the sole source for appearance and color.",
-    "priority": "Complete geometry and functional details before material, lighting, grading or final render.",
-    "geometry_acceptance": "Do not claim 1:1 physical dimensions until supported by actual dimensions or a known scale reference.",
-    "previous_T41_GLb": "Deferred; latest user instruction redefines current T41 as robot 1:1 modeling.",
-    "lane_selection": "User delegated selection to assistant; use the existing robot installation on the lane between island_04 and island_05. Do not ask for lane selection again."
+    "scene": "Current scope is one standalone white self-service toll payment robot only. Do not target a lane or full station.",
+    "device": "Exactly one white self-service toll payment robot; no duplicate robot instances.",
+    "placement": "Standalone asset. Do not model or validate lane placement, vehicle clearance, driver-window interaction, booths, roads or canopy in this stage.",
+    "reference": "Use the user's original robot photos as the sole source for appearance, color and visible construction. Audit all accessible photos; project records show 20 while the user previously mentioned 21.",
+    "priority": "Audit references and existing geometry, extract one standalone editable robot asset, complete geometry and functional details, then PBR materials and neutral studio presentation. Iterate until user accepts the robot itself.",
+    "geometry_acceptance": "Match all photo-visible sides and components. Do not claim physical 1:1 dimensions without manufacturer dimensions, a reliable scale reference or site measurement.",
+    "deliverables": "One robot-only Blender file, one robot-only GLB, multi-view renders, browser viewer, photo-to-model coverage matrix, validation report and SHA-256 manifest.",
+    "integration": "Any future lane/station integration is a separate task after explicit user acceptance of the robot asset."
   },
   "preflight_inventory": {
     "checked_at": "2026-12-28",
@@ -2232,26 +2229,52 @@
   },
   "planning_checkpoint": {
     "plan_file": "T41_R21_REALISM_REWORK_PLAN.md",
-    "plan_commit": "34a6e2012a31f55f0d2c7434d63f96a0a58fa1f0",
+    "plan_version": "1.1",
     "status": "saved_waiting_user_review",
     "blender_started": false,
     "workstation_mcp_called": false,
     "local_model_modified": false,
     "local_render_created": false,
     "last_completed_execution_batch": "T41_R21_phase15_r21c_local_refinement",
-    "next_execution_task": "P00 read-only preflight",
+    "next_execution_task": "P00 read-only preflight of R18 robot source",
     "preflight_required_checks": [
-      "R21c exists at the recorded local path",
-      "SHA-256 matches 8ff1a1f9bf93bd8d3242fbedd3e6038e4d858fc04654f61ae888cca866827d84",
-      "Resolve byte-size discrepancy: phase15 report 7037824 vs shared state 6997616",
-      "Blender version and CUDA device availability",
-      "Verify Phase16 script commit and output path"
+      "R18 source Blend exists and SHA-256 matches e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+      "Actual robot collection object count and dependency graph",
+      "Existing robot-only GLB hash and importability",
+      "Accessible original user robot photo inventory; reconcile 20 vs 21 photo records",
+      "Blender version and local execution environment"
     ]
   },
   "model_size_discrepancy": {
+    "scope": "historical R21c full-scene record; not part of current robot-only work",
     "phase15_report_bytes": 7037824,
-    "shared_state_bytes": 6997616,
+    "old_shared_state_bytes": 6997616,
     "resolved": false,
-    "action": "Verify actual local file size during P00; do not overwrite model before verification."
-  }
+    "action": "Do not spend current task time on R21c discrepancy; preserve as historical metadata. Current source is R18 and must be checked independently during P00."
+  },
+  "robot_only_scope": {
+    "plan_file": "T41_R21_REALISM_REWORK_PLAN.md",
+    "plan_version": "1.1",
+    "source_blend": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
+    "source_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+    "source_bytes": 6997616,
+    "robot_collection_objects": 149,
+    "existing_robot_glb": "D:/software/blender/projects/exports/T41_white_terminal_robot_r18.glb",
+    "existing_robot_glb_sha256": "e5aaf8bbe8e31998e4b3ba14b3938af7b4aea44b3013ca203bed2d32e07c3e25",
+    "status": "plan_saved_waiting_user_review",
+    "next_task": "P00 read-only preflight",
+    "excluded_scope": [
+      "lane",
+      "vehicle",
+      "booth",
+      "island",
+      "road",
+      "canopy",
+      "full station",
+      "driver-window interaction",
+      "lane overview"
+    ],
+    "no_local_execution": true
+  },
+  "r21_phase16_scope_status": "SUPERSEDED_NOT_TO_BE_EXECUTED_DRIVER_EYE_LANE_DIAGNOSTIC"
 }
