@@ -1,8 +1,8 @@
 # T41 白色自助缴费机器人单体高保真整改计划
 
-- 计划版本：**2.0（P05外壳审查、P06-A屏幕审查、P06-B卡/ETC/二维码审查完成；P06-C待执行）**
+- 计划版本：**2.1（P05、P06-A、P06-B完成；P06-C三张近景渲染完成，拓扑审查待执行）**
 - 日期：2026-12-29
-- 状态：**执行中；P00/P01/P02/P03/P04/P05及P06-A/P06-B完成；R02保留，当前进入P06-C摄像头/标识/扬声器/通风审查**
+- 状态：**执行中；P00/P01/P02/P03/P04/P05及P06-A/P06-B完成；P06-C渲染已完成，R02保留，等待通风/扬声器拓扑审查**
 - 当前工作对象：**一台白色自助缴费机器人本体**
 - 当前参考基线：R18 机器人模型集合；先只读核验，再提取为独立机器人资产
 
@@ -231,3 +231,16 @@ P04 照片—模型差异矩阵已完成。没有生成底视图：四张用户�
 - R02 SHA-256 前后不变；未保存 Blend、未改几何或材质。用户验收和物理1:1实测仍未完成。
 - 报告：`reports/T41_P06B_card_etc_qr_review_20261229.md/json`；机器报告 SHA-256 `58257268999e27980406600239f9568c6f2f41ab066a7ea547310302c0b0fc7b`。
 - **当前唯一下一任务：P06-C 正面摄像头、品牌标识、扬声器和通风孔审查**，核对镜头、品牌图形/文字、上下两组扬声器孔阵列和白色侧边通风孔的位置与尺寸。
+
+
+## 16. P06-C 中断检查点（2026-12-29）
+
+- P06-C 三张近景图已完成：正面品牌/扬声器条带、摄像头微距、扬声器微距；Blender Job `544a410ac9f7`，退出码0，Cycles GPU，NVIDIA GeForce 940MX，总耗时92.38秒。
+- 脚本 `scripts/T41_P06C_front_camera_brand_speaker_audit_r02.py`，本地SHA-256 `18a8cc21764ab3c4aaa2cf927ca56860cbc6e42e8afc25d532b5d1e057d4b577`。机器报告 `D:/software/blender/projects/reports/T41_P06C_front_camera_brand_speaker_r02.json`，7,530 bytes，SHA-256 `c0375342f0696c0928af134ff349c4c71149821044f732832588cb0f71057663`。
+- 正面品牌/扬声器条带：`renders/T41_robot_only_p06/front_brand_speaker_strip_r02.png`，885,681 bytes，SHA-256 `3880836b4113c12ef31de49238341ad758b36430a9bbbed6b644e268bb1fea1b`；摄像头微距：`front_camera_macro_r02.png`，545,780 bytes，SHA-256 `33ab3cb990bcd1b188343f07db27702ff5bc2383ef4200aae91044394ef3a755`；扬声器微距：`front_speaker_macro_r02.png`，584,787 bytes，SHA-256 `c80ea95e0ac8d660bb6144768d9790529d56acbcd158eddf89cbd5212e0b5e50`。
+- 12个目标对象清点完成：摄像头三层镜头和装饰圈、品牌贴花/图形/文字、上下扬声器网格、上下chevron通风网格均存在。扬声器网格每个672 vertices/56 polygons；chevron网格每个288 vertices/216 polygons。连通组件数量尚未核验。
+- 照片10局部放大可辨认约三排、每排约七个箭头形开口（约21个）。需与模型拓扑结果对照，不得仅凭对象数量判定一致。
+- 已在GitHub创建只读脚本 `scripts/T41_P06C_vent_geometry_inspect.py`，**尚未复制到本地、尚未执行**。因此P06-C状态为“渲染完成、拓扑审查待执行”，不可标记为完成。
+- R02 SHA-256 前后不变：`7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c`；未保存Blend、未修改几何或材质。
+- 中断恢复第一步：取回并运行拓扑检查脚本，统计上下chevron、speaker grille和front fascia的连通组件及坐标；对照照片10后再决定是否需要修改。
+- 完整检查点：`reports/T41_P06C_interruption_checkpoint_20261229.md/json`。
