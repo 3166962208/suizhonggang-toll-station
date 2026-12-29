@@ -661,3 +661,14 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - PNG D:/software/blender/projects/renders/T41_R21/09_lane05_driver_eye_clear_glass.png，1,317,693 bytes，SHA-256 788acc0bcf7c3b6feded86491ae2d065c20280505244d1589d8e5394a6418141。
 - 右侧窗框仍略侵入；交互细节图有效，但完整车道总览待完成。报告 reports/T41_R21_phase11_r21b_glass_test.md/json。
 - 下一任务 R21 Phase 12：lane_05完整单车道总览最终Cycles渲染。
+
+
+## 2026-12-29 T41 R21 Phase 12B：lane_05完整总览Cycles渲染
+
+- 脚本 scripts/T41_R21_phase12b_lane05_overview_final.py，commit b91d3fe425e4b694cab78be2c01792c3c4ff8438。
+- Job 2a75db21dd78，退出码0，350.11秒；Cycles GPU 1920×1080/48 samples/denoise。
+- PNG D:/software/blender/projects/renders/T41_R21/11_lane05_overview_final.png，2,367,176 bytes，SHA-256 6df169899d482128676f06dfe9894b0234dc2e7549c38294f297b14d0b84a247。
+- R21b未修改，10条车道/全站对象保留。
+- 视觉检查：车道、车、机器人和雨棚可见，但仍偏卡通；车辆几何、道路/雨棚材质需要进一步精修，未通过最终验收。
+- 配套驾驶员眼点图已确认操作面透过车窗可见。报告 reports/T41_R21_phase12b_overview_final.md/json。
+- 下一任务 R21 Phase 13：只读盘点lane_05局部道路/雨棚/收费亭/车辆对象边界和网格复杂度。
