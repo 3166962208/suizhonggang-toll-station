@@ -545,3 +545,16 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 报告：reports/T41_robot_only_P00-P02_preflight_20261229.md。
 - 本轮只读审计；WebP照片11/12在系统临时目录转换预览，原始照片及R18源模型未修改。
 - **当前唯一下一任务：P03提取机器人集合，创建models/T41_white_terminal_standalone_r01.blend；原R18不覆盖。**
+
+
+## 2026-12-29 T41 机器人单体 P03：独立 Blend 提取完成
+
+- 脚本 scripts/T41_P03_robot_only_extract_r01.py，GitHub commit b64b8029adc97418e2c4e0491c66063186d0fce6；本地脚本 SHA-256 DF94C1BDDACE93AB4E4E9CF9B99BD69766BFB8B0AB58C1F106EC65C723221F3A。
+- Blender Job a66446dea0bf，退出码0；从R18只读提取T41_WHITE_TERMINAL集合，保存为 D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend。
+- 输出5,367,723 bytes，SHA-256 2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076。
+- 独立重开验证 Job eace8e9f3b04，退出码0：1个场景、1个集合、150个对象（149机器人部件+1根Empty）；142 Mesh、6 Font、1 Curve；36材质、14张打包图片、SimHei字体打包；所有149个部件均挂接T41_WHITE_01_ROOT。
+- 全站Empty world、其1,428个非机器人子对象、站点其他对象、原渲染Rig、相机和灯光均未带入。没有外部library、隐藏对象。
+- 机箱主体Mesh包围盒0.906×0.992×2.335m；电源线环使全资产包围盒扩展至1.009×1.267×2.342m。模型原点归一到机箱主体底面中心，电源线相对位置保持。
+- 原R18源文件SHA-256仍为 e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d，确认未改动。
+- 报告：reports/T41_P03_robot_only_extract_r01.md/json；本地脚本生成的结构化报告 D:/software/blender/projects/reports/T41_P03_robot_only_extract_r01.json。
+- **当前唯一下一任务：P04 多视角几何差异审计。** 先检查正面、背面、服务侧、标识侧及三分之四角度，不直接盲目加细节。
