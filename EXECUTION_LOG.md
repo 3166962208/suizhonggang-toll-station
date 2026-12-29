@@ -843,3 +843,15 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 决策：不修改 R02、不保存 Blend、不创建 R03；PBR颜色差异留 P11。R02 SHA-256 渲染前后相同。
 - 新增报告 `reports/T41_P05_outer_shell_review_20261229.md/json`。P05审查完成，用户验收和物理1:1实测仍未完成。
 - 下一步唯一任务：P06 正面交互功能区审查，按照片10一次处理一个有证据的部件组。
+
+
+## 2026-12-29 — T41 P06-A 正面上下屏幕组件几何审查
+
+- 新增脚本 `scripts/T41_P06A_front_display_audit_r02.py`，GitHub commit `d2424f3bb34210873f4d8a0e0450d896970395fb`，本地 SHA-256 `fd2a32344305a3bf050bb430b24eb65a8b8348d2763c346e91b51c2ba77da461`。
+- Blender Job `029ce183896d`，exit_code=0；Blender 5.3.1，Cycles GPU/CUDA，NVIDIA GeForce 940MX；1024×1280，32 samples，耗时46.075秒。
+- 输入R02 SHA-256前后均为 `7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c`。输出 `D:/software/blender/projects/renders/T41_robot_only_p06/front_display_closeup_r02.png`，1,465,047 bytes，SHA-256 `bb8cd8c91b575a1e3abe06b4df490d874197d3e0d0e6e24fd59ae0e62c5f3fb0`。
+- 上/下屏幕分别由外围框、边框、玻璃三层对象构成，尺寸相同；玻璃0.450×0.320m，边框0.510×0.380m，外围框0.560×0.420m。中心Z=1.725m/0.905m。对照照片10未发现明确几何缺口。
+- 屏幕/UI渲染偏亮、对比度不足，属于材质/屏幕外观问题，留P11；本批未改几何、材质或保存Blend。
+- 机器报告 `D:/software/blender/projects/reports/T41_P06A_front_display_closeup_r02.json`，3,954 bytes，SHA-256 `dce13e69fe30aa5107aa645b0cafc4f0173e1265607a6ac9be7f588cb89765ff`。
+- 报告 `reports/T41_P06A_front_display_review_20261229.md/json`。
+- 下一任务：P06-B 正面卡/ETC/二维码交互组件审查。
