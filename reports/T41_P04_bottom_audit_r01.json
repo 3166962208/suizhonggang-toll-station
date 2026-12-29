@@ -1,0 +1,34 @@
+{
+  "status": "RENDERED",
+  "phase": "P04",
+  "view": "bottom",
+  "model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend",
+  "model_sha256": "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076",
+  "output": "D:/software/blender/projects/renders/T41_robot_only/bottom_audit_r01.png",
+  "output_bytes": 740285,
+  "output_sha256": "86d0866d1e5af2cad53df3085286777094340263ed060c158c10d0adf9fa53a8",
+  "resolution": [
+    768,
+    1024
+  ],
+  "samples": 16,
+  "engine": "CYCLES",
+  "device": "GPU",
+  "compute_device_type": "CUDA",
+  "cuda_devices": [
+    "NVIDIA GeForce 940MX (Display)"
+  ],
+  "elapsed_seconds": 14.93,
+  "saved_blend": false,
+  "floor_added": false,
+  "script": "scripts/T41_P04_robot_only_bottom_render.py",
+  "script_commit": "f747092e6ffb1a8d7e4bf2b54ae0c5e9deb282f9",
+  "script_sha256": "a3d8e57105690acb8b5d0b4442dbd1d0d783853ff5ba18df62df0a1ff56845fa",
+  "job_id": "57a5ecc1a6f0",
+  "exit_code": 0,
+  "local_report_path": "D:/software/blender/projects/reports/T41_P04_bottom_audit_r01.json",
+  "local_report_bytes": 747,
+  "local_report_sha256": "733034a5fcd7ac555749ae472247301b27c57b88fa49ad17abbfbc0ee975d87b",
+  "inspection_result": "The underside render confirms the existing external cable loop is present and its general route is visible. There is no underside reference photograph, so it does not establish 1:1 underside geometry or justify adding feet, wheels, anchors, or other unseen hardware.",
+  "model_modified": false
+}
