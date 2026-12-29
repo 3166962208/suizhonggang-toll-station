@@ -1,16 +1,16 @@
 {
   "project": "suizhonggang-toll-station",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "repo": "https://github.com/3166962208/suizhonggang-toll-station",
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_white_terminal_cycles_r12",
-  "last_completed_batch": "T41_white_terminal_cycles_r12",
-  "status": "T41_R12_cycles_lighting_review_complete_glb_export_pending",
-  "current_model": "D:/software/blender/projects/models/T41_white_terminal_cycles_r12.blend",
-  "model_size_bytes": 6982241,
-  "model_sha256": "185284c625de64942df0b62bc2b780d59f02905c62663046e80ee8e339816ac0",
+  "current_batch": "T41_white_terminal_final_r14",
+  "last_completed_batch": "T41_white_terminal_final_r14",
+  "status": "T41_R14_browser_viewer_and_delivery_package_validated",
+  "current_model": "D:/software/blender/projects/models/T41_white_terminal_final_r14.blend",
+  "model_size_bytes": 6983262,
+  "model_sha256": "bdfa9e53fa3251d9f5e13d20ff35ad885a7df66ce23545463f33166b79038e34",
   "model_binary_location": "local_only",
   "baseline": {
     "objects": 784,
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "Run R13 final high-resolution Cycles renders from R12 using a procedural Nishita sky/daylight environment and CUDA/OIDN, then export the complete station to GLB with cameras/lights excluded. Create a browser HTML viewer for the GLB and render gallery. Preserve all lanes, roads, islands, booths and canopy. Physical 1:1 remains pending.",
+  "next_action": "Run R15 independent structural and installation audit from the R14 model and exported full-station GLB: verify all lanes/roads/islands/booths/canopy remain, white robot front orientation and driver-window alignment, vehicle/lane clearances, exported node/material/texture integrity. If corrections are required, branch from R14 and preserve all baselines. Keep physical 1:1 unaccepted until manufacturer drawings or site measurements are available.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -30,10 +30,10 @@
   },
   "note": "Current summary: PROGRESS.md. Geometry: DESIGN.md. Requirements: REQUIREMENTS.md. History: EXECUTION_LOG.md and prior Git revisions. No local project document synchronization. A/B direction not established; canopy end asymmetry and rear walkway pending; T39 equipment integration not completed.",
   "current_script": {
-    "path": "scripts/T41_white_terminal_cycles_r12.py",
-    "commit": "c4fd9c1e9eac7f98daa9eea7fb316be904ec3117"
+    "path": "scripts/T41_white_terminal_final_r14.py",
+    "commit": "96450eaf2b9120e794cc51862829df6bd5c552a1"
   },
-  "local_job_id": "7e2de652e498",
+  "local_job_id": "0a0d4c733c18",
   "local_render_result": {
     "baseline_sha256": "69e98d53953f78ec50454ef718875c75939fc3e3659c2b16307840eff618b061",
     "baseline_unchanged": true,
@@ -991,6 +991,171 @@
     "render_directory": "D:/software/blender/projects/renders/T41_r12_cycles",
     "audit": "D:/software/blender/projects/renders/T41_r12_cycles/T41_R12_cycles_audit.json",
     "html_review_page": "D:/software/blender/projects/deliverables/T41_R12_cycles_review.html",
+    "physical_1to1_accepted": false
+  },
+  "t41_r13_result": {
+    "build_job_id": "a7fce4c2e95c",
+    "input_model": "D:/software/blender/projects/models/T41_white_terminal_cycles_r12.blend",
+    "input_sha256": "185284c625de64942df0b62bc2b780d59f02905c62663046e80ee8e339816ac0",
+    "input_unchanged": true,
+    "output_model": "D:/software/blender/projects/models/T41_white_terminal_final_r13.blend",
+    "output_sha256": "da9e0a0067db9762d2e326622d9b0af4859952c6b8903cce7ec0d517df3b39cd",
+    "output_bytes": 6983425,
+    "scene_objects": 1586,
+    "target_objects": 144,
+    "target_meshes": 138,
+    "render_rig_objects": 10,
+    "non_target_geometry_unchanged": true,
+    "engine": "CYCLES",
+    "device": "CUDA",
+    "gpu": "NVIDIA GeForce 940MX",
+    "denoiser": "OPENIMAGEDENOISE",
+    "full_station_glb": {
+      "bytes": 16722068,
+      "sha256": "25706f9f7de2b71385ad478addacaccc0c6baf14ffe30b189986f36e2b206e36",
+      "nodes": 1574,
+      "meshes": 930,
+      "materials": 370,
+      "textures": 27,
+      "images": 25,
+      "cameras": 0,
+      "lights": 0
+    },
+    "robot_glb": {
+      "bytes": 6088164,
+      "sha256": "7de9355c7c1010b52541d709410da9bde24b839ca82b326677318b4d713b1428",
+      "nodes": 144,
+      "meshes": 144,
+      "materials": 34,
+      "textures": 15,
+      "images": 14,
+      "cameras": 0,
+      "lights": 0
+    },
+    "renders": [
+      {
+        "file": "01_station_overview_final.png",
+        "resolution": [
+          1600,
+          900
+        ],
+        "samples": 32,
+        "bytes": 1452722,
+        "sha256": "7aba35ad3911950f322b50f3b79a6117234bed99a49e9b9744386c0052162ece"
+      },
+      {
+        "file": "02_target_lane_final.png",
+        "resolution": [
+          1600,
+          1200
+        ],
+        "samples": 32,
+        "bytes": 1894377,
+        "sha256": "482c9ba2a2836ddef099030cc8138a7b04b24bc908cb774dfb2b6710aea00d6b"
+      },
+      {
+        "file": "03_robot_front_final.png",
+        "resolution": [
+          1200,
+          1600
+        ],
+        "samples": 32,
+        "bytes": 1779992,
+        "sha256": "f2580ab886ff35e8b2e4229691d1641751a6a159d871d6d095b53b8770619f64"
+      }
+    ],
+    "physical_1to1_accepted": false
+  },
+  "t41_r14_result": {
+    "build_job_id": "0a0d4c733c18",
+    "input_model": "D:/software/blender/projects/models/T41_white_terminal_final_r13.blend",
+    "input_sha256": "da9e0a0067db9762d2e326622d9b0af4859952c6b8903cce7ec0d517df3b39cd",
+    "input_unchanged": true,
+    "output_model": "D:/software/blender/projects/models/T41_white_terminal_final_r14.blend",
+    "output_sha256": "bdfa9e53fa3251d9f5e13d20ff35ad885a7df66ce23545463f33166b79038e34",
+    "output_bytes": 6983262,
+    "scene_objects": 1586,
+    "target_objects": 144,
+    "target_meshes": 138,
+    "render_rig_objects": 10,
+    "engine": "CYCLES",
+    "device": "CUDA",
+    "gpu": "NVIDIA GeForce 940MX",
+    "denoiser": "OPENIMAGEDENOISE",
+    "sky_model": "MULTIPLE_SCATTERING",
+    "lighting": {
+      "sky_strength": 0.08,
+      "sky_sun_intensity": 0.5,
+      "sun_energy": 1,
+      "key_energy": 1250,
+      "fill_energy": 600,
+      "rim_energy": 800,
+      "lane_energy": 480,
+      "exposure": -0.55
+    },
+    "renders": [
+      {
+        "file": "01_station_overview_final.png",
+        "resolution": [
+          1600,
+          900
+        ],
+        "samples": 24,
+        "bytes": 1655721,
+        "sha256": "d43fc86650ef5fd498a58efd049a0eb28721797ff45c1c3463f52eb48c78d2d8"
+      },
+      {
+        "file": "02_target_lane_final.png",
+        "resolution": [
+          1600,
+          1200
+        ],
+        "samples": 32,
+        "bytes": 2013105,
+        "sha256": "a0dc8838543087e76acb9c1f77b5333a1f6d1c861c5241f3d969a3f471c93603"
+      },
+      {
+        "file": "03_robot_front_final.png",
+        "resolution": [
+          1200,
+          1600
+        ],
+        "samples": 32,
+        "bytes": 1762451,
+        "sha256": "f5a3f4e97e58041ea2f22fa4fc1263133921d52730dc49a6b0668ba7a9bc1ddc"
+      }
+    ],
+    "browser_validation": {
+      "browser": "Google Chrome Headless",
+      "html_http": 200,
+      "full_glb_http": 200,
+      "render_png_http": 200,
+      "full_view_screenshot": "D:/software/blender/projects/deliverables/T41_R14_browser_full.png",
+      "robot_view_screenshot": "D:/software/blender/projects/deliverables/T41_R14_browser_robot.png"
+    },
+    "physical_1to1_accepted": false
+  },
+  "delivery_package": {
+    "path": "D:/software/blender/projects/delivery/T41_R14_delivery.zip",
+    "bytes": 19845978,
+    "sha256": "94e5e0b6fdde10f2c50aa63ee7544ecd7829541af49ef1e1ca01c0dc39a232cd",
+    "extracted_file_count": 21,
+    "checksums_verified": 20,
+    "all_checksums_passed": true,
+    "validation_json": "D:/software/blender/projects/delivery/T41_R14/validation/T41_R14_validation.json",
+    "validation_json_sha256": "6feada3af37c7443afc4a954c1a3e85e29f9c1f805f8e61e6f8c3fcf0f3117c6",
+    "viewer_html_sha256": "fbcb8163131eb190bd033057e2a799f3786e3c94ee9cbdb5beebf53761c7a3dd",
+    "binary_assets_location": "local_only"
+  },
+  "visual_review_r14": {
+    "status": "technical_validation_passed_user_visual_acceptance_pending",
+    "note": "R14 renders and both browser modes were generated and checked; no user acceptance has yet been recorded. Do not mark photorealism or physical 1:1 as accepted."
+  },
+  "handoff_20261229": {
+    "current_verified_checkpoint": "R14 Blender model, three Cycles renders, full-station and robot GLBs, browser viewer and local ZIP package validated; R12/R13 source hashes unchanged.",
+    "next_batch": "R15 independent structural and installation audit",
+    "binary_delivery": "D:/software/blender/projects/delivery/T41_R14_delivery.zip",
+    "binary_sha256": "94e5e0b6fdde10f2c50aa63ee7544ecd7829541af49ef1e1ca01c0dc39a232cd",
     "physical_1to1_accepted": false
   }
 }
