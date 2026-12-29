@@ -2539,5 +2539,34 @@
     "source_r18_unchanged": true,
     "source_r18_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d"
   },
-  "next_session_handover": "handover/T41_ROBOT_ONLY_NEXT_SESSION_PROMPT_20261229.md"
+  "next_session_handover": "handover/T41_ROBOT_ONLY_NEXT_SESSION_PROMPT_20261229.md",
+  "handover_policy": {
+    "user_required_new_window_message": "读取 GitHub 仓库 3166962208/suizhonggang-toll-station，接续当前任务。",
+    "source_of_truth": "GitHub default branch",
+    "required_initial_reads": [
+      "AGENTS.md",
+      "README.md",
+      "PROGRESS.md",
+      "shared/state.json"
+    ],
+    "conditional_reads": [
+      "shared/PROTOCOL.md",
+      "SHORT_TASK_EXECUTION_POLICY.md",
+      "current-task plan/report/scripts/references"
+    ],
+    "do_not_request_from_user": [
+      "long handover prompt",
+      "history recap",
+      "progress summary",
+      "files already stored in repository"
+    ],
+    "history_policy": "Do not read the full execution history; read only files required by the current next_action.",
+    "update_after_each_verified_stage": [
+      "PROGRESS.md",
+      "shared/state.json",
+      "EXECUTION_LOG.md",
+      "current-stage report"
+    ],
+    "exception": "Ask the user only if repository access/permissions fail or an actual decision/input is missing."
+  }
 }
