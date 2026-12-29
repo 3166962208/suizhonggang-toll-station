@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_R20_phase1_lane_road_inventory",
-  "last_completed_batch": "T41_R20_phase1_lane_road_inventory",
-  "status": "R20_PHASE1_STRUCTURAL_INVENTORY_COMPLETE_VISUAL_REVIEW_PENDING",
+  "current_batch": "T41_R20_phase1B_lane_road_topdown_preview",
+  "last_completed_batch": "T41_R20_phase1B_lane_road_topdown_preview",
+  "status": "R20_PHASE1B_PREVIEW_COMPLETE_CONTRAST_REVIEW_PENDING",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
   "model_size_bytes": 6997616,
   "model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "R20 Phase 1B: generate and inspect a read-only top-down lane/road preview. Check ten-lane marking distribution, the two road-surface junctions, pavement slabs, centerline and edge lines. Render only; do not modify or save the model.",
+  "next_action": "R20 Phase 1C: generate a high-contrast read-only top-down diagnostic image by temporarily setting object display colors for road surfaces, slabs, lane separators, arrows and speed chevrons. Do not modify materials or save the Blend. Inspect ten-lane marking layout and the junction between the two road surfaces.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -1807,6 +1807,28 @@
     ]
   },
   "r20_job_ids": {
-    "phase1_inventory": "5f64e82ab194"
+    "phase1_inventory": "5f64e82ab194",
+    "phase1B_preview": "8cde581d54f2"
+  },
+  "r20_phase1B": {
+    "script": "scripts/T41_R20_phase1B_lane_road_topdown_preview.py",
+    "script_commit": "fa2e4780a518b0a9432b53fe528a182538f2a0e7",
+    "report_md": "reports/T41_R20_phase1B_lane_road_preview.md",
+    "report_md_commit": "b4aa109f440fd3f86ca8eb7ea4796d2f29627e02",
+    "report_json": "reports/T41_R20_phase1B_lane_road_preview.json",
+    "report_json_commit": "7841544a5cea00e18528efa3f357c9c84c9e5eb7",
+    "job_id": "8cde581d54f2",
+    "exit_code": 0,
+    "output": "D:/software/blender/projects/renders/T41_r20_audit/01_lane_road_topdown.png",
+    "output_bytes": 950851,
+    "output_sha256": "48b72da3c98766217041cc245f401412326f56f82dc3fd2ff21f701c6ed65a64",
+    "resolution": [
+      1600,
+      900
+    ],
+    "engine": "BLENDER_WORKBENCH",
+    "included_object_count": 72,
+    "source_model_modified": false,
+    "visual_review": "The layout is visible, but material gray values make lane markings too low-contrast for reliable visual verification."
   }
 }
