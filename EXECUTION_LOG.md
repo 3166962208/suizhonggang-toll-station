@@ -694,3 +694,14 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - vehicle_01和island_04/05目标Mesh对象均无Modifier，mesh data users=1；可安全添加目标专属Bevel/Weighted Normal。
 - 本地报告 D:/software/blender/projects/reports/T41_R21_phase14_face_locality_audit.json，1,844,916 bytes，SHA-256 8d540d09ad76cc0d4e4de0ba7515604f6508bba28d13d678196776c8733034bf。
 - 下一任务 R21 Phase 15：R21c目标车辆/收费亭倒角法线精修及220个局部雨棚结构面金属材质。
+
+
+## 2026-12-29 T41 R21 Phase 15：R21c局部几何/雨棚材质精修
+
+- 脚本 scripts/T41_R21_phase15_r21c_local_refinement.py，commit 3c77fe0e9e36e6cbcc753ab34616e096cc9ea343。
+- Job 8ba70168173c，退出码0，32.51秒；从R21b另存R21c，7,037,824 bytes，SHA-256 8ff1a1f9bf93bd8d3242fbedd3e6038e4d858fc04654f61ae888cca866827d84。
+- vehicle_01车身/镜子/格栅和island_04/05收费亭壳体/屋顶/门板增加小幅Bevel+Weighted Normal。
+- 仅对220个lane_05局部雨棚结构面赋新金属材质；道路、其他车道、机器人、站名标识、全宽屋面板不动。
+- 预览 D:/software/blender/projects/renders/T41_R21/12_lane05_r21c_refinement_preview.png，1,086,134 bytes，SHA-256 cc72fe2d15b31f9c0808ac52440f5f8ed269191406e101e8c1ac3db2f340ae02。
+- 总览仍显方正，需驾驶员眼点近景评估；未通过视觉验收。报告 reports/T41_R21_phase15_r21c_refinement.md/json。
+- 下一任务 R21 Phase 16：R21c驾驶员眼点近景渲染，决定是否重建车身曲面。
