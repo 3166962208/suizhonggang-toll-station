@@ -7,8 +7,8 @@ from pathlib import Path
 from mathutils import Vector
 
 INPUT = Path("D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend")
-OUTPUT = Path("D:/software/blender/projects/models/T41_white_terminal_standalone_r02.blend")
-REPORT = Path("D:/software/blender/projects/reports/T41_R02_reflector_geometry_report.json")
+OUTPUT = Path("D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend")
+REPORT = Path("D:/software/blender/projects/reports/T41_R02_reflector_fix_geometry_report.json")
 EXPECTED_INPUT_SHA256 = "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076"
 TARGET_OBJECT = "T41_R5_marking_red_reflector"
 TARGET_LENGTH_M = 0.55
