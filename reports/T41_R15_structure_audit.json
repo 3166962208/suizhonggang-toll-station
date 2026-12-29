@@ -1,0 +1,208 @@
+{
+  "batch": "T41_R15_READ_ONLY_STRUCTURAL_AND_INSTALLATION_AUDIT",
+  "date": "2026-12-29",
+  "model": "D:\\software\\blender\\projects\\models\\T41_white_terminal_final_r14.blend",
+  "model_sha256": "bdfa9e53fa3251d9f5e13d20ff35ad885a7df66ce23545463f33166b79038e34",
+  "source_hashes": {
+    "T40_imported_base.blend": {
+      "path": "D:\\software\\blender\\projects\\_T40_source\\T40\\T40_imported_base.blend",
+      "sha256": "21d84bda80f86497a2caa4925a0c22b9db33b7c28377ece5762d8bce16a3aabd",
+      "expected_sha256": "21d84bda80f86497a2caa4925a0c22b9db33b7c28377ece5762d8bce16a3aabd",
+      "matches": true
+    },
+    "T41_white_terminal_pbr_r10.blend": {
+      "path": "D:\\software\\blender\\projects\\models\\T41_white_terminal_pbr_r10.blend",
+      "sha256": "aed927c9c5062a0ccddf0a82f0d2fa7ee57d7755107f9214585067ff6b98d04c",
+      "expected_sha256": "aed927c9c5062a0ccddf0a82f0d2fa7ee57d7755107f9214585067ff6b98d04c",
+      "matches": true
+    },
+    "T41_white_terminal_cycles_r12.blend": {
+      "path": "D:\\software\\blender\\projects\\models\\T41_white_terminal_cycles_r12.blend",
+      "sha256": "185284c625de64942df0b62bc2b780d59f02905c62663046e80ee8e339816ac0",
+      "expected_sha256": "185284c625de64942df0b62bc2b780d59f02905c62663046e80ee8e339816ac0",
+      "matches": true
+    },
+    "T41_white_terminal_final_r13.blend": {
+      "path": "D:\\software\\blender\\projects\\models\\T41_white_terminal_final_r13.blend",
+      "sha256": "da9e0a0067db9762d2e326622d9b0af4859952c6b8903cce7ec0d517df3b39cd",
+      "expected_sha256": "da9e0a0067db9762d2e326622d9b0af4859952c6b8903cce7ec0d517df3b39cd",
+      "matches": true
+    },
+    "T41_white_terminal_final_r14.blend": {
+      "path": "D:\\software\\blender\\projects\\models\\T41_white_terminal_final_r14.blend",
+      "sha256": "bdfa9e53fa3251d9f5e13d20ff35ad885a7df66ce23545463f33166b79038e34",
+      "expected_sha256": "bdfa9e53fa3251d9f5e13d20ff35ad885a7df66ce23545463f33166b79038e34",
+      "matches": true
+    }
+  },
+  "scene": {
+    "objects": 1586,
+    "mesh_objects": 924,
+    "materials": 370,
+    "robot_objects": 144,
+    "robot_meshes": 138,
+    "lanes": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10"
+    ],
+    "lane_count": 10,
+    "island_decks": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "island_count": 9,
+    "booths": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "booth_count": 9,
+    "canopy_object_count": 17,
+    "road_object_count": 33
+  },
+  "target_lane": {
+    "lane_id": "lane_05",
+    "center_x": -2.5250000953674316,
+    "left_boundary_x": -4.300000190734863,
+    "right_boundary_x": -0.75,
+    "width_m": 3.5500001907348633,
+    "vehicle_01_bounds": {
+      "min": [
+        -3.7925000190734863,
+        -9.333001136779785,
+        0.33500000834465027
+      ],
+      "max": [
+        -1.932499885559082,
+        -4.762999534606934,
+        1.034999966621399
+      ],
+      "center": [
+        -2.862499952316284,
+        -7.048000335693359,
+        0.6849999874830246
+      ]
+    },
+    "vehicle_within_lane": true,
+    "vehicle_left_margin_m": 0.507500171661377,
+    "vehicle_right_margin_m": 1.182499885559082,
+    "robot_island": "island_04",
+    "robot_bounds_min": [
+      -5.449999809265137,
+      -7.627999782562256,
+      0.33000001311302185
+    ],
+    "robot_bounds_max": [
+      -4.602999687194824,
+      -6.636000156402588,
+      2.6649999618530273
+    ],
+    "robot_on_island_04": true,
+    "robot_inner_margin_m": 0.30299949645996094,
+    "robot_outer_margin_m": 0.35000038146972656
+  },
+  "interaction_alignment": {
+    "robot_front_normal_world": [
+      1.0,
+      -0.0,
+      0.0
+    ],
+    "vehicle_front_direction_world": [
+      -0.0,
+      0.999959,
+      -0.009009
+    ],
+    "driver_side": "negative X side of vehicle_01",
+    "driver_side_glass_object": "vehicle_01__windows__583",
+    "robot_dimensions_m": [
+      0.847,
+      0.992,
+      2.335
+    ],
+    "robot_front_x": -4.602999687194824,
+    "driver_side_glass_x": -3.682499885559082,
+    "front_to_glass_clearance_m": 0.9204998016357422,
+    "robot_front_y_range": [
+      -7.627999782562256,
+      -6.636000156402588
+    ],
+    "side_glass_y_range": [
+      -8.602999687194824,
+      -5.903000831604004
+    ],
+    "side_glass_center_y": -7.253000259399414,
+    "robot_center_y": -7.131999969482422,
+    "longitudinal_center_offset_m": -0.12100028991699219,
+    "front_face_to_glass_direction_angle_deg": 13.380838168367681,
+    "longitudinal_overlap_m": 0.991999626159668,
+    "robot_front_width_overlap_ratio": 1.0,
+    "interpretation": "Front normal faces the driver side; robot front face overlaps the combined side-glass envelope. The vehicle windows are a single combined mesh, not separated into individual front-door panes; exact driver eye/window center is therefore approximate."
+  },
+  "glb_validation": {
+    "full_station": {
+      "bytes": 16722068,
+      "nodes": 1574,
+      "meshes": 930,
+      "materials": 370,
+      "textures": 27,
+      "images": 25,
+      "cameras": 0,
+      "lights": 0,
+      "sha256": "25706f9f7de2b71385ad478addacaccc0c6baf14ffe30b189986f36e2b206e36"
+    },
+    "robot": {
+      "bytes": 6088164,
+      "nodes": 144,
+      "meshes": 144,
+      "materials": 34,
+      "textures": 15,
+      "images": 14,
+      "cameras": 0,
+      "lights": 0,
+      "sha256": "7de9355c7c1010b52541d709410da9bde24b839ca82b326677318b4d713b1428"
+    }
+  },
+  "checks": {
+    "all_ten_lanes_present": true,
+    "all_nine_islands_present": true,
+    "all_nine_booths_present": true,
+    "canopy_present": true,
+    "roads_present": true,
+    "vehicle_within_target_lane": true,
+    "robot_on_island_04": true,
+    "robot_front_faces_driver_side": true,
+    "vehicle_front_is_positive_y": true,
+    "robot_front_overlaps_side_glass": true,
+    "all_source_checkpoint_hashes_unchanged": true,
+    "full_glb_excludes_cameras_and_lights": true,
+    "robot_glb_excludes_cameras_and_lights": true
+  },
+  "physical_1to1_accepted": false,
+  "geometry_modified": false,
+  "limitations": [
+    "This is a read-only audit; no model geometry or transforms were changed.",
+    "The vehicle side-glass is one combined mesh, so the exact front-door pane/driver eye point cannot be isolated from this source vehicle mesh.",
+    "Robot dimensions remain model dimensions estimated from photographs, not manufacturer-certified or site-measured dimensions."
+  ]
+}
