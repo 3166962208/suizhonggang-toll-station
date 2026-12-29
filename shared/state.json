@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_ROBOT_ONLY_P03_EXTRACTED",
-  "last_completed_batch": "T41_R21_phase15_r21c_local_refinement",
-  "status": "ROBOT_ONLY_P04_GEOMETRY_AUDIT_READY",
+  "current_batch": "T41_ROBOT_ONLY_P04_MULTIVIEW_RENDERED",
+  "last_completed_batch": "T41_ROBOT_ONLY_P04_MULTIVIEW_RENDERED",
+  "status": "ROBOT_ONLY_P04_RENDERED_AUDIT_PENDING",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend",
   "model_size_bytes": 5367723,
   "model_sha256": "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "P04: create non-destructive multi-view geometry audit renders from the standalone robot Blend (front, rear, service side, marking side, three-quarter and top). Explicitly select CUDA and run a short preview test first. Compare the rendered geometry against the four white robot source photos; record exact missing/misaligned details before modifying geometry.",
+  "next_action": "Continue P04 only: compare original white-robot photos 10-13 against the six final 768x1024 Cycles/CUDA renders; identify exact Blender object names and build an evidence-based discrepancy matrix. Add a bottom view only if required. Do not modify geometry until the matrix is complete; then create a new R02 copy for one clearly evidenced component group.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -29,87 +29,152 @@
     "commit": "574cdf0855b991f4572af8ea1d0673b839ec3603"
   },
   "note": "Current summary: PROGRESS.md. Geometry: DESIGN.md. Requirements: REQUIREMENTS.md. History: EXECUTION_LOG.md and prior Git revisions. No local project document synchronization. A/B direction not established; canopy end asymmetry and rear walkway pending; T39 equipment integration not completed.",
-  "current_script": null,
-  "local_job_id": "bc73cc53e6f0",
+  "current_script": "D:/software/blender/projects/scripts/T41_P04_robot_only_multiview_render.py",
+  "local_job_id": "P04 final render jobs: ce6f4c4e1524 (front), d9d3ebab3899 (rear), 0106b4de4a33 (service), 0cb5da216467 (marking), ea02c1572b67 (three_quarter), 596d5096277c (top); all exit_code=0",
   "local_render_result": {
-    "baseline_sha256": "69e98d53953f78ec50454ef718875c75939fc3e3659c2b16307840eff618b061",
-    "baseline_unchanged": true,
+    "status": "six_views_rendered",
+    "render_directory": "D:/software/blender/projects/renders/T41_robot_only",
+    "report_directory": "D:/software/blender/projects/reports",
+    "script": "D:/software/blender/projects/scripts/T41_P04_robot_only_multiview_render.py",
+    "script_bytes": 7383,
+    "script_sha256": "19ed5e3e4131cdef1484c72dc53f9d832d291459bb5e8370e11e295114e89cce",
+    "blender_version": "5.3.1",
     "engine": "CYCLES",
-    "device": "CUDA",
-    "gpu": "NVIDIA GeForce 940MX",
-    "optix_available": false,
-    "samples_saved": 128,
-    "denoiser": "OPENIMAGEDENOISE",
-    "lighting": {
-      "sun_energy": 1.35,
-      "key_softbox_energy": 1600,
-      "fill_softbox_energy": 800,
-      "rim_softbox_energy": 1000,
-      "lane_softbox_energy": 600,
-      "world_strength": 0.28,
-      "exposure": -0.55
-    },
-    "scene_objects": 1586,
-    "target_objects": 144,
-    "target_meshes": 138,
-    "render_rig_objects": 10,
-    "renders": [
+    "device": "GPU",
+    "compute_device_type": "CUDA",
+    "gpu": "NVIDIA GeForce 940MX (Display)",
+    "resolution": [
+      768,
+      1024
+    ],
+    "samples": 16,
+    "saved_blend": false,
+    "views": [
       {
-        "file": "01_station_overview.png",
+        "view": "front",
+        "job": "ce6f4c4e1524",
+        "file": "D:/software/blender/projects/renders/T41_robot_only/front_r01.png",
+        "bytes": 863741,
+        "sha256": "f0396c73b446e1bb526e30503fbc5e9f23d7737e2114ab2d1d059c193300a4f2",
         "resolution": [
-          1280,
-          720
+          768,
+          1024
         ],
         "samples": 16,
-        "bytes": 1120490,
-        "sha256": "ec6d9157b92a29fd413d6ea3d7a6010d492127d8d118df051ff65a29281ab517"
+        "engine": "CYCLES",
+        "device": "GPU",
+        "compute_device_type": "CUDA",
+        "exit_code": 0
       },
       {
-        "file": "02_target_lane_interaction.png",
+        "view": "rear",
+        "job": "d9d3ebab3899",
+        "file": "D:/software/blender/projects/renders/T41_robot_only/rear_r01.png",
+        "bytes": 803600,
+        "sha256": "7059fc27bf1ca8e0f3f2e08cabaf9a3a8775f8277a7eb1b50f49168f8c5603c3",
         "resolution": [
-          1280,
-          960
+          768,
+          1024
         ],
-        "samples": 24,
-        "bytes": 1332893,
-        "sha256": "333414a8693706b24f8da497639c8ee4fb4083df0079a2d7963b96317ede2cc9"
+        "samples": 16,
+        "engine": "CYCLES",
+        "device": "GPU",
+        "compute_device_type": "CUDA",
+        "exit_code": 0
       },
       {
-        "file": "03_robot_front_hero.png",
+        "view": "service",
+        "job": "0106b4de4a33",
+        "file": "D:/software/blender/projects/renders/T41_robot_only/service_r01.png",
+        "bytes": 755207,
+        "sha256": "0c39abc934a619f54a90c8868b236ee2ea14563de8d33258fba0ff4e7786139e",
         "resolution": [
-          900,
-          1200
+          768,
+          1024
         ],
-        "samples": 24,
-        "bytes": 988445,
-        "sha256": "859137e5e5c418e4516c46034c1fdb3d3a4644a28b5c2a0bd8e0f38d976d89c1"
+        "samples": 16,
+        "engine": "CYCLES",
+        "device": "GPU",
+        "compute_device_type": "CUDA",
+        "exit_code": 0
       },
       {
-        "file": "04_service_side_detail.png",
+        "view": "marking",
+        "job": "0cb5da216467",
+        "file": "D:/software/blender/projects/renders/T41_robot_only/marking_r01.png",
+        "bytes": 839973,
+        "sha256": "865d47b42689c42633336d14024028e22939928e45cb2cbed2bf20a286cdfa6c",
         "resolution": [
-          900,
-          1200
+          768,
+          1024
         ],
-        "samples": 24,
-        "bytes": 868078,
-        "sha256": "8d50a354ce59f1639565d99033530bcee579c0084c2b54a48661c337958e0d30"
+        "samples": 16,
+        "engine": "CYCLES",
+        "device": "GPU",
+        "compute_device_type": "CUDA",
+        "exit_code": 0
       },
       {
-        "file": "05_marking_side_detail.png",
+        "view": "three_quarter",
+        "job": "ea02c1572b67",
+        "file": "D:/software/blender/projects/renders/T41_robot_only/three_quarter_r01.png",
+        "bytes": 907149,
+        "sha256": "5103e10a174340cfd48f654725a156dc3a64938cba071387f05c768fa45760c6",
         "resolution": [
-          900,
-          1200
+          768,
+          1024
         ],
-        "samples": 24,
-        "bytes": 895689,
-        "sha256": "31d4bc168a64eb0645354d5c105eb9a6f8e5696f83d4dd1c169b3c0335d9eaac"
+        "samples": 16,
+        "engine": "CYCLES",
+        "device": "GPU",
+        "compute_device_type": "CUDA",
+        "exit_code": 0
+      },
+      {
+        "view": "top",
+        "job": "596d5096277c",
+        "file": "D:/software/blender/projects/renders/T41_robot_only/top_r01.png",
+        "bytes": 695091,
+        "sha256": "3ed9780e1a19626c96ae4833c90fc16233964a3f2aa17dffa6c8c791df8ad39c",
+        "resolution": [
+          768,
+          1024
+        ],
+        "samples": 16,
+        "engine": "CYCLES",
+        "device": "GPU",
+        "compute_device_type": "CUDA",
+        "exit_code": 0
       }
-    ]
+    ],
+    "model_sha256_after_render": "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076",
+    "model_unchanged": true,
+    "bottom_view_pending": true,
+    "photo_discrepancy_matrix_pending": true
   },
   "visual_review": {
-    "batch": "V01",
-    "status": "not_accepted",
-    "feedback": "2026-12-28 用户查看V01正面及车道近景，明确反馈像动画片、不写实。AI已检查用户发来的两张实际渲染图：车辆及设备几何过于方正简化、玻璃与漆面缺少真实光学表现，路面/立柱/棚顶缺少可信尺度纹理和细节，照明背景为空旷灰色、场景边界突兀，整站缺少其他车道设备与站名/檐口等标识。8采样仅是预览条件，增加采样不能解决资产质量问题。V01渲染生成通过，视觉验收不通过。保留原始基线，不直接将低质量设备复制到其他车道。"
+    "status": "preliminary_only",
+    "rendered_views": [
+      "front",
+      "rear",
+      "service",
+      "marking",
+      "three_quarter",
+      "top"
+    ],
+    "photo_comparison_completed": false,
+    "geometry_acceptance": false,
+    "physical_1_to_1_verified": false,
+    "user_acceptance": false,
+    "preliminary_notes": [
+      "Front: dual display/interaction modules visible; compare proportions, bezel depth and slot/reader/scanner spacing with photo 10.",
+      "Rear: two access panels visible; compare panel split, gaps, handles and hinges with photo 11.",
+      "Service side: large dark service door and frame visible; compare frame, hardware and blue vertical light strip with photo 12.",
+      "Marking side: grille, lower dark inset, vertical Chinese label, red reflective strip and arrow visible; compare exact placement and direction with photo 13.",
+      "Three-quarter view useful for overall front/marking-side relation, beacon, base and cable.",
+      "Top view generated; photo evidence comparison pending."
+    ],
+    "next_step": "Build photo-to-model discrepancy matrix before any geometry edits."
   },
   "asset_policy": "用户明确要求零付费模型：不购买商业模型、付费贴图、插件或其他资产，不产生额外采购费用。参考公开实景照片、设备手册、合法公开的建模展示和教程，自行使用 Blender/bpy 重建模型；不下载或提取未授权模型，不照搬他人专有网格。默认核心及通用几何（含车辆）自主建模。免费且明确许可可用于项目的纹理、HDRI等辅助素材可作为候选，记录来源、许可及再分发条件；不确定许可时采用自制程序化材质。未经用户确认不引入第三方现成模型。",
   "v02a_result": {
@@ -2229,25 +2294,30 @@
   },
   "planning_checkpoint": {
     "plan_file": "T41_R21_REALISM_REWORK_PLAN.md",
-    "plan_version": "1.3",
+    "plan_version": "1.4",
     "status": "execution_in_progress",
     "blender_started": true,
     "workstation_mcp_called": true,
     "local_model_modified": true,
     "source_r18_modified": false,
-    "local_render_created": false,
+    "local_render_created": true,
     "completed_tasks": [
       "P00 read-only preflight",
       "P01 source photo inventory",
       "P02 robot collection dependency audit",
-      "P03 standalone robot Blend extraction and reopen validation"
+      "P03 standalone robot Blend extraction and reopen validation",
+      "P04 six-view Cycles CUDA renders generated; Blend not saved"
     ],
-    "next_execution_task": "P04 multi-view geometry audit",
+    "next_execution_task": "P04 photo-to-render discrepancy matrix",
     "preflight_required_checks": [
-      "P04: test explicit CUDA selection with a short render",
-      "P04: render front, rear, service side, marking side, three-quarter and top views",
-      "P04: compare geometry against four original white robot photos",
-      "P04: document gaps before geometry edits"
+      "Compare photo 10 front to front render and map mismatches to exact Blender objects",
+      "Compare photo 11 rear to rear render: door panels, seams, handles and hinges",
+      "Compare photo 12 service side to service render: door frame, hardware and blue light strip",
+      "Compare photo 13 marking side to marking render: grille, Chinese label, arrow and reflective strip",
+      "Check three-quarter and top views for proportions, beacon, base and cable",
+      "Add bottom view if underside/cable inspection requires it",
+      "Do not modify geometry before discrepancy matrix is complete",
+      "Then create R02 for one evidence-backed component group; preserve R01 and R18"
     ]
   },
   "model_size_discrepancy": {
@@ -2266,8 +2336,8 @@
     "robot_collection_objects": 149,
     "existing_robot_glb": "D:/software/blender/projects/exports/T41_white_terminal_robot_r18.glb",
     "existing_robot_glb_sha256": "e5aaf8bbe8e31998e4b3ba14b3938af7b4aea44b3013ca203bed2d32e07c3e25",
-    "status": "p03_complete_p04_ready",
-    "next_task": "P03 create standalone robot-only Blend",
+    "status": "p04_renders_complete_visual_audit_pending",
+    "next_task": "Complete P04 photo-to-render discrepancy matrix",
     "excluded_scope": [
       "lane",
       "vehicle",
@@ -2293,7 +2363,66 @@
     },
     "standalone_blend": "D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend",
     "standalone_blend_sha256": "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076",
-    "standalone_blend_bytes": 5367723
+    "standalone_blend_bytes": 5367723,
+    "p04": {
+      "status": "renders_complete_visual_audit_pending",
+      "render_script": "scripts/T41_P04_robot_only_multiview_render.py",
+      "render_script_sha256": "19ed5e3e4131cdef1484c72dc53f9d832d291459bb5e8370e11e295114e89cce",
+      "gpu": "NVIDIA GeForce 940MX (Display)",
+      "compute_device_type": "CUDA",
+      "resolution": [
+        768,
+        1024
+      ],
+      "samples": 16,
+      "views": [
+        {
+          "view": "front",
+          "job": "ce6f4c4e1524",
+          "file": "D:/software/blender/projects/renders/T41_robot_only/front_r01.png",
+          "bytes": 863741,
+          "sha256": "f0396c73b446e1bb526e30503fbc5e9f23d7737e2114ab2d1d059c193300a4f2"
+        },
+        {
+          "view": "rear",
+          "job": "d9d3ebab3899",
+          "file": "D:/software/blender/projects/renders/T41_robot_only/rear_r01.png",
+          "bytes": 803600,
+          "sha256": "7059fc27bf1ca8e0f3f2e08cabaf9a3a8775f8277a7eb1b50f49168f8c5603c3"
+        },
+        {
+          "view": "service",
+          "job": "0106b4de4a33",
+          "file": "D:/software/blender/projects/renders/T41_robot_only/service_r01.png",
+          "bytes": 755207,
+          "sha256": "0c39abc934a619f54a90c8868b236ee2ea14563de8d33258fba0ff4e7786139e"
+        },
+        {
+          "view": "marking",
+          "job": "0cb5da216467",
+          "file": "D:/software/blender/projects/renders/T41_robot_only/marking_r01.png",
+          "bytes": 839973,
+          "sha256": "865d47b42689c42633336d14024028e22939928e45cb2cbed2bf20a286cdfa6c"
+        },
+        {
+          "view": "three_quarter",
+          "job": "ea02c1572b67",
+          "file": "D:/software/blender/projects/renders/T41_robot_only/three_quarter_r01.png",
+          "bytes": 907149,
+          "sha256": "5103e10a174340cfd48f654725a156dc3a64938cba071387f05c768fa45760c6"
+        },
+        {
+          "view": "top",
+          "job": "596d5096277c",
+          "file": "D:/software/blender/projects/renders/T41_robot_only/top_r01.png",
+          "bytes": 695091,
+          "sha256": "3ed9780e1a19626c96ae4833c90fc16233964a3f2aa17dffa6c8c791df8ad39c"
+        }
+      ],
+      "bottom_view_pending": true,
+      "discrepancy_matrix_pending": true,
+      "model_modified": false
+    }
   },
   "r21_phase16_scope_status": "SUPERSEDED_NOT_TO_BE_EXECUTED_DRIVER_EYE_LANE_DIAGNOSTIC",
   "robot_only_preflight": {
