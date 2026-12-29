@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_R21_phase5_driver_eye_pov",
-  "last_completed_batch": "T41_R21_phase5_driver_eye_pov",
-  "status": "R21_PHASE5_DRIVER_EYE_VIEW_OCCLUDED",
+  "current_batch": "T41_R21_phase6_lane05_material_lighting_audit",
+  "last_completed_batch": "T41_R21_phase6_lane05_material_lighting_audit",
+  "status": "R21_PHASE6_MATERIAL_LIGHT_AUDIT_COMPLETE",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
   "model_size_bytes": 6997616,
   "model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "T41 R21 Phase 6: perform a read-only PBR material and lighting audit for lane_05 only: white robot, vehicle_01, island_04/island_05 booths, road/curb and canopy. Inspect shader nodes, textures, roughness, metallic, transparency, light placement/intensity and world environment. Identify concrete causes of the flat gray preview and produce an evidence-based adjustment list. Do not modify, render or save the Blend.",
+  "next_action": "T41 R21 Phase 7: create a new single-lane prototype Blend copied from R18 without overwriting it. Duplicate and adjust materials only for vehicle_01 and the booths on island_04/island_05: automotive paint, transmissive glass, metal trim, rubber and light lenses. Preserve the robot's current PBR materials. Set a balanced daylight/environment lighting setup for the prototype. Do not modify shared road/canopy materials or other lanes in this batch. Render one short Cycles test.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -1935,7 +1935,7 @@
     ],
     "approval_status": "NOT_YET_PRESENTED",
     "full_site_replication_authorized": false,
-    "current_phase": "R21 Phase 6 PBR material and lighting audit",
+    "current_phase": "R21 Phase 7 target vehicle/booth material and prototype lighting update",
     "deferred_work": "R20 Phase 2 toll-island audit deferred until the single-lane prototype reaches user review.",
     "target_lane_id": "lane_05",
     "vehicle": "vehicle_01",
@@ -2027,5 +2027,17 @@
     "render_sha256": "d3b26f3999d0a66f2dc8c76cbb12d7a68ba4369904b14abe66193fe33a7a0605",
     "visual_review": "Black/fully occluded; temporary camera was inside vehicle geometry. Not useful for acceptance.",
     "source_model_modified": false
+  },
+  "r21_phase6": {
+    "complete": true,
+    "job_id": "1b50c0912bfc",
+    "exit_code": 0,
+    "source_model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+    "report_md": "reports/T41_R21_phase6_lane05_material_lighting_audit.md",
+    "report_json": "reports/T41_R21_phase6_lane05_material_lighting_audit.json",
+    "local_report_bytes": 189022,
+    "local_report_sha256": "7376921d317f8b02fb3acd366860aa500a1e0a5cb0205dd5fc20a726050b3bde",
+    "source_model_modified": false,
+    "findings": "Vehicle/booth glass has no transmission; vehicle paint lacks metallic/clearcoat; road and canopy materials are flat; world environment is weak. Robot PBR remains comparatively complete."
   }
 }
