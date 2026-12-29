@@ -28,7 +28,7 @@
     "script": "shared/inbox_from_xiaoba/T38_r4d1/01_audit_canopy_followup_r4d1.py",
     "commit": "574cdf0855b991f4572af8ea1d0673b839ec3603"
   },
-  "note": "User approved T41 v3.0 external-only assembly workflow. One external assembly must be fully completed including geometry/details, final materials/textures, fit, high-quality Cycles renders and explicit user acceptance before the next assembly starts. No robot interior modeling. Current R04 is a working baseline only; no assembly has been accepted under v3.0. Next A01 main outer shell.",
+  "note": "User approved T41 v3.0 external-only assembly workflow. Legacy P08 rear/service photo review is recorded complete but is not a v3.0 assembly acceptance. One external assembly must be fully completed including geometry/details, final materials/textures, fit, high-quality Cycles renders and explicit user acceptance before the next assembly starts. No robot interior modeling. Current R04 is a working baseline only; no assembly has been accepted under v3.0. Next A01 main outer shell.",
   "current_script": null,
   "local_job_id": null,
   "local_render_result": {
@@ -3198,7 +3198,12 @@
         "P13 later multiview phase"
       ],
       "current_model_is_baseline_only": true,
-      "no_assembly_accepted_under_v3": true
+      "no_assembly_accepted_under_v3": true,
+      "legacy_completed_tasks": [
+        "P00-P07 historical audits and geometry correction",
+        "P08 rear/service-side photo review recorded complete under legacy workflow; not a complete assembly delivery and not user acceptance"
+      ],
+      "note": "Legacy P08 photo review is recorded complete in last_completed_batch, but no exterior assembly has passed the v3.0 complete geometry+materials+Cycles render+user acceptance gate."
     }
   },
   "r21_phase16_scope_status": "SUPERSEDED_NOT_TO_BE_EXECUTED_DRIVER_EYE_LANE_DIAGNOSTIC",
