@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_ROBOT_ONLY_P06A_FRONT_DISPLAY_REVIEW",
-  "last_completed_batch": "T41_ROBOT_ONLY_P06A_FRONT_DISPLAY_REVIEW_COMPLETE",
-  "status": "P06A_FRONT_DISPLAY_GEOMETRY_REVIEW_COMPLETE_P06B_PENDING",
+  "current_batch": "T41_ROBOT_ONLY_P06B_CARD_ETC_QR_REVIEW",
+  "last_completed_batch": "T41_ROBOT_ONLY_P06B_CARD_ETC_QR_REVIEW_COMPLETE",
+  "status": "P06B_CARD_ETC_QR_GEOMETRY_REVIEW_COMPLETE_P06C_PENDING",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
   "model_size_bytes": 5367733,
   "model_sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
@@ -21,14 +21,14 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "Start P06-B front card/ETC/QR reader assembly review: compare upper/lower workstation card areas, ETC reader housings, display glass, sensor lenses, QR frames/windows, instruction strips/labels and card recesses against photo 10. Only make photo-proven geometry changes, one component group at a time. Keep PBR material and screen-contrast work deferred to P11.",
+  "next_action": "Start P06-C front camera, brand/logo, speaker grilles and ventilation review: compare the upper camera/lens, brand mark and text, two speaker perforation arrays and visible front vents against photo 10. Verify geometry and placement only; defer decal fidelity, screen brightness and material appearance to later texture/PBR work.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
     "script": "shared/inbox_from_xiaoba/T38_r4d1/01_audit_canopy_followup_r4d1.py",
     "commit": "574cdf0855b991f4572af8ea1d0673b839ec3603"
   },
-  "note": "P05 outer-shell review complete without unsupported geometry changes. P06-A upper/lower screen geometry review complete; R02 unchanged. Current next task is P06-B card/ETC/QR reader assembly review. PBR remains deferred to P11.",
+  "note": "P05 outer-shell review and P06-A display review complete. P06-B card/ETC/QR review complete; R02 unchanged. Current next task is P06-C front camera, branding, speaker grilles and ventilation review. PBR remains deferred.",
   "current_script": "D:/software/blender/projects/scripts/T41_R02_marking_closeup_render.py",
   "local_job_id": "R02 marking close-up render Job 8594c651452a (exit_code=0); output/hash verification Job 27b3e2e9e616 (exit_code=0)",
   "local_render_result": {
@@ -2341,8 +2341,8 @@
     "robot_collection_objects": 149,
     "existing_robot_glb": "D:/software/blender/projects/exports/T41_white_terminal_robot_r18.glb",
     "existing_robot_glb_sha256": "e5aaf8bbe8e31998e4b3ba14b3938af7b4aea44b3013ca203bed2d32e07c3e25",
-    "status": "p06a_front_display_review_complete_p06b_pending",
-    "next_task": "Start P06-B front card/ETC/QR reader assembly review: compare upper/lower workstation card areas, ETC reader housings, display glass, sensor lenses, QR frames/windows, instruction strips/labels and card recesses against photo 10. Only make photo-proven geometry changes, one component group at a time. Keep PBR material and screen-contrast work deferred to P11.",
+    "status": "p06b_card_etc_qr_review_complete_p06c_pending",
+    "next_task": "Start P06-C front camera, brand/logo, speaker grilles and ventilation review: compare the upper camera/lens, brand mark and text, two speaker perforation arrays and visible front vents against photo 10. Verify geometry and placement only; defer decal fidelity, screen brightness and material appearance to later texture/PBR work.",
     "excluded_scope": [
       "lane",
       "vehicle",
@@ -2634,6 +2634,48 @@
       "user_acceptance": false,
       "physical_1_to_1_verified": false,
       "next_action": "Start P06-B front card/ETC/QR reader assembly review: compare upper/lower workstation card areas, ETC reader housings, display glass, sensor lenses, QR frames/windows, instruction strips/labels and card recesses against photo 10. Only make photo-proven geometry changes, one component group at a time. Keep PBR material and screen-contrast work deferred to P11."
+    },
+    "p06b": {
+      "status": "P06B_CARD_ETC_QR_GEOMETRY_REVIEW_COMPLETE",
+      "job_id": "6079f062af6e",
+      "exit_code": 0,
+      "script": "scripts/T41_P06B_card_etc_qr_audit_r02.py",
+      "script_commit": "adbaea6e75ef467b7acab6f76ea6744ebcd2c66e",
+      "script_sha256": "6af55e8495e9aa272c6ad5d16fa98e7e271c216bed1f6a57fe96b9de17ddc552",
+      "model_path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
+      "model_sha256_before": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+      "model_sha256_after": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+      "output_path": "D:/software/blender/projects/renders/T41_robot_only_p06/card_etc_qr_closeup_r02.png",
+      "output_bytes": 1478957,
+      "output_sha256": "88a34e833c4d62cff82782c457ffe964e25cc68a346ed54d8d0c8c753eab998a",
+      "report_path": "D:/software/blender/projects/reports/T41_P06B_card_etc_qr_closeup_r02.json",
+      "report_bytes": 16100,
+      "report_sha256": "58257268999e27980406600239f9568c6f2f41ab066a7ea547310302c0b0fc7b",
+      "markdown_report": "reports/T41_P06B_card_etc_qr_review_20261229.md",
+      "markdown_commit": "026543c755a80cb04dce17acd3b3335ceb951c66",
+      "json_report": "reports/T41_P06B_card_etc_qr_review_20261229.json",
+      "json_commit": "bae521daf5dbb3d45bb0f7513664ed96852f4b3f",
+      "engine": "CYCLES",
+      "device": "GPU",
+      "compute_device_type": "CUDA",
+      "cuda_devices": [
+        "NVIDIA GeForce 940MX (Display)"
+      ],
+      "resolution": [
+        1024,
+        1280
+      ],
+      "samples": 32,
+      "elapsed_seconds": 66.217,
+      "asset_parts": 149,
+      "inspected_objects": 32,
+      "geometry_modified": false,
+      "materials_modified": false,
+      "blend_saved": false,
+      "visual_review": "Upper/lower card, ETC and QR assemblies have the expected left-card / central-ETC / right-QR arrangement. No clear photo-proven geometric correction. Text/QR legibility and material appearance are deferred.",
+      "user_acceptance": false,
+      "physical_1_to_1_verified": false,
+      "next_action": "Start P06-C front camera, brand/logo, speaker grilles and ventilation review: compare the upper camera/lens, brand mark and text, two speaker perforation arrays and visible front vents against photo 10. Verify geometry and placement only; defer decal fidelity, screen brightness and material appearance to later texture/PBR work."
     }
   },
   "r21_phase16_scope_status": "SUPERSEDED_NOT_TO_BE_EXECUTED_DRIVER_EYE_LANE_DIAGNOSTIC",
@@ -3143,6 +3185,48 @@
       "user_acceptance": false,
       "physical_1_to_1_verified": false,
       "next_action": "Start P06-B front card/ETC/QR reader assembly review: compare upper/lower workstation card areas, ETC reader housings, display glass, sensor lenses, QR frames/windows, instruction strips/labels and card recesses against photo 10. Only make photo-proven geometry changes, one component group at a time. Keep PBR material and screen-contrast work deferred to P11."
+    },
+    "p06b_card_etc_qr_review": {
+      "status": "P06B_CARD_ETC_QR_GEOMETRY_REVIEW_COMPLETE",
+      "job_id": "6079f062af6e",
+      "exit_code": 0,
+      "script": "scripts/T41_P06B_card_etc_qr_audit_r02.py",
+      "script_commit": "adbaea6e75ef467b7acab6f76ea6744ebcd2c66e",
+      "script_sha256": "6af55e8495e9aa272c6ad5d16fa98e7e271c216bed1f6a57fe96b9de17ddc552",
+      "model_path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
+      "model_sha256_before": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+      "model_sha256_after": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+      "output_path": "D:/software/blender/projects/renders/T41_robot_only_p06/card_etc_qr_closeup_r02.png",
+      "output_bytes": 1478957,
+      "output_sha256": "88a34e833c4d62cff82782c457ffe964e25cc68a346ed54d8d0c8c753eab998a",
+      "report_path": "D:/software/blender/projects/reports/T41_P06B_card_etc_qr_closeup_r02.json",
+      "report_bytes": 16100,
+      "report_sha256": "58257268999e27980406600239f9568c6f2f41ab066a7ea547310302c0b0fc7b",
+      "markdown_report": "reports/T41_P06B_card_etc_qr_review_20261229.md",
+      "markdown_commit": "026543c755a80cb04dce17acd3b3335ceb951c66",
+      "json_report": "reports/T41_P06B_card_etc_qr_review_20261229.json",
+      "json_commit": "bae521daf5dbb3d45bb0f7513664ed96852f4b3f",
+      "engine": "CYCLES",
+      "device": "GPU",
+      "compute_device_type": "CUDA",
+      "cuda_devices": [
+        "NVIDIA GeForce 940MX (Display)"
+      ],
+      "resolution": [
+        1024,
+        1280
+      ],
+      "samples": 32,
+      "elapsed_seconds": 66.217,
+      "asset_parts": 149,
+      "inspected_objects": 32,
+      "geometry_modified": false,
+      "materials_modified": false,
+      "blend_saved": false,
+      "visual_review": "Upper/lower card, ETC and QR assemblies have the expected left-card / central-ETC / right-QR arrangement. No clear photo-proven geometric correction. Text/QR legibility and material appearance are deferred.",
+      "user_acceptance": false,
+      "physical_1_to_1_verified": false,
+      "next_action": "Start P06-C front camera, brand/logo, speaker grilles and ventilation review: compare the upper camera/lens, brand mark and text, two speaker perforation arrays and visible front vents against photo 10. Verify geometry and placement only; defer decal fidelity, screen brightness and material appearance to later texture/PBR work."
     }
   }
 }
