@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_ROBOT_ONLY_P06B_CARD_ETC_QR_REVIEW",
-  "last_completed_batch": "T41_ROBOT_ONLY_P06B_CARD_ETC_QR_REVIEW_COMPLETE",
-  "status": "P06B_CARD_ETC_QR_GEOMETRY_REVIEW_COMPLETE_P06C_PENDING",
+  "current_batch": "T41_ROBOT_ONLY_P06C_FRONT_CAMERA_BRAND_SPEAKER_AUDIT",
+  "last_completed_batch": "T41_ROBOT_ONLY_P06C_RENDER_COMPLETE",
+  "status": "P06C_RENDER_COMPLETE_TOPOLOGY_AUDIT_PENDING",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
   "model_size_bytes": 5367733,
   "model_sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
@@ -21,14 +21,14 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "Start P06-C front camera, brand/logo, speaker grilles and ventilation review: compare the upper camera/lens, brand mark and text, two speaker perforation arrays and visible front vents against photo 10. Verify geometry and placement only; defer decal fidelity, screen brightness and material appearance to later texture/PBR work.",
+  "next_action": "Resume at P06-C topology audit. Copy and execute scripts/T41_P06C_vent_geometry_inspect.py against the unchanged R02 Blend, inspect connected components for chevron and speaker perforation meshes, then finish the photo 10 comparison. Do not modify R02 unless a specific geometry discrepancy is proven.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
     "script": "shared/inbox_from_xiaoba/T38_r4d1/01_audit_canopy_followup_r4d1.py",
     "commit": "574cdf0855b991f4572af8ea1d0673b839ec3603"
   },
-  "note": "P05 outer-shell review and P06-A display review complete. P06-B card/ETC/QR review complete; R02 unchanged. Current next task is P06-C front camera, branding, speaker grilles and ventilation review. PBR remains deferred.",
+  "note": "P06-A and P06-B geometry reviews completed. P06-C camera/brand/speaker/chevron renders completed and recorded; visual/topology review remains pending. The topology script exists in GitHub but has not been copied to the workstation or executed. R02 remains unchanged. Resume with the read-only topology audit only.",
   "current_script": "D:/software/blender/projects/scripts/T41_R02_marking_closeup_render.py",
   "local_job_id": "R02 marking close-up render Job 8594c651452a (exit_code=0); output/hash verification Job 27b3e2e9e616 (exit_code=0)",
   "local_render_result": {
@@ -2341,8 +2341,8 @@
     "robot_collection_objects": 149,
     "existing_robot_glb": "D:/software/blender/projects/exports/T41_white_terminal_robot_r18.glb",
     "existing_robot_glb_sha256": "e5aaf8bbe8e31998e4b3ba14b3938af7b4aea44b3013ca203bed2d32e07c3e25",
-    "status": "p06b_card_etc_qr_review_complete_p06c_pending",
-    "next_task": "Start P06-C front camera, brand/logo, speaker grilles and ventilation review: compare the upper camera/lens, brand mark and text, two speaker perforation arrays and visible front vents against photo 10. Verify geometry and placement only; defer decal fidelity, screen brightness and material appearance to later texture/PBR work.",
+    "status": "p06c_render_complete_topology_audit_pending",
+    "next_task": "Resume at P06-C topology audit. Copy and execute scripts/T41_P06C_vent_geometry_inspect.py against the unchanged R02 Blend, inspect connected components for chevron and speaker perforation meshes, then finish the photo 10 comparison. Do not modify R02 unless a specific geometry discrepancy is proven.",
     "excluded_scope": [
       "lane",
       "vehicle",
@@ -2676,6 +2676,182 @@
       "user_acceptance": false,
       "physical_1_to_1_verified": false,
       "next_action": "Start P06-C front camera, brand/logo, speaker grilles and ventilation review: compare the upper camera/lens, brand mark and text, two speaker perforation arrays and visible front vents against photo 10. Verify geometry and placement only; defer decal fidelity, screen brightness and material appearance to later texture/PBR work."
+    },
+    "p06c": {
+      "status": "P06C_RENDER_COMPLETE_TOPOLOGY_AUDIT_PENDING",
+      "date": "2026-12-29",
+      "model_path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
+      "model_sha256_before": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+      "model_sha256_after": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+      "model_bytes": 5367733,
+      "script": "scripts/T41_P06C_front_camera_brand_speaker_audit_r02.py",
+      "script_local_sha256": "18a8cc21764ab3c4aaa2cf927ca56860cbc6e42e8afc25d532b5d1e057d4b577",
+      "machine_report": "D:/software/blender/projects/reports/T41_P06C_front_camera_brand_speaker_r02.json",
+      "machine_report_bytes": 7530,
+      "machine_report_sha256": "c0375342f0696c0928af134ff349c4c71149821044f732832588cb0f71057663",
+      "execution": {
+        "job_id": "544a410ac9f7",
+        "exit_code": 0,
+        "blender_version": "5.3.1",
+        "engine": "CYCLES",
+        "device": "GPU",
+        "cuda_devices": [
+          "NVIDIA GeForce 940MX (Display)"
+        ],
+        "asset_parts": 149,
+        "target_objects": 12,
+        "total_elapsed_seconds": 92.38
+      },
+      "source_photo": {
+        "file": "10_white_terminal_front.jpg",
+        "sha256": "045796cdfc2ff6993dd4298dac3a0c2352a65f1cc09536623ed7b98586b4f6c0"
+      },
+      "renders": [
+        {
+          "view": "front_brand_speaker_strip",
+          "path": "D:/software/blender/projects/renders/T41_robot_only_p06/front_brand_speaker_strip_r02.png",
+          "bytes": 885681,
+          "sha256": "3880836b4113c12ef31de49238341ad758b36430a9bbbed6b644e268bb1fea1b",
+          "resolution": [
+            768,
+            1024
+          ],
+          "samples": 24,
+          "elapsed_seconds": 24.682
+        },
+        {
+          "view": "front_camera_macro",
+          "path": "D:/software/blender/projects/renders/T41_robot_only_p06/front_camera_macro_r02.png",
+          "bytes": 545780,
+          "sha256": "33ab3cb990bcd1b188343f07db27702ff5bc2383ef4200aae91044394ef3a755",
+          "resolution": [
+            768,
+            768
+          ],
+          "samples": 32,
+          "elapsed_seconds": 31.919
+        },
+        {
+          "view": "front_speaker_macro",
+          "path": "D:/software/blender/projects/renders/T41_robot_only_p06/front_speaker_macro_r02.png",
+          "bytes": 584787,
+          "sha256": "c80ea95e0ac8d660bb6144768d9790529d56acbcd158eddf89cbd5212e0b5e50",
+          "resolution": [
+            768,
+            768
+          ],
+          "samples": 32,
+          "elapsed_seconds": 35.621
+        }
+      ],
+      "inspected_geometry": {
+        "camera_lens": {
+          "outer": [
+            0.006,
+            0.05,
+            0.05
+          ],
+          "inner": [
+            0.004,
+            0.034,
+            0.034
+          ],
+          "glass": [
+            0.002,
+            0.02,
+            0.02
+          ],
+          "trim": [
+            0.017,
+            0.073,
+            0.073
+          ]
+        },
+        "brand": {
+          "photo_decal_aabb": [
+            0,
+            0.18,
+            0.19
+          ],
+          "logo_1_aabb": [
+            0.014,
+            0.055,
+            0.095
+          ],
+          "logo_2_aabb": [
+            0.014,
+            0.042,
+            0.06
+          ],
+          "text_aabb": [
+            0,
+            0.27,
+            0.06
+          ]
+        },
+        "speaker_grilles": [
+          {
+            "name": "T41_R16_front_speaker_grille_upper",
+            "aabb_xyz_m": [
+              0,
+              0.0931,
+              0.0806
+            ],
+            "vertices": 672,
+            "polygons": 56
+          },
+          {
+            "name": "T41_R16_front_speaker_grille_lower",
+            "aabb_xyz_m": [
+              0,
+              0.0931,
+              0.0806
+            ],
+            "vertices": 672,
+            "polygons": 56
+          }
+        ],
+        "chevrons": [
+          {
+            "name": "T41_R3_front_chevrons_upper",
+            "aabb_xyz_m": [
+              0.004,
+              0.11961,
+              0.06767
+            ],
+            "vertices": 288,
+            "polygons": 216
+          },
+          {
+            "name": "T41_R3_front_chevrons_lower",
+            "aabb_xyz_m": [
+              0.004,
+              0.11961,
+              0.06767
+            ],
+            "vertices": 288,
+            "polygons": 216
+          }
+        ]
+      },
+      "source_photo_observation": "Photo 10's enlarged right-side front strip shows approximately three horizontal rows of seven arrow/chevron-shaped dark openings (about 21 visible). Treat this as a visual reference only; do not change geometry until the model's connected-component layout and exact projection are inspected.",
+      "topology_audit": {
+        "script": "scripts/T41_P06C_vent_geometry_inspect.py",
+        "status": "CREATED_IN_GITHUB_NOT_YET_COPIED_TO_LOCAL_WORKSTATION_OR_EXECUTED",
+        "purpose": "Count connected mesh components and their world-space bounding boxes for upper/lower chevrons, upper/lower speaker perforation panels and front fascia.",
+        "next_step": "Copy this exact script from GitHub to D:/software/blender/projects/scripts/T41_P06C_vent_geometry_inspect.py and run read-only against the unchanged R02 Blend."
+      },
+      "model_integrity": {
+        "blend_saved": false,
+        "geometry_modified": false,
+        "materials_modified": false
+      },
+      "acceptance": {
+        "visual_review_complete": false,
+        "user_acceptance": false,
+        "physical_1_to_1_verified": false
+      },
+      "next_action": "Resume at P06-C topology audit. Copy and execute scripts/T41_P06C_vent_geometry_inspect.py against the unchanged R02 Blend, inspect connected components for chevron and speaker perforation meshes, then finish the photo 10 comparison. Do not modify R02 unless a specific geometry discrepancy is proven."
     }
   },
   "r21_phase16_scope_status": "SUPERSEDED_NOT_TO_BE_EXECUTED_DRIVER_EYE_LANE_DIAGNOSTIC",
@@ -3227,6 +3403,182 @@
       "user_acceptance": false,
       "physical_1_to_1_verified": false,
       "next_action": "Start P06-C front camera, brand/logo, speaker grilles and ventilation review: compare the upper camera/lens, brand mark and text, two speaker perforation arrays and visible front vents against photo 10. Verify geometry and placement only; defer decal fidelity, screen brightness and material appearance to later texture/PBR work."
+    },
+    "p06c_front_camera_brand_speaker_review": {
+      "status": "P06C_RENDER_COMPLETE_TOPOLOGY_AUDIT_PENDING",
+      "date": "2026-12-29",
+      "model_path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
+      "model_sha256_before": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+      "model_sha256_after": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+      "model_bytes": 5367733,
+      "script": "scripts/T41_P06C_front_camera_brand_speaker_audit_r02.py",
+      "script_local_sha256": "18a8cc21764ab3c4aaa2cf927ca56860cbc6e42e8afc25d532b5d1e057d4b577",
+      "machine_report": "D:/software/blender/projects/reports/T41_P06C_front_camera_brand_speaker_r02.json",
+      "machine_report_bytes": 7530,
+      "machine_report_sha256": "c0375342f0696c0928af134ff349c4c71149821044f732832588cb0f71057663",
+      "execution": {
+        "job_id": "544a410ac9f7",
+        "exit_code": 0,
+        "blender_version": "5.3.1",
+        "engine": "CYCLES",
+        "device": "GPU",
+        "cuda_devices": [
+          "NVIDIA GeForce 940MX (Display)"
+        ],
+        "asset_parts": 149,
+        "target_objects": 12,
+        "total_elapsed_seconds": 92.38
+      },
+      "source_photo": {
+        "file": "10_white_terminal_front.jpg",
+        "sha256": "045796cdfc2ff6993dd4298dac3a0c2352a65f1cc09536623ed7b98586b4f6c0"
+      },
+      "renders": [
+        {
+          "view": "front_brand_speaker_strip",
+          "path": "D:/software/blender/projects/renders/T41_robot_only_p06/front_brand_speaker_strip_r02.png",
+          "bytes": 885681,
+          "sha256": "3880836b4113c12ef31de49238341ad758b36430a9bbbed6b644e268bb1fea1b",
+          "resolution": [
+            768,
+            1024
+          ],
+          "samples": 24,
+          "elapsed_seconds": 24.682
+        },
+        {
+          "view": "front_camera_macro",
+          "path": "D:/software/blender/projects/renders/T41_robot_only_p06/front_camera_macro_r02.png",
+          "bytes": 545780,
+          "sha256": "33ab3cb990bcd1b188343f07db27702ff5bc2383ef4200aae91044394ef3a755",
+          "resolution": [
+            768,
+            768
+          ],
+          "samples": 32,
+          "elapsed_seconds": 31.919
+        },
+        {
+          "view": "front_speaker_macro",
+          "path": "D:/software/blender/projects/renders/T41_robot_only_p06/front_speaker_macro_r02.png",
+          "bytes": 584787,
+          "sha256": "c80ea95e0ac8d660bb6144768d9790529d56acbcd158eddf89cbd5212e0b5e50",
+          "resolution": [
+            768,
+            768
+          ],
+          "samples": 32,
+          "elapsed_seconds": 35.621
+        }
+      ],
+      "inspected_geometry": {
+        "camera_lens": {
+          "outer": [
+            0.006,
+            0.05,
+            0.05
+          ],
+          "inner": [
+            0.004,
+            0.034,
+            0.034
+          ],
+          "glass": [
+            0.002,
+            0.02,
+            0.02
+          ],
+          "trim": [
+            0.017,
+            0.073,
+            0.073
+          ]
+        },
+        "brand": {
+          "photo_decal_aabb": [
+            0,
+            0.18,
+            0.19
+          ],
+          "logo_1_aabb": [
+            0.014,
+            0.055,
+            0.095
+          ],
+          "logo_2_aabb": [
+            0.014,
+            0.042,
+            0.06
+          ],
+          "text_aabb": [
+            0,
+            0.27,
+            0.06
+          ]
+        },
+        "speaker_grilles": [
+          {
+            "name": "T41_R16_front_speaker_grille_upper",
+            "aabb_xyz_m": [
+              0,
+              0.0931,
+              0.0806
+            ],
+            "vertices": 672,
+            "polygons": 56
+          },
+          {
+            "name": "T41_R16_front_speaker_grille_lower",
+            "aabb_xyz_m": [
+              0,
+              0.0931,
+              0.0806
+            ],
+            "vertices": 672,
+            "polygons": 56
+          }
+        ],
+        "chevrons": [
+          {
+            "name": "T41_R3_front_chevrons_upper",
+            "aabb_xyz_m": [
+              0.004,
+              0.11961,
+              0.06767
+            ],
+            "vertices": 288,
+            "polygons": 216
+          },
+          {
+            "name": "T41_R3_front_chevrons_lower",
+            "aabb_xyz_m": [
+              0.004,
+              0.11961,
+              0.06767
+            ],
+            "vertices": 288,
+            "polygons": 216
+          }
+        ]
+      },
+      "source_photo_observation": "Photo 10's enlarged right-side front strip shows approximately three horizontal rows of seven arrow/chevron-shaped dark openings (about 21 visible). Treat this as a visual reference only; do not change geometry until the model's connected-component layout and exact projection are inspected.",
+      "topology_audit": {
+        "script": "scripts/T41_P06C_vent_geometry_inspect.py",
+        "status": "CREATED_IN_GITHUB_NOT_YET_COPIED_TO_LOCAL_WORKSTATION_OR_EXECUTED",
+        "purpose": "Count connected mesh components and their world-space bounding boxes for upper/lower chevrons, upper/lower speaker perforation panels and front fascia.",
+        "next_step": "Copy this exact script from GitHub to D:/software/blender/projects/scripts/T41_P06C_vent_geometry_inspect.py and run read-only against the unchanged R02 Blend."
+      },
+      "model_integrity": {
+        "blend_saved": false,
+        "geometry_modified": false,
+        "materials_modified": false
+      },
+      "acceptance": {
+        "visual_review_complete": false,
+        "user_acceptance": false,
+        "physical_1_to_1_verified": false
+      },
+      "next_action": "Resume at P06-C topology audit. Copy and execute scripts/T41_P06C_vent_geometry_inspect.py against the unchanged R02 Blend, inspect connected components for chevron and speaker perforation meshes, then finish the photo 10 comparison. Do not modify R02 unless a specific geometry discrepancy is proven."
     }
   }
 }
