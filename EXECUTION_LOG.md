@@ -855,3 +855,13 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 机器报告 `D:/software/blender/projects/reports/T41_P06A_front_display_closeup_r02.json`，3,954 bytes，SHA-256 `dce13e69fe30aa5107aa645b0cafc4f0173e1265607a6ac9be7f588cb89765ff`。
 - 报告 `reports/T41_P06A_front_display_review_20261229.md/json`。
 - 下一任务：P06-B 正面卡/ETC/二维码交互组件审查。
+
+
+## 2026-12-29 — T41 P06-B 正面卡/ETC/二维码组件审查
+
+- 新增脚本 `scripts/T41_P06B_card_etc_qr_audit_r02.py`，GitHub commit `adbaea6e75ef467b7acab6f76ea6744ebcd2c66e`，本地 SHA-256 `6af55e8495e9aa272c6ad5d16fa98e7e271c216bed1f6a57fe96b9de17ddc552`。
+- Blender Job `6079f062af6e`，exit_code=0；Blender 5.3.1；Cycles GPU/CUDA；NVIDIA GeForce 940MX；1024×1280；32 samples；耗时66.217秒。
+- 输出 `D:/software/blender/projects/renders/T41_robot_only_p06/card_etc_qr_closeup_r02.png`，1,478,957 bytes，SHA-256 `88a34e833c4d62cff82782c457ffe964e25cc68a346ed54d8d0c8c753eab998a`。
+- 上下两组32个对象完成只读清点；每组卡片凹位/暗腔/黄色导向件、ETC壳体/玻璃/传感器、二维码框/图案/说明条均有独立几何对象。对照照片10，布局基本吻合，无足够证据调整尺寸/位置。
+- R02哈希前后不变；未保存Blend、未修改几何或材质。报告 `reports/T41_P06B_card_etc_qr_review_20261229.md/json`；机器报告 `D:/software/blender/projects/reports/T41_P06B_card_etc_qr_closeup_r02.json`，16,100 bytes，SHA-256 `58257268999e27980406600239f9568c6f2f41ab066a7ea547310302c0b0fc7b`。
+- 下一任务：P06-C 正面摄像头、品牌标识、扬声器和通风孔审查。
