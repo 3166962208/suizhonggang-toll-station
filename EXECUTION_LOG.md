@@ -565,3 +565,14 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 实际画面检查：机器人与vehicle_01同框，但车辆遮挡交互区、右前景雨棚柱挡画面；材质/照明仍平灰。当前镜头不接受，不作为最终展示。
 - 报告 reports/T41_R21_phase2_lane05_cycles_preview.md/json。
 - 下一任务 R21 Phase 3：只迭代相机位置/焦距/构图，保持几何和材质不变。
+
+
+## 2026-12-29 T41 R21 Phase 3：lane_05 临时相机V2构图检查
+
+- 脚本 scripts/T41_R21_phase3_lane05_camera_v2.py，commit 442b4eab5bc376b679204ce890374209f1403d50。
+- Job 7d22ea44915d，退出码0，30.17秒；Cycles GPU 1280×720 / 8 samples / denoise。
+- 临时相机(-0.5,-16,12)m，目标(-4.1,-7.2,2.1)m，35mm。
+- PNG D:/software/blender/projects/renders/T41_R21/02_lane05_camera_v2.png，1,110,150 bytes，SHA-256 382036857c7e29f0ba7282934d65fb6c733720fdc72ae13125f73c33cf25afef。
+- 视觉检查：lane_05、vehicle_01、机器人同框，柱体遮挡改善；俯视角过高，司机窗口交互不清楚，主体偏小；材质/灯光仍偏平。非最终图。
+- 报告 reports/T41_R21_phase3_lane05_camera_v2.md/json。源R18未修改。
+- 下一任务 R21 Phase 4：司机侧交互近景相机预览。
