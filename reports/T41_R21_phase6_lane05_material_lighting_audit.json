@@ -1,0 +1,115 @@
+{
+  "batch": "T41_R21_PHASE6_LANE05_MATERIAL_LIGHTING_AUDIT",
+  "date": "2026-12-29",
+  "source_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
+  "source_model_bytes": 6997616,
+  "source_model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+  "script": "scripts/T41_R21_phase6_lane05_material_lighting_audit.py",
+  "script_commit": "d1f4a2784da72ade9c6643429ca888e9599fec5d",
+  "job": {
+    "id": "1b50c0912bfc",
+    "exit_code": 0
+  },
+  "audited_groups": {
+    "robot": 149,
+    "vehicle_01": 12,
+    "island_04_05": 51,
+    "lane_05": 8,
+    "road": 33,
+    "canopy": 17
+  },
+  "target_material_count": 125,
+  "image_texture_nodes": 14,
+  "findings": {
+    "robot": {
+      "white_powder_coat": {
+        "roughness": 0.32,
+        "metallic": 0.28,
+        "coat_weight": 0.18
+      },
+      "tinted_screen_glass": {
+        "roughness": 0.075,
+        "coat_weight": 0.48
+      },
+      "image_textures": 14,
+      "assessment": "Most developed PBR material group; preserve current robot materials unless a specific defect is found."
+    },
+    "vehicle_01": {
+      "body": {
+        "roughness": 0.55,
+        "metallic": 0,
+        "coat_weight": 0,
+        "image_textures": 0
+      },
+      "windows": {
+        "roughness": 0.55,
+        "transmission": null,
+        "alpha": 1,
+        "metallic": 0,
+        "image_textures": 0
+      },
+      "roof": {
+        "roughness": 0.82,
+        "metallic": 0.18,
+        "coat_weight": 0
+      },
+      "other_details": "Rims, spokes, tires, lights and mirror mostly use simple roughness 0.82 Principled materials."
+    },
+    "booth_island_04_05": {
+      "booth_window": {
+        "roughness": 0.55,
+        "transmission": null,
+        "alpha": 1,
+        "image_textures": 0
+      },
+      "booth_shell": {
+        "roughness": 0.82,
+        "image_textures": 0
+      },
+      "booth_roof": {
+        "roughness": 0.82,
+        "metallic": 0.18,
+        "image_textures": 0
+      },
+      "assessment": "Windows currently have no transmission and read as opaque/flat."
+    },
+    "road": {
+      "road_surface_roughness": 0.82,
+      "slab_roughness": 0.82,
+      "image_textures": 0,
+      "assessment": "Uniform base-color materials; no asphalt/concrete texture maps or procedural bump in these road materials."
+    },
+    "canopy": {
+      "objects": 17,
+      "common_roughness": 0.82,
+      "roof_panel_metallic": 0.18,
+      "image_textures": 0,
+      "assessment": "Most structure materials are simple matte Principled materials; determine object spatial extent before local-only edits."
+    },
+    "lighting": {
+      "light_count": 6,
+      "area_softboxes_w": [
+        1250,
+        600,
+        800,
+        480
+      ],
+      "sun_energy": 1,
+      "point_light_energy": 1000,
+      "world": "Nishita sky",
+      "world_background_strength": 0.08,
+      "view_transform": "AgX",
+      "look": "AgX - Medium High Contrast",
+      "exposure": -0.55,
+      "assessment": "Existing studio-style softboxes and low-strength world environment contribute to flat gray result; needs a better-balanced outdoor lighting setup."
+    }
+  },
+  "local_report": {
+    "path": "D:/software/blender/projects/reports/T41_R21_phase6_lane05_material_lighting_audit.json",
+    "bytes": 189022,
+    "sha256": "7376921d317f8b02fb3acd366860aa500a1e0a5cb0205dd5fc20a726050b3bde"
+  },
+  "source_model_modified": false,
+  "physical_1to1_accepted": false,
+  "next": "R21 Phase 7: create a new prototype Blend copied from R18 (never overwrite R18). Duplicate and adjust materials only on vehicle_01 and island_04/island_05 booth objects: automotive paint, transmissive tinted car/booth glass, metal trims, rubber and lights. Preserve robot PBR materials. Set a prototype-only balanced lighting setup. Do not modify shared road/canopy materials or other lanes yet. Render one short Cycles test."
+}
