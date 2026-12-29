@@ -1,0 +1,260 @@
+{
+  "project": "suizhonggang-toll-station",
+  "batch": "T41_ROBOT_ONLY_P07_SIDE_PANEL_MARKING_REVIEW_R04",
+  "date": "2026-12-29",
+  "status": "P07_SIDE_PHOTO13_REFLECTOR_LENGTH_CORRECTED_R04_VALIDATED",
+  "scope": "single white self-service toll payment robot only",
+  "no_paid_assets": true,
+  "input_model": {
+    "path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r03_p06c_photo10_grille_fix.blend",
+    "bytes": 5363592,
+    "sha256": "d8775cba9fe88f555989960bb7a725064332d8ff64b16ce9c7e121c4fe2e1c84"
+  },
+  "protected_baselines": {
+    "R01": {
+      "path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend",
+      "bytes": 5367723,
+      "sha256": "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076"
+    },
+    "R02": {
+      "path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
+      "bytes": 5367733,
+      "sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c"
+    },
+    "R03": {
+      "path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r03_p06c_photo10_grille_fix.blend",
+      "bytes": 5363592,
+      "sha256": "d8775cba9fe88f555989960bb7a725064332d8ff64b16ce9c7e121c4fe2e1c84"
+    },
+    "unchanged": true
+  },
+  "source_photos": {
+    "photo12": {
+      "file": "_T40_source/T40/source/user_photos/02_白色自助缴费终端/12_white_terminal_side_door.webp",
+      "sha256": "e95b999c00c6008ca1d4d5ddf48e854e482f6e81c931520ad6fa5b48e60754c9"
+    },
+    "photo13": {
+      "file": "_T40_source/T40/source/user_photos/02_白色自助缴费终端/13_white_terminal_side_marking.jpg",
+      "sha256": "7e5996a8d7675a051e6b4ed131d405366a02e88d5c8ee25ceec6c9d8c54bd5bc"
+    }
+  },
+  "existing_render_evidence": {
+    "R01_marking": {
+      "file": "renders/T41_robot_only/marking_r01.png",
+      "bytes": 839973,
+      "sha256": "865d47b42689c42633336d14024028e22939928e45cb2cbed2bf20a286cdfa6c"
+    },
+    "R02_marking": {
+      "file": "renders/T41_robot_only_p05/marking_shell_r02.png",
+      "bytes": 840550,
+      "sha256": "719ee750e25ecd5e956796f0cd97aea97e442cb5c4b9be1667c72610bf98a433"
+    },
+    "R02_service": {
+      "file": "renders/T41_robot_only_p05/service_shell_r02.png",
+      "bytes": 755191,
+      "sha256": "7c91f2134b45fc0549248ba554e71bd01e1e3dd9497c34d57cbc8157aa75bfff"
+    },
+    "new_render_created": false,
+    "comparison_image_local": {
+      "path": "D:/software/blender/projects/reports/T41_P07_photo13_reflector_ratio_comparison.jpg",
+      "bytes": 13184,
+      "sha256": "182d7e53edefda1fe04b4591deaa4315b5258e183d438a53558aed93ff6eb897"
+    }
+  },
+  "audit": {
+    "script": "scripts/T41_P07_side_panel_marking_audit_r03.py",
+    "github_commit": "63c91083b60f58946e4b1e1892ca100d17d82e52",
+    "local_sha256": "c8b03cefa6df0d385642826d431479f7e0f879fa85f377a5ef7c24c97bf20b4d",
+    "R02_job": "d41e385503e1",
+    "R02_exit_code": 0,
+    "R03_job": "588d38e6fe8e",
+    "R03_exit_code": 0,
+    "R02_report": {
+      "path": "D:/software/blender/projects/reports/T41_P07_side_geometry_audit_R02.json",
+      "bytes": 41077,
+      "sha256": "c9a00733ed84f54ad702af96b0cadbd8bbba7de8059040e0f673218e088f94c9"
+    },
+    "R03_report": {
+      "path": "D:/software/blender/projects/reports/T41_P07_side_geometry_audit_R03.json",
+      "bytes": 39596,
+      "sha256": "4a22c3aa14b27ded73c773029669258a81e318b1d1032cb21e7bec3be3ce13eb"
+    },
+    "side_object_signatures_compared": 37,
+    "side_object_signatures_changed": 0,
+    "missing_expected_objects": [],
+    "R03_asset_parts": 147
+  },
+  "findings": {
+    "service_side": {
+      "door_dimensions_m": [
+        0.53,
+        0.013,
+        1.781
+      ],
+      "frame_dimensions_m": [
+        0.56,
+        0.012,
+        1.815
+      ],
+      "central_seam_dimensions_m": [
+        0.005,
+        0.002,
+        1.675
+      ],
+      "handle_dimensions_m": [
+        0.018,
+        0.01,
+        0.094
+      ],
+      "handle_plate_dimensions_m": [
+        0.044,
+        0.008,
+        0.126
+      ],
+      "blue_strip_dimensions_m": [
+        0.024,
+        0.007,
+        1.62
+      ],
+      "edge_fittings_count": 6,
+      "geometry_change_required": false,
+      "reason": "Photo 12's oblique view makes door width uncertain; height, central seam, handle, edge fittings and blue strip are present and broadly proportionate."
+    },
+    "marking_side": {
+      "panel_dimensions_m": [
+        0.647,
+        0.021,
+        1.81
+      ],
+      "grille_dimensions_m": [
+        0.302,
+        0.006,
+        0.36
+      ],
+      "fine_mesh_dimensions_m": [
+        0.2806,
+        0.004,
+        0.3346
+      ],
+      "sensor_inset_dimensions_m": [
+        0.28,
+        0.007,
+        0.142
+      ],
+      "sensor_bezel_dimensions_m": [
+        0.14,
+        0.005,
+        0.104
+      ],
+      "sensor_glass_dimensions_m": [
+        0.118,
+        0.005,
+        0.082
+      ],
+      "text_plane_dimensions_m": [
+        0.24,
+        0,
+        0.615
+      ],
+      "arrow_dimensions_m": [
+        0.087,
+        0,
+        0.152
+      ],
+      "cable_loop_dimensions_m": [
+        0.566478,
+        0.323907,
+        0.088387
+      ],
+      "geometry_change_required_except_reflector": false
+    },
+    "reflector_reassessment": {
+      "prior_P04_estimate_m": [
+        0.5,
+        0.6
+      ],
+      "prior_estimate_superseded": true,
+      "photo13_height_ratio_estimate": 0.14,
+      "photo13_width_ratio_estimate": 0.06,
+      "R01_original_length_m": 0.273,
+      "R01_length_ratio_to_panel": 0.1508,
+      "R03_length_m": 0.55,
+      "R03_length_ratio_to_panel": 0.3039,
+      "conclusion": "R01's 0.273m reflector is consistent with photo 13. The 0.55m R02/R03 reflector is about 2.2 times too long. Restore the R01 original geometry."
+    }
+  },
+  "geometry_correction": {
+    "script": "scripts/T41_P07_reflector_length_correction_r04.py",
+    "github_commit": "38227839e22ed964c97c106f04ab67f15f114884",
+    "local_sha256": "a3be1886bf431107728af5d3dd2427d86ecae321fa4a98b0938cd2e3ac6b2cc7",
+    "job_id": "d62ce2d10974",
+    "exit_code": 0,
+    "target": "T41_R5_marking_red_reflector",
+    "before": {
+      "dimensions_m": [
+        0.036,
+        0.008,
+        0.55
+      ],
+      "center_xyz_m": [
+        0.251,
+        -0.473,
+        0.7
+      ],
+      "z_bounds_m": [
+        0.425,
+        0.975
+      ]
+    },
+    "after": {
+      "dimensions_m": [
+        0.036,
+        0.008,
+        0.273
+      ],
+      "center_xyz_m": [
+        0.251,
+        -0.473,
+        0.705
+      ],
+      "z_bounds_m": [
+        0.5685,
+        0.8415
+      ]
+    },
+    "non_target_asset_objects_unchanged": true,
+    "materials_modified": false,
+    "textures_modified": false,
+    "R02_overwritten": false,
+    "R03_overwritten": false
+  },
+  "output_model": {
+    "path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r04_p07_reflector_ratio_fix.blend",
+    "bytes": 5362578,
+    "sha256": "7ddf1ea3b6033e2444d4d32762a57e57bc2ebfe06579b6a53fb704bf7ebf001a"
+  },
+  "independent_verification": {
+    "script": "scripts/T41_P07_verify_r04.py",
+    "github_commit": "0f2039cccbb068e2511236d2c7ddfd2dad61b224",
+    "local_sha256": "7f2aef32e2e5e12ef895818aa0354a8c0547b03d690fdb1d1e904cc1eba63c0b",
+    "job_id": "3a1aa0022325",
+    "exit_code": 0,
+    "status": "PASS",
+    "side_objects_compared_to_R03": 42,
+    "non_target_side_objects_changed": 0,
+    "report": {
+      "path": "D:/software/blender/projects/reports/T41_P07_verify_r04.json",
+      "bytes": 1411,
+      "sha256": "2f34f333cfc83a11207b5ca4d21f13089c6d05b5fee25b5b573182ff5d6b3923"
+    }
+  },
+  "local_machine_report": {
+    "path": "D:/software/blender/projects/reports/T41_P07_side_reflector_fix_r04.json",
+    "bytes": 4595,
+    "sha256": "3a8807f57ba3a86edcb8e74615e6466a6f7285104546dd908ef0247b7e62e4c6"
+  },
+  "no_new_render": true,
+  "user_acceptance": false,
+  "physical_1_to_1_verified": false,
+  "next_action": "P08 rear and service-side hardware/interface review on R04 only; no toll-station facility scope."
+}
