@@ -1,0 +1,75 @@
+{
+  "batch": "T41_R21_PHASE11_R21B_CLEAR_GLASS",
+  "date": "2026-12-29",
+  "source_model": "D:/software/blender/projects/models/T41_lane05_prototype_r21.blend",
+  "source_model_sha256": "de80baff26deff525e99bb023301e19da903172c2218ed6f1b9e232e37fd8f84",
+  "source_model_modified": false,
+  "script": "scripts/T41_R21_phase11_r21b_clear_glass.py",
+  "script_commit": "e1fa308a26825be0e1af71a570d85f2f4df18d61",
+  "job": {
+    "id": "e2a4b356f123",
+    "exit_code": 0,
+    "elapsed_seconds": 100.89
+  },
+  "prototype_model": {
+    "path": "D:/software/blender/projects/models/T41_lane05_prototype_r21b.blend",
+    "bytes": 7026943,
+    "sha256": "e5c26232adaca15fff22d673bd76ff46c2e1c6d3023de7dca00955c77d134d82",
+    "scene_objects": 1594,
+    "all_10_lanes_preserved": true
+  },
+  "glass_material": {
+    "name": "R21_LANE05_VEHICLE_windows",
+    "users": 1,
+    "base_color": [
+      0.58,
+      0.72,
+      0.78,
+      1
+    ],
+    "roughness": 0.022,
+    "ior": 1.46,
+    "transmission_weight": 0.98,
+    "coat_weight": 0.08
+  },
+  "camera": {
+    "name": "T41_R21B_LANE05_DRIVER_EYE_CAMERA",
+    "location_m": [
+      -3.1,
+      -7.7,
+      1.45
+    ],
+    "target_m": [
+      -4.63,
+      -7.25,
+      1.55
+    ],
+    "lens_mm": 20
+  },
+  "render": {
+    "path": "D:/software/blender/projects/renders/T41_R21/09_lane05_driver_eye_clear_glass.png",
+    "bytes": 1317693,
+    "sha256": "788acc0bcf7c3b6feded86491ae2d065c20280505244d1589d8e5394a6418141",
+    "engine": "Cycles",
+    "resolution": [
+      1200,
+      900
+    ],
+    "samples": 24,
+    "device": "GPU",
+    "denoising": true,
+    "elapsed_seconds": 100.89,
+    "kept_objects": 277,
+    "temporarily_hidden_objects": 1317
+  },
+  "visual_review": {
+    "robot_face_visible_through_window": true,
+    "glass_clarity": "Improved; reduced blue haze and increased transmission.",
+    "remaining_issue": "Black window pillar still intrudes along right edge; a final camera framing adjustment may reduce it.",
+    "diagnostic_render": true,
+    "user_acceptance": false
+  },
+  "source_R18_modified": false,
+  "source_R21_modified": false,
+  "next": "R21 Phase 12: render a full single-lane overview from R21b using a lower three-quarter overview camera that shows the lane, vehicle, robot, both adjacent booths and canopy context. Use a final-quality Cycles render; keep the driver-eye image as the interaction detail. Do not propagate to other lanes."
+}
