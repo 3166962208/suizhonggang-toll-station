@@ -3,12 +3,13 @@
 ## 最新状态（以此节和 shared/state.json 为准）
 
 - **当前范围：只制作一台白色自助缴费机器人独立资产**。不做车道、车辆、收费亭、道路、雨棚或整站；用户认可机器人本体前不进行场景集成。
-- **当前模型：** `D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend`，5,367,723 bytes，SHA-256 `2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076`。
-- **P04：照片—模型差异矩阵已完成。** 六视角渲染和照片10–13逐项对照；R01 未修改，未进行用户验收。
-- **唯一确认的几何缺口：** 标识侧 `T41_R5_marking_red_reflector` 当前长0.273m，照片比例约为机身可见高度四分之一；R02 预计调整到约0.50–0.60m，中心高度约Z=0.70m。只改这一对象。
-- 服务侧深色门板、蓝色LED及标识侧面板/反光条颜色偏差属于PBR表现，留待材质阶段，不在R02中顺手修改。
-- **唯一下一任务：** 从R01另存R02，只调整红色反光条的长度/垂直范围；保留R01。建模和标识侧近景渲染分成独立Job。
-- P04报告：`reports/T41_P04_photo_discrepancy_matrix_20261229.md`；结构化结果：`reports/T41_P04_photo_discrepancy_matrix_20261229.json`。
+- **当前模型：** `D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend`，5,367,733 bytes，SHA-256 `7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c`。
+- **P04：** 照片—模型差异矩阵已完成。唯一确认的几何缺口是标识侧红色反光条过短。
+- **R02：** 已从R01独立复制，只调整 `T41_R5_marking_red_reflector` 的Z向长度：0.273m→0.550m，中心Z=0.700m；独立重开验证通过，149个设备部件完整，所有非目标对象与R01清点报告一致。
+- 原有 `T41_white_terminal_standalone_r02.blend` 未覆盖、未复用：只读审计发现其仅147个设备部件且反光条仍为0.273m。新文件使用 `r02_reflector_fix` 名称，保留全部旧文件。
+- 服务侧深色门板、蓝色LED及标识侧面板/反光条颜色偏差属于PBR表现，不在本轮几何修正中处理。
+- **唯一下一任务：** 从已验证R02渲染一张标识侧近景，核对反光条长度、上下端点及其与竖排文字/箭头的关系。渲染单独执行，不修改Blend。
+- P04报告：`reports/T41_P04_photo_discrepancy_matrix_20261229.md`；R02报告：`reports/T41_R02_reflector_fix_report_20261229.md`。
 - 本体绝对尺寸仍是照片估算；物理1:1未实测验收，用户验收未通过。
 
 ## T41 R5 历史几何修正（2026-12-28）
@@ -615,3 +616,16 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 最新 `shared/state.json` 已记录 R02 新输出：`D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend`，5,367,733 bytes，SHA-256 `7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c`。
 - Workstation 元数据检查 Job `de2ac711223f`（exit 0）确认文件存在、大小和 SHA-256 与状态记录一致；**尚未执行 Blender 独立重开验证**。
 - 当前唯一下一任务：独立重开 R02，验证149个设备部件、反光条目标尺寸0.036×0.008×0.55m且中心Z约0.70m、其他对象与R01一致、R01哈希不变。验证 Job 不渲染、不重建R02。
+
+
+## T41 Robot-only R02 红色反光条修正完成（2026-12-29）
+
+- 原有 `T41_white_terminal_standalone_r02.blend` 已存在，未覆盖。只读审计显示148个集合对象（含根Empty）、147个设备部件（140 Mesh、6 Font、1 Curve），反光条仍为0.273m，因此不作为本轮输出。
+- 新输出：`D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend`，5,367,733 bytes，SHA-256 `7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c`。
+- 建模脚本 `scripts/T41_R02_extend_marking_reflector.py`，commit `71406b28e2b6ea2c073c680496aff0c844fbc64e`；Job `3a60b71874df` 退出码0。
+- 只修改 `T41_R5_marking_red_reflector`：尺寸由0.036×0.008×0.273m调整为0.036×0.008×0.550m，中心Z由0.705m调整为0.700m；X/Y尺寸、位置和材质不变。
+- 独立重开验证脚本 `scripts/T41_R02_reflector_fix_verify.py`，commit `aac222b4ace2f3c3381d895e1ffc65971fb3cd51`；Job `1f2de93ea9a5` 退出码0。149个设备部件完整；与R01清点数据逐对象比较，除目标反光条Z向几何外，其他对象属性均一致；R01 SHA-256未变化。
+- 报告：`reports/T41_R02_reflector_fix_report_20261229.md` 与同名JSON；本地建模/验证机器报告分别为 `T41_R02_reflector_fix_geometry_report.json`、`T41_R02_reflector_fix_verification.json`。
+- 本批次尚未渲染，未进行用户验收，也未完成物理1:1实测。
+- **下一任务唯一为：** 使用R02单独渲染标识侧近景，核对反光条与照片13；不修改Blend，不顺手进行PBR调整。
+
