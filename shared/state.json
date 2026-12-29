@@ -5,12 +5,12 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_ROBOT_ONLY_P06C_FRONT_CAMERA_BRAND_SPEAKER_AUDIT",
-  "last_completed_batch": "T41_ROBOT_ONLY_P06C_RENDER_COMPLETE",
-  "status": "P06C_RENDER_COMPLETE_TOPOLOGY_AUDIT_PENDING",
-  "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
-  "model_size_bytes": 5367733,
-  "model_sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+  "current_batch": "T41_ROBOT_ONLY_P06C_PHOTO10_GRILLE_CORRECTION_R03",
+  "last_completed_batch": "T41_ROBOT_ONLY_P06C_PHOTO10_GRILLE_CORRECTION_R03_VALIDATED",
+  "status": "P06C_PHOTO10_FRONT_GRILLE_GEOMETRY_CORRECTED_R03_VALIDATED",
+  "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r03_p06c_photo10_grille_fix.blend",
+  "model_size_bytes": 5363592,
+  "model_sha256": "d8775cba9fe88f555989960bb7a725064332d8ff64b16ce9c7e121c4fe2e1c84",
   "model_binary_location": "local_only",
   "baseline": {
     "objects": 784,
@@ -21,14 +21,14 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "Resume at P06-C topology audit. Copy and execute scripts/T41_P06C_vent_geometry_inspect.py against the unchanged R02 Blend, inspect connected components for chevron and speaker perforation meshes, then finish the photo 10 comparison. Do not modify R02 unless a specific geometry discrepancy is proven.",
+  "next_action": "P06-C photo 10 front-grille topology review and R03 correction are complete. Continue with P07 side-panel and side-branding review on R03 only; keep R02 immutable and do not expand to toll-station facilities.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
     "script": "shared/inbox_from_xiaoba/T38_r4d1/01_audit_canopy_followup_r4d1.py",
     "commit": "574cdf0855b991f4572af8ea1d0673b839ec3603"
   },
-  "note": "P06-A and P06-B geometry reviews completed. P06-C camera/brand/speaker/chevron renders completed and recorded; visual/topology review remains pending. The topology script exists in GitHub but has not been copied to the workstation or executed. R02 remains unchanged. Resume with the read-only topology audit only.",
+  "note": "P06-C photo 10 topology review and front-grille geometry correction completed. R03 is the current working model; R02 remains immutable. No new render was made. Next is P07 side-panel and side-branding review on the robot only.",
   "current_script": "D:/software/blender/projects/scripts/T41_R02_marking_closeup_render.py",
   "local_job_id": "R02 marking close-up render Job 8594c651452a (exit_code=0); output/hash verification Job 27b3e2e9e616 (exit_code=0)",
   "local_render_result": {
@@ -2334,15 +2334,15 @@
   },
   "robot_only_scope": {
     "plan_file": "T41_R21_REALISM_REWORK_PLAN.md",
-    "plan_version": "1.1",
+    "plan_version": "2.2",
     "source_blend": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
     "source_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
     "source_bytes": 6997616,
     "robot_collection_objects": 149,
     "existing_robot_glb": "D:/software/blender/projects/exports/T41_white_terminal_robot_r18.glb",
     "existing_robot_glb_sha256": "e5aaf8bbe8e31998e4b3ba14b3938af7b4aea44b3013ca203bed2d32e07c3e25",
-    "status": "p06c_render_complete_topology_audit_pending",
-    "next_task": "Resume at P06-C topology audit. Copy and execute scripts/T41_P06C_vent_geometry_inspect.py against the unchanged R02 Blend, inspect connected components for chevron and speaker perforation meshes, then finish the photo 10 comparison. Do not modify R02 unless a specific geometry discrepancy is proven.",
+    "status": "p06c_photo10_front_grille_geometry_corrected_r03_validated",
+    "next_task": "P06-C photo 10 front-grille topology review and R03 correction are complete. Continue with P07 side-panel and side-branding review on R03 only; keep R02 immutable and do not expand to toll-station facilities.",
     "excluded_scope": [
       "lane",
       "vehicle",
@@ -2678,7 +2678,7 @@
       "next_action": "Start P06-C front camera, brand/logo, speaker grilles and ventilation review: compare the upper camera/lens, brand mark and text, two speaker perforation arrays and visible front vents against photo 10. Verify geometry and placement only; defer decal fidelity, screen brightness and material appearance to later texture/PBR work."
     },
     "p06c": {
-      "status": "P06C_RENDER_COMPLETE_TOPOLOGY_AUDIT_PENDING",
+      "status": "P06C_PHOTO10_FRONT_GRILLE_GEOMETRY_CORRECTED_R03_VALIDATED",
       "date": "2026-12-29",
       "model_path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
       "model_sha256_before": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
@@ -2686,7 +2686,13 @@
       "model_bytes": 5367733,
       "script": "scripts/T41_P06C_front_camera_brand_speaker_audit_r02.py",
       "script_local_sha256": "18a8cc21764ab3c4aaa2cf927ca56860cbc6e42e8afc25d532b5d1e057d4b577",
-      "machine_report": "D:/software/blender/projects/reports/T41_P06C_front_camera_brand_speaker_r02.json",
+      "machine_report": {
+        "path": "reports/T41_P06C_photo10_grille_review_20261229.json",
+        "local_path": "D:/software/blender/projects/reports/T41_P06C_photo10_grille_fix_r03.json",
+        "local_bytes": 14864,
+        "local_sha256": "2340c0edaffeeb6cc857a3b826a61af5b8df29b9bf62f060af4fedbe3f99936c",
+        "github_commit": "26b361e1a69df570676aee2a20cdf97c9b1ece62"
+      },
       "machine_report_bytes": 7530,
       "machine_report_sha256": "c0375342f0696c0928af134ff349c4c71149821044f732832588cb0f71057663",
       "execution": {
@@ -2837,9 +2843,41 @@
       "source_photo_observation": "Photo 10's enlarged right-side front strip shows approximately three horizontal rows of seven arrow/chevron-shaped dark openings (about 21 visible). Treat this as a visual reference only; do not change geometry until the model's connected-component layout and exact projection are inspected.",
       "topology_audit": {
         "script": "scripts/T41_P06C_vent_geometry_inspect.py",
-        "status": "CREATED_IN_GITHUB_NOT_YET_COPIED_TO_LOCAL_WORKSTATION_OR_EXECUTED",
-        "purpose": "Count connected mesh components and their world-space bounding boxes for upper/lower chevrons, upper/lower speaker perforation panels and front fascia.",
-        "next_step": "Copy this exact script from GitHub to D:/software/blender/projects/scripts/T41_P06C_vent_geometry_inspect.py and run read-only against the unchanged R02 Blend."
+        "local_sha256": "2cbe6ca28e46023c7a6564308cdcaf59f997268ea07c6a7da73c286b9eb6e062",
+        "job_id": "fd42ca66367d",
+        "exit_code": 0,
+        "blender_version": "5.3.1",
+        "console_log": "D:/software/blender/projects/reports/T41_P06C_topology_console_20261229.txt",
+        "console_log_bytes": 28570,
+        "console_log_sha256": "8d9a65b35e258301eaa5cce42fb6590e3d9a5e83ea88861be3e5998a9e14de40",
+        "r02_sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+        "findings": {
+          "upper_chevrons": {
+            "connected_components": 36,
+            "rows": 3,
+            "glyphs_per_row": 6,
+            "arrow_glyphs": 18,
+            "arms_per_glyph": 2
+          },
+          "lower_chevrons": {
+            "connected_components": 36,
+            "rows": 3,
+            "glyphs_per_row": 6,
+            "arrow_glyphs": 18,
+            "arms_per_glyph": 2
+          },
+          "upper_circular_grille": {
+            "connected_components": 56,
+            "rows": 7,
+            "columns": 8
+          },
+          "lower_circular_grille": {
+            "connected_components": 56,
+            "rows": 7,
+            "columns": 8
+          },
+          "front_fascia_connected_components": 1
+        }
       },
       "model_integrity": {
         "blend_saved": false,
@@ -2847,12 +2885,80 @@
         "materials_modified": false
       },
       "acceptance": {
-        "visual_review_complete": false,
         "user_acceptance": false,
         "physical_1_to_1_verified": false
       },
-      "next_action": "Resume at P06-C topology audit. Copy and execute scripts/T41_P06C_vent_geometry_inspect.py against the unchanged R02 Blend, inspect connected components for chevron and speaker perforation meshes, then finish the photo 10 comparison. Do not modify R02 unless a specific geometry discrepancy is proven."
-    }
+      "next_action": "P06-C photo 10 front-grille topology review and R03 correction are complete. Continue with P07 side-panel and side-branding review on R03 only; keep R02 immutable and do not expand to toll-station facilities.",
+      "photo10_comparison": {
+        "source_photo": "_T40_source/T40/source/user_photos/02_白色自助缴费终端/10_white_terminal_front.jpg",
+        "source_photo_sha256": "045796cdfc2ff6993dd4298dac3a0c2352a65f1cc09536623ed7b98586b4f6c0",
+        "finding": "Two visible chevron arrays, each three rows by seven right-pointing arrow glyphs. No separate 7x8 circular-dot arrays are visible in the corresponding white front strip.",
+        "comparison_image_local": "D:/software/blender/projects/reports/T41_P06C_photo10_vs_R02_front_strip.jpg",
+        "comparison_image_bytes": 8179,
+        "comparison_image_sha256": "f3ae9cf15ec6dec822f5df0097b4f32c742d0ed30e52c67e180ab0506d22d166",
+        "used_existing_r02_render": true,
+        "new_render_created": false
+      },
+      "geometry_fix": {
+        "script": "scripts/T41_P06C_photo10_grille_fix_r03.py",
+        "github_commit": "8c236dd3fae68db4791b82695fe5f8e016239488",
+        "local_sha256": "3792a8fa2391e4d970edd0b119ce2bdc3c9e0edc75188067f5679d3b948f2861",
+        "job_id": "e8a76fc74a9b",
+        "exit_code": 0,
+        "output_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r03_p06c_photo10_grille_fix.blend",
+        "output_bytes": 5363592,
+        "output_sha256": "d8775cba9fe88f555989960bb7a725064332d8ff64b16ce9c7e121c4fe2e1c84",
+        "changes": {
+          "upper_chevrons": {
+            "before_glyphs": 18,
+            "after_glyphs": 21,
+            "rows": 3,
+            "columns": 7,
+            "connected_components_after": 42,
+            "vertices_after": 336,
+            "polygons_after": 252
+          },
+          "lower_chevrons": {
+            "before_glyphs": 18,
+            "after_glyphs": 21,
+            "rows": 3,
+            "columns": 7,
+            "connected_components_after": 42,
+            "vertices_after": 336,
+            "polygons_after": 252
+          },
+          "removed_dot_grilles": [
+            "T41_R16_front_speaker_grille_upper",
+            "T41_R16_front_speaker_grille_lower"
+          ],
+          "asset_parts_before": 149,
+          "asset_parts_after": 147,
+          "materials_modified": false,
+          "other_geometry_modified": false
+        },
+        "r02_overwritten": false,
+        "render_performed": false
+      },
+      "independent_verification": {
+        "script": "scripts/T41_P06C_verify_r03.py",
+        "github_commit": "5466cc8b674a36e39d95a57657f86fd0c0445830",
+        "local_sha256": "76a2815866ecfa35ff84ec937bcb7838d382be578aa159c4c03eb4fce95758d2",
+        "job_id": "813b7b6e0d53",
+        "exit_code": 0,
+        "status": "PASS",
+        "verified_model_sha256": "d8775cba9fe88f555989960bb7a725064332d8ff64b16ce9c7e121c4fe2e1c84",
+        "verified_baseline_sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+        "asset_parts": 147,
+        "unsupported_dot_grilles_absent": true
+      },
+      "markdown_report": {
+        "path": "reports/T41_P06C_photo10_grille_review_20261229.md",
+        "github_commit": "9d65f57d30e6c79d959409bdce2bd203cf64bd8a"
+      }
+    },
+    "current_working_blend": "D:/software/blender/projects/models/T41_white_terminal_standalone_r03_p06c_photo10_grille_fix.blend",
+    "current_working_blend_sha256": "d8775cba9fe88f555989960bb7a725064332d8ff64b16ce9c7e121c4fe2e1c84",
+    "current_working_blend_bytes": 5363592
   },
   "r21_phase16_scope_status": "SUPERSEDED_NOT_TO_BE_EXECUTED_DRIVER_EYE_LANE_DIAGNOSTIC",
   "robot_only_preflight": {
@@ -3405,7 +3511,7 @@
       "next_action": "Start P06-C front camera, brand/logo, speaker grilles and ventilation review: compare the upper camera/lens, brand mark and text, two speaker perforation arrays and visible front vents against photo 10. Verify geometry and placement only; defer decal fidelity, screen brightness and material appearance to later texture/PBR work."
     },
     "p06c_front_camera_brand_speaker_review": {
-      "status": "P06C_RENDER_COMPLETE_TOPOLOGY_AUDIT_PENDING",
+      "status": "P06C_PHOTO10_TOPOLOGY_REVIEW_COMPLETE_R02_RETAINED_AS_BASELINE",
       "date": "2026-12-29",
       "model_path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
       "model_sha256_before": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
@@ -3564,9 +3670,41 @@
       "source_photo_observation": "Photo 10's enlarged right-side front strip shows approximately three horizontal rows of seven arrow/chevron-shaped dark openings (about 21 visible). Treat this as a visual reference only; do not change geometry until the model's connected-component layout and exact projection are inspected.",
       "topology_audit": {
         "script": "scripts/T41_P06C_vent_geometry_inspect.py",
-        "status": "CREATED_IN_GITHUB_NOT_YET_COPIED_TO_LOCAL_WORKSTATION_OR_EXECUTED",
-        "purpose": "Count connected mesh components and their world-space bounding boxes for upper/lower chevrons, upper/lower speaker perforation panels and front fascia.",
-        "next_step": "Copy this exact script from GitHub to D:/software/blender/projects/scripts/T41_P06C_vent_geometry_inspect.py and run read-only against the unchanged R02 Blend."
+        "local_sha256": "2cbe6ca28e46023c7a6564308cdcaf59f997268ea07c6a7da73c286b9eb6e062",
+        "job_id": "fd42ca66367d",
+        "exit_code": 0,
+        "blender_version": "5.3.1",
+        "console_log": "D:/software/blender/projects/reports/T41_P06C_topology_console_20261229.txt",
+        "console_log_bytes": 28570,
+        "console_log_sha256": "8d9a65b35e258301eaa5cce42fb6590e3d9a5e83ea88861be3e5998a9e14de40",
+        "r02_sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+        "findings": {
+          "upper_chevrons": {
+            "connected_components": 36,
+            "rows": 3,
+            "glyphs_per_row": 6,
+            "arrow_glyphs": 18,
+            "arms_per_glyph": 2
+          },
+          "lower_chevrons": {
+            "connected_components": 36,
+            "rows": 3,
+            "glyphs_per_row": 6,
+            "arrow_glyphs": 18,
+            "arms_per_glyph": 2
+          },
+          "upper_circular_grille": {
+            "connected_components": 56,
+            "rows": 7,
+            "columns": 8
+          },
+          "lower_circular_grille": {
+            "connected_components": 56,
+            "rows": 7,
+            "columns": 8
+          },
+          "front_fascia_connected_components": 1
+        }
       },
       "model_integrity": {
         "blend_saved": false,
@@ -3578,7 +3716,37 @@
         "user_acceptance": false,
         "physical_1_to_1_verified": false
       },
-      "next_action": "Resume at P06-C topology audit. Copy and execute scripts/T41_P06C_vent_geometry_inspect.py against the unchanged R02 Blend, inspect connected components for chevron and speaker perforation meshes, then finish the photo 10 comparison. Do not modify R02 unless a specific geometry discrepancy is proven."
+      "next_action": "Resume at P06-C topology audit. Copy and execute scripts/T41_P06C_vent_geometry_inspect.py against the unchanged R02 Blend, inspect connected components for chevron and speaker perforation meshes, then finish the photo 10 comparison. Do not modify R02 unless a specific geometry discrepancy is proven.",
+      "photo10_comparison": {
+        "source_photo": "_T40_source/T40/source/user_photos/02_白色自助缴费终端/10_white_terminal_front.jpg",
+        "source_photo_sha256": "045796cdfc2ff6993dd4298dac3a0c2352a65f1cc09536623ed7b98586b4f6c0",
+        "finding": "Two visible chevron arrays, each three rows by seven right-pointing arrow glyphs. No separate 7x8 circular-dot arrays are visible in the corresponding white front strip.",
+        "comparison_image_local": "D:/software/blender/projects/reports/T41_P06C_photo10_vs_R02_front_strip.jpg",
+        "comparison_image_bytes": 8179,
+        "comparison_image_sha256": "f3ae9cf15ec6dec822f5df0097b4f32c742d0ed30e52c67e180ab0506d22d166",
+        "used_existing_r02_render": true,
+        "new_render_created": false
+      }
     }
+  },
+  "r03_new_output": {
+    "status": "P06C_PHOTO10_FRONT_GRILLE_GEOMETRY_CORRECTED_R03_VALIDATED",
+    "source_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
+    "source_sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+    "model_path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r03_p06c_photo10_grille_fix.blend",
+    "model_bytes": 5363592,
+    "model_sha256": "d8775cba9fe88f555989960bb7a725064332d8ff64b16ce9c7e121c4fe2e1c84",
+    "script": "scripts/T41_P06C_photo10_grille_fix_r03.py",
+    "script_commit": "8c236dd3fae68db4791b82695fe5f8e016239488",
+    "script_sha256": "3792a8fa2391e4d970edd0b119ce2bdc3c9e0edc75188067f5679d3b948f2861",
+    "verification_script": "scripts/T41_P06C_verify_r03.py",
+    "verification_commit": "5466cc8b674a36e39d95a57657f86fd0c0445830",
+    "verification_sha256": "76a2815866ecfa35ff84ec937bcb7838d382be578aa159c4c03eb4fce95758d2",
+    "verification_job_id": "813b7b6e0d53",
+    "verification_status": "PASS",
+    "report": "reports/T41_P06C_photo10_grille_review_20261229.json",
+    "render_performed": false,
+    "user_acceptance": false,
+    "physical_1_to_1_verified": false
   }
 }
