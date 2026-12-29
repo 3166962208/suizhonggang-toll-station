@@ -1,0 +1,35 @@
+{
+  "batch": "T41_R20_PHASE1C_LANE_ROAD_COLORCHECK",
+  "date": "2026-12-29",
+  "source_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
+  "source_model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+  "source_model_modified": false,
+  "script": "scripts/T41_R20_phase1C_lane_road_colorcheck.py",
+  "script_commit": "725886c50184d7a66b4e87d6bb7e64199a98cc19",
+  "job": {
+    "id": "41bce1c65e3c",
+    "exit_code": 0,
+    "elapsed_seconds": 5
+  },
+  "included_object_count": 72,
+  "render": {
+    "path": "D:/software/blender/projects/renders/T41_r20_audit/02_lane_road_colorcheck.png",
+    "bytes": 984016,
+    "sha256": "0024c7829edb0ddabf067f498fb261a46e5a2a663748bbe6af2a0e7d0bb881b0",
+    "resolution": [
+      1600,
+      900
+    ],
+    "engine": "BLENDER_WORKBENCH",
+    "palette": "temporary object color overrides; material data unchanged"
+  },
+  "visual_findings": [
+    "The top-down diagnostic clearly shows ten lane bands: five with green directional arrows and five with red-orange speed chevrons.",
+    "Nine internal dashed separator meshes and a longitudinal yellow centerline are visible.",
+    "The five chevron lanes also show repeated speed-limit/flex-post/reflector objects.",
+    "The central toll-plaza road section widens and flares into narrower approach road sections.",
+    "A rectangular slab/pavement pattern is visible in the central area; exact road-surface polygon overlap and the nature of the visible seams still require a separate read-only geometry check."
+  ],
+  "next_action": "Inspect the actual polygon footprints and world coordinates of the two road-surface meshes, expansion joint and 25 slabs to determine whether the apparent central seams are intended segmentation or unintended coplanar overlap.",
+  "physical_1to1_accepted": false
+}
