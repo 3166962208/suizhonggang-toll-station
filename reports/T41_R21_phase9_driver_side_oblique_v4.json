@@ -1,0 +1,53 @@
+{
+  "batch": "T41_R21_PHASE9_DRIVER_SIDE_OBLIQUE_V4",
+  "date": "2026-12-29",
+  "prototype_model": "D:/software/blender/projects/models/T41_lane05_prototype_r21.blend",
+  "prototype_model_sha256": "de80baff26deff525e99bb023301e19da903172c2218ed6f1b9e232e37fd8f84",
+  "prototype_model_modified": false,
+  "script": "scripts/T41_R21_phase9_driver_side_oblique_v4.py",
+  "script_commit": "f512d50021e9a041e5e54bc567af531e2acac854",
+  "job": {
+    "id": "9377d6d38209",
+    "exit_code": 0,
+    "elapsed_seconds": 39.27
+  },
+  "camera": {
+    "location_m": [
+      -3,
+      -8.5,
+      4
+    ],
+    "target_m": [
+      -4,
+      -7.2,
+      1.55
+    ],
+    "lens_mm": 28
+  },
+  "render": {
+    "path": "D:/software/blender/projects/renders/T41_R21/07_lane05_driver_side_oblique_v4.png",
+    "bytes": 1164766,
+    "sha256": "94f73aba6972aae2ce84b52061e39f5b1e15b31bf50325815d7de9abdbacaeb9",
+    "engine": "Cycles",
+    "resolution": [
+      1280,
+      720
+    ],
+    "samples": 8,
+    "device": "GPU",
+    "denoising": true
+  },
+  "isolation": {
+    "kept_objects": 286,
+    "temporarily_hidden_objects": 1307
+  },
+  "visual_review": {
+    "robot_front_visible": true,
+    "driver_window_clear": false,
+    "car_roof_dominates": true,
+    "camera_accepted": false,
+    "user_acceptance": false,
+    "finding": "The robot face is larger, but the vehicle roof still dominates the image and the driver-side window is not visible. An external camera angle alone cannot clearly show the interaction gap."
+  },
+  "next": "R21 Phase 10: test a true driver-eye POV from inside vehicle_01. Temporarily hide the vehicle body/roof/door shell while retaining driver-side window glass, window frame and mirror, so the updated transmissive glass allows the robot operation face to be seen through the window. No geometry/material edits or model save."
+}
