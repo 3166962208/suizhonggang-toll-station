@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_R20_phase1B_lane_road_topdown_preview",
-  "last_completed_batch": "T41_R20_phase1B_lane_road_topdown_preview",
-  "status": "R20_PHASE1B_PREVIEW_COMPLETE_CONTRAST_REVIEW_PENDING",
+  "current_batch": "T41_R20_phase1C_lane_road_colorcheck",
+  "last_completed_batch": "T41_R20_phase1C_lane_road_colorcheck",
+  "status": "R20_PHASE1C_VISUAL_REVIEW_COMPLETE_POLYGON_AUDIT_PENDING",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
   "model_size_bytes": 6997616,
   "model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "R20 Phase 1C: generate a high-contrast read-only top-down diagnostic image by temporarily setting object display colors for road surfaces, slabs, lane separators, arrows and speed chevrons. Do not modify materials or save the Blend. Inspect ten-lane marking layout and the junction between the two road surfaces.",
+  "next_action": "R20 Phase 1D: read-only inspect actual world-space polygon footprints and vertex coordinates for both road-surface meshes, the expansion joint and 25 road slabs. Determine whether the central pavement seams are intended segmentation or actual coplanar overlap. Do not modify, render or export the model.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -1808,7 +1808,8 @@
   },
   "r20_job_ids": {
     "phase1_inventory": "5f64e82ab194",
-    "phase1B_preview": "8cde581d54f2"
+    "phase1B_preview": "8cde581d54f2",
+    "phase1C_colorcheck": "41bce1c65e3c"
   },
   "r20_phase1B": {
     "script": "scripts/T41_R20_phase1B_lane_road_topdown_preview.py",
@@ -1830,5 +1831,20 @@
     "included_object_count": 72,
     "source_model_modified": false,
     "visual_review": "The layout is visible, but material gray values make lane markings too low-contrast for reliable visual verification."
+  },
+  "r20_phase1C": {
+    "script": "scripts/T41_R20_phase1C_lane_road_colorcheck.py",
+    "script_commit": "725886c50184d7a66b4e87d6bb7e64199a98cc19",
+    "report_md": "reports/T41_R20_phase1C_lane_road_colorcheck.md",
+    "report_md_commit": "6e43a62ee4fc63837e364ac5d5ab5402b27ea855",
+    "report_json": "reports/T41_R20_phase1C_lane_road_colorcheck.json",
+    "report_json_commit": "32c2527db809211b5c4d676bf73e707ee512ef02",
+    "job_id": "41bce1c65e3c",
+    "exit_code": 0,
+    "render": "D:/software/blender/projects/renders/T41_r20_audit/02_lane_road_colorcheck.png",
+    "render_bytes": 984016,
+    "render_sha256": "0024c7829edb0ddabf067f498fb261a46e5a2a663748bbe6af2a0e7d0bb881b0",
+    "source_model_modified": false,
+    "visual_review": "Ten lane bands visible: five arrow lanes, five speed-chevron lanes; nine internal dash separators and longitudinal yellow centerline; plaza widens between narrower approaches. Central slab seams require polygon-level inspection."
   }
 }
