@@ -498,3 +498,13 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 报告：reports/T41_R20_phase1_lane_road_inventory.md/json；本地明细 JSON：D:/software/blender/projects/reports/T41_R20_phase1_lane_road_inventory.json。
 - 已检查现有 R14/R16 全站总览和 R16 目标车道图；总览不足以核对全部标线，目标车道近景不是全道路视角。
 - 当前阶段仅完成结构盘点，未修改模型。下一任务 R20 Phase 1B：只读顶视道路/车道检查图，核对标线及道路面衔接。
+
+
+## 2026-12-29 T41 R20 Phase 1B：道路/车道顶视预览
+
+- 脚本：scripts/T41_R20_phase1B_lane_road_topdown_preview.py，commit fa2e4780a518b0a9432b53fe528a182538f2a0e7。
+- 本地 Job：8cde581d54f2，退出码0；Blender Workbench 1600×900，耗时约7秒；纳入72个道路/车道对象，其他站点区域仅隐藏于本次渲染，没有保存 Blend。
+- 输出图：D:/software/blender/projects/renders/T41_r20_audit/01_lane_road_topdown.png，950,851 bytes，SHA-256 48b72da3c98766217041cc245f401412326f56f82dc3fd2ff21f701c6ed65a64。
+- 顶视图显示中部宽收费广场与两侧较窄接线道路相连；但材质灰度接近，标线对比度不足，无法可靠完成视觉核验。
+- 报告：reports/T41_R20_phase1B_lane_road_preview.md/json。
+- 源模型未修改。下一任务 R20 Phase 1C：使用临时对象颜色生成高对比度顶视诊断图，不修改材质、不保存 Blend。
