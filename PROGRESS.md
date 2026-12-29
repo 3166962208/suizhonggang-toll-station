@@ -19,12 +19,12 @@ T01-T37：参考准备、单车道及收费亭、车辆、收费设备精细化�
 - 2026-12-28 用户查看V01正面及车道近景，明确反馈像动画片、不写实。AI已检查用户发来的两张实际渲染图：车辆及设备几何过于方正简化、玻璃与漆面缺少真实光学表现，路面/立柱/棚顶缺少可信尺度纹理和细节，照明背景为空旷灰色、场景边界突兀，整站缺少其他车道设备与站名/檐口等标识。8采样仅是预览条件，增加采样不能解决资产质量问题。V01渲染生成通过，视觉验收不通过。保留原始基线，不直接将低质量设备复制到其他车道。
 ## 当前唯一下一任务
 
-执行 R17 GLB PBR 材质与纹理绑定审计：检查 R16 导出日志中存在多图像节点警告的屏幕 UI、品牌贴花、二维码和标签材质，逐一核对 Principled BSDF 的 Base Color/Alpha/Normal 实际连接与 GLB 导入结果；清理无效/重复图像节点，修复切线警告但不改变既有外观。以 R16 为基线派生独立修正版，保留 R14/R16 回退文件。物理 1:1 继续标记待厂家尺寸图或现场实测。
+执行 R18：以 R17 浏览器查看器和已存参考照片为依据，继续白色收费机器人可见细节的分批对照检查。每轮只处理一个明确缺口，先审计、再小批量修改、单独验证；不合并长时间渲染、GLB 导出和打包。保留 R14/R16 几何基线；物理 1:1 继续标记为待厂家尺寸图或现场实测。
 ## 待处理（不提前标为完成）
 1. T38_r4d1 已在 Muse 时代下发但无回传，暂停，待 V01 后视需要在 Windows 执行/合并；原脚本 shared/inbox_from_xiaoba/T38_r4d1/01_audit_canopy_followup_r4d1.py。
 2. 复核右下弦杆不对称（差1.875m），扩展或调整后侧步道、收边/排水与连接件，避免不必要的重复审计。
 3. T39 多车道设备集成及车道标线、方向与设备配置；T40 视觉和环境完善。
-4. T41 白色机器人几何 1:1 还未完成；GLB 导出、浏览器交互和成果包顺延。
+4. T41 白色机器人绝对尺寸仍为照片估算，物理 1:1 待厂家尺寸图或现场实测；R16 几何、R17 GLB、浏览器查看器和成果包已完成。
 ## 接管顺序
 AGENTS.md → 本文件 → shared/state.json → REQUIREMENTS.md / DESIGN.md（按需）→ 当前脚本。历史依据：EXECUTION_LOG.md；历史预览及审计：shared/outbox_to_xiaoba/。
 
@@ -215,6 +215,20 @@ R16：基于已存参考照片和现有建模记录，开展白色收费机器�
 - 导出日志有少量旧螺钉网格切线计算警告，以及部分旧材质多图像节点警告；GLB导入验证通过，但纹理绑定兼容性列为R17专项检查。
 - 物理1:1仍未验收；机器人绝对尺寸仍为照片估算。未引入付费模型、贴图或插件。
 
+
+
+## T41 R17 材质/纹理审计与 GLB 导出核验（2026-12-29）
+
+- 只读审计 R16：371 个材质，26 个 Image Texture 节点；递归检查节点组后仍为26个。26个图像材质各自只有一个图像节点，无未连接图像节点；机器人14个图像材质全部保留在 GLB。
+- glTF “More than one shader node tex image” 警告来自同一图像节点同时连接 Base Color/Alpha（屏幕 UI 另接 Emission）等多个 shader sockets；Blender 5.3.1 exporter texture.py:274 的触发条件是 shader socket 数量大于1，并非多张不同图片冲突。GLB 保留 RGBA/BLEND 和屏幕 emissiveTexture，未断开 Alpha。
+- 8个旧螺钉网格每个26面，切线计算失败原因是 n-gon；UV零面积面和几何零面积面均为0。临时 Triangulate modifier 可通过切线测试，但会使每个网格扩展到308面。两份 GLB 均无 normalTexture，因此不改几何，导出不带 TANGENT。
+- 完整站点 GLB：16,066,124 bytes，SHA-256 49f4fcf80a5e9b293207c02727f691c8ebbe159cc7a7be75263fcf4738b4d7e1；1,576 nodes / 932 meshes / 371 materials / 27 textures / 25 images；0 normalTexture、0 tangent、0 camera/light。
+- 机器人 GLB：5,435,596 bytes，SHA-256 c8c3bcf6bdcb2abf8435683d6d06c194cdf3d5d0e50808cb49a61168df3fbf5a；146 nodes / 146 meshes / 35 materials / 15 textures / 14 images；14 baseColorTexture、1 emissiveTexture；0 normalTexture、0 tangent、0 camera/light。
+- Blender 5.3.1 重新导入通过；完整站点1,576 objects/932 meshes，机器人146/146；R16两组正面孔阵列均存在。R16源模型 SHA-256 ff062ee81c0be464d23c11dedce13785fdb7b501091f2a959855eedab0525f28 未改变。
+- 浏览器查看器 deliverables/T41_R17_viewer.html；HTML和两份GLB HTTP 200；Chrome Headless 机器人视图截图已生成。R17不改几何/材质，因此沿用R16 Blender源模型和Cycles渲染图。
+- R17交付包：D:/software/blender/projects/delivery/T41_R17_delivery.zip，26,184,683 bytes，SHA-256 6cdbfaa2f737731c58e6bac10423f4c7a00cfb1ea34c0c77b56f1feea410eb66；41个文件，40项SHA-256校验通过。
+- 物理1:1仍未验收；绝对尺寸为照片估算。未引入付费资产。
+
 ## 下一阶段
 
-R17：审计R16 GLB的PBR材质/纹理绑定，逐项检查屏幕UI、品牌贴花、二维码、标签等多图像节点材质在Blender与浏览器中的一致性；定位并修正不正确的图像节点连接，处理非致命切线警告。保留R14/R16独立基线；物理1:1继续待厂家图纸或现场实测。
+R18：以R17查看器和已存照片为依据，继续白色机器人可见细节的分批对照检查。每轮只处理一个明确缺口，单独建模和验证；不把长时间渲染、GLB导出、浏览器验证和打包合并成一个作业。物理1:1继续待厂家尺寸图或现场实测。
