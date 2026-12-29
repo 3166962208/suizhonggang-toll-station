@@ -496,3 +496,19 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 ## 当前唯一下一任务
 
 执行 **T41 R21 Phase 15：R21c局部几何/雨棚材质精修**。从R21b另存R21c，不覆盖R18/R21/R21b。只给vehicle_01车身和island_04/05收费亭壳体、屋顶、门板添加小幅Bevel + Weighted Normal；只给已证明属于lane_05的220个雨棚结构面分配新的金属材质。道路板块/道路主体面及其他车道完全不动。生成一次短时Cycles预览，检查后再决定下一轮。
+
+
+## T41 R21 Phase 15：R21c局部几何/雨棚材质精修（2026-12-29）
+
+- 从R21b另存R21c：D:/software/blender/projects/models/T41_lane05_prototype_r21c.blend，7,037,824 bytes，SHA-256 8ff1a1f9bf93bd8d3242fbedd3e6038e4d858fc04654f61ae888cca866827d84。R21b/R21/R18均未覆盖。
+- vehicle_01车身/镜子/格栅增加小幅Bevel+Weighted Normal；island_04/05收费亭壳体/屋顶/门板增加小幅Bevel+Weighted Normal。
+- 对220个lane_05局部雨棚结构面赋予独立金属材质：standing_seam72、fascia_joint24、diagonal28、vertical56、cross_chord2、cross_brace38。
+- 道路板块/主体面、其他车道、机器人材质、站名标识和全宽屋面板未修改。
+- 预览 D:/software/blender/projects/renders/T41_R21/12_lane05_r21c_refinement_preview.png，1280×720/8 samples，32.51秒，1,086,134 bytes，SHA-256 cc72fe2d15b31f9c0808ac52440f5f8ed269191406e101e8c1ac3db2f340ae02。
+- 总览视角变化不明显，车辆仍显方正；需用驾驶员眼点近景评估后再决定是否重建车身曲面。未通过视觉验收。
+- 报告 reports/T41_R21_phase15_r21c_refinement.md/json。
+
+
+## 当前唯一下一任务
+
+执行 **T41 R21 Phase 16：R21c驾驶员眼点近景渲染**。使用R21c内保存的驾驶员眼点相机，临时隐藏车辆车身/车顶等外壳，仅保留驾驶员侧玻璃、窗框、后视镜，渲染1200×900/24 samples，检查倒角、透射玻璃和雨棚局部金属变化。只渲染，不修改/保存模型；根据结果决定是否需要重建vehicle_01车身。
