@@ -3053,7 +3053,8 @@
         "status": "PASS",
         "side_objects_compared_to_R03": 42,
         "non_target_side_objects_changed": 0,
-        "report_sha256": "2f34f333cfc83a11207b5ca4d21f13089c6d05b5fee25b5b573182ff5d6b3923"
+        "report_sha256": "2f34f333cfc83a11207b5ca4d21f13089c6d05b5fee25b5b573182ff5d6b3923",
+        "comparison_scope_note": "42 non-target entries from the R03 audit selection were compared; the selection includes side panels, doors, grilles and cable-related objects, not exclusively side-facing objects."
       },
       "reports": {
         "markdown": "reports/T41_P07_side_panel_marking_review_20261229.md",
@@ -3879,6 +3880,7 @@
     "materials_modified": false,
     "textures_modified": false,
     "user_acceptance": false,
-    "physical_1_to_1_verified": false
+    "physical_1_to_1_verified": false,
+    "comparison_scope_note": "42 non-target entries from the R03 audit selection were compared; the selection includes side panels, doors, grilles and cable-related objects, not exclusively side-facing objects."
   }
 }
