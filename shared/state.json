@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_ROBOT_ONLY_P04_MULTIVIEW_RENDERED",
-  "last_completed_batch": "T41_ROBOT_ONLY_P04_MULTIVIEW_RENDERED",
-  "status": "ROBOT_ONLY_P04_RENDERED_AUDIT_PENDING",
+  "current_batch": "T41_ROBOT_ONLY_P04_DISCREPANCY_MATRIX_COMPLETE",
+  "last_completed_batch": "T41_ROBOT_ONLY_P04_DISCREPANCY_MATRIX_COMPLETE",
+  "status": "P04_MATRIX_COMPLETE_R01_UNCHANGED_R02_PENDING",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend",
   "model_size_bytes": 5367723,
   "model_sha256": "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "Continue P04 only: compare original white-robot photos 10-13 against the six final 768x1024 Cycles/CUDA renders; identify exact Blender object names and build an evidence-based discrepancy matrix. Add a bottom view only if required. Do not modify geometry until the matrix is complete; then create a new R02 copy for one clearly evidenced component group.",
+  "next_action": "Create R02 as an independent copy of R01 and adjust only T41_R5_marking_red_reflector length/vertical range based on photo 13 (estimated target length 0.50–0.60m, center Z about 0.70m); preserve R01. Render a marking-side close-up in a separate job. Do not change other geometry or materials.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -29,10 +29,10 @@
     "commit": "574cdf0855b991f4572af8ea1d0673b839ec3603"
   },
   "note": "Current summary: PROGRESS.md. Geometry: DESIGN.md. Requirements: REQUIREMENTS.md. History: EXECUTION_LOG.md and prior Git revisions. No local project document synchronization. A/B direction not established; canopy end asymmetry and rear walkway pending; T39 equipment integration not completed.",
-  "current_script": "D:/software/blender/projects/scripts/T41_P04_robot_only_multiview_render.py",
-  "local_job_id": "P04 final render jobs: ce6f4c4e1524 (front), d9d3ebab3899 (rear), 0106b4de4a33 (service), 0cb5da216467 (marking), ea02c1572b67 (three_quarter), 596d5096277c (top); all exit_code=0",
+  "current_script": "D:/software/blender/projects/scripts/T41_P04_robot_object_inventory_r01.py",
+  "local_job_id": "P04 read-only inventory Job 725ceb67af1b (exit_code=0); original six render Jobs remain completed",
   "local_render_result": {
-    "status": "six_views_rendered",
+    "status": "six_views_rendered_and_compared",
     "render_directory": "D:/software/blender/projects/renders/T41_robot_only",
     "report_directory": "D:/software/blender/projects/reports",
     "script": "D:/software/blender/projects/scripts/T41_P04_robot_only_multiview_render.py",
@@ -149,11 +149,14 @@
     ],
     "model_sha256_after_render": "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076",
     "model_unchanged": true,
-    "bottom_view_pending": true,
-    "photo_discrepancy_matrix_pending": true
+    "bottom_view_pending": false,
+    "photo_discrepancy_matrix_pending": false,
+    "photo_comparison_completed": true,
+    "matrix_report": "reports/T41_P04_photo_discrepancy_matrix_20261229.md",
+    "matrix_json": "reports/T41_P04_photo_discrepancy_matrix_20261229.json"
   },
   "visual_review": {
-    "status": "preliminary_only",
+    "status": "photo_comparison_complete_geometry_gap_identified",
     "rendered_views": [
       "front",
       "rear",
@@ -162,19 +165,19 @@
       "three_quarter",
       "top"
     ],
-    "photo_comparison_completed": false,
+    "photo_comparison_completed": true,
     "geometry_acceptance": false,
     "physical_1_to_1_verified": false,
     "user_acceptance": false,
     "preliminary_notes": [
-      "Front: dual display/interaction modules visible; compare proportions, bezel depth and slot/reader/scanner spacing with photo 10.",
-      "Rear: two access panels visible; compare panel split, gaps, handles and hinges with photo 11.",
-      "Service side: large dark service door and frame visible; compare frame, hardware and blue vertical light strip with photo 12.",
-      "Marking side: grille, lower dark inset, vertical Chinese label, red reflective strip and arrow visible; compare exact placement and direction with photo 13.",
-      "Three-quarter view useful for overall front/marking-side relation, beacon, base and cable.",
-      "Top view generated; photo evidence comparison pending."
+      "Front/photo 10: two screen/interaction groups, reader/ETC/QR areas, camera, speaker perforations and brand marks are present; no confirmed geometry omission at current view resolution.",
+      "Rear/photo 11: upper/lower access panels, gaps, handles and hinges broadly correspond; no confirmed missing component.",
+      "Service/photo 12: door/frame/handle/fittings/blue strip geometry broadly matches; door renders too light and blue LED too dim, defer to P11 material/emission calibration.",
+      "Marking/photo 13: grille, lower inset, vertical text, arrow and cable broadly match. Confirmed geometry gap: T41_R5_marking_red_reflector is 0.273m long (~11.7% of modeled height), while photo proportion is about one quarter; estimated R02 target 0.50–0.60m.",
+      "Top/bottom: no top or underside reference; bottom view is not required and underside components must not be invented."
     ],
-    "next_step": "Build photo-to-model discrepancy matrix before any geometry edits."
+    "next_step": "Create R02 from R01 and adjust only the marking-side red reflector length/vertical range; then render a marking-side close-up in a separate job.",
+    "bottom_view_required": false
   },
   "asset_policy": "用户明确要求零付费模型：不购买商业模型、付费贴图、插件或其他资产，不产生额外采购费用。参考公开实景照片、设备手册、合法公开的建模展示和教程，自行使用 Blender/bpy 重建模型；不下载或提取未授权模型，不照搬他人专有网格。默认核心及通用几何（含车辆）自主建模。免费且明确许可可用于项目的纹理、HDRI等辅助素材可作为候选，记录来源、许可及再分发条件；不确定许可时采用自制程序化材质。未经用户确认不引入第三方现成模型。",
   "v02a_result": {
@@ -2568,5 +2571,67 @@
       "current-stage report"
     ],
     "exception": "Ask the user only if repository access/permissions fail or an actual decision/input is missing."
+  },
+  "p04_discrepancy_audit": {
+    "status": "complete",
+    "markdown_report": "reports/T41_P04_photo_discrepancy_matrix_20261229.md",
+    "json_report": "reports/T41_P04_photo_discrepancy_matrix_20261229.json",
+    "report_commits": {
+      "markdown": "ddcd61a5b71336061cc556f891aee42f6d634126",
+      "json": "d779ad63ccb6b9d2ed1a116c9af90911ff057891"
+    },
+    "inventory": {
+      "script": "scripts/T41_P04_robot_object_inventory_r01.py",
+      "script_commit": "db398ff67fca5a633a60b4281b8f38f289e5f125",
+      "script_sha256": "4a1992b05235816cf9424b69ee7ab0984fbbf16c3d70fbc0b7fbe9d93efcfb83",
+      "job_id": "725ceb67af1b",
+      "exit_code": 0,
+      "report_path": "D:/software/blender/projects/reports/T41_P04_robot_object_inventory_r01.json",
+      "report_bytes": 113268,
+      "report_sha256": "ab910c6dc9931e40b90fedabc5de02752c71c027b7bfa1407827c33a927100c8",
+      "collection_objects_including_root": 150,
+      "asset_parts": 149,
+      "mesh_parts": 142,
+      "font_parts": 6,
+      "curve_parts": 1,
+      "materials": 36,
+      "overall_bbox_m": [
+        1.00912,
+        1.26683,
+        2.34154
+      ],
+      "cabinet_shell_m": [
+        0.9,
+        0.72,
+        2.08
+      ]
+    },
+    "confirmed_geometry_gap": {
+      "object": "T41_R5_marking_red_reflector",
+      "current_dimensions_m": [
+        0.036,
+        0.008,
+        0.273
+      ],
+      "current_world_z_m": [
+        0.5685,
+        0.8415
+      ],
+      "estimated_target_length_m": [
+        0.5,
+        0.6
+      ],
+      "estimated_center_z_m": 0.7,
+      "source_photo": "13_white_terminal_side_marking.jpg"
+    },
+    "material_followups": [
+      "Service door too light compared with photo 12.",
+      "Blue vertical LED strip too dim compared with photo 12.",
+      "Marking-side graphite panel and red reflector color are too light/desaturated compared with photo 13."
+    ],
+    "bottom_view_required": false,
+    "model_changed": false,
+    "user_acceptance": false,
+    "physical_1_to_1_verified": false
   }
 }
