@@ -34,17 +34,26 @@ if collection is None:
     raise RuntimeError("Missing T41_WHITE_TERMINAL_ASSET collection")
 
 objects = sorted(collection.all_objects, key=lambda o: o.name)
-if len(objects) != 149:
-    raise RuntimeError("Expected 149 asset objects, found " + str(len(objects)))
+parts = [o for o in objects if o.type in {"MESH", "CURVE", "FONT"}]
+type_counts = {kind: sum(1 for o in objects if o.type == kind) for kind in sorted({o.type for o in objects})}
+if len(parts) != 149:
+    raise RuntimeError("Expected 149 geometry/text parts, found " + str(len(parts)))
+if type_counts.get("MESH") != 142 or type_counts.get("FONT") != 6 or type_counts.get("CURVE") != 1:
+    raise RuntimeError("Unexpected asset part type counts: " + json.dumps(type_counts))
+if type_counts.get("EMPTY", 0) != 1:
+    raise RuntimeError("Expected one standalone root Empty, found " + str(type_counts.get("EMPTY", 0)))
 
 records = []
 all_world = []
 for obj in objects:
     corners = [obj.matrix_world @ Vector(corner) for corner in obj.bound_box]
-    if corners:
+    if corners and obj.type in {"MESH", "CURVE", "FONT"}:
         mins = [min(v[i] for v in corners) for i in range(3)]
         maxs = [max(v[i] for v in corners) for i in range(3)]
         all_world.extend(corners)
+    elif corners:
+        mins = [min(v[i] for v in corners) for i in range(3)]
+        maxs = [max(v[i] for v in corners) for i in range(3)]
     else:
         mins = maxs = [0.0, 0.0, 0.0]
     mesh = obj.data if obj.type == "MESH" else None
@@ -88,12 +97,13 @@ report = {
     "model_sha256": model_sha,
     "blender_version": bpy.app.version_string,
     "asset_collection": collection.name,
-    "object_count": len(objects),
-    "type_counts": {kind: sum(1 for o in objects if o.type == kind) for kind in sorted({o.type for o in objects})},
-    "mesh_count": sum(1 for o in objects if o.type == "MESH"),
-    "font_count": sum(1 for o in objects if o.type == "FONT"),
-    "curve_count": sum(1 for o in objects if o.type == "CURVE"),
-    "material_count": len({slot.material.name for o in objects for slot in o.material_slots if slot.material}),
+    "collection_object_count_including_root": len(objects),
+    "asset_part_count": len(parts),
+    "type_counts": type_counts,
+    "mesh_count": type_counts.get("MESH", 0),
+    "font_count": type_counts.get("FONT", 0),
+    "curve_count": type_counts.get("CURVE", 0),
+    "material_count": len({slot.material.name for o in parts for slot in o.material_slots if slot.material}),
     "overall_bbox_min_world": vec(overall_min),
     "overall_bbox_max_world": vec(overall_max),
     "overall_dimensions_world": vec([overall_max[i] - overall_min[i] for i in range(3)]),
@@ -106,10 +116,10 @@ REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encod
 print("P04_INVENTORY=" + json.dumps({
     "status": report["status"],
     "model_sha256": model_sha,
-    "object_count": len(objects),
-    "mesh_count": report["mesh_count"],
-    "font_count": report["font_count"],
-    "curve_count": report["curve_count"],
+    "collection_object_count_including_root": len(objects),
+    "asset_part_count": len(parts),
+    "type_counts": type_counts,
+    "material_count": report["material_count"],
     "overall_dimensions_world": report["overall_dimensions_world"],
     "report": str(REPORT),
 }, ensure_ascii=False))
