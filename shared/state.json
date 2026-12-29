@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_R21_phase11_r21b_clear_glass",
-  "last_completed_batch": "T41_R21_phase11_r21b_clear_glass",
-  "status": "R21_PHASE11_R21B_GLASS_REFINED_DRIVER_VIEW_VALID",
+  "current_batch": "T41_R21_phase12b_lane05_overview_final",
+  "last_completed_batch": "T41_R21_phase12b_lane05_overview_final",
+  "status": "R21_PHASE12_OVERVIEW_RENDER_COMPLETE_VISUAL_NOT_ACCEPTED",
   "current_model": "D:/software/blender/projects/models/T41_lane05_prototype_r21b.blend",
   "model_size_bytes": 6997616,
   "model_sha256": "e5c26232adaca15fff22d673bd76ff46c2e1c6d3023de7dca00955c77d134d82",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "T41 R21 Phase 12: create the final full lane_05 overview render from R21b with a lower three-quarter camera showing the lane, vehicle_01, white robot, booths on island_04/island_05 and canopy context at useful size. Render only the lane_05 context at final-quality Cycles settings; pair with the driver-eye interaction image. Do not replicate to other lanes.",
+  "next_action": "T41 R21 Phase 13: perform a read-only spatial inventory of road slabs, road surface meshes, canopy members, island_04/island_05 booth objects and vehicle_01 geometry. Record world-space bounds, mesh complexity and material assignments. Identify which objects are truly lane_05-local so refinements do not affect other lanes/shared assets. Audit only; no model/material changes or rendering.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -1935,7 +1935,7 @@
     ],
     "approval_status": "NOT_YET_PRESENTED",
     "full_site_replication_authorized": false,
-    "current_phase": "R21 Phase 12 final lane overview render",
+    "current_phase": "R21 Phase 13 local geometry/surface spatial inventory",
     "deferred_work": "R20 Phase 2 toll-island audit deferred until the single-lane prototype reaches user review.",
     "target_lane_id": "lane_05",
     "vehicle": "vehicle_01",
@@ -2132,5 +2132,23 @@
     "source_r21_modified": false,
     "source_r18_modified": false,
     "visual_review": "Driver-eye view through the window is clearer; slight right window-frame intrusion remains. Use as interaction detail, not full lane overview."
+  },
+  "r21_phase12b": {
+    "complete": true,
+    "job_id": "2a75db21dd78",
+    "exit_code": 0,
+    "elapsed_seconds": 350.11,
+    "render": "D:/software/blender/projects/renders/T41_R21/11_lane05_overview_final.png",
+    "render_bytes": 2367176,
+    "render_sha256": "6df169899d482128676f06dfe9894b0234dc2e7549c38294f297b14d0b84a247",
+    "settings": {
+      "resolution": "1920x1080",
+      "samples": 48,
+      "device": "GPU",
+      "denoising": true
+    },
+    "visual_review": "Lane, vehicle, robot, road and canopy context visible but overall still stylized/flat; vehicle geometry and road/canopy materials need refinement. Not accepted.",
+    "user_acceptance": false,
+    "prototype_model_modified": false
   }
 }
