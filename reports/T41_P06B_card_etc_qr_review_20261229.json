@@ -1,0 +1,184 @@
+{
+  "project": "suizhonggang-toll-station",
+  "batch": "T41_ROBOT_ONLY_P06B_CARD_ETC_QR_REVIEW_COMPLETE",
+  "date": "2026-12-29",
+  "status": "P06B_CARD_ETC_QR_GEOMETRY_REVIEW_COMPLETE_P06C_PENDING",
+  "input_model": {
+    "path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
+    "bytes": 5367733,
+    "sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c"
+  },
+  "execution": {
+    "job_id": "6079f062af6e",
+    "exit_code": 0,
+    "blender_version": "5.3.1",
+    "script": "scripts/T41_P06B_card_etc_qr_audit_r02.py",
+    "script_commit": "adbaea6e75ef467b7acab6f76ea6744ebcd2c66e",
+    "script_sha256": "6af55e8495e9aa272c6ad5d16fa98e7e271c216bed1f6a57fe96b9de17ddc552",
+    "engine": "CYCLES",
+    "device": "GPU",
+    "compute_device_type": "CUDA",
+    "cuda_devices": [
+      "NVIDIA GeForce 940MX (Display)"
+    ],
+    "resolution": [
+      1024,
+      1280
+    ],
+    "samples": 32,
+    "elapsed_seconds": 66.217,
+    "machine_report": {
+      "path": "D:/software/blender/projects/reports/T41_P06B_card_etc_qr_closeup_r02.json",
+      "bytes": 16100,
+      "sha256": "58257268999e27980406600239f9568c6f2f41ab066a7ea547310302c0b0fc7b"
+    }
+  },
+  "source_photo": {
+    "file": "10_white_terminal_front.jpg",
+    "sha256": "045796cdfc2ff6993dd4298dac3a0c2352a65f1cc09536623ed7b98586b4f6c0"
+  },
+  "render": {
+    "file": "renders/T41_robot_only_p06/card_etc_qr_closeup_r02.png",
+    "bytes": 1478957,
+    "sha256": "88a34e833c4d62cff82782c457ffe964e25cc68a346ed54d8d0c8c753eab998a",
+    "resolution": [
+      1024,
+      1280
+    ],
+    "samples": 32
+  },
+  "asset_parts": 149,
+  "inspected_objects": 32,
+  "module_geometry": [
+    {
+      "name": "workstation_card_area_upper_lower",
+      "dimensions_each_world_aabb_xyz_m": [
+        0.012,
+        0.29145,
+        0.28
+      ],
+      "z_bounds_upper": [
+        1.166,
+        1.446
+      ],
+      "z_bounds_lower": [
+        0.351,
+        0.631
+      ]
+    },
+    {
+      "name": "etc_area_upper_lower",
+      "dimensions_each_world_aabb_xyz_m": [
+        0.012,
+        0.085,
+        0.28
+      ]
+    },
+    {
+      "name": "qr_area_upper_lower",
+      "dimensions_each_world_aabb_xyz_m": [
+        0.012,
+        0.22249,
+        0.28
+      ]
+    },
+    {
+      "name": "qr_code_upper_lower",
+      "dimensions_each_world_aabb_xyz_m": [
+        0,
+        0.112,
+        0.112
+      ]
+    },
+    {
+      "name": "card_recess_housing_upper_lower",
+      "dimensions_each_world_aabb_xyz_m": [
+        0.029,
+        0.155,
+        0.091
+      ]
+    },
+    {
+      "name": "card_dark_cavity_upper_lower",
+      "dimensions_each_world_aabb_xyz_m": [
+        0.009,
+        0.109,
+        0.035
+      ]
+    },
+    {
+      "name": "card_yellow_guide_upper_lower",
+      "dimensions_each_world_aabb_xyz_m": [
+        0.012,
+        0.131,
+        0.063
+      ]
+    },
+    {
+      "name": "etc_reader_housing_upper_lower",
+      "dimensions_each_world_aabb_xyz_m": [
+        0.012,
+        0.074,
+        0.245
+      ]
+    },
+    {
+      "name": "etc_display_glass_upper_lower",
+      "dimensions_each_world_aabb_xyz_m": [
+        0.004,
+        0.042,
+        0.052
+      ]
+    },
+    {
+      "name": "etc_sensor_outer_upper_lower",
+      "dimensions_each_world_aabb_xyz_m": [
+        0.006,
+        0.056,
+        0.056
+      ]
+    },
+    {
+      "name": "etc_sensor_lens_upper_lower",
+      "dimensions_each_world_aabb_xyz_m": [
+        0.002,
+        0.018,
+        0.018
+      ]
+    },
+    {
+      "name": "qr_code_frame_upper_lower",
+      "dimensions_each_world_aabb_xyz_m": [
+        0.008,
+        0.124,
+        0.124
+      ]
+    },
+    {
+      "name": "card_instruction_strip_upper_lower",
+      "dimensions_each_world_aabb_xyz_m": [
+        0.006,
+        0.028,
+        0.235
+      ]
+    }
+  ],
+  "visual_review": {
+    "arrangement": "The upper and lower workstation modules each contain a left card-recess/slot area, central ETC reader/display/sensor assembly and right QR area. Their repeated layout and relative positions correspond broadly to photo 10.",
+    "geometry": "The card recess, dark cavity, yellow guide, ETC housing/glass/sensor lens, QR frame and QR panel are separate modeled components. No missing major geometry or clear photo-proven size/placement error is identified in this group.",
+    "appearance": "Small labels, QR content legibility and material/brightness differences remain appearance/texture work; they are not used to justify geometry changes in P06-B.",
+    "geometry_change_required": false
+  },
+  "model_integrity": {
+    "sha256_before": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+    "sha256_after": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+    "blend_saved": false,
+    "geometry_modified": false,
+    "materials_modified": false
+  },
+  "acceptance": {
+    "user_acceptance": false,
+    "physical_1_to_1_verified": false
+  },
+  "next_action": "Start P06-C front camera, brand/logo, speaker grilles and ventilation review: compare the upper camera/lens, brand mark and text, two speaker perforation arrays and visible front vents against photo 10. Verify geometry and placement only; defer decal fidelity, screen brightness and material appearance to later texture/PBR work."
+}
