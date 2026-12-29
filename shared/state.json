@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_R21_single_lane_prototype",
-  "last_completed_batch": "T41_R20_phase1_lane_road_audit",
-  "status": "R21_SINGLE_LANE_PROTOTYPE_PENDING",
+  "current_batch": "T41_R21_phase1_single_lane_audit",
+  "last_completed_batch": "T41_R21_phase1_single_lane_audit",
+  "status": "R21_PHASE1_COMPLETE_TARGET_LANE_IDENTIFIED",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
   "model_size_bytes": 6997616,
   "model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "T41 R21 Phase 1: read-only audit the existing prototype lane between island_04 and island_05, including lane/road/island, white robot, vehicle, booth, markings, cameras and render configuration. Verify robot is on the lane's left, front faces the lane, and interaction panel faces the driver window. Produce a concise object/camera gap report only; do not modify, render or export.",
+  "next_action": "T41 R21 Phase 2: create a short, non-destructive Cycles preview of lane_05 using T41_R11_CAMERA_TARGET_LANE. Check robot-to-driver-window interaction, vehicle_01, booths on island_04/island_05, markings and canopy composition. Temporarily isolate non-target lane/vehicle objects only for rendering; do not delete objects or save/overwrite the R18 source model. Inspect the actual preview before deciding changes.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -1935,7 +1935,33 @@
     ],
     "approval_status": "NOT_YET_PRESENTED",
     "full_site_replication_authorized": false,
-    "current_phase": "R21 Phase 1 read-only audit",
-    "deferred_work": "R20 Phase 2 toll-island audit deferred until the single-lane prototype reaches user review."
+    "current_phase": "R21 Phase 2 preview",
+    "deferred_work": "R20 Phase 2 toll-island audit deferred until the single-lane prototype reaches user review.",
+    "target_lane_id": "lane_05",
+    "vehicle": "vehicle_01",
+    "camera": "T41_R11_CAMERA_TARGET_LANE"
+  },
+  "r21_phase1": {
+    "complete": true,
+    "job_id": "cbe02262bb91",
+    "exit_code": 0,
+    "source_model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+    "scene": {
+      "objects": 1592,
+      "meshes": 928,
+      "cameras": 7,
+      "robot_objects": 149
+    },
+    "target_lane": "lane_05",
+    "islands": [
+      "island_04",
+      "island_05"
+    ],
+    "vehicle": "vehicle_01",
+    "active_camera": "T41_R11_CAMERA_TARGET_LANE",
+    "report_md": "reports/T41_R21_phase1_single_lane_audit.md",
+    "report_json": "reports/T41_R21_phase1_single_lane_audit.json",
+    "local_report_sha256": "ddb88f3a4d1428620645e240095d7fc25ae6a2db7a55eef7c378896289c41a3c",
+    "source_model_modified": false
   }
 }
