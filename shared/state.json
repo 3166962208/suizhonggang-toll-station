@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_R21_phase12b_lane05_overview_final",
-  "last_completed_batch": "T41_R21_phase12b_lane05_overview_final",
-  "status": "R21_PHASE12_OVERVIEW_RENDER_COMPLETE_VISUAL_NOT_ACCEPTED",
+  "current_batch": "T41_R21_phase13_local_spatial_inventory",
+  "last_completed_batch": "T41_R21_phase13_local_spatial_inventory",
+  "status": "R21_PHASE13_SPATIAL_INVENTORY_COMPLETE",
   "current_model": "D:/software/blender/projects/models/T41_lane05_prototype_r21b.blend",
   "model_size_bytes": 6997616,
   "model_sha256": "e5c26232adaca15fff22d673bd76ff46c2e1c6d3023de7dca00955c77d134d82",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "T41 R21 Phase 13: perform a read-only spatial inventory of road slabs, road surface meshes, canopy members, island_04/island_05 booth objects and vehicle_01 geometry. Record world-space bounds, mesh complexity and material assignments. Identify which objects are truly lane_05-local so refinements do not affect other lanes/shared assets. Audit only; no model/material changes or rendering.",
+  "next_action": "T41 R21 Phase 14: perform a read-only face-level world-space audit of all 25 road slab and 17 canopy meshes. For each polygon compute world-space centroid and bounds; identify faces fully contained within lane_05 corridor X[-4.3,-0.75], Y[-42,1.245], and determine whether local material assignment can avoid affecting adjacent lanes. Also list modifiers on vehicle_01 and island_04/island_05 booth objects. Audit only; no changes or rendering.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -1935,7 +1935,7 @@
     ],
     "approval_status": "NOT_YET_PRESENTED",
     "full_site_replication_authorized": false,
-    "current_phase": "R21 Phase 13 local geometry/surface spatial inventory",
+    "current_phase": "R21 Phase 14 face-level local surface audit",
     "deferred_work": "R20 Phase 2 toll-island audit deferred until the single-lane prototype reaches user review.",
     "target_lane_id": "lane_05",
     "vehicle": "vehicle_01",
@@ -2150,5 +2150,39 @@
     "visual_review": "Lane, vehicle, robot, road and canopy context visible but overall still stylized/flat; vehicle geometry and road/canopy materials need refinement. Not accepted.",
     "user_acceptance": false,
     "prototype_model_modified": false
+  },
+  "r21_phase13": {
+    "complete": true,
+    "job_id": "5464e76ab29f",
+    "exit_code": 0,
+    "source_model_sha256": "e5c26232adaca15fff22d673bd76ff46c2e1c6d3023de7dca00955c77d134d82",
+    "scene_objects": 1594,
+    "lane_width_m": 3.55,
+    "lane_corridor_x": [
+      -4.3,
+      -0.75
+    ],
+    "lane_y": [
+      -42,
+      1.245
+    ],
+    "vehicle_body": {
+      "vertices": 56,
+      "polygons": 108,
+      "dimensions_m": [
+        1.86,
+        4.57,
+        0.7
+      ]
+    },
+    "booth_shell": {
+      "vertices": 8,
+      "polygons": 12
+    },
+    "road_surface_objects": 2,
+    "road_slab_objects": 25,
+    "canopy_objects": 17,
+    "local_report_bytes": 105850,
+    "local_report_sha256": "bf8b980b6f3dfbec1bfdab9097208eb035375e5feba1fc741234ca7a4fadf0d7"
   }
 }
