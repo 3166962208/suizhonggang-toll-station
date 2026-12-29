@@ -11,7 +11,7 @@ from mathutils import Vector
 ROOT = Path("D:/software/blender/projects")
 SOURCE = ROOT / "models/T41_white_terminal_standalone_r02_reflector_fix.blend"
 OUTPUT = ROOT / "models/T41_white_terminal_standalone_r03_p06c_photo10_grille_fix.blend"
-PHOTO = ROOT / "_T40_source/T40/source/user_photos/02_白色自助缴费终端/10_white_terminal_front.jpg"
+PHOTO = ROOT / "_T40_source/T40/source/user_photos/02_\u767d\u8272\u81ea\u52a9\u7f34\u8d39\u7ec8\u7aef/10_white_terminal_front.jpg"
 REPORT = ROOT / "reports/T41_P06C_photo10_grille_fix_r03.json"
 EXPECTED_SOURCE_SHA = "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c"
 CHEVRON_NAMES = (
