@@ -2421,7 +2421,10 @@
       ],
       "bottom_view_pending": true,
       "discrepancy_matrix_pending": true,
-      "model_modified": false
+      "model_modified": false,
+      "report_markdown": "reports/T41_P04_multiview_render_audit_20261229.md",
+      "report_json": "reports/T41_P04_multiview_render_audit_20261229.json",
+      "next_session_handover": "handover/T41_ROBOT_ONLY_NEXT_SESSION_PROMPT_20261229.md"
     }
   },
   "r21_phase16_scope_status": "SUPERSEDED_NOT_TO_BE_EXECUTED_DRIVER_EYE_LANE_DIAGNOSTIC",
@@ -2535,5 +2538,6 @@
     "origin": "cabinet body footprint center at bottom plane; cable loop relative position preserved",
     "source_r18_unchanged": true,
     "source_r18_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d"
-  }
+  },
+  "next_session_handover": "handover/T41_ROBOT_ONLY_NEXT_SESSION_PROMPT_20261229.md"
 }
