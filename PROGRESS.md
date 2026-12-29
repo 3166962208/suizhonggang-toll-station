@@ -708,6 +708,6 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 重要纠正：P04此前估计反光条0.50–0.60m是错误的。照片13中反光条约占标识侧板高度14%；R01原始0.273m约占15.1%，吻合；R02/R03的0.55m约占30.4%，约长2.2倍。R02近景裁切了整块面板，不能用于全高比例判断。P04和历史R02近景报告已添加P07更正说明。
 - 仅将 T41_R5_marking_red_reflector 从0.036×0.008×0.550m、中心Z=0.700m恢复为0.036×0.008×0.273m、中心Z=0.705m。R03另存R04；其他146个资产部件签名未变，未改材质/贴图。
 - R04：D:/software/blender/projects/models/T41_white_terminal_standalone_r04_p07_reflector_ratio_fix.blend，5,362,578 bytes，SHA-256 7ddf1ea3b6033e2444d4d32762a57e57bc2ebfe06579b6a53fb704bf7ebf001a。R01/R02/R03基线SHA均保持不变。
-- 独立验证脚本 scripts/T41_P07_verify_r04.py，commit 0f2039cccbb068e2511236d2c7ddfd2dad61b224，Job 3a1aa0022325，exit_code=0，PASS；重新打开R04并比对42个非目标侧面对象。
+- 独立验证脚本 scripts/T41_P07_verify_r04.py，commit 0f2039cccbb068e2511236d2c7ddfd2dad61b224，Job 3a1aa0022325，exit_code=0，PASS；重新打开R04并比对42个非目标审查对象（集合包含侧面、门板、格栅及线缆等相关部件）。
 - 没有新渲染。报告 reports/T41_P07_side_panel_marking_review_20261229.md/json。照片13对照图本地路径 D:/software/blender/projects/reports/T41_P07_photo13_reflector_ratio_comparison.jpg。
 - 当前工作模型更新为R04。**下一任务：P08机器人背面与服务侧可见五金/接口审查**，仅单台机器人。
