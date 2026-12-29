@@ -586,3 +586,13 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 机器人操作面清楚，但驾驶员侧车窗与操作面关系没有清楚呈现；此图不作为交互验收。
 - 报告 reports/T41_R21_phase4_driver_interaction_preview.md/json；R18源模型未修改。
 - 下一任务 R21 Phase 5：驾驶员眼点/侧窗视角预览。
+
+
+## 2026-12-29 T41 R21 Phase 5：驾驶员眼点 POV 测试
+
+- 脚本 scripts/T41_R21_phase5_driver_eye_pov.py，commit 4746518acd4ec3bd52c266fa3c142b5216f4cb9c。
+- Job f7b82212d4bf，退出码0，31.96秒；Cycles GPU 1024×768 / 8 samples。
+- PNG D:/software/blender/projects/renders/T41_R21/04_lane05_driver_eye_pov.png，181,241 bytes，SHA-256 d3b26f3999d0a66f2dc8c76cbb12d7a68ba4369904b14abe66193fe33a7a0605。
+- 画面全黑，判断相机在vehicle_01几何内部，被车身/车窗组件遮挡；该POV不具备验收价值。
+- R18未修改；报告 reports/T41_R21_phase5_driver_eye_pov.md/json。
+- 下一任务 R21 Phase 6：只读审计lane_05 PBR材质与灯光，定位平灰原因。
