@@ -1,0 +1,366 @@
+{
+  "batch": "T41_R18_PHASE1_READ_ONLY_BASE_INVENTORY",
+  "model_sha256": "ff062ee81c0be464d23c11dedce13785fdb7b501091f2a959855eedab0525f28",
+  "robot_collection_objects": 146,
+  "matches": {
+    "base": [
+      {
+        "name": "T41_WHITE_01_beacon_base",
+        "type": "MESH",
+        "dimensions": [
+          0.15,
+          0.15,
+          0.05
+        ],
+        "location": [
+          -12.12525,
+          -2.13075,
+          0.0
+        ],
+        "world_z_min": 2.455,
+        "world_z_max": 2.505,
+        "materials": [
+          "T41_PBR_Dark_Anodized_Aluminum"
+        ],
+        "polygons": 80
+      },
+      {
+        "name": "T41_WHITE_01_black_base",
+        "type": "MESH",
+        "dimensions": [
+          0.925,
+          0.745,
+          0.15
+        ],
+        "location": [
+          -12.12525,
+          -2.13075,
+          0.0
+        ],
+        "world_z_min": 0.33,
+        "world_z_max": 0.48,
+        "materials": [
+          "T41_PBR_Base_Rubber"
+        ],
+        "polygons": 112
+      }
+    ],
+    "foot": [
+      {
+        "name": "T41_WHITE_01_lower_workstation_qr_footer",
+        "type": "MESH",
+        "dimensions": [
+          0.118,
+          0.0,
+          0.022
+        ],
+        "location": [
+          -12.14725,
+          -2.13075,
+          0.0
+        ],
+        "world_z_min": 0.698,
+        "world_z_max": 0.72,
+        "materials": [
+          "T41_PBR_Decal_WHITE_01_lower_workstation_qr_footer_texture"
+        ],
+        "polygons": 2
+      },
+      {
+        "name": "T41_WHITE_01_upper_workstation_qr_footer",
+        "type": "MESH",
+        "dimensions": [
+          0.118,
+          0.0,
+          0.022
+        ],
+        "location": [
+          -12.14725,
+          -2.13075,
+          0.0
+        ],
+        "world_z_min": 1.513,
+        "world_z_max": 1.535,
+        "materials": [
+          "T41_PBR_Decal_WHITE_01_upper_workstation_qr_footer_texture"
+        ],
+        "polygons": 2
+      }
+    ],
+    "caster": [],
+    "wheel": [],
+    "plinth": [],
+    "skirt": [],
+    "mount": [],
+    "level": [],
+    "support": [],
+    "bottom": [],
+    "beacon": [
+      {
+        "name": "T41_R4_round_red_beacon",
+        "type": "MESH",
+        "dimensions": [
+          0.086,
+          0.086,
+          0.16
+        ],
+        "location": [
+          -5.04525,
+          -6.81075,
+          2.585
+        ],
+        "world_z_min": 2.505,
+        "world_z_max": 2.665,
+        "materials": [
+          "T41_PBR_Red_Beacon_Lens"
+        ],
+        "polygons": 66
+      },
+      {
+        "name": "T41_WHITE_01_beacon_base",
+        "type": "MESH",
+        "dimensions": [
+          0.15,
+          0.15,
+          0.05
+        ],
+        "location": [
+          -12.12525,
+          -2.13075,
+          0.0
+        ],
+        "world_z_min": 2.455,
+        "world_z_max": 2.505,
+        "materials": [
+          "T41_PBR_Dark_Anodized_Aluminum"
+        ],
+        "polygons": 80
+      }
+    ],
+    "lamp": [],
+    "led": [
+      {
+        "name": "T41_WHITE_01_lower_screen_status_led",
+        "type": "MESH",
+        "dimensions": [
+          0.012,
+          0.006,
+          0.012
+        ],
+        "location": [
+          -12.14025,
+          -2.13075,
+          0.0
+        ],
+        "world_z_min": 1.094,
+        "world_z_max": 1.106,
+        "materials": [
+          "T41_PBR_Dark_Anodized_Aluminum"
+        ],
+        "polygons": 48
+      },
+      {
+        "name": "T41_WHITE_01_upper_screen_status_led",
+        "type": "MESH",
+        "dimensions": [
+          0.012,
+          0.006,
+          0.012
+        ],
+        "location": [
+          -12.14025,
+          -2.13075,
+          0.0
+        ],
+        "world_z_min": 1.914,
+        "world_z_max": 1.926,
+        "materials": [
+          "T41_PBR_Dark_Anodized_Aluminum"
+        ],
+        "polygons": 48
+      }
+    ],
+    "screw": [
+      {
+        "name": "T41_R2_lower_workstation_screw_01",
+        "type": "MESH",
+        "dimensions": [
+          0.009,
+          0.009,
+          0.004
+        ],
+        "location": [
+          -4.57975,
+          -7.51425,
+          0.544
+        ],
+        "world_z_min": 0.9615,
+        "world_z_max": 0.9705,
+        "materials": [
+          "T41_PBR_Dark_Anodized_Aluminum"
+        ],
+        "polygons": 26
+      },
+      {
+        "name": "T41_R2_lower_workstation_screw_02",
+        "type": "MESH",
+        "dimensions": [
+          0.009,
+          0.009,
+          0.004
+        ],
+        "location": [
+          -4.57975,
+          -7.03725,
+          0.544
+        ],
+        "world_z_min": 0.9615,
+        "world_z_max": 0.9705,
+        "materials": [
+          "T41_PBR_Dark_Anodized_Aluminum"
+        ],
+        "polygons": 26
+      },
+      {
+        "name": "T41_R2_lower_workstation_screw_03",
+        "type": "MESH",
+        "dimensions": [
+          0.009,
+          0.009,
+          0.004
+        ],
+        "location": [
+          -4.57975,
+          -7.51425,
+          0.956
+        ],
+        "world_z_min": 0.6715,
+        "world_z_max": 0.6805,
+        "materials": [
+          "T41_PBR_Dark_Anodized_Aluminum"
+        ],
+        "polygons": 26
+      },
+      {
+        "name": "T41_R2_lower_workstation_screw_04",
+        "type": "MESH",
+        "dimensions": [
+          0.009,
+          0.009,
+          0.004
+        ],
+        "location": [
+          -4.57975,
+          -7.03725,
+          0.956
+        ],
+        "world_z_min": 0.6715,
+        "world_z_max": 0.6805,
+        "materials": [
+          "T41_PBR_Dark_Anodized_Aluminum"
+        ],
+        "polygons": 26
+      },
+      {
+        "name": "T41_R2_upper_workstation_screw_01",
+        "type": "MESH",
+        "dimensions": [
+          0.009,
+          0.009,
+          0.004
+        ],
+        "location": [
+          -4.57975,
+          -7.51425,
+          1.264
+        ],
+        "world_z_min": 1.7765,
+        "world_z_max": 1.7855,
+        "materials": [
+          "T41_PBR_Dark_Anodized_Aluminum"
+        ],
+        "polygons": 26
+      },
+      {
+        "name": "T41_R2_upper_workstation_screw_02",
+        "type": "MESH",
+        "dimensions": [
+          0.009,
+          0.009,
+          0.004
+        ],
+        "location": [
+          -4.57975,
+          -7.03725,
+          1.264
+        ],
+        "world_z_min": 1.7765,
+        "world_z_max": 1.7855,
+        "materials": [
+          "T41_PBR_Dark_Anodized_Aluminum"
+        ],
+        "polygons": 26
+      },
+      {
+        "name": "T41_R2_upper_workstation_screw_03",
+        "type": "MESH",
+        "dimensions": [
+          0.009,
+          0.009,
+          0.004
+        ],
+        "location": [
+          -4.57975,
+          -7.51425,
+          1.676
+        ],
+        "world_z_min": 1.4865,
+        "world_z_max": 1.4955,
+        "materials": [
+          "T41_PBR_Dark_Anodized_Aluminum"
+        ],
+        "polygons": 26
+      },
+      {
+        "name": "T41_R2_upper_workstation_screw_04",
+        "type": "MESH",
+        "dimensions": [
+          0.009,
+          0.009,
+          0.004
+        ],
+        "location": [
+          -4.57975,
+          -7.03725,
+          1.676
+        ],
+        "world_z_min": 1.4865,
+        "world_z_max": 1.4955,
+        "materials": [
+          "T41_PBR_Dark_Anodized_Aluminum"
+        ],
+        "polygons": 26
+      }
+    ],
+    "bolt": []
+  },
+  "candidate_counts": {
+    "base": 2,
+    "foot": 2,
+    "caster": 0,
+    "wheel": 0,
+    "plinth": 0,
+    "skirt": 0,
+    "mount": 0,
+    "level": 0,
+    "support": 0,
+    "bottom": 0,
+    "beacon": 2,
+    "lamp": 0,
+    "led": 2,
+    "screw": 8,
+    "bolt": 0
+  },
+  "decision_note": "Do not add wheels/casters/feet unless the stored user photos visibly support them. Confirm base and ground-contact geometry before any edit.",
+  "model_modified": false
+}
