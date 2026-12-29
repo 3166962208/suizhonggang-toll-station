@@ -1,0 +1,36 @@
+{
+  "batch": "T41_R18_POWER_CABLE_LOOP",
+  "source": "D:\\software\\blender\\projects\\models\\T41_white_terminal_detail_r16.blend",
+  "source_sha256": "ff062ee81c0be464d23c11dedce13785fdb7b501091f2a959855eedab0525f28",
+  "source_unchanged": true,
+  "output": "D:\\software\\blender\\projects\\models\\T41_white_terminal_detail_r18.blend",
+  "output_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+  "output_bytes": 6997616,
+  "new_objects": [
+    "T41_R18_power_cable_grommet_01",
+    "T41_R18_power_cable_grommet_02",
+    "T41_R18_power_cable_loop"
+  ],
+  "robot_objects_before": 146,
+  "robot_objects_after": 149,
+  "base_bounds_world": {
+    "min": [
+      -5.417751312255859,
+      -7.593250751495361,
+      0.33000001311302185
+    ],
+    "max": [
+      -4.672751426696777,
+      -6.668250560760498,
+      0.47999998927116394
+    ]
+  },
+  "cable_bevel_diameter_m": 0.015,
+  "grommet_diameter_m": 0.038,
+  "reference_photos": [
+    "12_white_terminal_side_door.webp",
+    "13_white_terminal_side_marking.jpg"
+  ],
+  "other_scene_objects_unchanged": true,
+  "physical_1to1_accepted": false
+}
