@@ -4,12 +4,12 @@
 
 - **当前范围：只制作一台白色自助缴费机器人独立资产**。不做车道、车辆、收费亭、道路、雨棚或整站；用户认可机器人本体前不进行场景集成。
 - **当前模型：** `D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend`，5,367,733 bytes，SHA-256 `7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c`。
-- **P04：** 照片—模型差异矩阵已完成。唯一确认的几何缺口是标识侧红色反光条过短。
-- **R02：** 已从R01独立复制，只调整 `T41_R5_marking_red_reflector` 的Z向长度：0.273m→0.550m，中心Z=0.700m；独立重开验证通过，149个设备部件完整，所有非目标对象与R01清点报告一致。
+- **P04：** 照片—模型差异矩阵已完成；R01未修改。
+- **R02：** 标识侧红色反光条由0.273m调整为0.550m，中心Z=0.700m；独立重开验证通过，149个设备部件完整，其他对象与R01一致。
+- **近景核验：** 已完成照片13与R02标识侧近景对照，反光条长度、上下端点及与文字/箭头的相对位置基本吻合，不需要继续改几何。红色偏粉、深色面板偏灰属于PBR差异，留待P11。
 - 原有 `T41_white_terminal_standalone_r02.blend` 未覆盖、未复用：只读审计发现其仅147个设备部件且反光条仍为0.273m。新文件使用 `r02_reflector_fix` 名称，保留全部旧文件。
-- 服务侧深色门板、蓝色LED及标识侧面板/反光条颜色偏差属于PBR表现，不在本轮几何修正中处理。
-- **唯一下一任务：** 从已验证R02渲染一张标识侧近景，核对反光条长度、上下端点及其与竖排文字/箭头的关系。渲染单独执行，不修改Blend。
-- P04报告：`reports/T41_P04_photo_discrepancy_matrix_20261229.md`；R02报告：`reports/T41_R02_reflector_fix_report_20261229.md`。
+- **唯一下一任务：P05 主机外壳与整体比例审查。** 对照照片检查机箱轮廓、顶部、侧板、底座、圆角、板厚和接缝；只有照片能证明的偏差才允许修改。
+- P04报告：`reports/T41_P04_photo_discrepancy_matrix_20261229.md`；R02几何报告：`reports/T41_R02_reflector_fix_report_20261229.md`；近景核验报告：`reports/T41_R02_marking_closeup_report_20261229.md`。
 - 本体绝对尺寸仍是照片估算；物理1:1未实测验收，用户验收未通过。
 
 ## T41 R5 历史几何修正（2026-12-28）
@@ -628,4 +628,16 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 报告：`reports/T41_R02_reflector_fix_report_20261229.md` 与同名JSON；本地建模/验证机器报告分别为 `T41_R02_reflector_fix_geometry_report.json`、`T41_R02_reflector_fix_verification.json`。
 - 本批次尚未渲染，未进行用户验收，也未完成物理1:1实测。
 - **下一任务唯一为：** 使用R02单独渲染标识侧近景，核对反光条与照片13；不修改Blend，不顺手进行PBR调整。
+
+
+
+## T41 R02 标识侧近景核验完成（2026-12-29）
+
+- 脚本 `scripts/T41_R02_marking_closeup_render.py`，commit `badf0c9167eb5204203144b747dd0c991a68aa6e`；Job `8594c651452a` 退出码0。
+- 从已独立验证的R02生成标识侧反光条近景：1024×1280，Cycles GPU/CUDA，32 samples，NVIDIA GeForce 940MX，耗时63.184秒。
+- 图片：`D:/software/blender/projects/renders/T41_robot_only_r02/marking_reflector_closeup_r02.png`，1,374,089 bytes，SHA-256 `aa76b8e996070b4a71f5896bf58aa8a03f298cebde4697190d6682a8367a9bce`。
+- 与照片13并排检查后，反光条长度、上下端点和与竖排文字/箭头的相对关系基本吻合，不需要继续修改几何。
+- 渲染中红色反光条偏粉、标识侧深色面板偏灰，留待P11材质校准。本次渲染没有保存Blend，R02 SHA-256前后不变。
+- 报告：`reports/T41_R02_marking_closeup_report_20261229.md` 与同名JSON。
+- **下一任务唯一为P05：** 主机外壳与整体比例审查，重点检查机箱轮廓、顶部、侧板、底座、圆角、板厚和接缝；只修正照片可证明的偏差。
 
