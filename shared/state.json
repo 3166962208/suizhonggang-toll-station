@@ -5,12 +5,12 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_R21_phase14_face_locality_audit",
-  "last_completed_batch": "T41_R21_phase14_face_locality_audit",
-  "status": "R21_PHASE14_FACE_LOCALITY_AUDIT_COMPLETE",
-  "current_model": "D:/software/blender/projects/models/T41_lane05_prototype_r21b.blend",
+  "current_batch": "T41_R21_phase15_r21c_local_refinement",
+  "last_completed_batch": "T41_R21_phase15_r21c_local_refinement",
+  "status": "R21_PHASE15_R21C_REFINEMENT_COMPLETE_VISUAL_REVIEW_PENDING",
+  "current_model": "D:/software/blender/projects/models/T41_lane05_prototype_r21c.blend",
   "model_size_bytes": 6997616,
-  "model_sha256": "e5c26232adaca15fff22d673bd76ff46c2e1c6d3023de7dca00955c77d134d82",
+  "model_sha256": "8ff1a1f9bf93bd8d3242fbedd3e6038e4d858fc04654f61ae888cca866827d84",
   "model_binary_location": "local_only",
   "baseline": {
     "objects": 784,
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "T41 R21 Phase 15: create R21c from R21b without overwriting R18/R21/R21b. Add restrained Bevel + Weighted Normal modifiers only to vehicle_01 body and island_04/island_05 booth shells/roofs/door panels. Assign a new metallic material only to the 220 proven lane_05-local canopy structural faces (standing_seam, fascia_joint, diagonal, vertical, cross_chord, cross_brace). Do not modify road slabs/surfaces or other lanes. Render one short Cycles preview.",
+  "next_action": "T41 R21 Phase 16: render a driver-eye close-up from R21c at 1200x900/24 samples, temporarily hiding vehicle body/roof shell but retaining driver-side glass/window frame/mirror. Inspect bevel, transmissive glass and local canopy metal changes. Render only; do not modify/save the model. Decide from the close-up whether vehicle_01 body needs a custom curved rebuild.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -1935,7 +1935,7 @@
     ],
     "approval_status": "NOT_YET_PRESENTED",
     "full_site_replication_authorized": false,
-    "current_phase": "R21 Phase 15 local geometry and canopy material refinement",
+    "current_phase": "R21 Phase 16 driver-eye close-up evaluation",
     "deferred_work": "R20 Phase 2 toll-island audit deferred until the single-lane prototype reaches user review.",
     "target_lane_id": "lane_05",
     "vehicle": "vehicle_01",
@@ -2210,5 +2210,24 @@
     },
     "local_report_bytes": 1844916,
     "local_report_sha256": "8d540d09ad76cc0d4e4de0ba7515604f6508bba28d13d678196776c8733034bf"
+  },
+  "r21c": {
+    "path": "D:/software/blender/projects/models/T41_lane05_prototype_r21c.blend",
+    "bytes": 7037824,
+    "sha256": "8ff1a1f9bf93bd8d3242fbedd3e6038e4d858fc04654f61ae888cca866827d84",
+    "full_site_preserved": true,
+    "all_10_lanes_preserved": true
+  },
+  "r21_phase15": {
+    "complete": true,
+    "job_id": "8ba70168173c",
+    "exit_code": 0,
+    "render": "D:/software/blender/projects/renders/T41_R21/12_lane05_r21c_refinement_preview.png",
+    "render_bytes": 1086134,
+    "render_sha256": "cc72fe2d15b31f9c0808ac52440f5f8ed269191406e101e8c1ac3db2f340ae02",
+    "local_canopy_faces": 220,
+    "road_slabs_modified": false,
+    "other_lanes_modified": false,
+    "visual_review": "Overview remains stylized; close-up evaluation required before further vehicle geometry work."
   }
 }
