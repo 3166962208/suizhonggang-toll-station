@@ -1,0 +1,179 @@
+{
+    "batch":  "T41_R13_R14_DELIVERY_VALIDATION",
+    "date":  "2026-12-29",
+    "blender_version":  "5.3.1",
+    "source_chain":  {
+                         "r12_model_sha256":  "185284c625de64942df0b62bc2b780d59f02905c62663046e80ee8e339816ac0",
+                         "r13_model_sha256":  "da9e0a0067db9762d2e326622d9b0af4859952c6b8903cce7ec0d517df3b39cd",
+                         "r14_model_sha256":  "bdfa9e53fa3251d9f5e13d20ff35ad885a7df66ce23545463f33166b79038e34",
+                         "r13_input_unchanged":  true,
+                         "r14_input_unchanged":  true
+                     },
+    "r14_scene":  {
+                      "all_lanes_roads_islands_booths_canopy_preserved":  true,
+                      "render_rig_objects":  10,
+                      "target_meshes":  138,
+                      "objects":  1586,
+                      "target_objects":  144
+                  },
+    "render":  {
+                   "robot_front":  {
+                                       "resolution":  "1200x1600",
+                                       "samples":  32
+                                   },
+                   "device":  "CUDA",
+                   "gpu":  "NVIDIA GeForce 940MX",
+                   "denoiser":  "OPENIMAGEDENOISE",
+                   "station_overview":  {
+                                            "resolution":  "1600x900",
+                                            "samples":  24
+                                        },
+                   "target_lane":  {
+                                       "resolution":  "1600x1200",
+                                       "samples":  32
+                                   },
+                   "engine":  "CYCLES"
+               },
+    "glb_import_validation":  {
+                                  "full_station":  {
+                                                       "cameras":  0,
+                                                       "nodes":  1574,
+                                                       "materials":  370,
+                                                       "images":  25,
+                                                       "lights":  0,
+                                                       "meshes":  930,
+                                                       "textures":  27
+                                                   },
+                                  "robot":  {
+                                                "cameras":  0,
+                                                "nodes":  144,
+                                                "materials":  34,
+                                                "images":  14,
+                                                "lights":  0,
+                                                "meshes":  144,
+                                                "textures":  15
+                                            }
+                              },
+    "browser_test":  {
+                         "robot_view_screenshot":  {
+                                                       "path":  "deliverables/T41_R14_browser_robot.png",
+                                                       "sha256":  "8c0dd41550a72a4d7d0ceef40550e70cf6b5dff1c15495602323759c98c3f02c",
+                                                       "bytes":  141250
+                                                   },
+                         "render_png_http":  200,
+                         "full_view_screenshot":  {
+                                                      "path":  "deliverables/T41_R14_browser_full.png",
+                                                      "sha256":  "c042a922f220c59a2fdc159a8f9a3e8de681de5a24c9080cbde1fd6aaf62ae92",
+                                                      "bytes":  274432
+                                                  },
+                         "html_http":  200,
+                         "browser":  "Google Chrome Headless",
+                         "both_views_rendered":  true,
+                         "static_server":  "Packaged Node.js server",
+                         "full_glb_http":  200
+                     },
+    "physical_1to1_accepted":  false,
+    "paid_assets_introduced":  false,
+    "known_limitations":  [
+                              "Robot absolute dimensions still require manufacturer drawings or site measurement.",
+                              "Other station assets retain their source material quality.",
+                              "Blender procedural micro-bump details not baked to normal maps may differ in glTF viewers."
+                          ],
+    "files":  [
+                  {
+                      "path":  "README.md",
+                      "sha256":  "a4de0142734534d529f867011c3b1023ca38bbec56e1357d9f2a97821c4fd4c8",
+                      "bytes":  3206
+                  },
+                  {
+                      "path":  "deliverables/serve_viewer.cmd",
+                      "sha256":  "ec9f3d0cfe95e1cae742506fe9406d691f4cd3cf241e425f196fa6dceafcc38e",
+                      "bytes":  270
+                  },
+                  {
+                      "path":  "deliverables/serve_viewer.js",
+                      "sha256":  "8ce6547ad904ce1dc155b906b41c82cd97c30b767d8f97f3b13ff96681a76e12",
+                      "bytes":  1632
+                  },
+                  {
+                      "path":  "deliverables/T41_R14_browser_full.png",
+                      "sha256":  "c042a922f220c59a2fdc159a8f9a3e8de681de5a24c9080cbde1fd6aaf62ae92",
+                      "bytes":  274432
+                  },
+                  {
+                      "path":  "deliverables/T41_R14_browser_robot.png",
+                      "sha256":  "8c0dd41550a72a4d7d0ceef40550e70cf6b5dff1c15495602323759c98c3f02c",
+                      "bytes":  141250
+                  },
+                  {
+                      "path":  "deliverables/T41_R14_viewer.html",
+                      "sha256":  "fbcb8163131eb190bd033057e2a799f3786e3c94ee9cbdb5beebf53761c7a3dd",
+                      "bytes":  7055
+                  },
+                  {
+                      "path":  "exports/T41_suizhonggang_full_station_r13.glb",
+                      "sha256":  "25706f9f7de2b71385ad478addacaccc0c6baf14ffe30b189986f36e2b206e36",
+                      "bytes":  16722068
+                  },
+                  {
+                      "path":  "exports/T41_white_terminal_robot_r13.glb",
+                      "sha256":  "7de9355c7c1010b52541d709410da9bde24b839ca82b326677318b4d713b1428",
+                      "bytes":  6088164
+                  },
+                  {
+                      "path":  "models/T41_white_terminal_final_r14.blend",
+                      "sha256":  "bdfa9e53fa3251d9f5e13d20ff35ad885a7df66ce23545463f33166b79038e34",
+                      "bytes":  6983262
+                  },
+                  {
+                      "path":  "renders/T41_r12_cycles/04_service_side_detail.png",
+                      "sha256":  "8d50a354ce59f1639565d99033530bcee579c0084c2b54a48661c337958e0d30",
+                      "bytes":  868078
+                  },
+                  {
+                      "path":  "renders/T41_r12_cycles/05_marking_side_detail.png",
+                      "sha256":  "31d4bc168a64eb0645354d5c105eb9a6f8e5696f83d4dd1c169b3c0335d9eaac",
+                      "bytes":  895689
+                  },
+                  {
+                      "path":  "renders/T41_r13_final/T41_R13_final_export_audit.json",
+                      "sha256":  "55bce50ef261f4e65d9b5ed138be90b997e0858ae4a8886c9a50a0cd4d53ab28",
+                      "bytes":  3118
+                  },
+                  {
+                      "path":  "renders/T41_r14_final/01_station_overview_final.png",
+                      "sha256":  "d43fc86650ef5fd498a58efd049a0eb28721797ff45c1c3463f52eb48c78d2d8",
+                      "bytes":  1655721
+                  },
+                  {
+                      "path":  "renders/T41_r14_final/02_target_lane_final.png",
+                      "sha256":  "a0dc8838543087e76acb9c1f77b5333a1f6d1c861c5241f3d969a3f471c93603",
+                      "bytes":  2013105
+                  },
+                  {
+                      "path":  "renders/T41_r14_final/03_robot_front_final.png",
+                      "sha256":  "f5a3f4e97e58041ea2f22fa4fc1263133921d52730dc49a6b0668ba7a9bc1ddc",
+                      "bytes":  1762451
+                  },
+                  {
+                      "path":  "renders/T41_r14_final/T41_R14_cycles_audit.json",
+                      "sha256":  "7892b5b719e849d11ea5a2f0535c5f219aac4122d2e07bd4bf963b4c5d6ffba4",
+                      "bytes":  2638
+                  },
+                  {
+                      "path":  "reports/T41_R13_R14_execution_report.md",
+                      "sha256":  "1ba6c77c879ef0d8c7ec36c25c4c3bc851d26e12248f83e7862ac906bcd9916b",
+                      "bytes":  3239
+                  },
+                  {
+                      "path":  "scripts/T41_white_terminal_final_r13.py",
+                      "sha256":  "c97b62fa7293704a7f29301658b5ab54f207c0fb8f649a29731f8ec3f6ac2395",
+                      "bytes":  16483
+                  },
+                  {
+                      "path":  "scripts/T41_white_terminal_final_r14.py",
+                      "sha256":  "521299a1f658a9cac72d5e0d75b6d7dbee66bf7e4e3da5f473e4f0cca3f010a6",
+                      "bytes":  19320
+                  }
+              ]
+}
