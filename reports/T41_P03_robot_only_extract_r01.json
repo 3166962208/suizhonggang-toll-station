@@ -1,0 +1,50 @@
+{
+  "status": "P03_STRUCTURAL_VALIDATION_PASSED",
+  "output": "D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend",
+  "output_bytes": 5367723,
+  "output_sha256": "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076",
+  "extraction_job": "a66446dea0bf",
+  "reopen_validation_job": "eace8e9f3b04",
+  "source_r18_sha256_before_after": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+  "source_r18_unchanged": true,
+  "robot_parts": 149,
+  "root_objects": 1,
+  "total_objects": 150,
+  "object_types": {
+    "MESH": 142,
+    "FONT": 6,
+    "CURVE": 1
+  },
+  "collection": "T41_WHITE_TERMINAL_ASSET",
+  "root": "T41_WHITE_01_ROOT",
+  "materials": 36,
+  "images": 14,
+  "all_images_packed": true,
+  "fonts": [
+    "SimHei Regular"
+  ],
+  "all_fonts_packed": true,
+  "camera_objects": 0,
+  "light_objects": 0,
+  "external_libraries": 0,
+  "hidden_parts": 0,
+  "orphan_ids_purged": 1146,
+  "body_bounds_m": {
+    "x": 0.906,
+    "y": 0.9919996,
+    "z": 2.335
+  },
+  "full_asset_bounds_m": {
+    "x": 1.0091234,
+    "y": 1.2668328,
+    "z": 2.341544
+  },
+  "origin_normalization_translation": {
+    "x": 5.0559998,
+    "y": 7.13199997,
+    "z": -0.33000001
+  },
+  "all_robot_parts_parented_to_root": true,
+  "global_world_empty_excluded": true,
+  "station_objects_excluded": true
+}
