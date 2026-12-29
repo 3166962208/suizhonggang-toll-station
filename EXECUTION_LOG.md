@@ -629,3 +629,13 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 视觉检查：机器人放大，但车顶占据前景，司机窗交互关系及相邻收费亭仍不清楚。镜头不接受。
 - R21模型未修改；报告 reports/T41_R21_phase8_lane05_closeup_camera_v3.md/json。
 - 下一任务 R21 Phase 9：驾驶员侧斜视相机预览。
+
+
+## 2026-12-29 T41 R21 Phase 9：驾驶员侧斜视镜头预览
+
+- 脚本 scripts/T41_R21_phase9_driver_side_oblique_v4.py，commit f512d50021e9a041e5e54bc567af531e2acac854。
+- Job 9377d6d38209，退出码0，39.27秒；Cycles GPU 1280×720/8 samples。
+- PNG D:/software/blender/projects/renders/T41_R21/07_lane05_driver_side_oblique_v4.png，1,164,766 bytes，SHA-256 94f73aba6972aae2ce84b52061e39f5b1e15b31bf50325815d7de9abdbacaeb9。
+- 机器人正面清楚，但车顶占主体、驾驶员侧车窗未显示；外部机位不适合交互验收。
+- R21模型未修改；报告 reports/T41_R21_phase9_driver_side_oblique_v4.md/json。
+- 下一任务 R21 Phase 10：驾驶员眼点POV透窗诊断，临时隐藏车身外壳、保留玻璃/窗框。
