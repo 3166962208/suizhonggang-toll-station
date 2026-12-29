@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_R21_phase7_lane05_material_update",
-  "last_completed_batch": "T41_R21_phase7_lane05_material_update",
-  "status": "R21_PHASE7_MATERIALS_UPDATED_OVERVIEW_CAMERA_NOT_ACCEPTED",
+  "current_batch": "T41_R21_phase8_lane05_closeup_camera_v3",
+  "last_completed_batch": "T41_R21_phase8_lane05_closeup_camera_v3",
+  "status": "R21_PHASE8_CAMERA_V3_NOT_ACCEPTED",
   "current_model": "D:/software/blender/projects/models/T41_lane05_prototype_r21.blend",
   "model_size_bytes": 6997616,
   "model_sha256": "de80baff26deff525e99bb023301e19da903172c2218ed6f1b9e232e37fd8f84",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "T41 R21 Phase 8: load the saved R21 prototype and create a lower three-quarter close-up preview camera that frames the robot front, vehicle_01 driver-side window and both island_04/island_05 booths at useful size. Camera-only, one short Cycles preview; do not alter geometry/materials or overwrite the R21 model.",
+  "next_action": "T41 R21 Phase 9: test a driver-side oblique camera near the vehicle_01 driver-window plane and above the roof, framing the robot operation face and driver-side window together. Camera-only short Cycles preview; no geometry/material changes and no model save.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -1935,7 +1935,7 @@
     ],
     "approval_status": "NOT_YET_PRESENTED",
     "full_site_replication_authorized": false,
-    "current_phase": "R21 Phase 8 lower three-quarter close-up camera",
+    "current_phase": "R21 Phase 9 driver-side oblique camera",
     "deferred_work": "R20 Phase 2 toll-island audit deferred until the single-lane prototype reaches user review.",
     "target_lane_id": "lane_05",
     "vehicle": "vehicle_01",
@@ -2059,5 +2059,26 @@
     "render_sha256": "008c9b615101c55f2ea22edf1dc64e636810a011a90b2fd80b06520ba71e0723",
     "visual_review": "Material changes applied to target vehicle and adjacent booths; overview camera too high/distant to judge detail. Not final.",
     "source_model_modified": false
+  },
+  "r21_phase8": {
+    "complete": true,
+    "job_id": "ee402b73ad18",
+    "exit_code": 0,
+    "render": "D:/software/blender/projects/renders/T41_R21/06_lane05_camera_closeup_v3.png",
+    "render_bytes": 1134489,
+    "render_sha256": "bdcf7a165d2a0652b4daf42b868a3b97f0f395e45e458b7dedb728e65599b2e1",
+    "camera_location_m": [
+      -1.5,
+      -11.5,
+      7
+    ],
+    "camera_target_m": [
+      -4.1,
+      -7.2,
+      1.7
+    ],
+    "lens_mm": 40,
+    "visual_review": "Robot larger but vehicle roof still dominates; driver window interaction and booths unclear. Not accepted.",
+    "prototype_model_modified": false
   }
 }
