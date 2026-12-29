@@ -663,3 +663,13 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 渲染中的屏幕玻璃/UI偏亮、对比度偏低，留待P11材质/屏幕外观校准。R02哈希未变；未保存Blend、未改几何或材质。
 - 报告：`reports/T41_P06A_front_display_review_20261229.md/json`；机器报告SHA-256 `dce13e69fe30aa5107aa645b0cafc4f0173e1265607a6ac9be7f588cb89765ff`。
 - **下一任务唯一为P06-B：正面卡/ETC/二维码交互组件审查**，按照片10核对上下卡片区、ETC壳体/显示玻璃/传感器、二维码框/窗口、凹位、引导条和标签。
+
+
+## 2026-12-29 T41 P06-B 正面卡/ETC/二维码组件审查
+
+- R02近景输出：`renders/T41_robot_only_p06/card_etc_qr_closeup_r02.png`，1,478,957 bytes，SHA-256 `88a34e833c4d62cff82782c457ffe964e25cc68a346ed54d8d0c8c753eab998a`。Job `6079f062af6e`退出码0；1024×1280、32 samples，66.217秒。
+- 脚本 `scripts/T41_P06B_card_etc_qr_audit_r02.py`，commit `adbaea6e75ef467b7acab6f76ea6744ebcd2c66e`，本地SHA-256 `6af55e8495e9aa272c6ad5d16fa98e7e271c216bed1f6a57fe96b9de17ddc552`。
+- 上下两组共32个对象已清点：卡片面板/凹位/暗腔/黄色导向件、ETC读写器壳体/显示玻璃/传感器、二维码区域/外框/图案、说明条均存在。与照片10的左卡/中ETC/右QR布局基本吻合，无明确几何修改依据。
+- R02哈希未变；未保存Blend、未改几何或材质。小字/二维码清晰度和材料外观留后续处理。
+- 报告：`reports/T41_P06B_card_etc_qr_review_20261229.md/json`；机器报告SHA-256 `58257268999e27980406600239f9568c6f2f41ab066a7ea547310302c0b0fc7b`。
+- **下一任务唯一为P06-C：正面摄像头、品牌标识、扬声器和通风孔审查。**
