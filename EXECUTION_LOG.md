@@ -650,3 +650,14 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 玻璃偏蓝雾、左侧窗框遮挡较多；仅诊断预览，不是最终成片。
 - R21模型未修改；报告 reports/T41_R21_phase10_driver_eye_window_test.md/json。
 - 下一任务 R21 Phase 11：另存R21b，优化驾驶员侧玻璃材质和视点。
+
+
+## 2026-12-29 T41 R21 Phase 11：R21b驾驶员侧玻璃优化
+
+- 脚本 scripts/T41_R21_phase11_r21b_clear_glass.py，commit e1fa308a26825be0e1af71a570d85f2f4df18d61。
+- Job e2a4b356f123，退出码0，100.89秒；从R21另存R21b，不覆盖R18/R21。
+- R21b模型 D:/software/blender/projects/models/T41_lane05_prototype_r21b.blend，7,026,943 bytes，SHA-256 e5c26232adaca15fff22d673bd76ff46c2e1c6d3023de7dca00955c77d134d82；完整10车道保留。
+- 仅修改vehicle_01目标车窗材质，transmission0.98、roughness0.022、浅蓝灰色；驾驶员眼点视图更清晰。
+- PNG D:/software/blender/projects/renders/T41_R21/09_lane05_driver_eye_clear_glass.png，1,317,693 bytes，SHA-256 788acc0bcf7c3b6feded86491ae2d065c20280505244d1589d8e5394a6418141。
+- 右侧窗框仍略侵入；交互细节图有效，但完整车道总览待完成。报告 reports/T41_R21_phase11_r21b_glass_test.md/json。
+- 下一任务 R21 Phase 12：lane_05完整单车道总览最终Cycles渲染。
