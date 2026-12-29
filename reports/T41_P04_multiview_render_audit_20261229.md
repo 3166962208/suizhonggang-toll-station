@@ -1,7 +1,7 @@
 # T41 白色自助缴费机器人 P04 多视角预览与中断接管记录
 
 - 日期：2026-12-29
-- 状态：**六个视角的 Cycles GPU 预览已完成；照片差异矩阵尚未完成**
+- 状态：**六视角渲染与照片差异矩阵已完成；另补充底视角检查，R01 未修改**
 - 当前阶段：P04（全视角几何差异审计）
 - 当前模型：\`D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend\`
 - 模型大小：5,367,723 bytes
@@ -91,4 +91,12 @@
 
 ## 8. 下一步唯一任务
 
-继续 P04：逐张比对照片10–13与六视角渲染，建立正式差异矩阵；必要时补底部视图。矩阵完成并确认优先级后，再进入 P05/P06/P07/P08 等定点整改。**先审计、再修改；一次只改一个明确部件组。**
+**P04 已完成。** 唯一下一任务是 R02：从 R01 创建独立副本，只调整 `T41_R5_marking_red_reflector` 的 Z 向长度/垂直范围（照片比例估算目标长度 0.50–0.60 m，中心 Z 约 0.70 m），保留 R01，不改其他几何或材质。建模与标识侧近景渲染分开执行。
+
+
+## 9. 补充底视角检查
+
+- 脚本：`scripts/T41_P04_robot_only_bottom_render.py`；GitHub commit `f747092e6ffb1a8d7e4bf2b54ae0c5e9deb282f9`；本地 SHA-256 `a3d8e57105690acb8b5d0b4442dbd1d0d783853ff5ba18df62df0a1ff56845fa`。
+- Job `57a5ecc1a6f0`，exit_code=0；Cycles GPU/CUDA，768×1024，16 samples，14.93 秒。
+- `bottom_audit_r01.png`：740,285 bytes，SHA-256 `86d0866d1e5af2cad53df3085286777094340263ed060c158c10d0adf9fa53a8`；未加地面、未保存 Blend。
+- 只确认现有电缆环的底部形态；没有底面实拍证据，不推断或添加其他结构。R01 SHA-256 保持不变。
