@@ -1,0 +1,196 @@
+{
+  "project": "suizhonggang-toll-station",
+  "batch": "T41_ROBOT_ONLY_P06A_FRONT_DISPLAY_REVIEW_COMPLETE",
+  "date": "2026-12-29",
+  "status": "P06A_FRONT_DISPLAY_GEOMETRY_REVIEW_COMPLETE_P06B_PENDING",
+  "input_model": {
+    "path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
+    "bytes": 5367733,
+    "sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c"
+  },
+  "execution": {
+    "job_id": "029ce183896d",
+    "exit_code": 0,
+    "blender_version": "5.3.1",
+    "script": "scripts/T41_P06A_front_display_audit_r02.py",
+    "script_commit": "d2424f3bb34210873f4d8a0e0450d896970395fb",
+    "script_sha256": "fd2a32344305a3bf050bb430b24eb65a8b8348d2763c346e91b51c2ba77da461",
+    "engine": "CYCLES",
+    "device": "GPU",
+    "compute_device_type": "CUDA",
+    "cuda_devices": [
+      "NVIDIA GeForce 940MX (Display)"
+    ],
+    "resolution": [
+      1024,
+      1280
+    ],
+    "samples": 32,
+    "elapsed_seconds": 46.075,
+    "machine_report": {
+      "path": "D:/software/blender/projects/reports/T41_P06A_front_display_closeup_r02.json",
+      "bytes": 3954,
+      "sha256": "dce13e69fe30aa5107aa645b0cafc4f0173e1265607a6ac9be7f588cb89765ff"
+    }
+  },
+  "source_photo": {
+    "file": "10_white_terminal_front.jpg",
+    "sha256": "045796cdfc2ff6993dd4298dac3a0c2352a65f1cc09536623ed7b98586b4f6c0"
+  },
+  "render": {
+    "file": "renders/T41_robot_only_p06/front_display_closeup_r02.png",
+    "bytes": 1465047,
+    "sha256": "bb8cd8c91b575a1e3abe06b4df490d874197d3e0d0e6e24fd59ae0e62c5f3fb0",
+    "resolution": [
+      1024,
+      1280
+    ],
+    "samples": 32
+  },
+  "asset_parts": 149,
+  "screen_objects": [
+    {
+      "name": "T41_R7_upper_screen_surround",
+      "world_aabb_xyz_m": [
+        0.015,
+        0.56,
+        0.42
+      ],
+      "bbox_min": [
+        0.41,
+        -0.3938,
+        1.515
+      ],
+      "bbox_max": [
+        0.425,
+        0.1662,
+        1.935
+      ],
+      "vertices": 144,
+      "polygons": 144
+    },
+    {
+      "name": "T41_R7_upper_screen_bezel",
+      "world_aabb_xyz_m": [
+        0.019,
+        0.51,
+        0.38
+      ],
+      "bbox_min": [
+        0.417,
+        -0.3688,
+        1.535
+      ],
+      "bbox_max": [
+        0.436,
+        0.1412,
+        1.915
+      ],
+      "vertices": 144,
+      "polygons": 144
+    },
+    {
+      "name": "T41_R7_upper_screen_glass",
+      "world_aabb_xyz_m": [
+        0.012,
+        0.45,
+        0.32
+      ],
+      "bbox_min": [
+        0.414,
+        -0.3388,
+        1.565
+      ],
+      "bbox_max": [
+        0.426,
+        0.1112,
+        1.885
+      ],
+      "vertices": 72,
+      "polygons": 38
+    },
+    {
+      "name": "T41_R7_lower_screen_surround",
+      "world_aabb_xyz_m": [
+        0.015,
+        0.56,
+        0.42
+      ],
+      "bbox_min": [
+        0.41,
+        -0.3938,
+        0.695
+      ],
+      "bbox_max": [
+        0.425,
+        0.1662,
+        1.115
+      ],
+      "vertices": 144,
+      "polygons": 144
+    },
+    {
+      "name": "T41_R7_lower_screen_bezel",
+      "world_aabb_xyz_m": [
+        0.019,
+        0.51,
+        0.38
+      ],
+      "bbox_min": [
+        0.417,
+        -0.3688,
+        0.715
+      ],
+      "bbox_max": [
+        0.436,
+        0.1412,
+        1.095
+      ],
+      "vertices": 144,
+      "polygons": 144
+    },
+    {
+      "name": "T41_R7_lower_screen_glass",
+      "world_aabb_xyz_m": [
+        0.012,
+        0.45,
+        0.32
+      ],
+      "bbox_min": [
+        0.414,
+        -0.3388,
+        0.745
+      ],
+      "bbox_max": [
+        0.426,
+        0.1112,
+        1.065
+      ],
+      "vertices": 72,
+      "polygons": 38
+    }
+  ],
+  "derived_geometry": {
+    "upper_screen_center_z_m": 1.725,
+    "lower_screen_center_z_m": 0.905,
+    "vertical_center_spacing_m": 0.82,
+    "surround_to_bezel_margin_each_side_m": 0.025,
+    "bezel_to_glass_margin_each_side_m": 0.03,
+    "gap_between_upper_lower_surrounds_m": 0.4
+  },
+  "visual_review": {
+    "geometry": "Photo 10 and the R02 close-up show the upper/lower screen assemblies in the expected stacked arrangement. Each has a separate surround, bezel and glass layer; both assemblies have matching dimensions and are vertically aligned. No clear photo-proven geometry correction is identified in this group.",
+    "material_and_content": "The rendered glass/UI appears lighter and lower-contrast than the source photo. This is a display-content, material, lighting and reflectance issue, not a proven geometric defect; defer to later PBR/screen-appearance calibration.",
+    "geometry_change_required": false,
+    "user_acceptance": false,
+    "physical_1_to_1_verified": false
+  },
+  "model_integrity": {
+    "sha256_before": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+    "sha256_after": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+    "blend_saved": false,
+    "geometry_modified": false,
+    "materials_modified": false
+  },
+  "next_action": "Start P06-B front card/ETC/QR reader assembly review: compare upper/lower workstation card areas, ETC reader housings, display glass, sensor lenses, QR frames/windows, instruction strips/labels and card recesses against photo 10. Only make photo-proven geometry changes, one component group at a time. Keep PBR material and screen-contrast work deferred to P11."
+}
