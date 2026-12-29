@@ -508,3 +508,14 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 顶视图显示中部宽收费广场与两侧较窄接线道路相连；但材质灰度接近，标线对比度不足，无法可靠完成视觉核验。
 - 报告：reports/T41_R20_phase1B_lane_road_preview.md/json。
 - 源模型未修改。下一任务 R20 Phase 1C：使用临时对象颜色生成高对比度顶视诊断图，不修改材质、不保存 Blend。
+
+
+## 2026-12-29 T41 R20 Phase 1C：高对比度车道/道路顶视核验
+
+- 脚本：scripts/T41_R20_phase1C_lane_road_colorcheck.py，commit 725886c50184d7a66b4e87d6bb7e64199a98cc19。
+- Job：41bce1c65e3c，退出码0；Blender Workbench 1600×900，约5秒，72个道路/车道对象。
+- 输出：D:/software/blender/projects/renders/T41_r20_audit/02_lane_road_colorcheck.png，984,016 bytes，SHA-256 0024c7829edb0ddabf067f498fb261a46e5a2a663748bbe6af2a0e7d0bb881b0。
+- 视觉检查：10条车道可辨认，上侧5条绿色箭头、下侧5条红橙色 speed chevron；9条内部虚线和一条纵向黄色中心线；中部收费广场道路向两侧接线道路渐变收口。五条 chevron 车道还有限速/柔性柱/反光件对象。
+- 中部可见矩形板块/铺装网格。尚不能确定两块道路面实际多边形是否共面重叠；需只读检查 polygon footprint。
+- 临时对象颜色仅用于诊断图，未修改材质或保存模型。报告 reports/T41_R20_phase1C_lane_road_colorcheck.md/json。
+- 下一任务 R20 Phase 1D：只读核对两块 road surface、伸缩缝及25块 slab 的真实多边形轮廓和世界坐标，不修改、不渲染、不导出。
