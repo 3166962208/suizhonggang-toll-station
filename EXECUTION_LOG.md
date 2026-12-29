@@ -877,3 +877,16 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - GitHub已有只读脚本 `scripts/T41_P06C_vent_geometry_inspect.py`，截至中断尚未复制到 `D:/software/blender/projects/scripts/`，也未运行。
 - R02哈希渲染前后均为 `7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c`；未保存Blend、未改几何/材质。
 - **准确停点：P06-C渲染完成，拓扑检查脚本待复制和执行；P06-C尚未完成验收。** 详细检查点见 `reports/T41_P06C_interruption_checkpoint_20261229.md/json`。
+
+
+## 2026-12-29 — P06-C 照片10格栅拓扑审查 / R03 修正
+
+- 从GitHub取回并复制 `scripts/T41_P06C_vent_geometry_inspect.py` 至本地，SHA-256 `2cbe6ca28e46023c7a6564308cdcaf59f997268ea07c6a7da73c286b9eb6e062`。对未修改的R02执行，Job `fd42ca66367d`，Blender 5.3.1，exit_code=0。
+- R02拓扑：上下chevron各36个连通组件，按两斜臂组成一个箭头解释为3行×6列、18个完整箭头；上下圆孔网格各56个组件，7×8排列；front fascia为1个连通组件。
+- 照片10可见上下两组箭头格栅，每组3行×7箭头。R02每组少一列；照片10对应白色面板未显示两组独立圆孔阵列，而R02既有渲染出现了额外圆孔组。
+- 对照图使用原照片和既有R02条带渲染，不产生新渲染：`reports/T41_P06C_photo10_vs_R02_front_strip.jpg`，8,179 bytes，SHA-256 `f3ae9cf15ec6dec822f5df0097b4f32c742d0ed30e52c67e180ab0506d22d166`。
+- 修正脚本 `scripts/T41_P06C_photo10_grille_fix_r03.py`，commit `8c236dd3fae68db4791b82695fe5f8e016239488`，本地SHA-256 `3792a8fa2391e4d970edd0b119ce2bdc3c9e0edc75188067f5679d3b948f2861`；Job `e8a76fc74a9b`，exit_code=0。R02另存R03；上下chevron分别改为42个斜臂组件/21个完整箭头，3×7排列；删除上下两个无照片依据的7×8圆孔网格对象。未改其他几何或材质。
+- R03 SHA-256 `d8775cba9fe88f555989960bb7a725064332d8ff64b16ce9c7e121c4fe2e1c84`，5,363,592 bytes；资产对象数149→147。R02 SHA-256仍为 `7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c`。
+- 独立验证脚本 `scripts/T41_P06C_verify_r03.py`，commit `5466cc8b674a36e39d95a57657f86fd0c0445830`，Job `813b7b6e0d53`，exit_code=0，PASS；在新Blender进程重新打开R03并核验拓扑、对象删除及R02基线SHA。
+- 未重复近景渲染；用户验收与物理1:1实测未完成。机器报告和说明见 `reports/T41_P06C_photo10_grille_review_20261229.json/md`。
+- **下一任务：P07机器人侧面与侧标识审查**。当前模型R03，R02为不可变基线；不扩大至收费站其他设施。
