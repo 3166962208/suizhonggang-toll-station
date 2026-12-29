@@ -542,3 +542,15 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 用户反馈问题时，只修正样板车道；通过后再制定全站推广和验证批次。
 - R20 Phase 2 收费岛审计暂缓，当前优先任务切换为 T41 R21 Phase 1：只读审计目标单车道现状及展示相机/渲染配置。
 - 本记录仅固化用户确认的工作顺序，没有修改 Blend，也没有执行 Blender 渲染。
+
+
+## 2026-12-29 T41 R21 Phase 1：单车道样板现状只读审计
+
+- 脚本 scripts/T41_R21_phase1_single_lane_audit.py，commit cad62ad085519ce8667003e7fa1235702665ea40。
+- 输入 R18：6,997,616 bytes，SHA-256 e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d；Blender 5.3.1；预检 Job 836030c281ab 退出码0。
+- 审计 Job cbe02262bb91，退出码0；只读检查1,592 objects / 928 meshes / 7 cameras，机器人集合149 objects。
+- 样板车道确认为 lane_05（island_04 与 island_05 之间），车辆 vehicle_01；机器人位于 island_04，面板朝 +X，朝向 lane_05。坐标与“机器人在车道左侧、正面朝车道”要求一致；交互距离仍待视觉检查。
+- 活动相机 T41_R11_CAMERA_TARGET_LANE，位置(3.5,-13,5)m，50mm；Cycles 1920×1080 / 128 samples / GPU / denoise。
+- 本地完整审计 JSON：D:/software/blender/projects/reports/T41_R21_phase1_single_lane_audit.json，405,026 bytes，SHA-256 ddb88f3a4d1428620645e240095d7fc25ae6a2db7a55eef7c378896289c41a3c。
+- GitHub摘要报告 reports/T41_R21_phase1_single_lane_audit.md/json。
+- 源模型未修改。下一任务 R21 Phase 2：使用现有目标车道相机进行短时非破坏性 Cycles 预览；检查构图后再确定调整项。
