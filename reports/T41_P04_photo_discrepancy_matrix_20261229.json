@@ -215,7 +215,7 @@
   "geometry_acceptance": false,
   "physical_1_to_1_verified": false,
   "user_acceptance": false,
-  "next_action": "P04 complete. Next task: create R02 as an independent copy of R01 and adjust only T41_R5_marking_red_reflector length/vertical range; preserve R01.",
+  "next_action": "Latest project checkpoint: R02 has already been built from R01. Do not rebuild it. Independently reopen D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend and verify SHA-256 7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c, 149 asset parts, reflector dimensions 0.036×0.008×0.55m centered at Z≈0.70m, all non-target objects unchanged versus R01, and R01 hash unchanged. Do not render in that verification job.",
   "bottom_view_completed": true,
   "bottom_view": {
     "status": "RENDERED",
@@ -250,5 +250,11 @@
     "local_report_sha256": "733034a5fcd7ac555749ae472247301b27c57b88fa49ad17abbfbc0ee975d87b",
     "inspection_result": "The underside render confirms the existing external cable loop is present and its general route is visible. There is no underside reference photograph, so it does not establish 1:1 underside geometry or justify adding feet, wheels, anchors, or other unseen hardware.",
     "model_modified": false
-  }
+  },
+  "r02_status": "built_verification_pending",
+  "r02_path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
+  "r02_sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+  "r02_bytes": 5367733,
+  "r02_file_metadata_verified": true,
+  "r02_blender_reopen_verified": false
 }
