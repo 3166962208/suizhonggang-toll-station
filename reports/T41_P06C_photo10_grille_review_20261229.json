@@ -1,0 +1,176 @@
+{
+  "status": "P06C_PHOTO10_FRONT_GRILLE_GEOMETRY_CORRECTED_R03",
+  "date": "2026-12-29",
+  "source_model": "D:\\software\\blender\\projects\\models\\T41_white_terminal_standalone_r02_reflector_fix.blend",
+  "source_model_sha256_before": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+  "source_model_sha256_after": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+  "source_model_bytes": 5367733,
+  "output_model": "D:\\software\\blender\\projects\\models\\T41_white_terminal_standalone_r03_p06c_photo10_grille_fix.blend",
+  "output_model_sha256": "d8775cba9fe88f555989960bb7a725064332d8ff64b16ce9c7e121c4fe2e1c84",
+  "output_model_bytes": 5363592,
+  "source_photo": "D:\\software\\blender\\projects\\_T40_source\\T40\\source\\user_photos\\02_白色自助缴费终端\\10_white_terminal_front.jpg",
+  "source_photo_sha256": "045796cdfc2ff6993dd4298dac3a0c2352a65f1cc09536623ed7b98586b4f6c0",
+  "photo_evidence": {
+    "visible_groups": 2,
+    "arrow_rows_per_group": 3,
+    "arrow_glyphs_per_row": 7,
+    "arrow_glyphs_per_group": 21,
+    "description": "Photo 10 shows two separate chevron-slot arrays on the white front strip; each array has three rows of seven right-pointing arrow glyphs. The R02 render additionally showed two circular-dot arrays that are not present in the visible photo area."
+  },
+  "chevron_geometry": {
+    "T41_R3_front_chevrons_upper": {
+      "before": {
+        "components": 36,
+        "arrow_glyphs": 18,
+        "columns": 6,
+        "rows": 3,
+        "vertices": 288,
+        "polygons": 216
+      },
+      "after": {
+        "components": 42,
+        "arrow_glyphs": 21,
+        "columns": 7,
+        "rows": 3,
+        "vertices": 336,
+        "polygons": 252,
+        "dimensions_world_m": [
+          0.004,
+          0.119608,
+          0.067669
+        ]
+      },
+      "target_column_centers_world_y": [
+        0.28358,
+        0.30112,
+        0.31866,
+        0.3362,
+        0.35374,
+        0.37128,
+        0.38882
+      ],
+      "row_centers_world_z": [
+        1.474227,
+        1.5,
+        1.525773
+      ],
+      "preserved_overall_width": true
+    },
+    "T41_R3_front_chevrons_lower": {
+      "before": {
+        "components": 36,
+        "arrow_glyphs": 18,
+        "columns": 6,
+        "rows": 3,
+        "vertices": 288,
+        "polygons": 216
+      },
+      "after": {
+        "components": 42,
+        "arrow_glyphs": 21,
+        "columns": 7,
+        "rows": 3,
+        "vertices": 336,
+        "polygons": 252,
+        "dimensions_world_m": [
+          0.004,
+          0.119608,
+          0.067669
+        ]
+      },
+      "target_column_centers_world_y": [
+        0.28358,
+        0.30112,
+        0.31866,
+        0.3362,
+        0.35374,
+        0.37128,
+        0.38882
+      ],
+      "row_centers_world_z": [
+        1.124227,
+        1.15,
+        1.175773
+      ],
+      "preserved_overall_width": true
+    }
+  },
+  "removed_unsupported_dot_grilles": [
+    {
+      "name": "T41_R16_front_speaker_grille_upper",
+      "vertices": 672,
+      "edges": 672,
+      "polygons": 56,
+      "connected_components": 56,
+      "dimensions_world_m": [
+        0,
+        0.0931,
+        0.0806
+      ]
+    },
+    {
+      "name": "T41_R16_front_speaker_grille_lower",
+      "vertices": 672,
+      "edges": 672,
+      "polygons": 56,
+      "connected_components": 56,
+      "dimensions_world_m": [
+        0,
+        0.0931,
+        0.0806
+      ]
+    }
+  ],
+  "asset_parts_before": 149,
+  "asset_parts_after": 147,
+  "render_performed": false,
+  "r02_overwritten": false,
+  "materials_modified": false,
+  "user_acceptance": false,
+  "physical_1_to_1_verified": false,
+  "notes": [
+    "Each arrow glyph in R02 is represented by two disconnected slanted arm components; therefore 36 connected components mean 18 arrow glyphs, not 36 arrows.",
+    "The R02 chevron arrays were 3 rows by 6 arrow glyphs. Each was rebuilt as 3 rows by 7 arrow glyphs (42 arm components) while preserving the original overall width and row centres.",
+    "The two separate 7x8 circular-dot speaker grille meshes were visible in the R02 render but have no corresponding circular-hole arrays in photo 10; those unsupported meshes were removed from R03.",
+    "No new render was produced. R02 remains the immutable baseline; R03 is the corrected working revision."
+  ],
+  "topology_audit": {
+    "script": "scripts/T41_P06C_vent_geometry_inspect.py",
+    "script_sha256": "2cbe6ca28e46023c7a6564308cdcaf59f997268ea07c6a7da73c286b9eb6e062",
+    "job_id": "fd42ca66367d",
+    "exit_code": 0,
+    "console_log": "D:/software/blender/projects/reports/T41_P06C_topology_console_20261229.txt",
+    "console_log_bytes": 28570,
+    "console_log_sha256": "8d9a65b35e258301eaa5cce42fb6590e3d9a5e83ea88861be3e5998a9e14de40",
+    "chevron_components_before": 36,
+    "chevron_arrangement_before": "3 rows x 6 glyphs x 2 arms",
+    "speaker_dot_components_before": 56,
+    "speaker_dot_arrangement_before": "7 rows x 8 columns",
+    "fascia_components": 1,
+    "model_sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c"
+  },
+  "geometry_fix_execution": {
+    "script": "scripts/T41_P06C_photo10_grille_fix_r03.py",
+    "script_sha256": "3792a8fa2391e4d970edd0b119ce2bdc3c9e0edc75188067f5679d3b948f2861",
+    "job_id": "e8a76fc74a9b",
+    "exit_code": 0,
+    "output_model_sha256": "d8775cba9fe88f555989960bb7a725064332d8ff64b16ce9c7e121c4fe2e1c84",
+    "render_performed": false
+  },
+  "independent_verification": {
+    "script": "scripts/T41_P06C_verify_r03.py",
+    "script_sha256": "76a2815866ecfa35ff84ec937bcb7838d382be578aa159c4c03eb4fce95758d2",
+    "job_id": "813b7b6e0d53",
+    "exit_code": 0,
+    "status": "PASS",
+    "verified_model_sha256": "d8775cba9fe88f555989960bb7a725064332d8ff64b16ce9c7e121c4fe2e1c84",
+    "verified_baseline_sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c"
+  },
+  "visual_comparison": {
+    "comparison_file": "D:/software/blender/projects/reports/T41_P06C_photo10_vs_R02_front_strip.jpg",
+    "bytes": 8179,
+    "sha256": "f3ae9cf15ec6dec822f5df0097b4f32c742d0ed30e52c67e180ab0506d22d166",
+    "source": "photo 10 versus existing R02 front strip render",
+    "new_render_created": false
+  }
+}
