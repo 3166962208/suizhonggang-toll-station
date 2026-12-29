@@ -2339,8 +2339,8 @@
     "robot_collection_objects": 149,
     "existing_robot_glb": "D:/software/blender/projects/exports/T41_white_terminal_robot_r18.glb",
     "existing_robot_glb_sha256": "e5aaf8bbe8e31998e4b3ba14b3938af7b4aea44b3013ca203bed2d32e07c3e25",
-    "status": "r02_built_verification_pending",
-    "next_task": "Independently reopen T41_white_terminal_standalone_r02_reflector_fix.blend; verify SHA-256, 149 asset parts, target reflector dimensions 0.036×0.008×0.55m centered at Z=0.70m, all non-target objects unchanged against the R01 inventory, and R01 hash unchanged. Do not render in this verification job.",
+    "status": "r02_geometry_verified_render_pending",
+    "next_task": "Render one marking-side close-up from T41_white_terminal_standalone_r02_reflector_fix.blend using Cycles/CUDA in a separate Job. Verify reflector length, top/bottom endpoints and alignment with the vertical text/arrow against photo 13. Do not modify the Blend during rendering; do not start material calibration yet.",
     "excluded_scope": [
       "lane",
       "vehicle",
@@ -2471,7 +2471,7 @@
       "discrepancy_matrix_json": "reports/T41_P04_photo_discrepancy_matrix_20261229.json",
       "visual_acceptance": false,
       "physical_1_to_1_verified": false,
-      "next_task": "Independently reopen T41_white_terminal_standalone_r02_reflector_fix.blend; verify SHA-256, 149 asset parts, target reflector dimensions 0.036×0.008×0.55m centered at Z=0.70m, all non-target objects unchanged against the R01 inventory, and R01 hash unchanged. Do not render in this verification job."
+      "next_task": "Render one marking-side close-up from T41_white_terminal_standalone_r02_reflector_fix.blend using Cycles/CUDA in a separate Job. Verify reflector length, top/bottom endpoints and alignment with the vertical text/arrow against photo 13. Do not modify the Blend during rendering; do not start material calibration yet."
     }
   },
   "r21_phase16_scope_status": "SUPERSEDED_NOT_TO_BE_EXECUTED_DRIVER_EYE_LANE_DIAGNOSTIC",
@@ -2696,7 +2696,8 @@
       "saved_blend": false,
       "floor_added": false,
       "report": "reports/T41_P04_bottom_audit_r01.json"
-    }
+    },
+    "next_action": "Render one marking-side close-up from T41_white_terminal_standalone_r02_reflector_fix.blend using Cycles/CUDA in a separate Job. Verify reflector length, top/bottom endpoints and alignment with the vertical text/arrow against photo 13. Do not modify the Blend during rendering; do not start material calibration yet."
   },
   "r02_existing_candidate": {
     "path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02.blend",
@@ -2751,7 +2752,8 @@
       "exists": true,
       "bytes": 5367733,
       "sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
-      "full_blender_reopen_verification": "pending"
+      "full_blender_reopen_verification": "passed",
+      "verification_job_id": "1f2de93ea9a5"
     },
     "verification": {
       "script": "scripts/T41_R02_reflector_fix_verify.py",
