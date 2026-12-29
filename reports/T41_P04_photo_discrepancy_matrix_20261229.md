@@ -80,6 +80,6 @@
 
 ## 7. 当前交接状态（2026-12-29）
 
-P04 已完成。随后项目状态已记录 R02 从 R01 独立生成，路径为 `D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend`，5,367,733 bytes，SHA-256 `7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c`。Workstation 元数据检查确认文件存在且大小/哈希匹配，但尚未独立重开 Blender 验证。
+P04 已完成。R02 已从 R01 独立生成并通过 Blender 独立重开验证：149个设备部件完整；`T41_R5_marking_red_reflector` 尺寸0.036×0.008×0.550m、中心Z=0.700m；非目标对象与R01一致，R01哈希不变。
 
-**当前唯一下一任务：独立重开现有 R02 并验证对象数量、目标反光条尺寸/中心位置、非目标对象相对 R01 未变化及 R01 哈希不变。不得重建 R02，也不要在该验证 Job 中渲染。**
+**当前唯一下一任务：** 从已验证R02执行一次标识侧近景Cycles/CUDA渲染，核对反光条上下端点及其与竖排文字/箭头相对关系。渲染单独执行，不修改Blend，不开始PBR材质校准。
