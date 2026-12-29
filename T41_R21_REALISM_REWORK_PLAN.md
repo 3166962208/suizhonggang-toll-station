@@ -181,6 +181,15 @@ R5–R19 已按照片完成多轮机器人几何修正，涉及：
 
 ## 11. 当前断点校正（2026-12-29）
 
-P04 差异矩阵与补充底视角检查均已完成。GitHub 最新 `shared/state.json` 显示 R02 已由 R01 独立生成，文件为 `D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend`，5,367,733 bytes，SHA-256 `7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c`。Workstation 元数据检查 Job `de2ac711223f` 已确认文件存在且哈希/大小匹配；**这不是 Blender 独立重开验证**。
+P04 照片—模型差异矩阵已完成。没有生成底视图：四张用户照片没有设备底面证据，照片13已能核对可见电缆环，因此底视图不增加有效证据，不添加未经照片证明的脚轮或支脚。
 
-当前唯一下一任务：独立重开 R02，核对149个设备部件、目标反光条尺寸0.036×0.008×0.55m且中心Z约0.70m、非目标对象与R01一致、R01哈希不变。该验证单独执行，不渲染，不重建R02。
+本地原有 `T41_white_terminal_standalone_r02.blend` 未覆盖、未复用。只读审计发现其只有147个设备部件，且反光条仍为0.273m；已保留该文件作为历史候选。
+
+本轮从R01另存新文件 `D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend`，5,367,733 bytes，SHA-256 `7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c`。只调整 `T41_R5_marking_red_reflector` 的Z向长度：0.273m→0.550m，中心Z=0.700m；宽度、厚度、横向位置和材质不变。
+
+独立重开验证 Job `1f2de93ea9a5` 退出码0：R02哈希匹配，149个设备部件完整；除目标反光条Z向几何外，所有非目标对象与R01清点数据一致；R01 SHA-256不变。详细记录见 `reports/T41_R02_reflector_fix_report_20261229.md` 和同名JSON。
+
+**当前唯一下一任务：** 从已验证R02渲染一张标识侧近景，核对反光条长度、上下端点及其与竖排文字/箭头的相对关系。渲染单独执行，不修改Blend；暂不开始PBR材质校准。
+
+机器人用户验收和物理1:1实测验收均未通过。
+
