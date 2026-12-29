@@ -5,12 +5,12 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_ROBOT_ONLY_P00_P02_COMPLETE",
+  "current_batch": "T41_ROBOT_ONLY_P03_EXTRACTED",
   "last_completed_batch": "T41_R21_phase15_r21c_local_refinement",
-  "status": "ROBOT_ONLY_P03_READY",
-  "current_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
-  "model_size_bytes": 6997616,
-  "model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+  "status": "ROBOT_ONLY_P04_GEOMETRY_AUDIT_READY",
+  "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend",
+  "model_size_bytes": 5367723,
+  "model_sha256": "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076",
   "model_binary_location": "local_only",
   "baseline": {
     "objects": 784,
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "P03: Extract only T41_WHITE_TERMINAL from the verified R18 source into D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend. Create a dedicated T41_WHITE_01_ROOT, reparent all 149 robot objects while preserving matrix_world, normalize the robot origin to the footprint center and bottom, retain all used materials/images/fonts, exclude the global world empty and all station objects/render rig. Then reopen the new Blend in a separate Blender process and verify counts, bounds, dependencies, source hash unchanged.",
+  "next_action": "P04: create non-destructive multi-view geometry audit renders from the standalone robot Blend (front, rear, service side, marking side, three-quarter and top). Explicitly select CUDA and run a short preview test first. Compare the rendered geometry against the four white robot source photos; record exact missing/misaligned details before modifying geometry.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -2229,25 +2229,25 @@
   },
   "planning_checkpoint": {
     "plan_file": "T41_R21_REALISM_REWORK_PLAN.md",
-    "plan_version": "1.2",
+    "plan_version": "1.3",
     "status": "execution_in_progress",
     "blender_started": true,
     "workstation_mcp_called": true,
-    "local_model_modified": false,
+    "local_model_modified": true,
+    "source_r18_modified": false,
     "local_render_created": false,
     "completed_tasks": [
       "P00 read-only preflight",
       "P01 source photo inventory",
-      "P02 robot collection dependency audit"
+      "P02 robot collection dependency audit",
+      "P03 standalone robot Blend extraction and reopen validation"
     ],
-    "next_execution_task": "P03 create standalone robot-only Blend from R18",
+    "next_execution_task": "P04 multi-view geometry audit",
     "preflight_required_checks": [
-      "P03: exclude global world Empty and all unrelated station objects",
-      "P03: preserve matrix_world while reparenting 149 robot objects to dedicated root",
-      "P03: retain 36 materials, 14 packed images and packed SimHei font",
-      "P03: normalize local origin to footprint center and bottom",
-      "P03: reopen output in a separate Blender process and verify counts/bounds/dependencies",
-      "P03: confirm R18 source SHA-256 unchanged"
+      "P04: test explicit CUDA selection with a short render",
+      "P04: render front, rear, service side, marking side, three-quarter and top views",
+      "P04: compare geometry against four original white robot photos",
+      "P04: document gaps before geometry edits"
     ]
   },
   "model_size_discrepancy": {
@@ -2266,7 +2266,7 @@
     "robot_collection_objects": 149,
     "existing_robot_glb": "D:/software/blender/projects/exports/T41_white_terminal_robot_r18.glb",
     "existing_robot_glb_sha256": "e5aaf8bbe8e31998e4b3ba14b3938af7b4aea44b3013ca203bed2d32e07c3e25",
-    "status": "p00_p02_complete",
+    "status": "p03_complete_p04_ready",
     "next_task": "P03 create standalone robot-only Blend",
     "excluded_scope": [
       "lane",
@@ -2290,7 +2290,10 @@
       "white_robot": 4,
       "mentioned_by_user": 21,
       "unlocated_photo": 1
-    }
+    },
+    "standalone_blend": "D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend",
+    "standalone_blend_sha256": "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076",
+    "standalone_blend_bytes": 5367723
   },
   "r21_phase16_scope_status": "SUPERSEDED_NOT_TO_BE_EXECUTED_DRIVER_EYE_LANE_DIAGNOSTIC",
   "robot_only_preflight": {
@@ -2359,5 +2362,49 @@
       "default_compute_device_type": "NONE",
       "next_step": "explicit CUDA selection and short render test"
     }
+  },
+  "robot_only_extraction": {
+    "status": "completed_and_reopen_validated",
+    "script": "scripts/T41_P03_robot_only_extract_r01.py",
+    "script_commit": "b64b8029adc97418e2c4e0491c66063186d0fce6",
+    "local_script_sha256": "df94c1bddace93ab4e4e9cf9b99bd69766bfb8b0ab58c1f106ec65c723221f3a",
+    "extraction_job": "a66446dea0bf",
+    "reopen_validation_job": "eace8e9f3b04",
+    "output_blend": "D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend",
+    "output_bytes": 5367723,
+    "output_sha256": "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076",
+    "robot_parts": 149,
+    "root_objects": 1,
+    "total_objects": 150,
+    "object_types": {
+      "MESH": 142,
+      "FONT": 6,
+      "CURVE": 1
+    },
+    "collection": "T41_WHITE_TERMINAL_ASSET",
+    "root": "T41_WHITE_01_ROOT",
+    "materials": 36,
+    "packed_images": 14,
+    "packed_fonts": [
+      "SimHei Regular"
+    ],
+    "global_world_empty_excluded": true,
+    "station_objects_excluded": true,
+    "render_rig_excluded": true,
+    "external_libraries": 0,
+    "hidden_parts": 0,
+    "body_bounds_m": {
+      "x": 0.906,
+      "y": 0.992,
+      "z": 2.335
+    },
+    "full_asset_bounds_m": {
+      "x": 1.009123,
+      "y": 1.266833,
+      "z": 2.341544
+    },
+    "origin": "cabinet body footprint center at bottom plane; cable loop relative position preserved",
+    "source_r18_unchanged": true,
+    "source_r18_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d"
   }
 }
