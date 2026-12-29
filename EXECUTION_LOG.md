@@ -485,3 +485,16 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 新增 SHORT_TASK_EXECUTION_POLICY.md，定义单 Job 单阶段、约60秒目标时长、单重型任务串行、阶段结束立即验证和同步、连接中断恢复顺序、新对话最小读取顺序。
 - 同步更新 AGENTS.md、PROGRESS.md、shared/PROTOCOL.md、README.md 和 shared/state.json，确保新对话接管时会读取并遵守该规范。
 - 当前断点保持 R19 完成；下一任务仅为 R20 Phase 1 车道/道路只读审计。本次只更新文档和项目状态，不启动 Blender、不修改模型、不开始 R20。
+
+
+## 2026-12-29 T41 R20 Phase 1：车道与道路只读结构盘点
+
+- 脚本：scripts/T41_R20_phase1_lane_road_inventory.py，commit 29aa0035afcc5da478305572cfa1a618966bb820。
+- 本地 Job：5f64e82ab194，退出码0；Blender 5.3.1。
+- 输入模型 T41_white_terminal_detail_r18.blend，6,997,616 bytes，SHA-256 e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d；源模型未保存/修改。
+- 场景 1,592 objects / 928 meshes / 1 curve / 7 cameras / 3 collections；10组 lane_01 至 lane_10。
+- 道路命名对象33个：2 road surface、1 edge line、1 joint、25 slabs、1 centerline、1 highway dash、1 guardrail、1 guardpost。两块 road surface 的包围盒重叠且 Z 同为0.005，但尚未证明多边形实际重叠或有 z-fighting。
+- lane_01 至 lane_05 各有箭头/箭头头部；lane_06 至 lane_10 有 speed chevron；lane_01 至 lane_09 有9条内部边界 dash，lane_10 没有独立 dash 与9条内部边界的数量关系相符。lane_06 至 lane_10 另有 flex_post、reflector、speed_limit 对象，差异尚需视觉/参考确认。
+- 报告：reports/T41_R20_phase1_lane_road_inventory.md/json；本地明细 JSON：D:/software/blender/projects/reports/T41_R20_phase1_lane_road_inventory.json。
+- 已检查现有 R14/R16 全站总览和 R16 目标车道图；总览不足以核对全部标线，目标车道近景不是全道路视角。
+- 当前阶段仅完成结构盘点，未修改模型。下一任务 R20 Phase 1B：只读顶视道路/车道检查图，核对标线及道路面衔接。
