@@ -1,0 +1,62 @@
+{
+  "batch": "T41_R21_PHASE14_FACE_LOCALITY_AUDIT",
+  "date": "2026-12-29",
+  "model": "D:/software/blender/projects/models/T41_lane05_prototype_r21b.blend",
+  "model_sha256": "e5c26232adaca15fff22d673bd76ff46c2e1c6d3023de7dca00955c77d134d82",
+  "model_modified": false,
+  "script": "scripts/T41_R21_phase14_face_locality_audit.py",
+  "script_commit": "d643682346314851755b326fb242fdae03953e33",
+  "job": {
+    "id": "807e8352e792",
+    "exit_code": 0
+  },
+  "lane_corridor": {
+    "x": [
+      -4.3,
+      -0.75
+    ],
+    "y": [
+      -42,
+      1.245
+    ]
+  },
+  "road_slabs": {
+    "objects": 25,
+    "total_polygons": 330,
+    "fully_contained_lane_faces": 0,
+    "intersecting_cross_boundary_faces": 20,
+    "conclusion": "No safe face-level lane-local material assignments. Do not recolor whole faces or entire slab objects."
+  },
+  "canopy": {
+    "objects": 17,
+    "total_polygons": 22324,
+    "fully_contained_lane_faces": 1666,
+    "structural_local_candidates": {
+      "canopy__standing_seam__374": 72,
+      "canopy__fascia_joint__377": 24,
+      "canopy__diagonal__381": 28,
+      "canopy__vertical__382": 56,
+      "canopy__cross_chord__383": 2,
+      "canopy__cross_brace__384": 38
+    },
+    "structural_local_candidate_total": 220,
+    "excluded_shared_sign_faces": 1434,
+    "excluded_letter_support_faces": 12,
+    "excluded_full_width_roof_panel_faces": 4,
+    "excluded_global_columns": 2,
+    "conclusion": "220 structural faces can receive a lane_05-only material variant; station sign, roof panel and global columns must remain unchanged."
+  },
+  "modifiers": {
+    "vehicle_01_mesh_objects": 12,
+    "vehicle_01_objects_with_modifiers": 0,
+    "island_04_05_mesh_objects": 42,
+    "island_04_05_objects_with_modifiers": 0,
+    "mesh_data_users": 1
+  },
+  "local_report": {
+    "path": "D:/software/blender/projects/reports/T41_R21_phase14_face_locality_audit.json",
+    "bytes": 1844916,
+    "sha256": "8d540d09ad76cc0d4e4de0ba7515604f6508bba28d13d678196776c8733034bf"
+  },
+  "next": "R21 Phase 15: create R21c from R21b. Add restrained bevel + weighted-normal modifiers to vehicle_01 body and island_04/05 booth shells/roofs/door panels. Assign a new metallic material only to the 220 proven lane_05-local canopy structural faces listed above, excluding shared station signage and full-width roof panels. Do not modify road slabs/surfaces or other lanes. Render one short Cycles preview."
+}
