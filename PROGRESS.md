@@ -685,3 +685,16 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 已建立 `scripts/T41_P06C_vent_geometry_inspect.py`，但未复制到工作站、未执行。**P06-C仅渲染完成，不能标记审查完成。**
 - R02哈希前后不变；未保存Blend、未改几何/材质。详细检查点见 `reports/T41_P06C_interruption_checkpoint_20261229.md/json`。
 - **恢复后的唯一第一步：执行只读拓扑审查，再完成照片10对照。**
+
+
+## 2026-12-29 T41 P06-C 照片10格栅审查与 R03 修正完成
+
+- 只读拓扑脚本 `scripts/T41_P06C_vent_geometry_inspect.py` 已执行，Job `fd42ca66367d`，Blender 5.3.1，exit_code=0。R02 SHA-256核验为 `7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c`。
+- 照片10显示上下两组箭头格栅，每组3行×7个箭头。R02每组实际只有3行×6个箭头（36个斜臂组件=18个完整箭头）；另有上下两组7×8圆孔网格（每组56个连通组件），在照片10对应白色面板区域没有依据。
+- R02→R03仅做照片证据支持的正面格栅修正：两组箭头均补为3×7=21个完整箭头；删除两组没有照片依据的圆孔网格。其他几何和材质未修改。
+- R03路径 `D:/software/blender/projects/models/T41_white_terminal_standalone_r03_p06c_photo10_grille_fix.blend`，5,363,592 bytes，SHA-256 `d8775cba9fe88f555989960bb7a725064332d8ff64b16ce9c7e121c4fe2e1c84`。资产对象数149→147。
+- 独立验证脚本 `scripts/T41_P06C_verify_r03.py`，Job `813b7b6e0d53`，exit_code=0，PASS；重新打开R03后核验两组各42个斜臂组件、21个箭头、3行×7列，圆孔对象不存在。
+- R02保持不变，SHA-256仍为 `7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c`。没有重复近景渲染。
+- 对照图：`D:/software/blender/projects/reports/T41_P06C_photo10_vs_R02_front_strip.jpg`，8,179 bytes，SHA-256 `f3ae9cf15ec6dec822f5df0097b4f32c742d0ed30e52c67e180ab0506d22d166`。
+- 报告：`reports/T41_P06C_photo10_grille_review_20261229.md/json`。
+- 当前工作模型已更新为R03。**下一任务：P07机器人侧面与侧标识审查**，仅机器人本体。
