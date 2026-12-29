@@ -597,3 +597,13 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 详细报告：`reports/T41_P04_photo_discrepancy_matrix_20261229.md`；JSON：`reports/T41_P04_photo_discrepancy_matrix_20261229.json`。
 - **下一任务唯一为R02：从R01独立复制，只调整红色反光条长度/垂直范围；保留R01。**
 
+
+
+## 2026-12-29 T41 P04 补充底视角核验
+
+- GitHub 中已有的 P04 照片—模型差异矩阵此前已完成；本次先核对现有记录，没有重复建立第二份矩阵。对原始照片10–13及六视角渲染进行了复核，结论与既有矩阵一致。
+- 为辅助查看底部线缆，额外执行 `scripts/T41_P04_robot_only_bottom_render.py`。GitHub commit `f747092e6ffb1a8d7e4bf2b54ae0c5e9deb282f9`，本地脚本 SHA-256 `a3d8e57105690acb8b5d0b4442dbd1d0d783853ff5ba18df62df0a1ff56845fa`。
+- Blender Job `57a5ecc1a6f0`，退出码0；Cycles GPU/CUDA，768×1024，16 samples，耗时14.93秒。输出 `renders/T41_robot_only/bottom_audit_r01.png`，740,285 bytes，SHA-256 `86d0866d1e5af2cad53df3085286777094340263ed060c158c10d0adf9fa53a8`。
+- 底视图确认现有电缆环的底部引出及回环形态；无设备底面实拍照片，不推断脚轮、支脚或其他底部结构。该检查不改变原差异矩阵结论。
+- R18 与 R01 SHA-256 均未改变；P04 仍只有一个明确几何差异：`T41_R5_marking_red_reflector` 过短。服务侧门板/蓝色灯带及标识侧颜色差异留待 PBR 材质校准。
+- **P04 已完成；唯一下一任务为 R02：从 R01 独立复制，只调整红色反光条的 Z 向长度/垂直范围，保留 R01。**
