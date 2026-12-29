@@ -1,0 +1,114 @@
+{
+  "batch": "T41_R21_PHASE1_SINGLE_LANE_READ_ONLY_AUDIT",
+  "date": "2026-12-29",
+  "source_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
+  "source_model_bytes": 6997616,
+  "source_model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+  "script": "scripts/T41_R21_phase1_single_lane_audit.py",
+  "script_commit": "cad62ad085519ce8667003e7fa1235702665ea40",
+  "job": {
+    "id": "cbe02262bb91",
+    "exit_code": 0
+  },
+  "scene": {
+    "objects": 1592,
+    "meshes": 928,
+    "curves": 1,
+    "cameras": 7,
+    "robot_collection_objects": 149
+  },
+  "target_lane": {
+    "lane_id": "lane_05",
+    "between_islands": [
+      "island_04",
+      "island_05"
+    ],
+    "island_04_deck_bounds_x_m": [
+      -5.8,
+      -4.3
+    ],
+    "island_05_deck_bounds_x_m": [
+      -0.75,
+      0.75
+    ],
+    "lane_marking_arrow_x_m": [
+      -2.64,
+      -2.41
+    ],
+    "vehicle": "vehicle_01",
+    "vehicle_body_bounds_x_m": [
+      -3.7925,
+      -1.9325
+    ],
+    "vehicle_body_bounds_y_m": [
+      -9.333,
+      -4.763
+    ],
+    "vehicle_center_m": [
+      -2.862,
+      -7.048,
+      0.685
+    ],
+    "robot_world_bounds_m": {
+      "x": [
+        -5.61212,
+        -4.603
+      ],
+      "y": [
+        -7.90283,
+        -6.636
+      ],
+      "z": [
+        0.32346,
+        2.665
+      ]
+    },
+    "robot_front_panel_positive_x": true,
+    "panel_outer_bounds_x_m": [
+      -5.3685,
+      -4.7215
+    ],
+    "screen_glass_bounds_x_m": [
+      -4.642,
+      -4.63
+    ],
+    "vehicle_driver_side_window_bounds_x_m": [
+      -3.6825,
+      -2.0425
+    ],
+    "estimated_panel_to_vehicle_window_clearance_m": 0.929,
+    "orientation_finding": "Robot is on the left side of lane_05 and its front/operation face points in +X toward the lane and vehicle_01. This is geometrically consistent with the confirmed interaction direction; final visual/ergonomic acceptance remains pending."
+  },
+  "cameras": {
+    "count": 7,
+    "active": "T41_R11_CAMERA_TARGET_LANE",
+    "location_m": [
+      3.5,
+      -13,
+      5
+    ],
+    "lens_mm": 50,
+    "note": "Existing target-lane camera is available; framing must be checked with an actual preview render."
+  },
+  "render_settings": {
+    "engine": "CYCLES",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 128,
+    "device": "GPU",
+    "denoising": true,
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposure": -0.55
+  },
+  "local_full_report": {
+    "path": "D:/software/blender/projects/reports/T41_R21_phase1_single_lane_audit.json",
+    "bytes": 405026,
+    "sha256": "ddb88f3a4d1428620645e240095d7fc25ae6a2db7a55eef7c378896289c41a3c"
+  },
+  "source_model_modified": false,
+  "physical_1to1_accepted": false,
+  "next": "R21 Phase 2: render a short, non-destructive Cycles preview of lane_05 using the existing target-lane camera and inspect framing, robot/driver interaction, adjacent booths, vehicle and canopy context. Do not save the source Blend."
+}
