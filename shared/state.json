@@ -7,7 +7,7 @@
   "muse_status": "paused",
   "current_batch": "T41_ROBOT_ONLY_P04_DISCREPANCY_MATRIX_COMPLETE",
   "last_completed_batch": "T41_ROBOT_ONLY_P04_DISCREPANCY_MATRIX_COMPLETE",
-  "status": "P04_MATRIX_COMPLETE_R01_UNCHANGED_R02_PENDING",
+  "status": "R02_EXISTING_CANDIDATE_AUDIT_PENDING",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend",
   "model_size_bytes": 5367723,
   "model_sha256": "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "Create R02 as an independent copy of R01 and adjust only T41_R5_marking_red_reflector length/vertical range based on photo 13 (estimated target length 0.50–0.60m, center Z about 0.70m); preserve R01. Render a marking-side close-up in a separate job. Do not change other geometry or materials.",
+  "next_action": "A pre-existing local file models/T41_white_terminal_standalone_r02.blend was found (5,365,767 bytes, SHA-256 d9dbd7edd0019c5e340e70367f425ef99becda6085d122a8200f2da1e1635fbd, modified 2026-12-29 16:44:55). Do not overwrite it. Finish read-only audit using scripts/T41_R02_existing_file_audit.py, then decide whether it already contains the P04 reflector fix or whether a distinct new version is required.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -2633,5 +2633,16 @@
     "model_changed": false,
     "user_acceptance": false,
     "physical_1_to_1_verified": false
+  },
+  "r02_existing_candidate": {
+    "path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02.blend",
+    "bytes": 5365767,
+    "sha256": "d9dbd7edd0019c5e340e70367f425ef99becda6085d122a8200f2da1e1635fbd",
+    "modified_at": "2026-12-29 16:44:55",
+    "overwrite_prohibited": true,
+    "audit_script": "scripts/T41_R02_existing_file_audit.py",
+    "audit_script_commit": "82c15c01fc38e5e7340df5564125e4914e0cb33d",
+    "audit_download_job": "296692272dc0",
+    "audit_download_state": "queued"
   }
 }
