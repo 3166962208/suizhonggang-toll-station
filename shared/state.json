@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_R19_rear_service_photo_audit",
-  "last_completed_batch": "T41_R19_rear_service_photo_audit",
-  "status": "T41_R19_rear_service_audit_complete_no_geometry_change",
+  "current_batch": "T41_R20_phase1_lane_road_inventory",
+  "last_completed_batch": "T41_R20_phase1_lane_road_inventory",
+  "status": "R20_PHASE1_STRUCTURAL_INVENTORY_COMPLETE_VISUAL_REVIEW_PENDING",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
   "model_size_bytes": 6997616,
   "model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "R20 Phase 1: perform a read-only visual/structural audit of the full station lane and road area only. Do not audit islands, booths or canopy in this task; do not modify geometry unless the audit finds a clearly evidenced gap. Record results before defining the next short task.",
+  "next_action": "R20 Phase 1B: generate and inspect a read-only top-down lane/road preview. Check ten-lane marking distribution, the two road-surface junctions, pavement slabs, centerline and edge lines. Render only; do not modify or save the model.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -1773,5 +1773,40 @@
     "new_task_started": false,
     "current_checkpoint": "R19 complete; no new geometry version; R18 remains current model.",
     "next_task": "R20 Phase 1: read-only audit of lane and road area only."
+  },
+  "r20_phase1_lane_road_inventory": {
+    "script": "scripts/T41_R20_phase1_lane_road_inventory.py",
+    "script_commit": "29aa0035afcc5da478305572cfa1a618966bb820",
+    "report_md": "reports/T41_R20_phase1_lane_road_inventory.md",
+    "report_md_commit": "59763611cf43d64e797ed74ea8f6c6726f70a36c",
+    "report_json": "reports/T41_R20_phase1_lane_road_inventory.json",
+    "report_json_commit": "20622331d707f6277db93ddcfcd4ffb9338c20de",
+    "job_id": "5f64e82ab194",
+    "exit_code": 0,
+    "input_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
+    "input_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+    "scene": {
+      "objects": 1592,
+      "meshes": 928,
+      "curves": 1,
+      "cameras": 7,
+      "collections": 3
+    },
+    "lane_groups": 10,
+    "road_named_objects": 33,
+    "road_surface_count": 2,
+    "road_slab_count": 25,
+    "internal_lane_dash_count": 9,
+    "geometry_modified": false,
+    "visual_review_pending": true,
+    "findings": [
+      "10 lane-prefixed groups exist.",
+      "Nine internal dash separators are present across ten lanes.",
+      "Lanes 01-05 use arrows; lanes 06-10 use speed chevrons and additional flex-post/reflector/speed-limit objects.",
+      "Two road surfaces have overlapping bounding boxes and identical Z; actual polygon overlap remains unverified."
+    ]
+  },
+  "r20_job_ids": {
+    "phase1_inventory": "5f64e82ab194"
   }
 }
