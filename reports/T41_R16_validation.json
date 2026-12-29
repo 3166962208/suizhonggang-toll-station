@@ -1,0 +1,242 @@
+{
+    "batch":  "T41_R16_FRONT_SPEAKER_GRILLE_DETAIL",
+    "date":  "2026-12-29",
+    "r14_baseline":  {
+                         "unchanged":  true,
+                         "sha256":  "bdfa9e53fa3251d9f5e13d20ff35ad885a7df66ce23545463f33166b79038e34"
+                     },
+    "model":  {
+                  "path":  "models/T41_white_terminal_detail_r16.blend",
+                  "sha256":  "ff062ee81c0be464d23c11dedce13785fdb7b501091f2a959855eedab0525f28",
+                  "bytes":  6995207
+              },
+    "geometry_change":  {
+                            "columns":  8,
+                            "source_photo":  "10_white_terminal_front.jpg",
+                            "hole_diameter_m":  0.0056,
+                            "total_holes":  112,
+                            "grilles":  [
+                                            "T41_R16_front_speaker_grille_upper",
+                                            "T41_R16_front_speaker_grille_lower"
+                                        ],
+                            "added_objects":  2,
+                            "rows":  7,
+                            "holes_per_grille":  56
+                        },
+    "scene":  {
+                  "lanes":  10,
+                  "islands":  9,
+                  "canopy_components":  17,
+                  "target_objects":  146,
+                  "target_meshes":  140,
+                  "booths":  9,
+                  "objects":  1589,
+                  "road_components":  33,
+                  "geometry_other_than_robot_grilles_unchanged":  true
+              },
+    "render":  {
+                   "device":  "CUDA",
+                   "overview":  "R14 reused, 1600x900 / 24 samples",
+                   "grille_closeup":  "1000x1000 / 24 samples",
+                   "target_lane":  "1600x1200 / 20 samples",
+                   "gpu":  "NVIDIA GeForce 940MX",
+                   "engine":  "CYCLES",
+                   "robot_front":  "1200x1600 / 20 samples",
+                   "denoiser":  "OPENIMAGEDENOISE"
+               },
+    "glb":  {
+                "full_station":  {
+                                     "cameras":  0,
+                                     "textures":  27,
+                                     "path":  "exports/T41_suizhonggang_full_station_r16.glb",
+                                     "meshes":  932,
+                                     "images":  25,
+                                     "sha256":  "1b185a31d1407cd10d22897b0225587f8820328a6830668335286e293f4bc6b4",
+                                     "lights":  0,
+                                     "bytes":  16759596,
+                                     "nodes":  1576,
+                                     "materials":  371
+                                 },
+                "robot":  {
+                              "cameras":  0,
+                              "textures":  15,
+                              "path":  "exports/T41_white_terminal_robot_r16.glb",
+                              "meshes":  146,
+                              "images":  14,
+                              "sha256":  "5df91c82e2b92ec08490ad4dfa7c7c8ef1932f557240973027e45e6d67e7ffff",
+                              "lights":  0,
+                              "bytes":  6125680,
+                              "nodes":  146,
+                              "materials":  35
+                          }
+            },
+    "browser_test":  {
+                         "browser":  "Google Chrome Headless",
+                         "static_server":  "Node.js local HTTP server",
+                         "html_http":  200,
+                         "full_glb_http":  200,
+                         "robot_glb_http":  200,
+                         "closeup_png_http":  200,
+                         "full_screenshot":  {
+                                                 "path":  "deliverables/T41_R16_browser_full.png",
+                                                 "sha256":  "a81a5e5d4559db5d557a75dad6ecb2fc1887d2ed5263e223fdd80ae312a8d51e",
+                                                 "bytes":  206352
+                                             },
+                         "robot_screenshot":  {
+                                                  "path":  "deliverables/T41_R16_browser_robot.png",
+                                                  "sha256":  "a3eb249e8a515f7cfeefa9d606267bb5a5b7a6b56a3d5008747b73408aeae369",
+                                                  "bytes":  194255
+                                              },
+                         "both_modes_rendered":  true
+                     },
+    "glb_reimport_validation":  {
+                                    "blender_version":  "5.3.1",
+                                    "full_station":  {
+                                                         "cameras":  0,
+                                                         "new_grilles":  [
+                                                                             "T41_R16_front_speaker_grille_lower",
+                                                                             "T41_R16_front_speaker_grille_upper"
+                                                                         ],
+                                                         "objects":  1576,
+                                                         "materials":  371,
+                                                         "images":  25,
+                                                         "lights":  0,
+                                                         "meshes":  932
+                                                     },
+                                    "robot":  {
+                                                  "cameras":  0,
+                                                  "new_grilles":  [
+                                                                      "T41_R16_front_speaker_grille_lower",
+                                                                      "T41_R16_front_speaker_grille_upper"
+                                                                  ],
+                                                  "objects":  146,
+                                                  "materials":  35,
+                                                  "images":  14,
+                                                  "lights":  0,
+                                                  "meshes":  146
+                                              }
+                                },
+    "physical_1to1_accepted":  false,
+    "paid_assets_introduced":  false,
+    "nonfatal_export_warnings":  [
+                                     "Eight legacy screw meshes report tangent calculation warnings.",
+                                     "Several legacy materials contain multiple image texture nodes; the glTF exporter warns that the first image node is used. R17 will audit texture binding fidelity."
+                                 ],
+    "files":  [
+                  {
+                      "path":  "README.md",
+                      "sha256":  "becbfb686a2d21568c5529b0e978709c8a08a0b5eecbed8c908ed997c6498482",
+                      "bytes":  3348
+                  },
+                  {
+                      "path":  "deliverables/serve_viewer.cmd",
+                      "sha256":  "ec9f3d0cfe95e1cae742506fe9406d691f4cd3cf241e425f196fa6dceafcc38e",
+                      "bytes":  270
+                  },
+                  {
+                      "path":  "deliverables/serve_viewer.js",
+                      "sha256":  "8ce6547ad904ce1dc155b906b41c82cd97c30b767d8f97f3b13ff96681a76e12",
+                      "bytes":  1632
+                  },
+                  {
+                      "path":  "deliverables/T41_R16_browser_full.png",
+                      "sha256":  "a81a5e5d4559db5d557a75dad6ecb2fc1887d2ed5263e223fdd80ae312a8d51e",
+                      "bytes":  206352
+                  },
+                  {
+                      "path":  "deliverables/T41_R16_browser_robot.png",
+                      "sha256":  "a3eb249e8a515f7cfeefa9d606267bb5a5b7a6b56a3d5008747b73408aeae369",
+                      "bytes":  194255
+                  },
+                  {
+                      "path":  "deliverables/T41_R16_viewer.html",
+                      "sha256":  "85d656717a9d1cead756cef4a279e50c0b178a384b34e4146cc691df0306d43e",
+                      "bytes":  6105
+                  },
+                  {
+                      "path":  "exports/T41_suizhonggang_full_station_r16.glb",
+                      "sha256":  "1b185a31d1407cd10d22897b0225587f8820328a6830668335286e293f4bc6b4",
+                      "bytes":  16759596
+                  },
+                  {
+                      "path":  "exports/T41_white_terminal_robot_r16.glb",
+                      "sha256":  "5df91c82e2b92ec08490ad4dfa7c7c8ef1932f557240973027e45e6d67e7ffff",
+                      "bytes":  6125680
+                  },
+                  {
+                      "path":  "models/T41_white_terminal_detail_r16.blend",
+                      "sha256":  "ff062ee81c0be464d23c11dedce13785fdb7b501091f2a959855eedab0525f28",
+                      "bytes":  6995207
+                  },
+                  {
+                      "path":  "renders/T41_r12_cycles/04_service_side_detail.png",
+                      "sha256":  "8d50a354ce59f1639565d99033530bcee579c0084c2b54a48661c337958e0d30",
+                      "bytes":  868078
+                  },
+                  {
+                      "path":  "renders/T41_r12_cycles/05_marking_side_detail.png",
+                      "sha256":  "31d4bc168a64eb0645354d5c105eb9a6f8e5696f83d4dd1c169b3c0335d9eaac",
+                      "bytes":  895689
+                  },
+                  {
+                      "path":  "renders/T41_r16_detail/01_station_overview_r16.png",
+                      "sha256":  "d43fc86650ef5fd498a58efd049a0eb28721797ff45c1c3463f52eb48c78d2d8",
+                      "bytes":  1655721
+                  },
+                  {
+                      "path":  "renders/T41_r16_detail/02_target_lane_r16.png",
+                      "sha256":  "e88d5c326da876054ba6cec1d29c66885601b4a47096b13a1716cbbc2e6653c3",
+                      "bytes":  2015472
+                  },
+                  {
+                      "path":  "renders/T41_r16_detail/03_robot_front_r16.png",
+                      "sha256":  "9314013e8b68a246190b2c8ed772af2700359ce51d530787d6ef0ed83c5acd6c",
+                      "bytes":  1774023
+                  },
+                  {
+                      "path":  "renders/T41_r16_detail/04_front_speaker_grilles_closeup_r16.png",
+                      "sha256":  "b6f1e19f9e6a2c8a5d51a97bede8db0a3b34bed7b604022190da15ccf5ed84c3",
+                      "bytes":  957520
+                  },
+                  {
+                      "path":  "renders/T41_r16_detail/T41_R16_detail_audit.json",
+                      "sha256":  "5dde2b8ce808970afaf912de0f344c04fb605a4f1be57aa0529a3ba0fc0c2658",
+                      "bytes":  3628
+                  },
+                  {
+                      "path":  "reports/T41_R15_structure_audit.json",
+                      "sha256":  "2eb70406e566f26ad15d570775bc6a01ce2bdc878acec9059d005a7b6ec8a316",
+                      "bytes":  6785
+                  },
+                  {
+                      "path":  "reports/T41_R15_structure_audit.md",
+                      "sha256":  "7efad094e5ef042408a30b118dce35d47d78a06aa2d3c82283de0e582b8f6fca",
+                      "bytes":  2223
+                  },
+                  {
+                      "path":  "reports/T41_R16_execution_report.md",
+                      "sha256":  "54bf1e4326dff843923e44794a8c8251a9e0a0bfe75cb054429b4c69157f5c57",
+                      "bytes":  2906
+                  },
+                  {
+                      "path":  "scripts/T41_R16_finalize.py",
+                      "sha256":  "401632a5c230bb28f60b692b8859eb3b68e5a52c0856f20c56816698e31e5bc4",
+                      "bytes":  14664
+                  },
+                  {
+                      "path":  "scripts/T41_R16_glb_import_validation.py",
+                      "sha256":  "ef87d0621b98cdb9f46053b91223dca78e0053ad4550f5dedf6012780a5499b6",
+                      "bytes":  994
+                  },
+                  {
+                      "path":  "scripts/T41_white_terminal_detail_r16.py",
+                      "sha256":  "64bfbf9cd7c5324dbfbbdcd3eadfbcc06b4f98fe669a7731540c72f9811e0900",
+                      "bytes":  18007
+                  },
+                  {
+                      "path":  "validation/T41_R16_glb_import_validation.json",
+                      "sha256":  "78fea8c368d2974957663340ff20f6ad19134f0961e87e03dd4e592834df2b36",
+                      "bytes":  1070
+                  }
+              ]
+}
