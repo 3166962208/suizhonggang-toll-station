@@ -1,0 +1,69 @@
+{
+  "batch": "T41_R21_PHASE10_DRIVER_EYE_WINDOW_TEST",
+  "date": "2026-12-29",
+  "prototype_model": "D:/software/blender/projects/models/T41_lane05_prototype_r21.blend",
+  "prototype_model_sha256": "de80baff26deff525e99bb023301e19da903172c2218ed6f1b9e232e37fd8f84",
+  "prototype_model_modified": false,
+  "script": "scripts/T41_R21_phase10_driver_eye_window_test.py",
+  "script_commit": "56a50c497fdb7bb7c0b6af75a3e5302d0097261c",
+  "job": {
+    "id": "8d734d7aaee9",
+    "exit_code": 0,
+    "elapsed_seconds": 31.17
+  },
+  "camera": {
+    "location_m": [
+      -3.25,
+      -7.2,
+      1.45
+    ],
+    "target_m": [
+      -4.63,
+      -7.25,
+      1.55
+    ],
+    "lens_mm": 20
+  },
+  "vehicle_shell_temporarily_hidden": [
+    "vehicle_01__body__582",
+    "vehicle_01__roof__584",
+    "vehicle_01__tire__585",
+    "vehicle_01__rim__586",
+    "vehicle_01__spoke__587",
+    "vehicle_01__headlight__590",
+    "vehicle_01__tail_light__591",
+    "vehicle_01__grille__592",
+    "vehicle_01__license_plate__593"
+  ],
+  "retained_vehicle_parts": [
+    "vehicle_01__windows__583",
+    "vehicle_01__window_pillar__588",
+    "vehicle_01__mirror__589"
+  ],
+  "render": {
+    "path": "D:/software/blender/projects/renders/T41_R21/08_lane05_driver_eye_window_test.png",
+    "bytes": 949390,
+    "sha256": "06771ecc266e943d2f0fd52b52f5f4f633aac711125a1ba0c02d0fd74cd3ff1e",
+    "engine": "Cycles",
+    "resolution": [
+      1024,
+      768
+    ],
+    "samples": 8,
+    "device": "GPU",
+    "denoising": true
+  },
+  "isolation": {
+    "kept_objects": 277,
+    "temporarily_hidden_objects": 1316
+  },
+  "visual_review": {
+    "robot_operation_face_visible_through_glass": true,
+    "driver_sightline_confirmed": true,
+    "glass_tint": "Too blue/hazy; should be clearer for a driver interaction window.",
+    "window_frame": "A thick pillar intrudes on the left edge; slight camera shift may improve framing.",
+    "diagnostic_only": true,
+    "user_acceptance": false
+  },
+  "next": "R21 Phase 11: create an R21b prototype copy, lighten only vehicle_01 driver-side glass tint and improve its transmission/roughness, then make a slightly shifted driver-eye composition. Preserve all other lane assets and original R21. Render a higher-quality interaction test."
+}
