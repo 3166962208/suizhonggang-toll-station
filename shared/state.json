@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_ROBOT_ONLY_P07_SIDE_PANEL_MARKING_REVIEW_R04",
-  "last_completed_batch": "T41_ROBOT_ONLY_P07_SIDE_PANEL_MARKING_REVIEW_R04_VALIDATED",
-  "status": "P07_SIDE_PHOTO13_REFLECTOR_LENGTH_CORRECTED_R04_VALIDATED",
+  "current_batch": "T41_ROBOT_ONLY_P08_REAR_SERVICE_PHOTO_REVIEW_R04",
+  "last_completed_batch": "T41_ROBOT_ONLY_P08_REAR_SERVICE_PHOTO_REVIEW_R04_COMPLETE",
+  "status": "P08_REAR_SERVICE_PHOTO_REVIEW_COMPLETE_NO_GEOMETRY_CHANGE",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r04_p07_reflector_ratio_fix.blend",
   "model_size_bytes": 5362578,
   "model_sha256": "7ddf1ea3b6033e2444d4d32762a57e57bc2ebfe06579b6a53fb704bf7ebf001a",
@@ -21,16 +21,16 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "P07 side-panel and side-marking photo review is complete. R04 is the current working model; R01/R02/R03 remain immutable. Next: P08 rear and service-side visible hardware/interface review on the single robot only. No toll-station facilities, no paid assets.",
+  "next_action": "P08 rear and service-side photo review completed with no evidence-supported geometry changes. R04 remains the current working model; R01-R04 are preserved. Next: P09 top cover, beacon, base trim and cable routing review on the single robot only. No toll-station facilities, no paid assets.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
     "script": "shared/inbox_from_xiaoba/T38_r4d1/01_audit_canopy_followup_r4d1.py",
     "commit": "574cdf0855b991f4572af8ea1d0673b839ec3603"
   },
-  "note": "P07 photo 12/13 side-panel and side-marking review completed. The prior P04 0.50-0.60m reflector estimate was incorrect; photo 13 full-height comparison shows 0.273m matches, while 0.55m was too long. R04 restores 0.273m from R03; R01/R02/R03 remain immutable. No new render or material/texture edits. Next P08.",
-  "current_script": "D:/software/blender/projects/scripts/T41_P07_verify_r04.py",
-  "local_job_id": "Blender P07 R04 independent verification Job 3a1aa0022325 (exit_code=0, PASS)",
+  "note": "P08 compared original photo 11 rear and photo 12 service side against the robot model. The two rear doors, handles/lock plates, hinges, service door/frame, blue strip, handle and edge fittings already match visible evidence. No distinct I/O port is clearly shown; no connector geometry was invented. Rear/service geometry signatures are identical across R02/R03/R04, so existing P05 R02 rear/service renders were reused. No geometry, material, texture or Blend changes. R04 remains current; next P09.",
+  "current_script": "D:/software/blender/projects/scripts/T41_P08_rear_service_photo_audit.py",
+  "local_job_id": "P08 read-only Blender audits R02=21a2890e69d6, R03=f6fae485ef0b, R04=7b517875bb31; all exit_code=0",
   "local_render_result": {
     "status": "six_views_rendered_and_compared",
     "render_directory": "D:/software/blender/projects/renders/T41_robot_only",
@@ -2334,15 +2334,15 @@
   },
   "robot_only_scope": {
     "plan_file": "T41_R21_REALISM_REWORK_PLAN.md",
-    "plan_version": "2.3",
+    "plan_version": "2.4",
     "source_blend": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
     "source_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
     "source_bytes": 6997616,
     "robot_collection_objects": 149,
     "existing_robot_glb": "D:/software/blender/projects/exports/T41_white_terminal_robot_r18.glb",
     "existing_robot_glb_sha256": "e5aaf8bbe8e31998e4b3ba14b3938af7b4aea44b3013ca203bed2d32e07c3e25",
-    "status": "p07_side_photo13_reflector_length_corrected_r04_validated",
-    "next_task": "P07 side-panel and side-marking photo review is complete. R04 is the current working model; R01/R02/R03 remain immutable. Next: P08 rear and service-side visible hardware/interface review on the single robot only. No toll-station facilities, no paid assets.",
+    "status": "p08_rear_service_photo_review_complete_no_geometry_change",
+    "next_task": "P08 rear and service-side photo review completed with no evidence-supported geometry changes. R04 remains the current working model; R01-R04 are preserved. Next: P09 top cover, beacon, base trim and cable routing review on the single robot only. No toll-station facilities, no paid assets.",
     "excluded_scope": [
       "lane",
       "vehicle",
@@ -3069,6 +3069,56 @@
       "user_acceptance": false,
       "physical_1_to_1_verified": false,
       "next_action": "P07 side-panel and side-marking photo review is complete. R04 is the current working model; R01/R02/R03 remain immutable. Next: P08 rear and service-side visible hardware/interface review on the single robot only. No toll-station facilities, no paid assets."
+    },
+    "p08": {
+      "status": "P08_REAR_SERVICE_PHOTO_REVIEW_COMPLETE_NO_GEOMETRY_CHANGE",
+      "report_markdown": "reports/T41_P08_rear_service_photo_review_20261229.md",
+      "report_json": "reports/T41_P08_rear_service_photo_review_20261229.json",
+      "audit_script": "scripts/T41_P08_rear_service_photo_audit.py",
+      "audit_script_commit": "eb367c4e314d814479d44e2d663190354324da9b",
+      "audit_script_sha256": "8decdee7f870eb224438529bc697314366fcdf6759b359013f37bbe81e1004bd",
+      "jobs": {
+        "R02": {
+          "job_id": "21a2890e69d6",
+          "exit_code": 0,
+          "report_sha256": "51683ecd6b950ed16c8b2d36aaeddf0bf26b37c2623bbd5f5025852c6bec8836"
+        },
+        "R03": {
+          "job_id": "f6fae485ef0b",
+          "exit_code": 0,
+          "report_sha256": "90ba90d158de23b230714369421a03586813868259baacae8dfbe76fbd76ba00"
+        },
+        "R04": {
+          "job_id": "7b517875bb31",
+          "exit_code": 0,
+          "report_sha256": "b0026a6c8ca95a822dd16c1a910cd9519059c30f2992671dba3a57030e5ffd8a"
+        }
+      },
+      "rear_service_geometry_signature_sha256": "203b91fa9bd61a68f045288111fe06d2cb5bac74f9fa73854639497d67e78ae2",
+      "rear_service_signature_identical_R02_R03_R04": true,
+      "R04_asset_parts": 147,
+      "keyword_object_count": 43,
+      "rear_back_object_count": 17,
+      "service_object_count": 12,
+      "expected_objects": 28,
+      "missing_expected_objects": [],
+      "interface_candidates": [
+        "T41_R18_power_cable_grommet_01",
+        "T41_R18_power_cable_grommet_02",
+        "T41_R18_power_cable_loop"
+      ],
+      "photo11_sha256": "bccbec952bcb2c83712e005a0c3a8a68cf5d5f37d81263c34046942a9dcaf196",
+      "photo12_sha256": "e95b999c00c6008ca1d4d5ddf48e854e482f6e81c931520ad6fa5b48e60754c9",
+      "reused_rear_render_sha256": "8c391399db285af3573c460ace57584e092d14ecc9f50be61976fdff5820af26",
+      "reused_service_render_sha256": "7c91f2134b45fc0549248ba554e71bd01e1e3dd9497c34d57cbc8157aa75bfff",
+      "geometry_modified": false,
+      "materials_modified": false,
+      "textures_modified": false,
+      "render_performed": false,
+      "new_model_revision_created": false,
+      "user_acceptance": false,
+      "physical_1_to_1_verified": false,
+      "next_action": "P08 rear and service-side photo review completed with no evidence-supported geometry changes. R04 remains the current working model; R01-R04 are preserved. Next: P09 top cover, beacon, base trim and cable routing review on the single robot only. No toll-station facilities, no paid assets."
     }
   },
   "r21_phase16_scope_status": "SUPERSEDED_NOT_TO_BE_EXECUTED_DRIVER_EYE_LANE_DIAGNOSTIC",
