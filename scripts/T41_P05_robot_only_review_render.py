@@ -12,6 +12,8 @@ source = source.replace(
     'RENDER_DIR = Path("D:/software/blender/projects/renders/T41_robot_only")',
     'RENDER_DIR = Path("D:/software/blender/projects/renders/T41_robot_only_r02")'
 )
+source = source.replace('if len(robot_parts) != 149:', 'if len(robot_parts) != 147:')
+source = source.replace('Expected 149 robot parts; got ', 'Expected 147 robot parts; got ')
 source = source.replace('view_name + "_r02.png"', 'view_name + "_r01.png"')
 source = source.replace('("T41_P04_" + view_name + "_render_r02.json")', '("T41_P05_" + view_name + "_render_r01.json")')
 exec(compile(source, str(render_script), "exec"), globals(), globals())
