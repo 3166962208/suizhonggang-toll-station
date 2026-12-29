@@ -1,0 +1,220 @@
+{
+  "batch": "T41_R20_PHASE1_LANE_ROAD_READ_ONLY_INVENTORY",
+  "date": "2026-12-29",
+  "source_model": {
+    "path": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
+    "bytes": 6997616,
+    "sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+    "modified": false
+  },
+  "job": {
+    "id": "5f64e82ab194",
+    "exit_code": 0,
+    "elapsed_seconds": 6
+  },
+  "scene": {
+    "objects": 1592,
+    "meshes": 928,
+    "curves": 1,
+    "cameras": 7,
+    "collections": 3
+  },
+  "collections": [
+    {
+      "name": "Collection",
+      "direct_objects": 1432
+    },
+    {
+      "name": "T41_R11_RENDER_RIG",
+      "direct_objects": 11
+    },
+    {
+      "name": "T41_WHITE_TERMINAL",
+      "direct_objects": 149
+    }
+  ],
+  "road_geometry": {
+    "road_named_objects": 33,
+    "road_surface_objects": [
+      {
+        "name": "road__road_surface__17",
+        "bounds_m": {
+          "x": 48,
+          "y": 240
+        },
+        "z": 0.005,
+        "vertices": 12,
+        "polygons": 6,
+        "material": "road_surface"
+      },
+      {
+        "name": "road__road_surface__19",
+        "bounds_m": {
+          "x": 54,
+          "y": 106
+        },
+        "z": 0.005,
+        "vertices": 16,
+        "polygons": 8,
+        "material": "road_surface.001"
+      }
+    ],
+    "edge_line": {
+      "count": 1,
+      "bounds_m": {
+        "x": 53.64,
+        "y": 240.0052
+      }
+    },
+    "expansion_joint": {
+      "count": 1,
+      "bounds_m": {
+        "x": 53.3,
+        "y": 100.818
+      },
+      "z": 0.021
+    },
+    "pavement_slabs": {
+      "count": 25,
+      "z": 0.014
+    },
+    "centerline": {
+      "count": 1,
+      "length_m": 200,
+      "width_m": 0.4
+    },
+    "highway_dash": {
+      "count": 1,
+      "bounds_m": {
+        "x": 10.53,
+        "y": 59
+      }
+    },
+    "guardrail": {
+      "count": 1,
+      "bounds_m": {
+        "x": 49.1177,
+        "y": 88.0505
+      }
+    },
+    "guardposts": {
+      "count": 1,
+      "bounds_m": {
+        "x": 49.01,
+        "y": 88.11
+      }
+    }
+  },
+  "lane_inventory": [
+    {
+      "lane": "01",
+      "objects": 8,
+      "markings": [
+        "dash",
+        "arrow",
+        "arrowhead"
+      ]
+    },
+    {
+      "lane": "02",
+      "objects": 8,
+      "markings": [
+        "dash",
+        "arrow",
+        "arrowhead"
+      ]
+    },
+    {
+      "lane": "03",
+      "objects": 8,
+      "markings": [
+        "dash",
+        "arrow",
+        "arrowhead"
+      ]
+    },
+    {
+      "lane": "04",
+      "objects": 8,
+      "markings": [
+        "dash",
+        "arrow",
+        "arrowhead"
+      ]
+    },
+    {
+      "lane": "05",
+      "objects": 8,
+      "markings": [
+        "dash",
+        "arrow",
+        "arrowhead"
+      ]
+    },
+    {
+      "lane": "06",
+      "objects": 10,
+      "markings": [
+        "dash",
+        "speed_chevron",
+        "flex_post",
+        "reflector",
+        "speed_limit"
+      ]
+    },
+    {
+      "lane": "07",
+      "objects": 10,
+      "markings": [
+        "dash",
+        "speed_chevron",
+        "flex_post",
+        "reflector",
+        "speed_limit"
+      ]
+    },
+    {
+      "lane": "08",
+      "objects": 10,
+      "markings": [
+        "dash",
+        "speed_chevron",
+        "flex_post",
+        "reflector",
+        "speed_limit"
+      ]
+    },
+    {
+      "lane": "09",
+      "objects": 10,
+      "markings": [
+        "dash",
+        "speed_chevron",
+        "flex_post",
+        "reflector",
+        "speed_limit"
+      ]
+    },
+    {
+      "lane": "10",
+      "objects": 9,
+      "markings": [
+        "speed_chevron",
+        "flex_post",
+        "reflector",
+        "speed_limit"
+      ]
+    }
+  ],
+  "findings": [
+    "10 lane-prefixed object groups (lane_01 through lane_10) are present.",
+    "Nine dash meshes are present on lane_01 through lane_09; this is numerically consistent with nine internal separators between ten lanes, not ten lane-center dashes.",
+    "Lanes 01-05 carry arrow plus arrowhead markings; lanes 06-10 carry speed chevrons. Lanes 06-10 also carry flex-post, reflector and speed-limit meshes; this differing pattern requires reference/intent review before any change.",
+    "Two road-surface meshes have overlapping axis-aligned bounds and identical Z=0.005. Bounds alone do not prove polygon overlap or z-fighting; exact footprint inspection remains open.",
+    "25 road slab meshes and one expansion-joint mesh are present. Their overlapping bounding boxes are not proof of overlapping polygons.",
+    "The existing station overview and target-lane render were inspected. The overview confirms the overall road/plaza context but is not detailed enough to visually verify all lane markings; the target-lane close-up is not a full-road view."
+  ],
+  "no_geometry_change": true,
+  "pending_visual_stage": "Create and inspect a read-only top-down lane/road preview; then decide whether any evidence-supported issue needs a separate task.",
+  "physical_1to1_accepted": false
+}
