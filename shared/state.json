@@ -7,7 +7,7 @@
   "muse_status": "paused",
   "current_batch": "T41_ROBOT_ONLY_R02_REFLECTOR_FIX_VERIFIED",
   "last_completed_batch": "T41_ROBOT_ONLY_R02_REFLECTOR_FIX_VERIFIED",
-  "status": "R02_GEOMETRY_VERIFIED_RENDER_PENDING",
+  "status": "R02_MARKING_CLOSEUP_RENDER_RUNNING",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
   "model_size_bytes": 5367733,
   "model_sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "Render one marking-side close-up from T41_white_terminal_standalone_r02_reflector_fix.blend using Cycles/CUDA in a separate Job. Verify reflector length, top/bottom endpoints and alignment with the vertical text/arrow against photo 13. Do not modify the Blend during rendering; do not start material calibration yet.",
+  "next_action": "Wait for Job 8594c651452a to finish; verify render output hash/report and inspect the close-up against photo 13. Do not modify the Blend or start material calibration.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -29,8 +29,8 @@
     "commit": "574cdf0855b991f4572af8ea1d0673b839ec3603"
   },
   "note": "Current summary: PROGRESS.md. Geometry: DESIGN.md. Requirements: REQUIREMENTS.md. History: EXECUTION_LOG.md and prior Git revisions. No local project document synchronization. A/B direction not established; canopy end asymmetry and rear walkway pending; T39 equipment integration not completed.",
-  "current_script": "D:/software/blender/projects/scripts/T41_R02_reflector_fix_verify.py",
-  "local_job_id": "R02 build Job 3a60b71874df (exit_code=0); independent reopen verification Job 1f2de93ea9a5 (exit_code=0)",
+  "current_script": "D:/software/blender/projects/scripts/T41_R02_marking_closeup_render.py",
+  "local_job_id": "R02 marking-side close-up render Job 8594c651452a is running",
   "local_render_result": {
     "status": "six_views_rendered_and_compared",
     "render_directory": "D:/software/blender/projects/renders/T41_robot_only",
@@ -2788,6 +2788,23 @@
     },
     "render_complete": false,
     "user_acceptance": false,
-    "physical_1_to_1_verified": false
+    "physical_1_to_1_verified": false,
+    "render": {
+      "script": "scripts/T41_R02_marking_closeup_render.py",
+      "script_commit": "badf0c9167eb5204203144b747dd0c991a68aa6e",
+      "script_sha256": "e616dc8e324ebdabca1664766e7ad00bc47822323d637feba0af9801985038e3",
+      "job_id": "8594c651452a",
+      "status": "running",
+      "output_path": "D:/software/blender/projects/renders/T41_robot_only_r02/marking_reflector_closeup_r02.png",
+      "report_path": "D:/software/blender/projects/reports/T41_R02_marking_reflector_closeup_render.json",
+      "resolution": [
+        1024,
+        1280
+      ],
+      "samples": 32,
+      "engine": "CYCLES",
+      "device": "GPU",
+      "compute_device_type": "CUDA"
+    }
   }
 }
