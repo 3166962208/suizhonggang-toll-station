@@ -757,3 +757,19 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - R18源文件SHA-256仍为e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d，确认未改动。
 - 本地结构化报告 D:/software/blender/projects/reports/T41_P03_robot_only_extract_r01.json。
 - 下一任务 P04：多视角几何差异审计。先显式选择CUDA做短时渲染测试，再生成正面、背面、服务侧、标识侧、三分之四和顶部检查图。
+
+
+## 2026-12-29 T41 白色机器人单体 P04：六视角 Cycles GPU 渲染完成，照片差异审计待续
+
+- 新增/使用脚本：scripts/T41_P04_robot_only_multiview_render.py；本地7,383 bytes，SHA-256 19ED5E3E4131CDEF1484C72DC53F9D832D291459BB5E8370E11E295114E89CCE。
+- Blender 5.3.1，Cycles GPU，显式CUDA；设备NVIDIA GeForce 940MX (Display)。OptiX旧驱动警告存在，但CUDA实际成功。
+- 最终渲染：front Job ce6f4c4e1524，rear Job d9d3ebab3899，service Job 0106b4de4a33，marking Job 0cb5da216467，three_quarter Job ea02c1572b67，top Job 596d5096277c；全部exit_code=0，768×1024，16 samples。
+- 六张PNG均位于D:/software/blender/projects/renders/T41_robot_only/；各文件大小及SHA-256见reports/T41_P04_multiview_render_audit_20261229.md/json。
+- rear早期512×682/8 samples预览已被最终768×1024/16 samples版本覆盖，最终SHA-256 7059fc27bf1ca8e0f3f2e08cabaf9a3a8775f8277a7eb1b50f49168f8c5603c3。
+- 每个视角单独报告位于D:/software/blender/projects/reports/T41_P04_<view>_render_r01.json。
+- 渲染脚本创建临时相机、灯光和地面，明确saved_blend=false；R01未被修改，SHA-256仍为2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076。
+- 实际检查了正面、背面、服务侧、标识侧和三分之四预览。初步可见前部上下交互模块、背部上下检修门、服务侧深灰检修门、标识侧格栅/竖排文字/红色反光条/箭头；尚未逐项与照片10–13完成差异矩阵。
+- 底部视角尚未生成。P04尚未完成，不得宣称视觉通过或1:1通过。
+- 报告：reports/T41_P04_multiview_render_audit_20261229.md/json。
+- 新窗口提示词：handover/T41_ROBOT_ONLY_NEXT_SESSION_PROMPT_20261229.md。
+- **下一步唯一任务：P04完成照片—模型差异矩阵。矩阵完成前不修改几何。**
