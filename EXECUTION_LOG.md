@@ -716,3 +716,16 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 发现文件大小记录冲突：Phase 15报告7,037,824 bytes，shared/state.json 6,997,616 bytes；列为P00核验事项，SHA-256记录为8ff1a1f9bf93bd8d3242fbedd3e6038e4d858fc04654f61ae888cca866827d84。
 - 本次没有启动 Blender，没有调用 Workstation MCP，没有修改任何本地模型/渲染/导出文件，没有运行Phase16。
 - 当前状态：计划已保存，等待用户审阅；收到明确开始指令前不执行下一阶段。
+
+
+## 2026-12-29 用户最新范围调整：只做一台机器人（计划 v1.1；仅文档更新）
+
+- 用户明确要求：不再以单车道为目标，只做一台白色自助缴费机器人本体，直到机器人符合要求。
+- 计划 T41_R21_REALISM_REWORK_PLAN.md 更新为版本1.1，覆盖版本1.0。新计划以R18机器人集合为只读源，依次进行照片清单、集合依赖审计、robot-only Blend提取、逐视角几何差异修正、PBR、摄影棚展示、用户验收、单体GLB与浏览器验证。
+- 当前源模型：D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend，6,997,616 bytes，SHA-256 e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d；机器人集合149对象。
+- 已有单体GLB：D:/software/blender/projects/exports/T41_white_terminal_robot_r18.glb，5,584,592 bytes，SHA-256 e5aaf8bbe8e31998e4b3ba14b3938af7b4aea44b3013ca203bed2d32e07c3e25。
+- 项目照片记录为20张，用户此前提到21张；列入P00/P01核验。
+- 原计划R21 Phase16为驾驶员车窗/车道交互测试，已被当前范围取代，禁止执行。R21c全站模型及大小差异仅作历史保留。
+- 更新AGENTS.md、shared/PROTOCOL.md、T41_WHITE_TERMINAL_1TO1.md、PROGRESS.md、shared/state.json及本执行日志，统一当前有效范围。
+- 本次没有调用Workstation MCP，没有启动Blender，没有修改本地模型，没有创建渲染或导出文件。
+- 当前状态：计划v1.1已保存，等待用户审阅；批准前不执行P00。
