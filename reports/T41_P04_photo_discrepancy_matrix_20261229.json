@@ -1,0 +1,219 @@
+{
+  "project": "suizhonggang-toll-station",
+  "batch": "T41_ROBOT_ONLY_P04_DISCREPANCY_MATRIX_COMPLETE",
+  "date": "2026-12-29",
+  "status": "P04_MATRIX_COMPLETE_R01_UNCHANGED",
+  "model": {
+    "path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r01.blend",
+    "bytes": 5367723,
+    "sha256": "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076",
+    "blender_version": "5.3.1",
+    "geometry_changed": false
+  },
+  "inventory": {
+    "report_path": "D:/software/blender/projects/reports/T41_P04_robot_object_inventory_r01.json",
+    "report_bytes": 113268,
+    "report_sha256": "ab910c6dc9931e40b90fedabc5de02752c71c027b7bfa1407827c33a927100c8",
+    "script_path": "scripts/T41_P04_robot_object_inventory_r01.py",
+    "script_commit": "db398ff67fca5a633a60b4281b8f38f289e5f125",
+    "script_sha256": "4a1992b05235816cf9424b69ee7ab0984fbbf16c3d70fbc0b7fbe9d93efcfb83",
+    "job_id": "725ceb67af1b",
+    "exit_code": 0,
+    "collection_objects_including_root": 150,
+    "asset_parts": 149,
+    "mesh_parts": 142,
+    "font_parts": 6,
+    "curve_parts": 1,
+    "materials": 36,
+    "overall_bbox_m": [
+      1.00912,
+      1.26683,
+      2.34154
+    ],
+    "cabinet_shell_m": [
+      0.9,
+      0.72,
+      2.08
+    ],
+    "physical_1_to_1_verified": false
+  },
+  "photos": [
+    {
+      "id": "10",
+      "view": "front",
+      "file": "10_white_terminal_front.jpg",
+      "bytes": 219637,
+      "sha256": "045796cdfc2ff6993dd4298dac3a0c2352a65f1cc09536623ed7b98586b4f6c0"
+    },
+    {
+      "id": "11",
+      "view": "rear",
+      "file": "11_white_terminal_rear.webp",
+      "bytes": 173692,
+      "sha256": "bccbec952bc2b83712e005a0c3a8a68cf5d5f37d81263c34046942a9dcaf196"
+    },
+    {
+      "id": "12",
+      "view": "service",
+      "file": "12_white_terminal_side_door.webp",
+      "bytes": 162676,
+      "sha256": "e95b999c00c6008ca1d4d5ddf48e854e482f6e81c931520ad6fa5b48e60754c9"
+    },
+    {
+      "id": "13",
+      "view": "marking",
+      "file": "13_white_terminal_side_marking.jpg",
+      "bytes": 311484,
+      "sha256": "7e5996a8d7675a051e6b4ed131d405366a02e88d5c8ee25ceec6c9d8c54bd5bc"
+    }
+  ],
+  "renders": [
+    {
+      "view": "front",
+      "file": "front_r01.png",
+      "bytes": 863741,
+      "sha256": "f0396c73b446e1bb526e30503fbc5e9f23d7737e2114ab2d1d059c193300a4f2",
+      "job": "ce6f4c4e1524"
+    },
+    {
+      "view": "rear",
+      "file": "rear_r01.png",
+      "bytes": 803600,
+      "sha256": "7059fc27bf1ca8e0f3f2e08cabaf9a3a8775f8277a7eb1b50f49168f8c5603c3",
+      "job": "d9d3ebab3899"
+    },
+    {
+      "view": "service",
+      "file": "service_r01.png",
+      "bytes": 755207,
+      "sha256": "0c39abc934a619f54a90c8868b236ee2ea14563de8d33258fba0ff4e7786139e",
+      "job": "0106b4de4a33"
+    },
+    {
+      "view": "marking",
+      "file": "marking_r01.png",
+      "bytes": 839973,
+      "sha256": "865d47b42689c42633336d14024028e22939928e45cb2cbed2bf20a286cdfa6c",
+      "job": "0cb5da216467"
+    },
+    {
+      "view": "three_quarter",
+      "file": "three_quarter_r01.png",
+      "bytes": 907149,
+      "sha256": "5103e10a174340cfd48f654725a156dc3a64938cba071387f05c768fa45760c6",
+      "job": "ea02c1572b67"
+    },
+    {
+      "view": "top",
+      "file": "top_r01.png",
+      "bytes": 695091,
+      "sha256": "3ed9780e1a19626c96ae4833c90fc16233964a3f2aa17dffa6c8c791df8ad39c",
+      "job": "596d5096277c"
+    }
+  ],
+  "findings": [
+    {
+      "id": "P04-F01",
+      "view": "front",
+      "classification": "geometry",
+      "priority": "none",
+      "objects": [
+        "T41_R5_front_fascia",
+        "T41_R5_front_fascia_trim",
+        "T41_R7_upper_screen_bezel",
+        "T41_R7_lower_screen_bezel",
+        "T41_R4_upper_etc_reader_housing",
+        "T41_R4_lower_etc_reader_housing",
+        "T41_R4_camera_lens_outer",
+        "T41_R16_front_speaker_grille_upper",
+        "T41_R16_front_speaker_grille_lower"
+      ],
+      "result": "Two screen/interaction groups and visible reader, QR, camera, speaker and brand features are present; no confirmed geometry omission at current view resolution.",
+      "next": "Defer screen UI and micro-label inspection to a front close-up."
+    },
+    {
+      "id": "P04-F02",
+      "view": "rear",
+      "classification": "geometry",
+      "priority": "none",
+      "objects": [
+        "T41_R5_rear_frame",
+        "T41_R5_rear_upper_door",
+        "T41_R5_rear_lower_door",
+        "T41_R5_rear_upper_handle",
+        "T41_R5_rear_lower_handle"
+      ],
+      "result": "Upper/lower access panels and handle/hinge layout broadly correspond to photo 11; no confirmed missing component.",
+      "next": "No geometry change."
+    },
+    {
+      "id": "P04-F03",
+      "view": "service",
+      "classification": "material",
+      "priority": "P2",
+      "objects": [
+        "T41_R5_service_dark_door",
+        "T41_R5_service_door_frame",
+        "T41_R5_service_blue_strip"
+      ],
+      "result": "Geometry broadly matches; door renders too light and blue LED strip too dim versus photo 12.",
+      "next": "Adjust material/emission in P11, not geometry."
+    },
+    {
+      "id": "P04-F04",
+      "view": "marking",
+      "classification": "geometry",
+      "priority": "P1",
+      "objects": [
+        "T41_R5_marking_red_reflector"
+      ],
+      "result": "Reflector length is too short: current 0.273m (~11.7% of total modeled height); photo proportion is approximately one quarter of visible body height.",
+      "current_dimensions_m": [
+        0.036,
+        0.008,
+        0.273
+      ],
+      "current_world_z_m": [
+        0.5685,
+        0.8415
+      ],
+      "estimated_target_length_m": [
+        0.5,
+        0.6
+      ],
+      "estimated_center_z_m": 0.7,
+      "next": "Create R02 from R01 and change only reflector Z length/range; keep lateral placement."
+    },
+    {
+      "id": "P04-F05",
+      "view": "marking",
+      "classification": "material",
+      "priority": "P2",
+      "objects": [
+        "T41_R5_marking_panel",
+        "T41_R5_marking_red_reflector"
+      ],
+      "result": "Side panel and red reflector appear lighter/desaturated versus photo 13.",
+      "next": "Defer to P11 material calibration."
+    },
+    {
+      "id": "P04-F06",
+      "view": "top_bottom",
+      "classification": "evidence_gap",
+      "priority": "none",
+      "objects": [
+        "T41_WHITE_01_top_white_cap",
+        "T41_WHITE_01_beacon_base",
+        "T41_R4_round_red_beacon",
+        "T41_R18_power_cable_loop"
+      ],
+      "result": "No top or underside reference photo; no bottom view required because the visible cable loop is already covered by photo 13 and existing three-quarter/top renders.",
+      "next": "Do not invent underside components."
+    }
+  ],
+  "bottom_view_required": false,
+  "geometry_acceptance": false,
+  "physical_1_to_1_verified": false,
+  "user_acceptance": false,
+  "next_action": "Create R02 as an independent copy of R01 and adjust only T41_R5_marking_red_reflector length/vertical range based on photo 13; preserve R01. Render marking-side close-up in a separate job."
+}
