@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_R21_phase13_local_spatial_inventory",
-  "last_completed_batch": "T41_R21_phase13_local_spatial_inventory",
-  "status": "R21_PHASE13_SPATIAL_INVENTORY_COMPLETE",
+  "current_batch": "T41_R21_phase14_face_locality_audit",
+  "last_completed_batch": "T41_R21_phase14_face_locality_audit",
+  "status": "R21_PHASE14_FACE_LOCALITY_AUDIT_COMPLETE",
   "current_model": "D:/software/blender/projects/models/T41_lane05_prototype_r21b.blend",
   "model_size_bytes": 6997616,
   "model_sha256": "e5c26232adaca15fff22d673bd76ff46c2e1c6d3023de7dca00955c77d134d82",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "T41 R21 Phase 14: perform a read-only face-level world-space audit of all 25 road slab and 17 canopy meshes. For each polygon compute world-space centroid and bounds; identify faces fully contained within lane_05 corridor X[-4.3,-0.75], Y[-42,1.245], and determine whether local material assignment can avoid affecting adjacent lanes. Also list modifiers on vehicle_01 and island_04/island_05 booth objects. Audit only; no changes or rendering.",
+  "next_action": "T41 R21 Phase 15: create R21c from R21b without overwriting R18/R21/R21b. Add restrained Bevel + Weighted Normal modifiers only to vehicle_01 body and island_04/island_05 booth shells/roofs/door panels. Assign a new metallic material only to the 220 proven lane_05-local canopy structural faces (standing_seam, fascia_joint, diagonal, vertical, cross_chord, cross_brace). Do not modify road slabs/surfaces or other lanes. Render one short Cycles preview.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -1935,7 +1935,7 @@
     ],
     "approval_status": "NOT_YET_PRESENTED",
     "full_site_replication_authorized": false,
-    "current_phase": "R21 Phase 14 face-level local surface audit",
+    "current_phase": "R21 Phase 15 local geometry and canopy material refinement",
     "deferred_work": "R20 Phase 2 toll-island audit deferred until the single-lane prototype reaches user review.",
     "target_lane_id": "lane_05",
     "vehicle": "vehicle_01",
@@ -2184,5 +2184,31 @@
     "canopy_objects": 17,
     "local_report_bytes": 105850,
     "local_report_sha256": "bf8b980b6f3dfbec1bfdab9097208eb035375e5feba1fc741234ca7a4fadf0d7"
+  },
+  "r21_phase14": {
+    "complete": true,
+    "job_id": "807e8352e792",
+    "exit_code": 0,
+    "road_slabs": {
+      "objects": 25,
+      "polygons": 330,
+      "fully_contained_lane_faces": 0,
+      "cross_boundary_intersecting_faces": 20
+    },
+    "canopy": {
+      "objects": 17,
+      "polygons": 22324,
+      "local_structural_faces": 220,
+      "excluded_shared_station_sign_faces": 1434
+    },
+    "modifiers": {
+      "vehicle_objects": 12,
+      "vehicle_with_modifiers": 0,
+      "booth_mesh_objects": 42,
+      "booth_with_modifiers": 0,
+      "mesh_data_users": 1
+    },
+    "local_report_bytes": 1844916,
+    "local_report_sha256": "8d540d09ad76cc0d4e4de0ba7515604f6508bba28d13d678196776c8733034bf"
   }
 }
