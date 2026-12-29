@@ -1,0 +1,68 @@
+{
+  "batch": "T41_R21_PHASE12B_LANE05_OVERVIEW_FINAL",
+  "date": "2026-12-29",
+  "prototype_model": "D:/software/blender/projects/models/T41_lane05_prototype_r21b.blend",
+  "prototype_model_sha256": "e5c26232adaca15fff22d673bd76ff46c2e1c6d3023de7dca00955c77d134d82",
+  "script": "scripts/T41_R21_phase12b_lane05_overview_final.py",
+  "script_commit": "b91d3fe425e4b694cab78be2c01792c3c4ff8438",
+  "job": {
+    "id": "2a75db21dd78",
+    "exit_code": 0,
+    "elapsed_seconds": 350.11
+  },
+  "camera": {
+    "location_m": [
+      -1.5,
+      -17,
+      10
+    ],
+    "target_m": [
+      -3.8,
+      -6.5,
+      2.3
+    ],
+    "lens_mm": 35
+  },
+  "render": {
+    "path": "D:/software/blender/projects/renders/T41_R21/11_lane05_overview_final.png",
+    "bytes": 2367176,
+    "sha256": "6df169899d482128676f06dfe9894b0234dc2e7549c38294f297b14d0b84a247",
+    "engine": "Cycles",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 48,
+    "device": "GPU",
+    "denoising": true,
+    "elapsed_seconds": 350.11,
+    "kept_objects": 286,
+    "temporarily_hidden_objects": 1308
+  },
+  "full_station_preserved": true,
+  "all_10_lanes_preserved": true,
+  "prototype_model_modified": false,
+  "visual_review": {
+    "single_lane_visible": true,
+    "robot_and_vehicle_visible": true,
+    "road_and_canopy_context_visible": true,
+    "visual_acceptance": false,
+    "issues": [
+      "Overall render remains too stylized/flat for final approval.",
+      "Vehicle body is visibly low-poly and lacks convincing automotive surface detail.",
+      "Road and canopy surfaces remain too uniform because shared road/canopy materials were intentionally left unchanged.",
+      "Robot and driver interaction are small in the overview; use the separate driver-eye image for detail."
+    ]
+  },
+  "companion_interaction_render": {
+    "path": "D:/software/blender/projects/renders/T41_R21/09_lane05_driver_eye_clear_glass.png",
+    "bytes": 1317693,
+    "sha256": "788acc0bcf7c3b6feded86491ae2d065c20280505244d1589d8e5394a6418141",
+    "resolution": [
+      1200,
+      900
+    ],
+    "samples": 24
+  },
+  "next": "R21 Phase 13: read-only spatial inventory of road slabs, road surfaces, canopy members, island_04/island_05 booth objects and vehicle_01 geometry. Determine which objects are truly lane-local so surface/geometry refinements can stay within lane_05 without altering other lanes or shared assets."
+}
