@@ -123,3 +123,11 @@ Blender 5.3.1 + bpy，GitHub 管理脚本；本地 Windows 通过 Workstation MC
 - 浏览器查看器使用 model-viewer，完整站点与机器人分别设置相机轨道；机器人视图按 glTF 包围盒自动定位，避免将 Blender Z-up 坐标误用于 glTF Y-up camera-target。
 - 本地 Node.js 静态服务只监听 127.0.0.1，提供 HTML、GLB 和渲染图；查看器通过 CDN 加载 model-viewer，首次使用需要联网。
 - GLB 重新导入统计及浏览器截图、HTTP 200 验证记录见 reports/T41_R14_validation.json。
+
+ 
+## T41 R15 结构与安装关系检查（2026-12-29）
+
+- R14 场景只读审计：10 lanes、9 toll islands、9 booths、17 canopy components、33 road components；完整站点与机器人 GLB 节点、网格、材质、贴图数据重新核对。
+- 目标 lane_05 的 vehicle_01 横向包围盒位于岛间边界内；白色机器人仍在 island_04，正面法线 +X，车辆前进方向 +Y。
+- 机器人正面与合并侧玻璃网格包围区纵向重叠；玻璃网格未拆分前门 pane，无法精确测得驾驶员眼点。不要将区域重叠误写成精确视点对中。
+- R15 是只读审计，R14 与 T40/R10/R12/R13 基线文件哈希均保持不变；物理 1:1 仍待厂家图纸/现场实测。
