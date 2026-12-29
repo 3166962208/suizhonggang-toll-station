@@ -431,3 +431,22 @@ R18：以R17查看器和已存照片为依据，继续白色机器人可见细�
 ## 下一阶段
 
 R18 Phase 2：对照白色机器人正面、背面、服务侧、标识侧原始照片，重点确认黑色底座下方是否存在照片可见的脚轮、调平脚、锚固件或额外底座层。证据不足则保持现状，不做几何修改。
+
+
+## T41 R18 底部电源线细节补齐（2026-12-29）
+
+- 对照用户原始照片12（服务侧）和13（标识侧）底部区域，确认有黑色电缆环落地；照片没有明确显示脚轮或独立调平脚，因此未添加轮子/支脚。
+- 从R16独立派生R18，R16源文件SHA-256 ff062ee81c0be464d23c11dedce13785a7dfb501091f2a959855eedab0525f28保持不变。
+- 新增3个对象：T41_R18_power_cable_loop、T41_R18_power_cable_grommet_01、T41_R18_power_cable_grommet_02。电缆直径约15mm，护套直径约38mm，均为照片估算；其他场景对象变换、隐藏状态、数据块和集合归属未改变。
+- R18 Blender模型：6,997,616 bytes，SHA-256 e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d。
+- Cycles近景：1200×900 / 32 samples / CUDA / OpenImageDenoise，约72秒；OptiX因驱动版本旧、HIP动态库不可用，但CUDA渲染成功。PNG SHA-256 806b97ef384e6bcf2073342ef84dec39074774ed380d09d91be2949638019728。
+- 完整站点GLB：16,215,168 bytes，SHA-256 c3f2f4c6e82882d5b669f2077505799ebfa114ae40efcfd6674dee36f394bd70；1,579 nodes / 935 meshes / 372 materials / 27 textures / 25 images。
+- 机器人GLB：5,584,592 bytes，SHA-256 e5aaf8bbe8e31998e4b3ba14b3938af7b4aea44b3013ca203bed2d32e07c3e25；149 nodes / 149 meshes / 36 materials / 15 textures / 14 images。两份GLB均0 normalTexture、0 tangent、0 camera/light。
+- Blender 5.3.1重新导入通过；完整站点1,579 objects/935 meshes，机器人149/149；三个线缆对象均存在。
+- 浏览器查看器 deliverables/T41_R18_viewer.html；HTML、两份GLB和线缆近景均HTTP 200；Chrome Headless机器人模式截图通过。
+- R18交付包：D:/software/blender/projects/delivery/T41_R18_delivery.zip，41,623,179 bytes，SHA-256 2019209e48051d3f3f5bcfc1f161ffb79fed38b25e376e314d9a081d21f8722b；62个文件，61项SHA-256校验全部通过。
+- 机器人绝对尺寸及线缆路径仍为照片估算，物理1:1未验收；未引入付费资产。
+
+## 下一阶段
+
+R19：继续对照白色机器人背面/服务侧原始照片，审计尚未覆盖的可见结构；每轮只处理一个照片能证实的缺口，单独建模、验证和记录。禁止凭空添加照片中无法确认的脚轮、支脚或锚固件。
