@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_R18_power_cable_loop",
-  "last_completed_batch": "T41_R18_power_cable_loop",
-  "status": "T41_R18_power_cable_geometry_cycles_glb_browser_and_delivery_validated",
+  "current_batch": "T41_R19_rear_service_inventory",
+  "last_completed_batch": "T41_R19_phase1_read_only_rear_service_inventory",
+  "status": "T41_R19_phase1_complete_rear_render_job_status_pending",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
   "model_size_bytes": 6997616,
   "model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "R19: compare the robot rear and service-side original photos against the R18 model. Identify one clearly visible missing structure at a time; do not add casters, feet, anchors or hardware without photo evidence. Keep modeling, rendering, GLB export, browser validation and packaging as separate short jobs. Physical 1:1 remains pending manufacturer drawings or site measurements.",
+  "next_action": "R19 Phase 2: after Workstation MCP reconnects, inspect job f290507ed6fa and check whether the rear comparison PNG exists. If not, rerun only the rear view at 800x1000 / 12 Cycles samples. Compare the two rear doors, hinges, handles and service-side black door against photos 11 and 12. Do not add unsupported parts.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -30,8 +30,8 @@
   },
   "note": "Current summary: PROGRESS.md. Geometry: DESIGN.md. Requirements: REQUIREMENTS.md. History: EXECUTION_LOG.md and prior Git revisions. No local project document synchronization. A/B direction not established; canopy end asymmetry and rear walkway pending; T39 equipment integration not completed.",
   "current_script": {
-    "path": "scripts/T41_R18_power_cable_build.py",
-    "commit": "252a689de5519dde909d714675f8fec833bf7973"
+    "path": "scripts/T41_R19_rear_service_inventory.py",
+    "commit": "c4c5626a52200e52a6eceabc6d7be0f309b39029"
   },
   "local_job_id": "bc73cc53e6f0",
   "local_render_result": {
@@ -1152,8 +1152,8 @@
     "note": "R14 renders and both browser modes were generated and checked; no user acceptance has yet been recorded. Do not mark photorealism or physical 1:1 as accepted."
   },
   "handoff_20261229": {
-    "current_verified_checkpoint": "R18 complete: photo-supported lower power cable loop and two grommets added; R16 preserved; full station/robot GLBs reimported; Cycles detail render and browser viewer validated; 62-file delivery zip verified.",
-    "next_batch": "R19: audit rear and service-side robot photos for one further visible, verifiable detail gap.",
+    "current_verified_checkpoint": "R19 Phase 1 read-only inventory complete; R18 source unchanged. Rear/service doors, hinges, handles, locks and blue side light objects exist; no photo evidence for extra vents/fans/ports. Rear render job status is pending Workstation MCP reconnection.",
+    "next_batch": "R19 Phase 2: verify rear render job f290507ed6fa; if absent, rerun 800x1000 / 12 samples only.",
     "binary_delivery": "D:/software/blender/projects/delivery/T41_R14_delivery.zip",
     "binary_sha256": "94e5e0b6fdde10f2c50aa63ee7544ecd7829541af49ef1e1ca01c0dc39a232cd",
     "physical_1to1_accepted": false,
@@ -1469,7 +1469,7 @@
     "separate_modeling_render_export_validation_packaging": true,
     "render_only_when_geometry_or_material_changes": true,
     "no_full_station_render_for_local_detail_change": true,
-    "use_lower_preview_samples_to_keep_jobs_short": true,
+    "use_low_sample_preview_to_keep_jobs_short": true,
     "report_real_exit_codes_and_file_hashes": true
   },
   "r17_job_ids": {
@@ -1628,5 +1628,55 @@
     "sha256": "2019209e48051d3f3f5bcfc1f161ffb79fed38b25e376e314d9a081d21f8722b",
     "files": 62,
     "checksums_verified": 61
+  },
+  "t41_r19_phase1_result": {
+    "model_unchanged": true,
+    "model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+    "robot_objects": 149,
+    "geometry_modified": false,
+    "keyword_counts": {
+      "rear": 17,
+      "back": 2,
+      "service": 12,
+      "door": 4,
+      "access": 1,
+      "hinge": 8,
+      "handle": 4,
+      "latch": 0,
+      "lock": 2,
+      "vent": 0,
+      "grille": 4,
+      "panel": 1,
+      "screw": 8,
+      "bolt": 0,
+      "connector": 0,
+      "port": 0,
+      "fan": 0,
+      "filter": 0,
+      "label": 22,
+      "marking": 10,
+      "cable": 3,
+      "grommet": 2
+    },
+    "photo_comparison": {
+      "photo11": "Upper/lower rear access doors, hinges and handles visible; matching model object groups exist.",
+      "photo12": "Large black service-side door, hinges, handle and blue side light strip visible; matching model object groups exist."
+    },
+    "unverified_parts_not_added": [
+      "vent",
+      "fan",
+      "connector",
+      "port",
+      "latch",
+      "bolt"
+    ],
+    "report": "reports/T41_R19_rear_service_inventory.md",
+    "json": "reports/T41_R19_rear_service_inventory.json",
+    "rear_render_job_id": "f290507ed6fa",
+    "rear_render_status": "pending Workstation MCP reconnection"
+  },
+  "r19_job_ids": {
+    "inventory": "aedc82262431",
+    "rear_render": "f290507ed6fa"
   }
 }
