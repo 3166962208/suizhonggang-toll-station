@@ -1,0 +1,30 @@
+{
+  "batch": "T41_R20_PHASE1B_LANE_ROAD_TOPDOWN_PREVIEW",
+  "date": "2026-12-29",
+  "source_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
+  "source_model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+  "source_model_modified": false,
+  "script": "scripts/T41_R20_phase1B_lane_road_topdown_preview.py",
+  "script_commit": "fa2e4780a518b0a9432b53fe528a182538f2a0e7",
+  "job": {
+    "id": "8cde581d54f2",
+    "exit_code": 0
+  },
+  "included_object_count": 72,
+  "render": {
+    "path": "D:/software/blender/projects/renders/T41_r20_audit/01_lane_road_topdown.png",
+    "bytes": 950851,
+    "sha256": "48b72da3c98766217041cc245f401412326f56f82dc3fd2ff21f701c6ed65a64",
+    "resolution": [
+      1600,
+      900
+    ],
+    "engine": "BLENDER_WORKBENCH"
+  },
+  "visual_review": {
+    "observation": "Top-down layout shows a broad central toll-plaza road section connected to narrower approach road sections.",
+    "limitation": "Road surface and lane markings render in similar gray tones; full marking placement cannot be reliably inspected at this contrast.",
+    "next_step": "Create a diagnostic color-coded top-down view using temporary object colors; do not alter material data or save the Blend."
+  },
+  "geometry_modified": false
+}
