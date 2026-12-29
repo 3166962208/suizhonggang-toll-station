@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_R20_phase1C_lane_road_colorcheck",
-  "last_completed_batch": "T41_R20_phase1C_lane_road_colorcheck",
-  "status": "R20_PHASE1C_VISUAL_REVIEW_COMPLETE_POLYGON_AUDIT_PENDING",
+  "current_batch": "T41_R20_phase1_lane_road_audit",
+  "last_completed_batch": "T41_R20_phase1_lane_road_audit",
+  "status": "R20_PHASE1_COMPLETE_NO_GEOMETRY_CHANGE",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
   "model_size_bytes": 6997616,
   "model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "R20 Phase 1D: read-only inspect actual world-space polygon footprints and vertex coordinates for both road-surface meshes, the expansion joint and 25 road slabs. Determine whether the central pavement seams are intended segmentation or actual coplanar overlap. Do not modify, render or export the model.",
+  "next_action": "R20 Phase 2: perform a read-only audit of the nine toll islands only. Check island count, relative placement, dimensions, curbs, black/yellow warning stripes and island-end geometry. Do not audit booths or canopy in this task; do not modify geometry without clear photographic/structural evidence.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -1809,7 +1809,8 @@
   "r20_job_ids": {
     "phase1_inventory": "5f64e82ab194",
     "phase1B_preview": "8cde581d54f2",
-    "phase1C_colorcheck": "41bce1c65e3c"
+    "phase1C_colorcheck": "41bce1c65e3c",
+    "phase1D_polygon_audit": "8bfc7f0a08a8"
   },
   "r20_phase1B": {
     "script": "scripts/T41_R20_phase1B_lane_road_topdown_preview.py",
@@ -1846,5 +1847,71 @@
     "render_sha256": "0024c7829edb0ddabf067f498fb261a46e5a2a663748bbe6af2a0e7d0bb881b0",
     "source_model_modified": false,
     "visual_review": "Ten lane bands visible: five arrow lanes, five speed-chevron lanes; nine internal dash separators and longitudinal yellow centerline; plaza widens between narrower approaches. Central slab seams require polygon-level inspection."
+  },
+  "r20_phase1_result": {
+    "complete": true,
+    "model_modified": false,
+    "model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+    "scene": {
+      "objects": 1592,
+      "meshes": 928,
+      "curves": 1,
+      "cameras": 7,
+      "collections": 3
+    },
+    "lane_groups": 10,
+    "markings": {
+      "arrow_lanes": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "speed_chevron_lanes": [
+        "06",
+        "07",
+        "08",
+        "09",
+        "10"
+      ],
+      "internal_dash_count": 9,
+      "longitudinal_centerline_count": 1
+    },
+    "road_named_objects": 33,
+    "polygon_audit": {
+      "objects": 30,
+      "coplanar_overlap_pairs": 0,
+      "triangulation_failed_faces": 0,
+      "road_surface_17_area_m2": 3564,
+      "road_surface_19_area_m2": 5292,
+      "slab_count": 25,
+      "slab_overlap_pairs": 0
+    },
+    "jobs": {
+      "inventory": {
+        "id": "5f64e82ab194",
+        "exit_code": 0
+      },
+      "topdown": {
+        "id": "8cde581d54f2",
+        "exit_code": 0
+      },
+      "colorcheck": {
+        "id": "41bce1c65e3c",
+        "exit_code": 0
+      },
+      "polygon_audit": {
+        "id": "8bfc7f0a08a8",
+        "exit_code": 0
+      }
+    },
+    "reports": [
+      "reports/T41_R20_phase1_lane_road_inventory.md",
+      "reports/T41_R20_phase1B_lane_road_preview.md",
+      "reports/T41_R20_phase1C_lane_road_colorcheck.md",
+      "reports/T41_R20_phase1D_road_polygon_audit.md"
+    ],
+    "conclusion": "No evidence-supported lane/road geometry defect identified; preserve existing R18 geometry. Physical 1:1 not accepted."
   }
 }
