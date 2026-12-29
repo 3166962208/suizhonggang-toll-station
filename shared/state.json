@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_white_terminal_final_r14",
-  "last_completed_batch": "T41_white_terminal_final_r14",
-  "status": "T41_R14_browser_viewer_and_delivery_package_validated",
+  "current_batch": "T41_R15_structure_audit",
+  "last_completed_batch": "T41_R15_structure_audit",
+  "status": "T41_R15_read_only_structural_and_installation_audit_complete",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_final_r14.blend",
   "model_size_bytes": 6983262,
   "model_sha256": "bdfa9e53fa3251d9f5e13d20ff35ad885a7df66ce23545463f33166b79038e34",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "Run R15 independent structural and installation audit from the R14 model and exported full-station GLB: verify all lanes/roads/islands/booths/canopy remain, white robot front orientation and driver-window alignment, vehicle/lane clearances, exported node/material/texture integrity. If corrections are required, branch from R14 and preserve all baselines. Keep physical 1:1 unaccepted until manufacturer drawings or site measurements are available.",
+  "next_action": "Run R16 photo-based white robot detail gap audit and implementation from the R14 baseline: inspect front screen/interaction area, service-side access door and ports, side grille/markings, base/casters, beacon and PBR material layering against the stored reference photos and T41_WHITE_TERMINAL_1TO1.md. Preserve R14 and the original baselines; keep dimensions marked photo-estimated until manufacturer drawings or site measurements are available.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -30,10 +30,10 @@
   },
   "note": "Current summary: PROGRESS.md. Geometry: DESIGN.md. Requirements: REQUIREMENTS.md. History: EXECUTION_LOG.md and prior Git revisions. No local project document synchronization. A/B direction not established; canopy end asymmetry and rear walkway pending; T39 equipment integration not completed.",
   "current_script": {
-    "path": "scripts/T41_white_terminal_final_r14.py",
-    "commit": "96450eaf2b9120e794cc51862829df6bd5c552a1"
+    "path": "scripts/T41_R15_structure_audit.py",
+    "commit": "826aea2f883eac54170d636f90020907ef1a5bba"
   },
-  "local_job_id": "0a0d4c733c18",
+  "local_job_id": "9318ac90c3b4",
   "local_render_result": {
     "baseline_sha256": "69e98d53953f78ec50454ef718875c75939fc3e3659c2b16307840eff618b061",
     "baseline_unchanged": true,
@@ -1152,10 +1152,94 @@
     "note": "R14 renders and both browser modes were generated and checked; no user acceptance has yet been recorded. Do not mark photorealism or physical 1:1 as accepted."
   },
   "handoff_20261229": {
-    "current_verified_checkpoint": "R14 Blender model, three Cycles renders, full-station and robot GLBs, browser viewer and local ZIP package validated; R12/R13 source hashes unchanged.",
-    "next_batch": "R15 independent structural and installation audit",
+    "current_verified_checkpoint": "R15 read-only audit passed: all 10 lanes, 9 islands, 9 booths, 17 canopy and 33 road components present; vehicle is within lane_05; robot remains on island_04 and faces driver side; T40/R10/R12/R13/R14 hashes unchanged.",
+    "next_batch": "R16 photo-based white robot detail gap audit and implementation",
     "binary_delivery": "D:/software/blender/projects/delivery/T41_R14_delivery.zip",
     "binary_sha256": "94e5e0b6fdde10f2c50aa63ee7544ecd7829541af49ef1e1ca01c0dc39a232cd",
     "physical_1to1_accepted": false
+  },
+  "t41_r15_result": {
+    "audit_job_id": "9318ac90c3b4",
+    "script_commit": "826aea2f883eac54170d636f90020907ef1a5bba",
+    "json_commit": "d4c969c02adaece1f539921beb8f304c91614b21",
+    "markdown_commit": "a87dd253a7706b4ae474a4699ef2a4ebfc90dbc0",
+    "read_only": true,
+    "geometry_modified": false,
+    "source_hashes_unchanged": {
+      "T40_imported_base": "21d84bda80f86497a2caa4925a0c22b9db33b7c28377ece5762d8bce16a3aabd",
+      "R10": "aed927c9c5062a0ccddf0a82f0d2fa7ee57d7755107f9214585067ff6b98d04c",
+      "R12": "185284c625de64942df0b62bc2b780d59f02905c62663046e80ee8e339816ac0",
+      "R13": "da9e0a0067db9762d2e326622d9b0af4859952c6b8903cce7ec0d517df3b39cd",
+      "R14": "bdfa9e53fa3251d9f5e13d20ff35ad885a7df66ce23545463f33166b79038e34"
+    },
+    "scene": {
+      "objects": 1586,
+      "mesh_objects": 924,
+      "materials": 370,
+      "lanes": 10,
+      "islands": 9,
+      "booths": 9,
+      "canopy_components": 17,
+      "road_components": 33
+    },
+    "robot": {
+      "objects": 144,
+      "meshes": 138,
+      "dimensions_m": [
+        0.847,
+        0.992,
+        2.335
+      ],
+      "physical_1to1_accepted": false
+    },
+    "target_lane": {
+      "lane": "lane_05",
+      "center_x": -2.525,
+      "width_m": 3.55,
+      "vehicle_within_lane": true,
+      "vehicle_left_margin_m": 0.5075,
+      "vehicle_right_margin_m": 1.1825,
+      "robot_island": "island_04",
+      "robot_on_island": true,
+      "robot_inner_margin_m": 0.303,
+      "robot_outer_margin_m": 0.35
+    },
+    "interaction": {
+      "robot_front_normal": [
+        1,
+        0,
+        0
+      ],
+      "vehicle_front_direction": [
+        0,
+        0.999959,
+        -0.009009
+      ],
+      "front_to_side_glass_clearance_m": 0.9205,
+      "longitudinal_center_offset_m": -0.121,
+      "front_face_overlap_m": 0.992,
+      "robot_front_width_overlap_ratio": 1,
+      "exact_driver_eye_alignment_verified": false
+    },
+    "glb": {
+      "full_station": {
+        "nodes": 1574,
+        "meshes": 930,
+        "materials": 370,
+        "textures": 27,
+        "images": 25,
+        "cameras": 0,
+        "lights": 0
+      },
+      "robot": {
+        "nodes": 144,
+        "meshes": 144,
+        "materials": 34,
+        "textures": 15,
+        "images": 14,
+        "cameras": 0,
+        "lights": 0
+      }
+    }
   }
 }
