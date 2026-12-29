@@ -1,0 +1,53 @@
+{
+  "project": "suizhonggang-toll-station",
+  "batch": "T41_ROBOT_ONLY_R02_MARKING_CLOSEUP_COMPLETE",
+  "date": "2026-12-29",
+  "status": "R02_REFLECTOR_GEOMETRY_CLOSEUP_CHECKED_P05_PENDING",
+  "model": {
+    "path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
+    "bytes": 5367733,
+    "sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c"
+  },
+  "render": {
+    "script": "scripts/T41_R02_marking_closeup_render.py",
+    "script_commit": "badf0c9167eb5204203144b747dd0c991a68aa6e",
+    "script_sha256": "e616dc8e324ebdabca1664766e7ad00bc47822323d637feba0af9801985038e3",
+    "job_id": "8594c651452a",
+    "exit_code": 0,
+    "output": "D:/software/blender/projects/renders/T41_robot_only_r02/marking_reflector_closeup_r02.png",
+    "output_bytes": 1374089,
+    "output_sha256": "aa76b8e996070b4a71f5896bf58aa8a03f298cebde4697190d6682a8367a9bce",
+    "resolution": [
+      1024,
+      1280
+    ],
+    "samples": 32,
+    "engine": "CYCLES",
+    "device": "GPU",
+    "compute_device_type": "CUDA",
+    "cuda_devices": [
+      "NVIDIA GeForce 940MX (Display)"
+    ],
+    "elapsed_seconds": 63.184,
+    "saved_blend": false
+  },
+  "machine_report": {
+    "path": "D:/software/blender/projects/reports/T41_R02_marking_reflector_closeup_render.json",
+    "bytes": 1095,
+    "sha256": "603a6be83ddc2207aa112f66aa5231342b8f2bdaab0e6f4bfd626f1d3f36974a"
+  },
+  "visual_check": {
+    "source_photo": "13_white_terminal_side_marking.jpg",
+    "reflector_length_ratio": "R02 0.55m visually close to photo13 proportion",
+    "endpoint_alignment": "visually aligned with vertical text and directional arrow",
+    "geometry_change_required": false,
+    "material_followups": [
+      "Red reflector is too pale/pink versus vivid red in photo13.",
+      "Marking-side dark panel is too light/gray versus photo13."
+    ]
+  },
+  "model_hash_unchanged_by_render": true,
+  "user_acceptance": false,
+  "physical_1_to_1_verified": false,
+  "next_action": "P05 outer shell and overall proportion review: compare cabinet outline, top, side panels, base, corner radii, panel thickness and seams to source photos; only modify photo-proven geometry."
+}
