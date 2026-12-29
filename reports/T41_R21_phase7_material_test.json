@@ -1,0 +1,72 @@
+{
+  "batch": "T41_R21_PHASE7_TARGET_MATERIAL_UPDATE",
+  "date": "2026-12-29",
+  "source_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
+  "source_model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+  "source_model_modified": false,
+  "script": "scripts/T41_R21_phase7_lane05_material_update.py",
+  "script_commit": "38a36de615a9a803f69dd0cec2f24f09b3351a40",
+  "job": {
+    "id": "3423be974928",
+    "exit_code": 0,
+    "elapsed_seconds": 29.49
+  },
+  "prototype_model": {
+    "path": "D:/software/blender/projects/models/T41_lane05_prototype_r21.blend",
+    "bytes": 7026338,
+    "sha256": "de80baff26deff525e99bb023301e19da903172c2218ed6f1b9e232e37fd8f84",
+    "scene_objects": 1593,
+    "all_10_lanes_preserved": true,
+    "all_full_site_objects_preserved": true
+  },
+  "target_only_changes": {
+    "vehicle_01_objects": 12,
+    "vehicle_material_copies": 12,
+    "island_04_05_objects": 51,
+    "booth_material_copies": 19,
+    "robot_materials_modified": false,
+    "other_lane_materials_modified": false,
+    "shared_road_canopy_materials_modified": false
+  },
+  "lighting": {
+    "world_background_strength": 0.24,
+    "sun_energy": 1.35,
+    "key_energy": 900,
+    "fill_energy": 430,
+    "rim_energy": 650,
+    "lane_energy": 360,
+    "point_energy": 280,
+    "exposure": -0.25
+  },
+  "render": {
+    "path": "D:/software/blender/projects/renders/T41_R21/05_lane05_material_test.png",
+    "bytes": 1114447,
+    "sha256": "008c9b615101c55f2ea22edf1dc64e636810a011a90b2fd80b06520ba71e0723",
+    "engine": "Cycles",
+    "resolution": [
+      1280,
+      720
+    ],
+    "samples": 8,
+    "device": "GPU",
+    "denoising": true,
+    "kept_objects": 286,
+    "temporarily_hidden_objects": 1307
+  },
+  "local_report": {
+    "path": "D:/software/blender/projects/reports/T41_R21_phase7_material_test.json",
+    "bytes": 8974,
+    "sha256": "be696afeb5b01409425e226c693312b03176595f3f723ec7b5f44e032365d4a8"
+  },
+  "visual_review": {
+    "material_update_executed": true,
+    "overall_camera_accepted": false,
+    "remaining_issues": [
+      "Overview camera remains too high and distant; robot and vehicle are too small for close visual assessment.",
+      "The render still reads somewhat flat/stylized; materials need close-up evaluation and likely further refinement.",
+      "A closer hero/three-quarter camera is required before deciding whether geometry or additional surface detail needs changes."
+    ],
+    "user_acceptance": false
+  },
+  "next": "R21 Phase 8: create a closer three-quarter Cycles preview from a lower camera, framing the robot front, vehicle_01 and driver-side window, and the two adjacent booths. Use the saved R21 prototype. Camera-only preview; do not alter geometry/materials or overwrite the R21 model."
+}
