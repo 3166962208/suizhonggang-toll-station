@@ -5,12 +5,12 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_ROBOT_ONLY_P06C_PHOTO10_GRILLE_CORRECTION_R03",
-  "last_completed_batch": "T41_ROBOT_ONLY_P06C_PHOTO10_GRILLE_CORRECTION_R03_VALIDATED",
-  "status": "P06C_PHOTO10_FRONT_GRILLE_GEOMETRY_CORRECTED_R03_VALIDATED",
-  "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r03_p06c_photo10_grille_fix.blend",
-  "model_size_bytes": 5363592,
-  "model_sha256": "d8775cba9fe88f555989960bb7a725064332d8ff64b16ce9c7e121c4fe2e1c84",
+  "current_batch": "T41_ROBOT_ONLY_P07_SIDE_PANEL_MARKING_REVIEW_R04",
+  "last_completed_batch": "T41_ROBOT_ONLY_P07_SIDE_PANEL_MARKING_REVIEW_R04_VALIDATED",
+  "status": "P07_SIDE_PHOTO13_REFLECTOR_LENGTH_CORRECTED_R04_VALIDATED",
+  "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r04_p07_reflector_ratio_fix.blend",
+  "model_size_bytes": 5362578,
+  "model_sha256": "7ddf1ea3b6033e2444d4d32762a57e57bc2ebfe06579b6a53fb704bf7ebf001a",
   "model_binary_location": "local_only",
   "baseline": {
     "objects": 784,
@@ -21,16 +21,16 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "P06-C photo 10 front-grille topology review and R03 correction are complete. Continue with P07 side-panel and side-branding review on R03 only; keep R02 immutable and do not expand to toll-station facilities.",
+  "next_action": "P07 side-panel and side-marking photo review is complete. R04 is the current working model; R01/R02/R03 remain immutable. Next: P08 rear and service-side visible hardware/interface review on the single robot only. No toll-station facilities, no paid assets.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
     "script": "shared/inbox_from_xiaoba/T38_r4d1/01_audit_canopy_followup_r4d1.py",
     "commit": "574cdf0855b991f4572af8ea1d0673b839ec3603"
   },
-  "note": "P06-C photo 10 topology review and front-grille geometry correction completed. R03 is the current working model; R02 remains immutable. No new render was made. Next is P07 side-panel and side-branding review on the robot only.",
-  "current_script": "D:/software/blender/projects/scripts/T41_R02_marking_closeup_render.py",
-  "local_job_id": "R02 marking close-up render Job 8594c651452a (exit_code=0); output/hash verification Job 27b3e2e9e616 (exit_code=0)",
+  "note": "P07 photo 12/13 side-panel and side-marking review completed. The prior P04 0.50-0.60m reflector estimate was incorrect; photo 13 full-height comparison shows 0.273m matches, while 0.55m was too long. R04 restores 0.273m from R03; R01/R02/R03 remain immutable. No new render or material/texture edits. Next P08.",
+  "current_script": "D:/software/blender/projects/scripts/T41_P07_verify_r04.py",
+  "local_job_id": "Blender P07 R04 independent verification Job 3a1aa0022325 (exit_code=0, PASS)",
   "local_render_result": {
     "status": "six_views_rendered_and_compared",
     "render_directory": "D:/software/blender/projects/renders/T41_robot_only",
@@ -2334,15 +2334,15 @@
   },
   "robot_only_scope": {
     "plan_file": "T41_R21_REALISM_REWORK_PLAN.md",
-    "plan_version": "2.2",
+    "plan_version": "2.3",
     "source_blend": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
     "source_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
     "source_bytes": 6997616,
     "robot_collection_objects": 149,
     "existing_robot_glb": "D:/software/blender/projects/exports/T41_white_terminal_robot_r18.glb",
     "existing_robot_glb_sha256": "e5aaf8bbe8e31998e4b3ba14b3938af7b4aea44b3013ca203bed2d32e07c3e25",
-    "status": "p06c_photo10_front_grille_geometry_corrected_r03_validated",
-    "next_task": "P06-C photo 10 front-grille topology review and R03 correction are complete. Continue with P07 side-panel and side-branding review on R03 only; keep R02 immutable and do not expand to toll-station facilities.",
+    "status": "p07_side_photo13_reflector_length_corrected_r04_validated",
+    "next_task": "P07 side-panel and side-marking photo review is complete. R04 is the current working model; R01/R02/R03 remain immutable. Next: P08 rear and service-side visible hardware/interface review on the single robot only. No toll-station facilities, no paid assets.",
     "excluded_scope": [
       "lane",
       "vehicle",
@@ -2956,9 +2956,119 @@
         "github_commit": "9d65f57d30e6c79d959409bdce2bd203cf64bd8a"
       }
     },
-    "current_working_blend": "D:/software/blender/projects/models/T41_white_terminal_standalone_r03_p06c_photo10_grille_fix.blend",
-    "current_working_blend_sha256": "d8775cba9fe88f555989960bb7a725064332d8ff64b16ce9c7e121c4fe2e1c84",
-    "current_working_blend_bytes": 5363592
+    "current_working_blend": "D:/software/blender/projects/models/T41_white_terminal_standalone_r04_p07_reflector_ratio_fix.blend",
+    "current_working_blend_sha256": "7ddf1ea3b6033e2444d4d32762a57e57bc2ebfe06579b6a53fb704bf7ebf001a",
+    "current_working_blend_bytes": 5362578,
+    "p07": {
+      "status": "P07_SIDE_PHOTO13_REFLECTOR_LENGTH_CORRECTED_R04_VALIDATED",
+      "date": "2026-12-29",
+      "input_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r03_p06c_photo10_grille_fix.blend",
+      "input_sha256": "d8775cba9fe88f555989960bb7a725064332d8ff64b16ce9c7e121c4fe2e1c84",
+      "protected_baselines": {
+        "R01": "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076",
+        "R02": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+        "R03": "d8775cba9fe88f555989960bb7a725064332d8ff64b16ce9c7e121c4fe2e1c84",
+        "unchanged": true
+      },
+      "source_photos": {
+        "photo12_sha256": "e95b999c00c6008ca1d4d5ddf48e854e482f6e81c931520ad6fa5b48e60754c9",
+        "photo13_sha256": "7e5996a8d7675a051e6b4ed131d405366a02e88d5c8ee25ceec6c9d8c54bd5bc"
+      },
+      "audit": {
+        "script": "scripts/T41_P07_side_panel_marking_audit_r03.py",
+        "commit": "63c91083b60f58946e4b1e1892ca100d17d82e52",
+        "local_sha256": "c8b03cefa6df0d385642826d431479f7e0f879fa85f377a5ef7c24c97bf20b4d",
+        "R02_job": "d41e385503e1",
+        "R02_exit_code": 0,
+        "R03_job": "588d38e6fe8e",
+        "R03_exit_code": 0,
+        "R02_report_sha256": "c9a00733ed84f54ad702af96b0cadbd8bbba7de8059040e0f673218e088f94c9",
+        "R03_report_sha256": "4a22c3aa14b27ded73c773029669258a81e318b1d1032cb21e7bec3be3ce13eb",
+        "side_object_signatures_compared": 37,
+        "side_object_signatures_changed": 0,
+        "missing_expected_objects": [],
+        "asset_parts_R03": 147
+      },
+      "findings": {
+        "service_side": "Photo 12 confirms the dark service door, frame, central seam, handle, six edge fittings and long blue strip. Door height ratio is consistent; the apparent width difference is unreliable because the photo is oblique. No service-side geometry change.",
+        "marking_side": "Photo 13 confirms the marking panel, upper grille/fine mesh, lower sensor bezel/glass, vertical Chinese marking plane, direction arrow and cable loop. Their structure/order/positions broadly match. No geometry change required except the red reflector.",
+        "reflector": {
+          "P04_old_estimate_m": [
+            0.5,
+            0.6
+          ],
+          "P04_estimate_superseded": true,
+          "photo13_height_ratio_estimate": 0.14,
+          "R01_original_length_m": 0.273,
+          "R01_ratio_to_panel": 0.1508,
+          "R03_length_m": 0.55,
+          "R03_ratio_to_panel": 0.3039,
+          "corrected_R04_length_m": 0.273,
+          "corrected_center_z_m": 0.705,
+          "note": "P04's earlier 0.50-0.60m visual estimate was incorrect. Full-height photo 13 comparison shows R01's 0.273m reflector matches the photo; R02/R03's 0.55m is about 2.2x too long."
+        }
+      },
+      "geometry_fix": {
+        "script": "scripts/T41_P07_reflector_length_correction_r04.py",
+        "commit": "38227839e22ed964c97c106f04ab67f15f114884",
+        "local_sha256": "a3be1886bf431107728af5d3dd2427d86ecae321fa4a98b0938cd2e3ac6b2cc7",
+        "job_id": "d62ce2d10974",
+        "exit_code": 0,
+        "target": "T41_R5_marking_red_reflector",
+        "before_dimensions_m": [
+          0.036,
+          0.008,
+          0.55
+        ],
+        "after_dimensions_m": [
+          0.036,
+          0.008,
+          0.273
+        ],
+        "after_center_xyz_m": [
+          0.251,
+          -0.473,
+          0.705
+        ],
+        "after_z_bounds_m": [
+          0.5685,
+          0.8415
+        ],
+        "non_target_asset_objects_unchanged": true,
+        "materials_modified": false,
+        "textures_modified": false,
+        "render_performed": false
+      },
+      "output_model": {
+        "path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r04_p07_reflector_ratio_fix.blend",
+        "bytes": 5362578,
+        "sha256": "7ddf1ea3b6033e2444d4d32762a57e57bc2ebfe06579b6a53fb704bf7ebf001a"
+      },
+      "independent_verification": {
+        "script": "scripts/T41_P07_verify_r04.py",
+        "commit": "0f2039cccbb068e2511236d2c7ddfd2dad61b224",
+        "local_sha256": "7f2aef32e2e5e12ef895818aa0354a8c0547b03d690fdb1d1e904cc1eba63c0b",
+        "job_id": "3a1aa0022325",
+        "exit_code": 0,
+        "status": "PASS",
+        "side_objects_compared_to_R03": 42,
+        "non_target_side_objects_changed": 0,
+        "report_sha256": "2f34f333cfc83a11207b5ca4d21f13089c6d05b5fee25b5b573182ff5d6b3923"
+      },
+      "reports": {
+        "markdown": "reports/T41_P07_side_panel_marking_review_20261229.md",
+        "markdown_commit": "473e9fc37262034a3aeb3b3579c7409d474e5168",
+        "json": "reports/T41_P07_side_panel_marking_review_20261229.json",
+        "json_commit": "6458599a2f8e4d40005f130a5c5263119f920486",
+        "local_comparison_image": "D:/software/blender/projects/reports/T41_P07_photo13_reflector_ratio_comparison.jpg",
+        "local_comparison_sha256": "182d7e53edefda1fe04b4591deaa4315b5258e183d438a53558aed93ff6eb897"
+      },
+      "render_performed": false,
+      "no_paid_assets": true,
+      "user_acceptance": false,
+      "physical_1_to_1_verified": false,
+      "next_action": "P07 side-panel and side-marking photo review is complete. R04 is the current working model; R01/R02/R03 remain immutable. Next: P08 rear and service-side visible hardware/interface review on the single robot only. No toll-station facilities, no paid assets."
+    }
   },
   "r21_phase16_scope_status": "SUPERSEDED_NOT_TO_BE_EXECUTED_DRIVER_EYE_LANE_DIAGNOSTIC",
   "robot_only_preflight": {
@@ -3746,6 +3856,28 @@
     "verification_status": "PASS",
     "report": "reports/T41_P06C_photo10_grille_review_20261229.json",
     "render_performed": false,
+    "user_acceptance": false,
+    "physical_1_to_1_verified": false
+  },
+  "r04_new_output": {
+    "status": "P07_SIDE_PHOTO13_REFLECTOR_LENGTH_CORRECTED_R04_VALIDATED",
+    "source_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r03_p06c_photo10_grille_fix.blend",
+    "source_sha256": "d8775cba9fe88f555989960bb7a725064332d8ff64b16ce9c7e121c4fe2e1c84",
+    "model_path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r04_p07_reflector_ratio_fix.blend",
+    "model_bytes": 5362578,
+    "model_sha256": "7ddf1ea3b6033e2444d4d32762a57e57bc2ebfe06579b6a53fb704bf7ebf001a",
+    "script": "scripts/T41_P07_reflector_length_correction_r04.py",
+    "script_commit": "38227839e22ed964c97c106f04ab67f15f114884",
+    "script_sha256": "a3be1886bf431107728af5d3dd2427d86ecae321fa4a98b0938cd2e3ac6b2cc7",
+    "verification_script": "scripts/T41_P07_verify_r04.py",
+    "verification_commit": "0f2039cccbb068e2511236d2c7ddfd2dad61b224",
+    "verification_sha256": "7f2aef32e2e5e12ef895818aa0354a8c0547b03d690fdb1d1e904cc1eba63c0b",
+    "verification_job_id": "3a1aa0022325",
+    "verification_status": "PASS",
+    "report": "reports/T41_P07_side_panel_marking_review_20261229.json",
+    "render_performed": false,
+    "materials_modified": false,
+    "textures_modified": false,
     "user_acceptance": false,
     "physical_1_to_1_verified": false
   }
