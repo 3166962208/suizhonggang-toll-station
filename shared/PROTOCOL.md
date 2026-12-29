@@ -3,6 +3,9 @@
 ## 角色和边界
 小八通过 GitHub 管理需求、方案、脚本、状态、验证与历史。Workstation MCP 是用户授权的本地执行渠道，PowerShell 调用 Blender CLI。Muse 暂停，原协作文件保留为历史。GitHub 默认分支是项目文档和脚本的唯一真源；Blender 二进制成果以本地实际文件为准。
 
+## 新窗口最简接续规则
+用户在新窗口只需发送：「读取 GitHub 仓库 `3166962208/suizhonggang-toll-station`，接续当前任务。」AI 必须自行读取 `AGENTS.md`、`README.md`、`PROGRESS.md`、`shared/state.json`，再按当前 `next_action` 读取本阶段所需的计划/报告/脚本。不得要求用户重新粘贴上下文或长提示词；不得通读全部历史。只有仓库访问失败、权限缺失或确需用户决策时才询问用户。每次完成后必须更新断点，使下一个新窗口仍可按同一句话接续。
+
 ## 强制短任务规则
 完整规则见仓库根目录 SHORT_TASK_EXECUTION_POLICY.md。以下规则为执行摘要：
 1. 一个 MCP Job 只完成一个阶段、一个明确目标；禁止在一个脚本/命令中串联建模、渲染、导出、验证、打包和同步。
