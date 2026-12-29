@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "R20: perform short-batch visual audit of the full station scene. Inspect lane/road geometry first, then toll islands/booths/canopy. One region per task; preserve all 10 lanes, roads, 9 islands, 9 booths and canopy. Only modify when evidence shows a clear gap. Do not claim physical 1:1 without measurements.",
+  "next_action": "R20 Phase 1: perform a read-only visual/structural audit of the full station lane and road area only. Do not audit islands, booths or canopy in this task; do not modify geometry unless the audit finds a clearly evidenced gap. Record results before defining the next short task.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -1152,8 +1152,8 @@
     "note": "R14 renders and both browser modes were generated and checked; no user acceptance has yet been recorded. Do not mark photorealism or physical 1:1 as accepted."
   },
   "handoff_20261229": {
-    "current_verified_checkpoint": "R19 complete: rear and service-side photos 11/12 compared against R18 object inventory and a Cycles rear render; existing doors, hinges, handles, lock and blue side light match; no additional geometry warranted. R18 remains current model.",
-    "next_batch": "R20: short-batch full station visual audit, lane/road region first, then islands/booths/canopy.",
+    "current_verified_checkpoint": "R19 complete: rear/service-side photo audit and Cycles rear render finished; no photo-supported geometry gap, no new model version. R18 remains current model. Short-task execution policy is now recorded in SHORT_TASK_EXECUTION_POLICY.md and referenced by AGENTS.md, PROGRESS.md and shared/PROTOCOL.md.",
+    "next_batch": "R20 Phase 1: read-only audit of the lane and road area only; no modeling or other area audit in the same task.",
     "binary_delivery": "D:/software/blender/projects/delivery/T41_R14_delivery.zip",
     "binary_sha256": "94e5e0b6fdde10f2c50aa63ee7544ecd7829541af49ef1e1ca01c0dc39a232cd",
     "physical_1to1_accepted": false,
@@ -1162,7 +1162,8 @@
     "binary_delivery_r17": "D:/software/blender/projects/delivery/T41_R17_delivery.zip",
     "binary_sha256_r17": "6cdbfaa2f737731c58e6bac10423f4c7a00cfb1ea34c0c77b56f1feea410eb66",
     "binary_delivery_r18": "D:/software/blender/projects/delivery/T41_R18_delivery.zip",
-    "binary_sha256_r18": "2019209e48051d3f3f5bcfc1f161ffb79fed38b25e376e314d9a081d21f8722b"
+    "binary_sha256_r18": "2019209e48051d3f3f5bcfc1f161ffb79fed38b25e376e314d9a081d21f8722b",
+    "short_task_policy": "SHORT_TASK_EXECUTION_POLICY.md"
   },
   "t41_r15_result": {
     "audit_job_id": "9318ac90c3b4",
@@ -1470,7 +1471,31 @@
     "render_only_when_geometry_or_material_changes": true,
     "no_full_station_render_for_local_detail_change": true,
     "use_low_sample_preview_to_keep_jobs_short": true,
-    "report_real_exit_codes_and_file_hashes": true
+    "report_real_exit_codes_and_file_hashes": true,
+    "policy_file": "SHORT_TASK_EXECUTION_POLICY.md",
+    "policy_version": "2026-12-29",
+    "one_verifiable_objective_per_task": true,
+    "target_seconds_per_job": 60,
+    "target_seconds_is_soft_planning_target": true,
+    "single_active_heavy_blender_job": true,
+    "no_parallel_writes_to_same_model_or_output": true,
+    "separate_modeling_render_export_validation_browser_packaging_github_sync": true,
+    "checkpoint_after_each_stage": true,
+    "verify_terminal_state_exit_code_output_size_sha256": true,
+    "visual_acceptance_requires_actual_image_or_browser_review": true,
+    "on_disconnect_check_existing_job_and_outputs_before_retry": true,
+    "never_rerun_without_confirmed_failure_or_missing_damaged_output": true,
+    "use_versioned_outputs_preserve_baselines": true,
+    "concise_logs_and_targeted_history_reads": true,
+    "new_conversation_read_order": [
+      "AGENTS.md",
+      "PROGRESS.md",
+      "shared/state.json",
+      "SHORT_TASK_EXECUTION_POLICY.md",
+      "current next_action related script or report"
+    ],
+    "no_full_station_rerender_for_local_detail_change": true,
+    "physical_1to1_requires_manufacturer_drawings_or_site_measurements": true
   },
   "r17_job_ids": {
     "material_audit": "5ed0cb0bfe91",
@@ -1739,5 +1764,14 @@
     },
     "no_new_model_version": true,
     "physical_1to1_accepted": false
+  },
+  "short_task_policy_recorded": {
+    "file": "SHORT_TASK_EXECUTION_POLICY.md",
+    "commit": "3a4fada9bf03566db4257e83b12b1e2b390d18b2",
+    "recorded_at": "2026-12-29",
+    "blender_model_modified": false,
+    "new_task_started": false,
+    "current_checkpoint": "R19 complete; no new geometry version; R18 remains current model.",
+    "next_task": "R20 Phase 1: read-only audit of lane and road area only."
   }
 }
