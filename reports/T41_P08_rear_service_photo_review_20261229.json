@@ -1,0 +1,253 @@
+{
+  "status": "P08_REAR_SERVICE_PHOTO_REVIEW_COMPLETE_NO_GEOMETRY_CHANGE",
+  "date": "2026-12-29",
+  "scope": "single white self-service toll payment robot; rear and service side only",
+  "input_model": {
+    "path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r04_p07_reflector_ratio_fix.blend",
+    "bytes": 5362578,
+    "sha256": "7ddf1ea3b6033e2444d4d32762a57e57bc2ebfe06579b6a53fb704bf7ebf001a"
+  },
+  "protected_baselines": {
+    "R01": "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076",
+    "R02": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+    "R03": "d8775cba9fe88f555989960bb7a725064332d8ff64b16ce9c7e121c4fe2e1c84",
+    "R04": "7ddf1ea3b6033e2444d4d32762a57e57bc2ebfe06579b6a53fb704bf7ebf001a",
+    "all_unchanged": true
+  },
+  "source_photos": {
+    "photo11_rear": {
+      "file": "_T40_source/T40/source/user_photos/02_白色自助缴费终端/11_white_terminal_rear.webp",
+      "bytes": 173692,
+      "sha256": "bccbec952bcb2c83712e005a0c3a8a68cf5d5f37d81263c34046942a9dcaf196",
+      "converted_preview": "_T40_source/T40/renders/source_11_rear_converted.png",
+      "converted_bytes": 1920513,
+      "converted_sha256": "39d5a6e0ebce0b0382fed160d6f7b03c405b40614ab9e5e5178f3dc97c7ba17b"
+    },
+    "photo12_service": {
+      "file": "_T40_source/T40/source/user_photos/02_白色自助缴费终端/12_white_terminal_side_door.webp",
+      "bytes": 162676,
+      "sha256": "e95b999c00c6008ca1d4d5ddf48e854e482f6e81c931520ad6fa5b48e60754c9",
+      "converted_preview": "renders/source_12_side_converted.png",
+      "converted_bytes": 1689975,
+      "converted_sha256": "2cb0abbb9d3943d9951a046fc599def8a895677e13c3d61ce2b47227dde101ad"
+    }
+  },
+  "audit": {
+    "script": "scripts/T41_P08_rear_service_photo_audit.py",
+    "github_commit": "eb367c4e314d814479d44e2d663190354324da9b",
+    "local_sha256": "8decdee7f870eb224438529bc697314366fcdf6759b359013f37bbe81e1004bd",
+    "R02_job": "21a2890e69d6",
+    "R02_exit_code": 0,
+    "R03_job": "f6fae485ef0b",
+    "R03_exit_code": 0,
+    "R04_job": "7b517875bb31",
+    "R04_exit_code": 0,
+    "R02_report": {
+      "path": "D:/software/blender/projects/reports/T41_P08_rear_service_audit_R02.json",
+      "bytes": 54619,
+      "sha256": "51683ecd6b950ed16c8b2d36aaeddf0bf26b37c2623bbd5f5025852c6bec8836"
+    },
+    "R03_report": {
+      "path": "D:/software/blender/projects/reports/T41_P08_rear_service_audit_R03.json",
+      "bytes": 53022,
+      "sha256": "90ba90d158de23b230714369421a03586813868259baacae8dfbe76fbd76ba00"
+    },
+    "R04_report": {
+      "path": "D:/software/blender/projects/reports/T41_P08_rear_service_audit_R04.json",
+      "bytes": 53022,
+      "sha256": "b0026a6c8ca95a822dd16c1a910cd9519059c30f2992671dba3a57030e5ffd8a"
+    },
+    "R04_asset_parts": 147,
+    "R04_keyword_object_count": 43,
+    "rear_back_object_count": 17,
+    "service_object_count": 12,
+    "expected_rear_service_objects": 28,
+    "missing_expected_objects": [],
+    "rear_service_geometry_signature_sha256": "203b91fa9bd61a68f045288111fe06d2cb5bac74f9fa73854639497d67e78ae2",
+    "signature_identical_across_R02_R03_R04": true
+  },
+  "rear_findings": {
+    "photo_evidence": "Photo 11 shows two vertically stacked rear access doors. Each door has a vertical handle/lock plate on the left and two hinge plates on the right. The upper door is larger than the lower door. No distinct external I/O connector or service port is clearly visible.",
+    "model_objects": {
+      "frame": {
+        "name": "T41_R5_rear_frame",
+        "dimensions_xyz_m": [
+          0.011,
+          0.847,
+          1.968
+        ]
+      },
+      "upper_door": {
+        "name": "T41_R5_rear_upper_door",
+        "dimensions_xyz_m": [
+          0.008,
+          0.713,
+          1.07
+        ]
+      },
+      "lower_door": {
+        "name": "T41_R5_rear_lower_door",
+        "dimensions_xyz_m": [
+          0.008,
+          0.713,
+          0.696
+        ]
+      },
+      "upper_gap": {
+        "name": "T41_R5_rear_upper_gap",
+        "dimensions_xyz_m": [
+          0.004,
+          0.727,
+          1.084
+        ]
+      },
+      "lower_gap": {
+        "name": "T41_R5_rear_lower_gap",
+        "dimensions_xyz_m": [
+          0.004,
+          0.727,
+          0.71
+        ]
+      },
+      "hinges_per_door": 2,
+      "hinge_dimensions_xyz_m": [
+        0.018,
+        0.037,
+        0.077
+      ],
+      "hinge_pins_per_door": 2,
+      "hinge_pin_dimensions_xyz_m": [
+        0.004,
+        0.012,
+        0.08
+      ],
+      "handles_per_door": 1,
+      "handle_dimensions_xyz_m": [
+        0.011,
+        0.021,
+        0.105
+      ],
+      "lock_plates_per_door": 1,
+      "lock_plate_dimensions_xyz_m": [
+        0.007,
+        0.042,
+        0.137
+      ]
+    },
+    "conclusion": "Door count, upper/lower hierarchy, left-side handles/lock plates and right-side hinge positions are represented in R04. Photo perspective and lack of manufacturer dimensions do not justify changing panel proportions or hardware size/position."
+  },
+  "service_findings": {
+    "photo_evidence": "Photo 12 shows one tall dark access door in a metal frame, a vertical blue strip along the left edge, a central handle and repeated metal fittings along the door edges. No distinct external socket, USB, Ethernet or other I/O port is clearly visible.",
+    "model_objects": {
+      "dark_door": {
+        "name": "T41_R5_service_dark_door",
+        "dimensions_xyz_m": [
+          0.53,
+          0.013,
+          1.781
+        ]
+      },
+      "frame": {
+        "name": "T41_R5_service_door_frame",
+        "dimensions_xyz_m": [
+          0.56,
+          0.012,
+          1.815
+        ]
+      },
+      "central_seam": {
+        "name": "T41_R5_service_central_seam",
+        "dimensions_xyz_m": [
+          0.005,
+          0.002,
+          1.675
+        ]
+      },
+      "handle": {
+        "name": "T41_R5_service_handle",
+        "dimensions_xyz_m": [
+          0.018,
+          0.01,
+          0.094
+        ]
+      },
+      "handle_plate": {
+        "name": "T41_R5_service_handle_plate",
+        "dimensions_xyz_m": [
+          0.044,
+          0.008,
+          0.126
+        ]
+      },
+      "blue_strip": {
+        "name": "T41_R5_service_blue_strip",
+        "dimensions_xyz_m": [
+          0.024,
+          0.007,
+          1.62
+        ]
+      },
+      "edge_fittings_count": 6,
+      "each_edge_fitting_dimensions_xyz_m": [
+        0.026,
+        0.011,
+        0.054
+      ]
+    },
+    "conclusion": "Door/frame, blue strip, handle and repeated edge fittings already exist. The photograph is oblique and partly occludes far-edge fittings; it does not provide clear evidence of a missing fitting or a reliable alternative dimension. No geometry change."
+  },
+  "interface_findings": {
+    "named_candidates": [
+      "T41_R18_power_cable_grommet_01",
+      "T41_R18_power_cable_grommet_02",
+      "T41_R18_power_cable_loop"
+    ],
+    "cable_grommet_dimensions_xyz_m": [
+      0.038,
+      0.018,
+      0.038
+    ],
+    "cable_loop_dimensions_xyz_m": [
+      0.566478,
+      0.323907,
+      0.088387
+    ],
+    "source_references": "12_white_terminal_side_door.webp; 13_white_terminal_side_marking.jpg",
+    "new_external_ports_added": false,
+    "conclusion": "The audit found existing cable grommets and the cable loop, but no dedicated visible connector/socket/USB/Ethernet interface supported by photos 11 or 12. Do not invent an interface or add geometry."
+  },
+  "reused_render_evidence": {
+    "source_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
+    "source_model_sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+    "source_model_sha256_before_after_identical": true,
+    "blend_saved": false,
+    "geometry_modified": false,
+    "rear_render": {
+      "file": "renders/T41_robot_only_p05/rear_shell_r02.png",
+      "bytes": 803902,
+      "sha256": "8c391399db285af3573c460ace57584e092d14ecc9f50be61976fdff5820af26"
+    },
+    "service_render": {
+      "file": "renders/T41_robot_only_p05/service_shell_r02.png",
+      "bytes": 755191,
+      "sha256": "7c91f2134b45fc0549248ba554e71bd01e1e3dd9497c34d57cbc8157aa75bfff"
+    },
+    "p05_render_report": "reports/T41_P05_outer_shell_audit_render_r02.json",
+    "p05_report_confirms_exact_R02_input": true,
+    "reason_reuse_valid": "The P08 audit calculated identical rear/service geometry signatures for R02, R03 and R04. P06-C changed front grille geometry and P07 changed the marking-side reflector only; neither affects rear or service-side geometry. Existing R02 rear/service renders remain valid for R04.",
+    "new_render_created": false
+  },
+  "changes": {
+    "geometry_modified": false,
+    "materials_modified": false,
+    "textures_modified": false,
+    "blend_saved": false,
+    "new_model_revision_created": false,
+    "current_model_remains_R04": true
+  },
+  "no_paid_assets": true,
+  "no_toll_station_facilities": true,
+  "user_acceptance": false,
+  "physical_1_to_1_verified": false,
+  "next_action": "P08 rear and service-side photo review completed with no evidence-supported geometry changes. R04 remains the current working model; R01-R04 are preserved. Next: P09 top cover, beacon, base trim and cable routing review on the single robot only. No toll-station facilities, no paid assets."
+}
