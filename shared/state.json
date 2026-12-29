@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_ROBOT_ONLY_P05_OUTER_SHELL_REVIEW",
-  "last_completed_batch": "T41_ROBOT_ONLY_P05_OUTER_SHELL_REVIEW_COMPLETE",
-  "status": "P05_OUTER_SHELL_REVIEW_COMPLETE_P06_PENDING",
+  "current_batch": "T41_ROBOT_ONLY_P06A_FRONT_DISPLAY_REVIEW",
+  "last_completed_batch": "T41_ROBOT_ONLY_P06A_FRONT_DISPLAY_REVIEW_COMPLETE",
+  "status": "P06A_FRONT_DISPLAY_GEOMETRY_REVIEW_COMPLETE_P06B_PENDING",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
   "model_size_bytes": 5367733,
   "model_sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
@@ -21,14 +21,14 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "Start P06 front interaction-area review: inspect upper/lower display modules, glass, recess layers, card/ETC readers, QR windows, buttons, labels, speaker and ventilation details against photo 10. Work one component group at a time; only make photo-proven geometry changes. Keep PBR color work deferred to P11.",
+  "next_action": "Start P06-B front card/ETC/QR reader assembly review: compare upper/lower workstation card areas, ETC reader housings, display glass, sensor lenses, QR frames/windows, instruction strips/labels and card recesses against photo 10. Only make photo-proven geometry changes, one component group at a time. Keep PBR material and screen-contrast work deferred to P11.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
     "script": "shared/inbox_from_xiaoba/T38_r4d1/01_audit_canopy_followup_r4d1.py",
     "commit": "574cdf0855b991f4572af8ea1d0673b839ec3603"
   },
-  "note": "P05 outer-shell audit completed with six R02 Cycles/CUDA views. No photo-proven shell geometry discrepancy; R02 retained unchanged. Current next task is P06 front interaction-area review. PBR remains deferred to P11.",
+  "note": "P05 outer-shell review complete without unsupported geometry changes. P06-A upper/lower screen geometry review complete; R02 unchanged. Current next task is P06-B card/ETC/QR reader assembly review. PBR remains deferred to P11.",
   "current_script": "D:/software/blender/projects/scripts/T41_R02_marking_closeup_render.py",
   "local_job_id": "R02 marking close-up render Job 8594c651452a (exit_code=0); output/hash verification Job 27b3e2e9e616 (exit_code=0)",
   "local_render_result": {
@@ -2341,8 +2341,8 @@
     "robot_collection_objects": 149,
     "existing_robot_glb": "D:/software/blender/projects/exports/T41_white_terminal_robot_r18.glb",
     "existing_robot_glb_sha256": "e5aaf8bbe8e31998e4b3ba14b3938af7b4aea44b3013ca203bed2d32e07c3e25",
-    "status": "p05_outer_shell_review_complete_p06_pending",
-    "next_task": "Start P06 front interaction-area review: inspect upper/lower display modules, glass, recess layers, card/ETC readers, QR windows, buttons, labels, speaker and ventilation details against photo 10. Work one component group at a time; only make photo-proven geometry changes. Keep PBR color work deferred to P11.",
+    "status": "p06a_front_display_review_complete_p06b_pending",
+    "next_task": "Start P06-B front card/ETC/QR reader assembly review: compare upper/lower workstation card areas, ETC reader housings, display glass, sensor lenses, QR frames/windows, instruction strips/labels and card recesses against photo 10. Only make photo-proven geometry changes, one component group at a time. Keep PBR material and screen-contrast work deferred to P11.",
     "excluded_scope": [
       "lane",
       "vehicle",
@@ -2553,6 +2553,87 @@
       "visual_acceptance": false,
       "physical_1_to_1_verified": false,
       "next_action": "Start P06 front interaction-area review: inspect upper/lower display modules, glass, recess layers, card/ETC readers, QR windows, buttons, labels, speaker and ventilation details against photo 10. Work one component group at a time; only make photo-proven geometry changes. Keep PBR color work deferred to P11."
+    },
+    "p06a": {
+      "status": "P06A_FRONT_DISPLAY_GEOMETRY_REVIEW_COMPLETE",
+      "job_id": "029ce183896d",
+      "exit_code": 0,
+      "script": "scripts/T41_P06A_front_display_audit_r02.py",
+      "script_commit": "d2424f3bb34210873f4d8a0e0450d896970395fb",
+      "script_sha256": "fd2a32344305a3bf050bb430b24eb65a8b8348d2763c346e91b51c2ba77da461",
+      "model_path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
+      "model_sha256_before": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+      "model_sha256_after": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+      "output_path": "D:/software/blender/projects/renders/T41_robot_only_p06/front_display_closeup_r02.png",
+      "output_bytes": 1465047,
+      "output_sha256": "bb8cd8c91b575a1e3abe06b4df490d874197d3e0d0e6e24fd59ae0e62c5f3fb0",
+      "report_path": "D:/software/blender/projects/reports/T41_P06A_front_display_closeup_r02.json",
+      "report_bytes": 3954,
+      "report_sha256": "dce13e69fe30aa5107aa645b0cafc4f0173e1265607a6ac9be7f588cb89765ff",
+      "markdown_report": "reports/T41_P06A_front_display_review_20261229.md",
+      "markdown_commit": "25fd72d6e09d2c14b5de8fb9aa73c553edbd5dd5",
+      "json_report": "reports/T41_P06A_front_display_review_20261229.json",
+      "json_commit": "2e8bcf035eb06eb195a59ade4225aa574ea2c716",
+      "engine": "CYCLES",
+      "device": "GPU",
+      "compute_device_type": "CUDA",
+      "cuda_devices": [
+        "NVIDIA GeForce 940MX (Display)"
+      ],
+      "resolution": [
+        1024,
+        1280
+      ],
+      "samples": 32,
+      "elapsed_seconds": 46.075,
+      "asset_parts": 149,
+      "screen_geometry": {
+        "upper": {
+          "surround_aabb_xyz_m": [
+            0.015,
+            0.56,
+            0.42
+          ],
+          "bezel_aabb_xyz_m": [
+            0.019,
+            0.51,
+            0.38
+          ],
+          "glass_aabb_xyz_m": [
+            0.012,
+            0.45,
+            0.32
+          ],
+          "center_z_m": 1.725
+        },
+        "lower": {
+          "surround_aabb_xyz_m": [
+            0.015,
+            0.56,
+            0.42
+          ],
+          "bezel_aabb_xyz_m": [
+            0.019,
+            0.51,
+            0.38
+          ],
+          "glass_aabb_xyz_m": [
+            0.012,
+            0.45,
+            0.32
+          ],
+          "center_z_m": 0.905
+        },
+        "center_spacing_m": 0.82,
+        "gap_between_surrounds_m": 0.4
+      },
+      "geometry_modified": false,
+      "materials_modified": false,
+      "blend_saved": false,
+      "visual_review": "Upper/lower screen geometry and three-layer surround/bezel/glass arrangement broadly match photo 10; no clear photo-proven geometric change. Screen/UI appearance is too light/low-contrast in the render and is deferred to P11.",
+      "user_acceptance": false,
+      "physical_1_to_1_verified": false,
+      "next_action": "Start P06-B front card/ETC/QR reader assembly review: compare upper/lower workstation card areas, ETC reader housings, display glass, sensor lenses, QR frames/windows, instruction strips/labels and card recesses against photo 10. Only make photo-proven geometry changes, one component group at a time. Keep PBR material and screen-contrast work deferred to P11."
     }
   },
   "r21_phase16_scope_status": "SUPERSEDED_NOT_TO_BE_EXECUTED_DRIVER_EYE_LANE_DIAGNOSTIC",
@@ -2981,6 +3062,87 @@
       "visual_acceptance": false,
       "physical_1_to_1_verified": false,
       "next_action": "Start P06 front interaction-area review: inspect upper/lower display modules, glass, recess layers, card/ETC readers, QR windows, buttons, labels, speaker and ventilation details against photo 10. Work one component group at a time; only make photo-proven geometry changes. Keep PBR color work deferred to P11."
+    },
+    "p06a_front_display_review": {
+      "status": "P06A_FRONT_DISPLAY_GEOMETRY_REVIEW_COMPLETE",
+      "job_id": "029ce183896d",
+      "exit_code": 0,
+      "script": "scripts/T41_P06A_front_display_audit_r02.py",
+      "script_commit": "d2424f3bb34210873f4d8a0e0450d896970395fb",
+      "script_sha256": "fd2a32344305a3bf050bb430b24eb65a8b8348d2763c346e91b51c2ba77da461",
+      "model_path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
+      "model_sha256_before": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+      "model_sha256_after": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+      "output_path": "D:/software/blender/projects/renders/T41_robot_only_p06/front_display_closeup_r02.png",
+      "output_bytes": 1465047,
+      "output_sha256": "bb8cd8c91b575a1e3abe06b4df490d874197d3e0d0e6e24fd59ae0e62c5f3fb0",
+      "report_path": "D:/software/blender/projects/reports/T41_P06A_front_display_closeup_r02.json",
+      "report_bytes": 3954,
+      "report_sha256": "dce13e69fe30aa5107aa645b0cafc4f0173e1265607a6ac9be7f588cb89765ff",
+      "markdown_report": "reports/T41_P06A_front_display_review_20261229.md",
+      "markdown_commit": "25fd72d6e09d2c14b5de8fb9aa73c553edbd5dd5",
+      "json_report": "reports/T41_P06A_front_display_review_20261229.json",
+      "json_commit": "2e8bcf035eb06eb195a59ade4225aa574ea2c716",
+      "engine": "CYCLES",
+      "device": "GPU",
+      "compute_device_type": "CUDA",
+      "cuda_devices": [
+        "NVIDIA GeForce 940MX (Display)"
+      ],
+      "resolution": [
+        1024,
+        1280
+      ],
+      "samples": 32,
+      "elapsed_seconds": 46.075,
+      "asset_parts": 149,
+      "screen_geometry": {
+        "upper": {
+          "surround_aabb_xyz_m": [
+            0.015,
+            0.56,
+            0.42
+          ],
+          "bezel_aabb_xyz_m": [
+            0.019,
+            0.51,
+            0.38
+          ],
+          "glass_aabb_xyz_m": [
+            0.012,
+            0.45,
+            0.32
+          ],
+          "center_z_m": 1.725
+        },
+        "lower": {
+          "surround_aabb_xyz_m": [
+            0.015,
+            0.56,
+            0.42
+          ],
+          "bezel_aabb_xyz_m": [
+            0.019,
+            0.51,
+            0.38
+          ],
+          "glass_aabb_xyz_m": [
+            0.012,
+            0.45,
+            0.32
+          ],
+          "center_z_m": 0.905
+        },
+        "center_spacing_m": 0.82,
+        "gap_between_surrounds_m": 0.4
+      },
+      "geometry_modified": false,
+      "materials_modified": false,
+      "blend_saved": false,
+      "visual_review": "Upper/lower screen geometry and three-layer surround/bezel/glass arrangement broadly match photo 10; no clear photo-proven geometric change. Screen/UI appearance is too light/low-contrast in the render and is deferred to P11.",
+      "user_acceptance": false,
+      "physical_1_to_1_verified": false,
+      "next_action": "Start P06-B front card/ETC/QR reader assembly review: compare upper/lower workstation card areas, ETC reader housings, display glass, sensor lenses, QR frames/windows, instruction strips/labels and card recesses against photo 10. Only make photo-proven geometry changes, one component group at a time. Keep PBR material and screen-contrast work deferred to P11."
     }
   }
 }
