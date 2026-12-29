@@ -1,0 +1,103 @@
+{
+  "batch": "T41_R17_MATERIAL_TEXTURE_AND_GLTF_EXPORT",
+  "date": "2026-12-29",
+  "source_model": {
+    "path": "models/T41_white_terminal_detail_r16.blend",
+    "sha256": "ff062ee81c0be464d23c11dedce13785fdb7b501091f2a959855eedab0525f28",
+    "unchanged": true,
+    "geometry_modified": false,
+    "materials_modified": false
+  },
+  "material_audit": {
+    "materials_inspected": 371,
+    "materials_with_image_nodes": 26,
+    "image_texture_nodes": 26,
+    "multi_image_materials": 0,
+    "unconnected_image_nodes": 0,
+    "robot_image_materials": 14,
+    "robot_base_color_textures": 14,
+    "robot_emissive_textures": 1,
+    "normal_textures": 0,
+    "warning_interpretation": "Same Image Texture node feeds multiple shader sockets (Base Color/Alpha, and screen Emission); Blender exporter warning is not multiple distinct images. Keep alpha links."
+  },
+  "tangent_audit": {
+    "screw_meshes": 8,
+    "faces_per_source_mesh": 26,
+    "zero_uv_area_faces": 0,
+    "zero_geometry_area_faces": 0,
+    "tangent_calc_error": "Tangent space can only be computed for tris/quads",
+    "triangulate_modifier_test": "success for all 8; 308 evaluated faces each",
+    "decision": "Do not modify geometry. No normalTexture is exported, so export TANGENT is unnecessary."
+  },
+  "glb": {
+    "full_station": {
+      "path": "exports/T41_suizhonggang_full_station_r17.glb",
+      "bytes": 16066124,
+      "sha256": "49f4fcf80a5e9b293207c02727f691c8ebbe159cc7a7be75263fcf4738b4d7e1",
+      "nodes": 1576,
+      "meshes": 932,
+      "materials": 371,
+      "textures": 27,
+      "images": 25,
+      "base_color_textures": 26,
+      "normal_textures": 0,
+      "tangent_attributes": 0,
+      "cameras": 0,
+      "lights": 0
+    },
+    "robot": {
+      "path": "exports/T41_white_terminal_robot_r17.glb",
+      "bytes": 5435596,
+      "sha256": "c8c3bcf6bdcb2abf8435683d6d06c194cdf3d5d0e50808cb49a61168df3fbf5a",
+      "nodes": 146,
+      "meshes": 146,
+      "materials": 35,
+      "textures": 15,
+      "images": 14,
+      "base_color_textures": 14,
+      "emissive_textures": 1,
+      "normal_textures": 0,
+      "tangent_attributes": 0,
+      "cameras": 0,
+      "lights": 0
+    }
+  },
+  "reimport_validation": {
+    "blender_version": "5.3.1",
+    "full_station": {
+      "objects": 1576,
+      "mesh_objects": 932,
+      "materials": 371,
+      "images": 25,
+      "cameras": 0,
+      "lights": 0
+    },
+    "robot": {
+      "objects": 146,
+      "mesh_objects": 146,
+      "materials": 35,
+      "images": 14,
+      "cameras": 0,
+      "lights": 0
+    },
+    "r16_grilles_present": true,
+    "passed": true
+  },
+  "viewer": {
+    "path": "deliverables/T41_R17_viewer.html",
+    "bytes": 6174,
+    "sha256": "afaa228122cb54254e1e8b063ce5bbcb1d3cb8565c2c28f32cc252b5096f1821",
+    "http_status": 200,
+    "full_glb_http_status": 200,
+    "robot_glb_http_status": 200,
+    "browser": "Chrome Headless",
+    "robot_mode_screenshot": {
+      "path": "deliverables/T41_R17_browser_robot.png",
+      "bytes": 133752,
+      "sha256": "5c2c66b9ac5ec10566b044ee4ed6570b4bf2960941771f82db9cb9b018f80e88"
+    }
+  },
+  "physical_1to1_accepted": false,
+  "paid_assets_introduced": false,
+  "next_action": "R18: continue photo-based robot detail gap review in small, isolated batches; one visible detail gap per task, preserve all lanes/roads/islands/booths/canopy, and do not claim physical 1:1 without manufacturer drawings or site measurement."
+}
