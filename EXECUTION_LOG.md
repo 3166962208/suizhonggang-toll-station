@@ -798,3 +798,11 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 底视角只确认已有电缆环的整体路径；没有底面实拍证据，不新增或推断其他结构。脚本不添加地面、不保存 Blend。
 - R01 SHA-256 仍为 `2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076`；R18 SHA-256 仍为 `e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d`。
 - P04 差异矩阵结论不变：唯一明确几何缺口是 `T41_R5_marking_red_reflector` 长度不足；下一任务 R02，只改这一对象并保留 R01。
+
+
+## 2026-12-29 — R02 输出元数据只读核验（非 Blender 重开验收）
+
+- 根据最新项目状态，R02 已由 R01 独立生成：`D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend`。
+- Workstation Job `de2ac711223f`，exit_code=0；Test-Path/Get-Item/Get-FileHash 确认文件存在，5,367,733 bytes，SHA-256 `7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c`。
+- 此检查只验证文件存在、大小与哈希，**不等同于 Blender 独立重开验证**；没有运行 Blender，也没有渲染。
+- 下一步唯一任务：独立重开 R02，检查149个设备部件、目标反光条尺寸/中心位置、非目标对象相对R01未变化以及R01哈希不变。不得重建或覆盖R02/R01。
