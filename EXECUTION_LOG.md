@@ -619,3 +619,13 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 总览镜头仍偏高偏远，主体细节不足，需低机位近景检查。R18未修改。
 - 报告 reports/T41_R21_phase7_material_test.md/json。
 - 下一任务 R21 Phase 8：低机位三分之四近景构图预览。
+
+
+## 2026-12-29 T41 R21 Phase 8：lane_05低机位三分之四镜头预览
+
+- 脚本 scripts/T41_R21_phase8_lane05_closeup_camera_v3.py，commit 61b6f4ca623112e3838caa1915c6c624ff936e89。
+- Job ee402b73ad18，退出码0，36.17秒；Cycles GPU 1280×720/8 samples。
+- PNG D:/software/blender/projects/renders/T41_R21/06_lane05_camera_closeup_v3.png，1,134,489 bytes，SHA-256 bdcf7a165d2a0652b4daf42b868a3b97f0f395e45e458b7dedb728e65599b2e1。
+- 视觉检查：机器人放大，但车顶占据前景，司机窗交互关系及相邻收费亭仍不清楚。镜头不接受。
+- R21模型未修改；报告 reports/T41_R21_phase8_lane05_closeup_camera_v3.md/json。
+- 下一任务 R21 Phase 9：驾驶员侧斜视相机预览。
