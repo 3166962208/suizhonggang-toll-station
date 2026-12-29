@@ -5,12 +5,12 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_R21_phase10_driver_eye_window_test",
-  "last_completed_batch": "T41_R21_phase10_driver_eye_window_test",
-  "status": "R21_PHASE10_DRIVER_SIGHTLINE_CONFIRMED_GLASS_REFINEMENT_PENDING",
-  "current_model": "D:/software/blender/projects/models/T41_lane05_prototype_r21.blend",
+  "current_batch": "T41_R21_phase11_r21b_clear_glass",
+  "last_completed_batch": "T41_R21_phase11_r21b_clear_glass",
+  "status": "R21_PHASE11_R21B_GLASS_REFINED_DRIVER_VIEW_VALID",
+  "current_model": "D:/software/blender/projects/models/T41_lane05_prototype_r21b.blend",
   "model_size_bytes": 6997616,
-  "model_sha256": "de80baff26deff525e99bb023301e19da903172c2218ed6f1b9e232e37fd8f84",
+  "model_sha256": "e5c26232adaca15fff22d673bd76ff46c2e1c6d3023de7dca00955c77d134d82",
   "model_binary_location": "local_only",
   "baseline": {
     "objects": 784,
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "T41 R21 Phase 11: create an R21b prototype copy from R21 without overwriting R18/R21. Adjust only vehicle_01 driver-side glass tint, transmission and roughness, and slightly shift the driver-eye camera to reduce blue haze and window-frame obstruction. Leave other lanes/shared materials unchanged; render one higher-quality interaction image.",
+  "next_action": "T41 R21 Phase 12: create the final full lane_05 overview render from R21b with a lower three-quarter camera showing the lane, vehicle_01, white robot, booths on island_04/island_05 and canopy context at useful size. Render only the lane_05 context at final-quality Cycles settings; pair with the driver-eye interaction image. Do not replicate to other lanes.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -1935,7 +1935,7 @@
     ],
     "approval_status": "NOT_YET_PRESENTED",
     "full_site_replication_authorized": false,
-    "current_phase": "R21 Phase 11 R21b driver glass refinement",
+    "current_phase": "R21 Phase 12 final lane overview render",
     "deferred_work": "R20 Phase 2 toll-island audit deferred until the single-lane prototype reaches user review.",
     "target_lane_id": "lane_05",
     "vehicle": "vehicle_01",
@@ -2112,5 +2112,25 @@
     "sightline_confirmed": true,
     "visual_review": "Robot operation face is visible from driver-eye position through window glass. Glass tint is too blue/hazy and window pillar intrudes; refine in R21b.",
     "source_model_modified": false
+  },
+  "r21b": {
+    "path": "D:/software/blender/projects/models/T41_lane05_prototype_r21b.blend",
+    "bytes": 7026943,
+    "sha256": "e5c26232adaca15fff22d673bd76ff46c2e1c6d3023de7dca00955c77d134d82",
+    "full_site_preserved": true,
+    "all_10_lanes_preserved": true,
+    "approval_status": "NOT_YET_PRESENTED"
+  },
+  "r21_phase11": {
+    "complete": true,
+    "job_id": "e2a4b356f123",
+    "exit_code": 0,
+    "render": "D:/software/blender/projects/renders/T41_R21/09_lane05_driver_eye_clear_glass.png",
+    "render_bytes": 1317693,
+    "render_sha256": "788acc0bcf7c3b6feded86491ae2d065c20280505244d1589d8e5394a6418141",
+    "elapsed_seconds": 100.89,
+    "source_r21_modified": false,
+    "source_r18_modified": false,
+    "visual_review": "Driver-eye view through the window is clearer; slight right window-frame intrusion remains. Use as interaction detail, not full lane overview."
   }
 }
