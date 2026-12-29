@@ -596,3 +596,14 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 画面全黑，判断相机在vehicle_01几何内部，被车身/车窗组件遮挡；该POV不具备验收价值。
 - R18未修改；报告 reports/T41_R21_phase5_driver_eye_pov.md/json。
 - 下一任务 R21 Phase 6：只读审计lane_05 PBR材质与灯光，定位平灰原因。
+
+
+## 2026-12-29 T41 R21 Phase 6：lane_05材质与灯光只读审计
+
+- 脚本 scripts/T41_R21_phase6_lane05_material_lighting_audit.py，commit d1f4a2784da72ade9c6643429ca888e9599fec5d。
+- Job 1b50c0912bfc，退出码0；检查机器人149、vehicle_01 12、island_04/05 51、lane_05 8、road33、canopy17对象；125种材质、14个Image Texture节点。
+- 发现vehicle_01 body roughness0.55/metallic0/coat0；windows roughness0.55/transmission未设置/alpha1；booth_window roughness0.55/transmission未设置；road/slab roughness0.82无纹理；canopy结构大多roughness0.82、metallic0；世界Nishita强度0.08。
+- 机器人白色粉末喷涂roughness0.32/metallic0.28/coat0.18，屏幕玻璃roughness0.075/coat0.48，保留现有PBR。
+- 本地报告 D:/software/blender/projects/reports/T41_R21_phase6_lane05_material_lighting_audit.json，189,022 bytes，SHA-256 7376921d317f8b02fb3acd366860aa500a1e0a5cb0205dd5fc20a726050b3bde。
+- 结论：车辆/收费亭玻璃透射、汽车漆清漆、道路/雨棚微观材质和环境光是偏平原因。源R18未修改。
+- 下一任务 R21 Phase 7：从R18另存样板副本，只优化vehicle_01与island_04/05收费亭材质，并设置样板专用照明；不触碰其他车道/共享道路雨棚。
