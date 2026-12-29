@@ -1,0 +1,57 @@
+{
+  "batch": "T41_R21_PHASE13_LOCAL_SPATIAL_INVENTORY",
+  "date": "2026-12-29",
+  "model": "D:/software/blender/projects/models/T41_lane05_prototype_r21b.blend",
+  "model_sha256": "e5c26232adaca15fff22d673bd76ff46c2e1c6d3023de7dca00955c77d134d82",
+  "model_modified": false,
+  "script": "scripts/T41_R21_phase13_local_spatial_inventory.py",
+  "script_commit": "12c28792cb348f9a0056718e6bbf1a8c492c8490",
+  "job": {
+    "id": "5464e76ab29f",
+    "exit_code": 0
+  },
+  "counts": {
+    "scene_objects": 1594,
+    "lane_05": 8,
+    "vehicle_01": 12,
+    "island_04_05": 51,
+    "road_surfaces": 2,
+    "road_slabs": 25,
+    "road_other": 6,
+    "canopy": 17
+  },
+  "lane_05_bounds": {
+    "x": [
+      -3.6,
+      0.06
+    ],
+    "y": [
+      -42,
+      1.245
+    ]
+  },
+  "island_corridor": {
+    "left_island_x": [
+      -5.8,
+      -4.3
+    ],
+    "right_island_x": [
+      -0.75,
+      0.75
+    ],
+    "lane_width_m": 3.55
+  },
+  "findings": {
+    "road_surfaces": "Both road surface meshes are global (48×240m and 54×106m; 6 and 8 polygons). Do not assign lane-only material at object level.",
+    "road_slabs": "25 slab objects; each mesh has 2-34 faces and broad world bounds spanning multiple lanes. None is contained within lane_05 width. Face-level segmentation audit required before local material assignment.",
+    "canopy": "17 objects all span about 46-52m across the station. Object-level material edits would affect other lanes. Roof panel has only 4 faces; detailed members such as standing_seam (2088 faces), fascia_joint (864), diagonal (2016), vertical (2016), cross_brace (1368) may permit face-level local assignment after centroid/bounds audit.",
+    "vehicle": "vehicle_01 body is only 56 vertices/108 polygons (1.86×4.57×0.70m); windows8/8, roof4/2. Low-poly geometry is a major reason for the stylized vehicle. All vehicle mesh data users=1, so target-only geometry refinement is safe.",
+    "booths": "island_04/05 booth shells each only 8 vertices/12 polygons (1.19×3.0×2.62m); roof8/12, window8/12, mullion24/36. Booth objects are lane-adjacent/local and all mesh data users=1."
+  },
+  "local_report": {
+    "path": "D:/software/blender/projects/reports/T41_R21_phase13_local_spatial_inventory.json",
+    "bytes": 105850,
+    "sha256": "bf8b980b6f3dfbec1bfdab9097208eb035375e5feba1fc741234ca7a4fadf0d7"
+  },
+  "next": "R21 Phase 14: perform a face-level world-space audit of road slab and canopy meshes. For each polygon, compute centroid and world-space bounds; identify faces fully contained within lane_05 corridor x[-4.3,-0.75] and y[-42,1.245], and determine if local material assignment can be made without touching adjacent lanes. Also list current modifiers on vehicle_01 and island_04/05 booth shells/roofs. Read-only only."
+}
