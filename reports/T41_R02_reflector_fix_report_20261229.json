@@ -2,7 +2,7 @@
   "project": "suizhonggang-toll-station",
   "batch": "T41_ROBOT_ONLY_R02_REFLECTOR_FIX_VERIFIED",
   "date": "2026-12-29",
-  "status": "R02_GEOMETRY_VERIFIED_RENDER_PENDING",
+  "status": "HISTORICAL_R02_REFLECTOR_CHANGE_SUPERSEDED_BY_P07_R04",
   "prior_candidate": {
     "path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02.blend",
     "bytes": 5365767,
@@ -88,5 +88,15 @@
   "render_complete": false,
   "user_acceptance": false,
   "physical_1_to_1_verified": false,
-  "next_action": "Render one marking-side close-up from R02 using Cycles/CUDA in a separate job; do not modify the Blend."
+  "next_action": "Render one marking-side close-up from R02 using Cycles/CUDA in a separate job; do not modify the Blend.",
+  "p07_reassessment": {
+    "report": "reports/T41_P07_side_panel_marking_review_20261229.md",
+    "original_R01_length_m": 0.273,
+    "R02_R03_length_m": 0.55,
+    "photo13_height_ratio_estimate": 0.14,
+    "corrected_R04_length_m": 0.273,
+    "corrected_R04_center_z_m": 0.705,
+    "corrected_R04_model_sha256": "7ddf1ea3b6033e2444d4d32762a57e57bc2ebfe06579b6a53fb704bf7ebf001a",
+    "note": "The P04 target-length estimate was wrong; P07's full-height photo comparison supersedes the R02 extension decision. R02 remains preserved as a historical baseline."
+  }
 }
