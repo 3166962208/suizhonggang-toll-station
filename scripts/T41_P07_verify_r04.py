@@ -52,6 +52,24 @@ def geometry_sha(obj):
             "polygons": [list(p.vertices) for p in mesh.polygons],
             "material_indices": [p.material_index for p in mesh.polygons],
         })
+    elif obj.type == "FONT":
+        payload.update({
+            "body": obj.data.body,
+            "size": round(float(obj.data.size), 9),
+            "align_x": obj.data.align_x,
+            "align_y": obj.data.align_y,
+            "extrude": round(float(obj.data.extrude), 9),
+            "bevel_depth": round(float(obj.data.bevel_depth), 9),
+        })
+    elif obj.type == "CURVE":
+        payload.update({
+            "dimensions": obj.data.dimensions,
+            "bevel_depth": round(float(obj.data.bevel_depth), 9),
+            "splines": [{
+                "type": spline.type,
+                "points": [[round(float(c), 9) for c in p.co] for p in (spline.points if spline.type == "POLY" else spline.bezier_points)]
+            } for spline in obj.data.splines],
+        })
     raw = json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
     return hashlib.sha256(raw).hexdigest()
 
