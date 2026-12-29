@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_R20_phase1_lane_road_audit",
+  "current_batch": "T41_R21_single_lane_prototype",
   "last_completed_batch": "T41_R20_phase1_lane_road_audit",
-  "status": "R20_PHASE1_COMPLETE_NO_GEOMETRY_CHANGE",
+  "status": "R21_SINGLE_LANE_PROTOTYPE_PENDING",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
   "model_size_bytes": 6997616,
   "model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "R20 Phase 2: perform a read-only audit of the nine toll islands only. Check island count, relative placement, dimensions, curbs, black/yellow warning stripes and island-end geometry. Do not audit booths or canopy in this task; do not modify geometry without clear photographic/structural evidence.",
+  "next_action": "T41 R21 Phase 1: read-only audit the existing prototype lane between island_04 and island_05, including lane/road/island, white robot, vehicle, booth, markings, cameras and render configuration. Verify robot is on the lane's left, front faces the lane, and interaction panel faces the driver window. Produce a concise object/camera gap report only; do not modify, render or export.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -1913,5 +1913,29 @@
       "reports/T41_R20_phase1D_road_polygon_audit.md"
     ],
     "conclusion": "No evidence-supported lane/road geometry defect identified; preserve existing R18 geometry. Physical 1:1 not accepted."
+  },
+  "single_lane_prototype": {
+    "user_confirmed": true,
+    "target_lane": "Existing lane between island_04 and island_05, where the current white self-service payment robot is located.",
+    "robot_position": "Left side of target lane.",
+    "robot_orientation": "Front faces the lane; interaction panel faces the driver window.",
+    "preserve_full_site": true,
+    "preserved_scope": [
+      "all 10 lanes",
+      "roads",
+      "9 toll islands",
+      "9 toll booths",
+      "canopy and supporting structure"
+    ],
+    "workflow": [
+      "Complete one target-lane prototype with required geometry, materials, lighting, composition and high-quality Cycles showcase render.",
+      "Present the actual rendered result to the user for visual approval.",
+      "If feedback identifies issues, revise only the prototype lane and present it again.",
+      "Only after explicit user approval may the accepted design be propagated to the full station."
+    ],
+    "approval_status": "NOT_YET_PRESENTED",
+    "full_site_replication_authorized": false,
+    "current_phase": "R21 Phase 1 read-only audit",
+    "deferred_work": "R20 Phase 2 toll-island audit deferred until the single-lane prototype reaches user review."
   }
 }
