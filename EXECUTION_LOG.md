@@ -381,3 +381,23 @@
 ## 下一阶段
 
 R16：基于已存参考照片和现有建模记录，开展白色收费机器人细节缺口审计与补齐，优先检查正面屏幕/交互区、服务侧检修门与接口、侧面格栅/标识、底座/脚轮、警示灯和真实材质层次。以 R14 为只读基线派生新版本，不覆盖 R14；没有厂家尺寸图或现场测量时，继续明确标注“照片估算”，不得宣称物理 1:1。
+
+
+## T41 R16 正面扬声器/通风孔细节补齐（2026-12-29）
+
+- 建模脚本：scripts/T41_white_terminal_detail_r16.py，commit 6fa43152108bb7e434602c64beb58251ed680b1e；最终渲染/GLB脚本：scripts/T41_R16_finalize.py，commit af6db55834176c7785cf096939a9e817e7f4627d。
+- 对照已存正面参考照片，补齐正面右侧白色立柱缺失的两组扬声器/通风孔阵列：每组8列×7行，共112个直径约5.6mm的穿孔视觉件。新增两个网格对象，不移动机器人、车辆、收费岛或其他站点资产。
+- 从R14独立派生；R14基线SHA-256 bdfa9e53fa3251d9f5e13d20ff35ad885a7df66ce23545463f33166b79038e34保持不变。
+- R16模型：models/T41_white_terminal_detail_r16.blend，6,995,207 bytes，SHA-256 ff062ee81c0be464d23c11dedce13785fdb7b501091f2a959855eedab0525f28；场景1,589 objects，机器人集合146 objects / 140 Mesh。
+- 渲染：目标车道1600×1200 / 20 samples；机器人正面1200×1600 / 20 samples；正面孔阵列近景1000×1000 / 24 samples。全站总览复用R14同机位1600×900图，因新孔阵列在全站尺度不可辨。
+- 完整站点GLB：16,759,596 bytes，SHA-256 1b185a31d1407cd10d22897b0225587f8820328a6830668335286e293f4bc6b4；1,576 nodes / 932 meshes / 371 materials / 27 textures / 25 images。
+- 机器人GLB：6,125,680 bytes，SHA-256 5df91c82e2b92ec08490ad4dfa7c7c8ef1932f557240973027e45e6d67e7ffff；146 nodes / 146 meshes / 35 materials / 15 textures / 14 images。两份GLB均不包含camera/light，并由Blender 5.3.1重新导入验证。
+- 浏览器查看器完整站点/机器人两种模式均通过Chrome Headless截图验证；HTML、两份GLB、近景PNG均HTTP 200。
+- R16成果包：D:/software/blender/projects/delivery/T41_R16_delivery.zip，20,834,706 bytes，SHA-256 d85589b408dc2c905e2271131423fb50e3ee13a48a4898b95ff81f28fb355f2f；25个文件，24项SHA-256校验全部通过。
+- 验证：reports/T41_R16_validation.json，commit 381d3b467d2837af2909489ec552f69d3ceac425；报告：reports/T41_R16_execution_report.md，commit 5f4294f08e193f7e41a1714e61a9a9b6e6352bb0。
+- 导出日志有少量旧螺钉网格切线计算警告，以及部分旧材质多图像节点警告；GLB导入验证通过，但纹理绑定兼容性列为R17专项检查。
+- 物理1:1仍未验收；机器人绝对尺寸仍为照片估算。未引入付费模型、贴图或插件。
+
+## 下一阶段
+
+R17：审计R16 GLB的PBR材质/纹理绑定，逐项检查屏幕UI、品牌贴花、二维码、标签等多图像节点材质在Blender与浏览器中的一致性；定位并修正不正确的图像节点连接，处理非致命切线警告。保留R14/R16独立基线；物理1:1继续待厂家图纸或现场实测。
