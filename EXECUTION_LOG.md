@@ -729,3 +729,18 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 更新AGENTS.md、shared/PROTOCOL.md、T41_WHITE_TERMINAL_1TO1.md、PROGRESS.md、shared/state.json及本执行日志，统一当前有效范围。
 - 本次没有调用Workstation MCP，没有启动Blender，没有修改本地模型，没有创建渲染或导出文件。
 - 当前状态：计划v1.1已保存，等待用户审阅；批准前不执行P00。
+
+
+## 2026-12-29 T41 白色机器人单体 P00-P02：只读预检、照片清单与依赖审计
+
+- 用户明确批准继续执行机器人单体任务；当前不再等待计划审阅。
+- P00正确命令核验R18文件6,997,616 bytes，SHA-256 e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d，与GitHub状态一致。
+- Blender路径D:/software/blender/blender.exe，版本5.3.1。已有机器人GLB D:/software/blender/projects/exports/T41_white_terminal_robot_r18.glb，5,584,592 bytes，SHA-256 e5aaf8bbe8e31998e4b3ba14b3938af7b4aea44b3013ca203bed2d32e07c3e25，与项目状态一致。
+- P01：本地T40 user_photos目录和CSV manifest均为20张照片；白色机器人仅4张（10正面、11背面、12服务侧门/蓝色灯带、13标识侧/格栅/箭头/红色反光条/底部线缆）。用户此前提到21张，第21张未出现在本地目录或manifest。11/12 WebP由Blender 5.3.1解码并在系统Temp生成临时预览；原始照片未改动。
+- P02：T41_WHITE_TERMINAL集合149对象：142 Mesh、6 Font、1 Curve；36种使用材质、14张被引用且packed的图片、SimHei Regular字体packed。无外部library、共享Mesh datablock、实例、外部约束目标、外部Modifier对象目标或隐藏对象。
+- 发现29个机器人对象parent为全站Empty "world"；其余子对象中有1,428个属于非机器人站点内容。world是identity transform，不能把它带入robot-only资产。P03需创建独立根对象、保持所有matrix_world后重设父级。
+- R18机器人世界坐标包围盒0.906×0.992×2.335m；为模型估算，不是物理实测，且更正旧记录0.847m宽度。
+- Cycles枚举到NVIDIA GeForce 940MX CUDA设备；OptiX因驱动版本较旧初始化失败；正式渲染前需显式选择CUDA并短测。
+- 报告已提交：reports/T41_robot_only_P00-P02_preflight_20261229.md。
+- 本轮没有修改R18、已有GLB或原始照片；没有创建项目渲染图。
+- 当前唯一下一任务：P03创建独立机器人Blend T41_white_terminal_standalone_r01.blend，不覆盖R18。
