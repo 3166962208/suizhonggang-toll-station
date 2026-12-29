@@ -818,3 +818,15 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 本轮未渲染，未进行材质调整，用户验收和物理1:1实测仍未完成。
 - 报告：`reports/T41_R02_reflector_fix_report_20261229.md` 和同名JSON。
 - 下一任务：从已验证R02执行一次标识侧近景 Cycles/CUDA 渲染，检查反光条端点及与竖排文字/箭头的相对关系；单独Job，不修改Blend。
+
+
+## 2026-12-29 — T41 R02 标识侧近景渲染核验
+
+- 使用已独立验证的 `T41_white_terminal_standalone_r02_reflector_fix.blend` 执行标识侧近景渲染。
+- 脚本 `scripts/T41_R02_marking_closeup_render.py`，commit `badf0c9167eb5204203144b747dd0c991a68aa6e`；Job `8594c651452a` 退出码0。
+- Cycles GPU/CUDA，NVIDIA GeForce 940MX，1024×1280，32 samples，耗时63.184秒。
+- 输出 `renders/T41_robot_only_r02/marking_reflector_closeup_r02.png`，1,374,089 bytes，SHA-256 `aa76b8e996070b4a71f5896bf58aa8a03f298cebde4697190d6682a8367a9bce`。
+- 与照片13并排检查：反光条长度、上下端点及与竖排文字/箭头的相对位置基本吻合，不再修改几何。反光条偏粉、深色面板偏灰，留待P11材质校准。
+- 渲染未保存Blend；R02 SHA-256保持 `7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c`。
+- 报告：`reports/T41_R02_marking_closeup_report_20261229.md` 和同名JSON。
+- 下一任务：P05主机外壳与整体比例审查；只修正照片能证明的偏差。
