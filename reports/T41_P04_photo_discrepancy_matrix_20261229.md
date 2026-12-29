@@ -56,7 +56,7 @@
 | 照片12 服务侧 ↔ `service_r01.png` | `T41_R5_service_dark_door`、`T41_R5_service_door_frame`、`T41_R5_service_central_seam`、`T41_R5_service_handle`、左右六个 fitting、`T41_R5_service_blue_strip` | 单扇深色检修门、门框、把手、边缘连接件和蓝色竖向灯带均有对应结构；几何长度/布局没有明显缺失。渲染中门板比照片偏灰，蓝色灯带亮度和饱和度不足，属于材质/发光表现，不是本轮确认的几何问题。 | 外观：PBR 待调整；几何：暂不修改 | 后续 P11 校准深色门板、蓝色 LED 发光强度；本轮不改门体几何。 |
 | 照片13 标识侧 ↔ `marking_r01.png` | `T41_R5_marking_grille_dark`、`T41_R7_marking_grille_fine_mesh`、`T41_R5_marking_module_surround`、`T41_R5_marking_lower_inset`、`T41_WHITE_01_side_marking_text`、`T41_R5_marking_arrow`、`T41_R5_marking_red_reflector`、`T41_R18_power_cable_loop` | 格栅、下方传感器窗、竖排“自助缴费”文字、方向箭头和底部电缆均有对应对象，整体位置大体吻合。**唯一明确的几何差异是红色反光条长度不足**：当前对象 `T41_R5_marking_red_reflector` 尺寸约 0.036 × 0.008 × 0.273 m，世界 Z 范围约 0.5685–0.8415 m；照片中反光条约占设备可见高度的四分之一，当前模型约占 12%。照片比例估算建议将长度调整到约 0.50–0.60 m，中心高度仍保持约 0.7 m，并保留当前横向位置。渲染中的反光条颜色也比照片偏淡，属于后续材质校准。 | **几何：明确缺口，P1**；颜色：PBR 待调整 | R02 只复制 R01 并调整这一根反光条的 Z 向长度/必要的垂直范围；不改其他对象。之后单独渲染标识侧近景复核。 |
 | 顶部 ↔ `top_r01.png` | `T41_WHITE_01_top_white_cap`、`T41_WHITE_01_beacon_base`、`T41_R4_round_red_beacon` | 顶盖与警示灯可见，但当前四张原始机器人照片没有可用于核对顶部的清晰正上方证据。 | 证据不足 | 不新增或修改顶部结构。 |
-| 底部/线缆 | `T41_R18_power_cable_loop`、`T41_R18_power_cable_grommet_01/02` | 照片13可见底部电源线环；R01 已有电缆环和两个护线套。照片没有展示设备底面或脚轮/调平脚。 | 证据不足；现有可见线缆结构已建 | **不需要额外底视图**；不得添加照片未证实的脚轮、支脚或锚固件。 |
+| 底部/线缆 | `T41_R18_power_cable_loop`、`T41_R18_power_cable_grommet_01/02` | 照片13可见底部电源线环；R01 已有电缆环和两个护线套。本轮另补充生成底视角检查图，确认现有电缆环从底部引出并形成回环；但没有设备底面实拍照片，不能据此验收底面安装细节。 | 证据不足；现有可见线缆结构已建 | 不新增照片无法证明的脚轮、支脚、锚固件或其他底部结构。底视角仅作现有线缆的辅助核验。 |
 
 ## 5. P04 结论与唯一下一步
 
@@ -65,3 +65,14 @@
 3. 目前只有一个有明确照片证据的几何整改项：标识侧红色反光条过短。服务侧深色门板、蓝色灯带及标识侧红色反光条颜色偏差留待 P11 材质阶段。
 4. **唯一下一任务：建立 R02 独立副本，只调整 `T41_R5_marking_red_reflector` 的长度/垂直范围；保留 R01，不修改其他几何或材质。** 建模完成后将标识侧近景渲染作为独立 Job 执行。
 5. 本报告不代表机器人本体用户验收通过，也不代表绝对物理尺寸 1:1 已实测通过。
+
+
+## 6. P04 补充底视角检查（2026-12-29）
+
+- 原照片—模型差异矩阵在本次补充检查前已经完成；本次没有重做或改变原矩阵结论。
+- 为辅助确认照片13可见的底部电源线，额外执行脚本 `scripts/T41_P04_robot_only_bottom_render.py`，GitHub commit `f747092e6ffb1a8d7e4bf2b54ae0c5e9deb282f9`，本地脚本 SHA-256 `a3d8e57105690acb8b5d0b4442dbd1d0d783853ff5ba18df62df0a1ff56845fa`。
+- Blender Job `57a5ecc1a6f0`，退出码 0；Cycles GPU/CUDA，NVIDIA GeForce 940MX，768×1024、16 samples，渲染耗时 14.93 秒。
+- 输出：`D:/software/blender/projects/renders/T41_robot_only/bottom_audit_r01.png`，740,285 bytes，SHA-256 `86d0866d1e5af2cad53df3085286777094340263ed060c158c10d0adf9fa53a8`。无地面遮挡，未保存或修改 Blend。
+- 观察结果：现有电缆环的底部引出及回环形态可见；这只是模型自检，没有底面实拍照片作为尺寸/构造依据，不能据此宣称底面 1:1，也不据此新增脚轮、支脚或锚固件。
+- R18 与 R01 的 SHA-256 均保持不变；P04 唯一确认的几何差异仍为 `T41_R5_marking_red_reflector` 过短。唯一下一任务仍为 R02，只修改该反光条。
+- 结构化报告：`reports/T41_P04_bottom_audit_r01.json`。
