@@ -2339,8 +2339,8 @@
     "robot_collection_objects": 149,
     "existing_robot_glb": "D:/software/blender/projects/exports/T41_white_terminal_robot_r18.glb",
     "existing_robot_glb_sha256": "e5aaf8bbe8e31998e4b3ba14b3938af7b4aea44b3013ca203bed2d32e07c3e25",
-    "status": "p04_renders_complete_visual_audit_pending",
-    "next_task": "Complete P04 photo-to-render discrepancy matrix",
+    "status": "r02_built_verification_pending",
+    "next_task": "Independently reopen T41_white_terminal_standalone_r02_reflector_fix.blend; verify SHA-256, 149 asset parts, target reflector dimensions 0.036×0.008×0.55m centered at Z=0.70m, all non-target objects unchanged against the R01 inventory, and R01 hash unchanged. Do not render in this verification job.",
     "excluded_scope": [
       "lane",
       "vehicle",
@@ -2368,7 +2368,7 @@
     "standalone_blend_sha256": "2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076",
     "standalone_blend_bytes": 5367723,
     "p04": {
-      "status": "renders_complete_visual_audit_pending",
+      "status": "photo_model_discrepancy_matrix_complete_bottom_view_supplemented",
       "render_script": "scripts/T41_P04_robot_only_multiview_render.py",
       "render_script_sha256": "19ed5e3e4131cdef1484c72dc53f9d832d291459bb5e8370e11e295114e89cce",
       "gpu": "NVIDIA GeForce 940MX (Display)",
@@ -2420,14 +2420,58 @@
           "file": "D:/software/blender/projects/renders/T41_robot_only/top_r01.png",
           "bytes": 695091,
           "sha256": "3ed9780e1a19626c96ae4833c90fc16233964a3f2aa17dffa6c8c791df8ad39c"
+        },
+        {
+          "view": "bottom",
+          "job_id": "57a5ecc1a6f0",
+          "exit_code": 0,
+          "file": "D:/software/blender/projects/renders/T41_robot_only/bottom_audit_r01.png",
+          "bytes": 740285,
+          "sha256": "86d0866d1e5af2cad53df3085286777094340263ed060c158c10d0adf9fa53a8",
+          "resolution": [
+            768,
+            1024
+          ],
+          "samples": 16,
+          "engine": "CYCLES",
+          "device": "GPU",
+          "compute_device_type": "CUDA",
+          "elapsed_seconds": 14.93,
+          "saved_blend": false,
+          "floor_added": false,
+          "report": "reports/T41_P04_bottom_audit_r01.json"
         }
       ],
-      "bottom_view_pending": true,
-      "discrepancy_matrix_pending": true,
+      "bottom_view_pending": false,
+      "discrepancy_matrix_pending": false,
       "model_modified": false,
       "report_markdown": "reports/T41_P04_multiview_render_audit_20261229.md",
       "report_json": "reports/T41_P04_multiview_render_audit_20261229.json",
-      "next_session_handover": "handover/T41_ROBOT_ONLY_NEXT_SESSION_PROMPT_20261229.md"
+      "next_session_handover": "handover/T41_ROBOT_ONLY_NEXT_SESSION_PROMPT_20261229.md",
+      "bottom_view": {
+        "job_id": "57a5ecc1a6f0",
+        "exit_code": 0,
+        "file": "D:/software/blender/projects/renders/T41_robot_only/bottom_audit_r01.png",
+        "bytes": 740285,
+        "sha256": "86d0866d1e5af2cad53df3085286777094340263ed060c158c10d0adf9fa53a8",
+        "resolution": [
+          768,
+          1024
+        ],
+        "samples": 16,
+        "engine": "CYCLES",
+        "device": "GPU",
+        "compute_device_type": "CUDA",
+        "elapsed_seconds": 14.93,
+        "saved_blend": false,
+        "floor_added": false,
+        "report": "reports/T41_P04_bottom_audit_r01.json"
+      },
+      "discrepancy_matrix_markdown": "reports/T41_P04_photo_discrepancy_matrix_20261229.md",
+      "discrepancy_matrix_json": "reports/T41_P04_photo_discrepancy_matrix_20261229.json",
+      "visual_acceptance": false,
+      "physical_1_to_1_verified": false,
+      "next_task": "Independently reopen T41_white_terminal_standalone_r02_reflector_fix.blend; verify SHA-256, 149 asset parts, target reflector dimensions 0.036×0.008×0.55m centered at Z=0.70m, all non-target objects unchanged against the R01 inventory, and R01 hash unchanged. Do not render in this verification job."
     }
   },
   "r21_phase16_scope_status": "SUPERSEDED_NOT_TO_BE_EXECUTED_DRIVER_EYE_LANE_DIAGNOSTIC",
@@ -2632,7 +2676,27 @@
     "bottom_view_required": false,
     "model_changed": false,
     "user_acceptance": false,
-    "physical_1_to_1_verified": false
+    "physical_1_to_1_verified": false,
+    "bottom_view_completed": true,
+    "bottom_view": {
+      "job_id": "57a5ecc1a6f0",
+      "exit_code": 0,
+      "file": "D:/software/blender/projects/renders/T41_robot_only/bottom_audit_r01.png",
+      "bytes": 740285,
+      "sha256": "86d0866d1e5af2cad53df3085286777094340263ed060c158c10d0adf9fa53a8",
+      "resolution": [
+        768,
+        1024
+      ],
+      "samples": 16,
+      "engine": "CYCLES",
+      "device": "GPU",
+      "compute_device_type": "CUDA",
+      "elapsed_seconds": 14.93,
+      "saved_blend": false,
+      "floor_added": false,
+      "report": "reports/T41_P04_bottom_audit_r01.json"
+    }
   },
   "r02_existing_candidate": {
     "path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02.blend",
@@ -2680,6 +2744,14 @@
     "target_length_after_m": 0.55,
     "target_center_z_after_m": 0.7,
     "non_target_objects_unchanged_reported_by_build_script": true,
-    "status": "built_verification_pending"
+    "status": "built_verification_pending",
+    "file_metadata_check": {
+      "job_id": "de2ac711223f",
+      "exit_code": 0,
+      "exists": true,
+      "bytes": 5367733,
+      "sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
+      "full_blender_reopen_verification": "pending"
+    }
   }
 }
