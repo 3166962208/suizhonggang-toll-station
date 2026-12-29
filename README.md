@@ -15,6 +15,7 @@ GitHub 是唯一项目资料与开发记录真源；2026-12-28 起使用本地 W
 - [shared/state.json](shared/state.json)：机器可读断点。
 - [EXECUTION_LOG.md](EXECUTION_LOG.md)：历史执行记录，按需查阅。
 - [shared/PROTOCOL.md](shared/PROTOCOL.md)：GitHub 与本地执行协议。
+- [SHORT_TASK_EXECUTION_POLICY.md](SHORT_TASK_EXECUTION_POLICY.md)：强制短任务执行规范，规定单 Job 单阶段、断连恢复和新对话接管顺序。
 - [assets/references/manifest.json](assets/references/manifest.json)：参考来源及历史验证哈希。
 ## 当前路线（以用户最新确认优先）
 T38_r4c3 屋面主体保留为当前结构基线。用户已将当前 T41 明确调整为白色自助缴费机器人 1:1 还原：完整保留所有车道、道路、收费岛和收费站大棚，只清理非目标车道多余设备，集中精力完成一条目标车道的机器人。机器人位于车道左侧，正面朝向车道并正对司机窗口，外观和配色严格依据项目实物照片。先完成几何结构验收，再做材质、灯光和渲染；旧路线中的 T41 GLB 导出顺延。详见 T41_WHITE_TERMINAL_1TO1.md。
