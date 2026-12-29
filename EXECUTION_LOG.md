@@ -830,3 +830,16 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 渲染未保存Blend；R02 SHA-256保持 `7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c`。
 - 报告：`reports/T41_R02_marking_closeup_report_20261229.md` 和同名JSON。
 - 下一任务：P05主机外壳与整体比例审查；只修正照片能证明的偏差。
+
+
+## 2026-12-29 — T41 P05 主机外壳与整体比例审查
+
+- 先只读核对 R02：`T41_white_terminal_standalone_r02_reflector_fix.blend`，5,367,733 bytes，SHA-256 `7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c`。
+- 新增脚本 `scripts/T41_P05_outer_shell_audit_render_r02.py`，GitHub commit `cdcb8c40c3d6a3512500412d41fb3e821f952e60`，本地 SHA-256 `03a8455aed06cd0ac59c81960ad81274596bac22fd4ac03ac629534a09bb18a8`。
+- Workstation Job `d16988866d24`，exit_code=0；Blender 5.3.1；Cycles GPU/CUDA；NVIDIA GeForce 940MX；768×1024；16 samples。六视角渲染依次完成：front 13.856s、rear 14.615s、service 14.887s、marking 15.231s、three_quarter 21.506s、top 22.352s；总耗时102.614s。
+- 本地机器报告 `D:/software/blender/projects/reports/T41_P05_outer_shell_audit_render_r02.json`，8,271 bytes，SHA-256 `8f9b9f02ccaa0fdc12b5dcee270616f7a605d9c3fd7575562e799a49f78155ec`。
+- 关键几何：主机箱世界 AABB 0.72×0.90×2.08m；顶盖0.68×0.86×0.055m（20mm内缩）；底座0.745×0.925×0.15m（12.5mm外扩）。倒角：主机箱8mm/3段、顶盖10mm/3段、底座18mm/3段。正面面板、装饰框、标识侧板、服务侧门/门框、背面框均为独立对象。
+- 照片10–13与六视角渲染对照：未发现足以证明需要修改的外壳轮廓/顶盖/底座几何缺陷。服务侧门宽度比例仅列为低置信度候选，照片12斜视角不能可靠测量；没有顶部正上方照片；板厚/圆角半径缺少尺寸证据。
+- 决策：不修改 R02、不保存 Blend、不创建 R03；PBR颜色差异留 P11。R02 SHA-256 渲染前后相同。
+- 新增报告 `reports/T41_P05_outer_shell_review_20261229.md/json`。P05审查完成，用户验收和物理1:1实测仍未完成。
+- 下一步唯一任务：P06 正面交互功能区审查，按照片10一次处理一个有证据的部件组。
