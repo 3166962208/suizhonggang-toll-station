@@ -1,0 +1,61 @@
+{
+  "batch": "T41_R19_REAR_SERVICE_PHOTO_AUDIT",
+  "date": "2026-12-29",
+  "source_model": {
+    "path": "models/T41_white_terminal_detail_r18.blend",
+    "sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+    "unchanged": true
+  },
+  "inventory": {
+    "robot_objects": 149,
+    "keyword_counts": {
+      "rear": 17,
+      "service": 12,
+      "door": 4,
+      "hinge": 8,
+      "handle": 4,
+      "lock": 2,
+      "grille": 4,
+      "panel": 1,
+      "screw": 8,
+      "vent": 0,
+      "fan": 0,
+      "connector": 0,
+      "port": 0,
+      "latch": 0,
+      "bolt": 0
+    },
+    "geometry_modified": false
+  },
+  "photo_match": {
+    "rear_photo_11": "Two rear access doors, left handles and right hinges correspond to existing model objects.",
+    "service_photo_12": "Large black service door, hinges, handle and blue side light correspond to existing model objects.",
+    "unsupported_parts_not_added": [
+      "vent",
+      "fan",
+      "connector",
+      "port",
+      "latch",
+      "bolt"
+    ]
+  },
+  "render": {
+    "path": "renders/T41_r19_audit/01_robot_rear_compare.png",
+    "bytes": 907029,
+    "sha256": "ae837e7d40b359d8c410f5be5bfae0dba025a982dfb554f35538188b90b0a6fd",
+    "resolution": [
+      900,
+      1200
+    ],
+    "samples": 16,
+    "engine": "Cycles",
+    "device": "CUDA",
+    "denoiser": "OPENIMAGEDENOISE",
+    "elapsed_seconds": 46.6,
+    "job_id": "f290507ed6fa",
+    "exit_code": 0
+  },
+  "no_new_model_version": true,
+  "physical_1to1_accepted": false,
+  "next_action": "R20: short-batch visual audit of full station structure: all 10 lanes, roads, 9 islands, 9 booths and canopy. One area per task; modify only when evidence shows a clear gap."
+}
