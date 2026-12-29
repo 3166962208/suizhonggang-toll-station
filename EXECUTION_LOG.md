@@ -705,3 +705,14 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 预览 D:/software/blender/projects/renders/T41_R21/12_lane05_r21c_refinement_preview.png，1,086,134 bytes，SHA-256 cc72fe2d15b31f9c0808ac52440f5f8ed269191406e101e8c1ac3db2f340ae02。
 - 总览仍显方正，需驾驶员眼点近景评估；未通过视觉验收。报告 reports/T41_R21_phase15_r21c_refinement.md/json。
 - 下一任务 R21 Phase 16：R21c驾驶员眼点近景渲染，决定是否重建车身曲面。
+
+
+## 2026-12-29 T41 R21c 写实质量整改计划（仅规划，无本地执行）
+
+- 依据 GitHub 最新 shared/state.json、PROGRESS.md、SHORT_TASK_EXECUTION_POLICY.md、AGENTS.md、T41_WHITE_TERMINAL_1TO1.md、Phase 14/15 审计报告和 Phase 16 已提交脚本制定计划。
+- 新增计划：T41_R21_REALISM_REWORK_PLAN.md，commit 34a6e2012a31f55f0d2c7434d63f96a0a58fa1f0。
+- 计划从当前 R21c / Phase 15 断点接续；先做只读预检，再执行已提交的 R21 Phase 16 驾驶员眼点诊断；后续按车辆、收费亭、道路、雨棚、机器人差异核查、PBR、环境灯光、分视角渲染、GLB验证和成果包拆成独立短任务。
+- 重要审计事实：vehicle_01车身原始网格56顶点/108面；收费亭壳体8顶点/12面；道路对象跨车道，不得直接改共享道路网格；R21c已增加局部Bevel/Weighted Normal和220个lane_05雨棚结构面材质，但总览仍未通过视觉验收。
+- 发现文件大小记录冲突：Phase 15报告7,037,824 bytes，shared/state.json 6,997,616 bytes；列为P00核验事项，SHA-256记录为8ff1a1f9bf93bd8d3242fbedd3e6038e4d858fc04654f61ae888cca866827d84。
+- 本次没有启动 Blender，没有调用 Workstation MCP，没有修改任何本地模型/渲染/导出文件，没有运行Phase16。
+- 当前状态：计划已保存，等待用户审阅；收到明确开始指令前不执行下一阶段。
