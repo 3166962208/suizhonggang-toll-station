@@ -1,0 +1,52 @@
+{
+  "batch": "T41_R21_PHASE2_LANE05_CYCLES_PREVIEW",
+  "date": "2026-12-29",
+  "source_model": "D:/software/blender/projects/models/T41_white_terminal_detail_r18.blend",
+  "source_model_sha256": "e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d",
+  "source_model_modified": false,
+  "saved_blend": false,
+  "script": "scripts/T41_R21_phase2_lane05_cycles_preview.py",
+  "script_commit": "a7de2bc68cb252b3047843906c9be946f28c520b",
+  "job": {
+    "id": "1b2b4cc322d6",
+    "exit_code": 0,
+    "elapsed_seconds": 57.87
+  },
+  "render": {
+    "path": "D:/software/blender/projects/renders/T41_R21/01_lane05_cycles_preview.png",
+    "bytes": 1110110,
+    "sha256": "105d7188fc30704fa388af419c4106e9cf9030044719d9c7bc673bbf3eaf666e",
+    "engine": "Cycles",
+    "resolution": [
+      1280,
+      720
+    ],
+    "samples": 16,
+    "device": "GPU",
+    "denoising": true,
+    "camera": "T41_R11_CAMERA_TARGET_LANE"
+  },
+  "isolation": {
+    "kept_objects": 286,
+    "temporarily_hidden_objects": 1306,
+    "local_overhead_objects": 22
+  },
+  "visual_review": {
+    "robot_and_vehicle_both_visible": true,
+    "target_lane_context_visible": true,
+    "current_camera_accepted": false,
+    "issues": [
+      "Vehicle dominates the foreground and obscures much of the robot-to-driver interaction area.",
+      "The current rear three-quarter camera does not show the driver-window interaction clearly.",
+      "A nearby canopy column intrudes into the right foreground and blocks part of the composition.",
+      "Current materials and lighting read as flat/stylized in this preview; vehicle paint, glass, robot finish, concrete and environmental lighting need further realism work."
+    ],
+    "preview_only": true,
+    "user_acceptance": false
+  },
+  "warnings": [
+    "OptiX initialization failed because the installed NVIDIA driver is old.",
+    "HIP dynamic library unavailable; CUDA GPU render nevertheless completed successfully."
+  ],
+  "next": "R21 Phase 3: camera-only composition iteration. Create a new temporary elevated three-quarter camera on the lane side that keeps the robot front, vehicle driver-side window, both adjacent islands/booths and a useful canopy slice visible. Do not alter geometry/materials or save the Blend in this task."
+}
