@@ -158,12 +158,12 @@
     "Optional bottom audit render confirms the existing cable loop's general underside route; there is no underside reference photo, so no additional underside geometry is inferred."
   ],
   "pending": [
-    "Latest project checkpoint: R02 has already been built from R01. Do not rebuild it. Independently reopen D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend and verify SHA-256 7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c, 149 asset parts, reflector dimensions 0.036×0.008×0.55m centered at Z≈0.70m, all non-target objects unchanged versus R01, and R01 hash unchanged. Do not render in that verification job."
+    "R02 independent reopen verification passed: 149 asset parts; T41_R5_marking_red_reflector is 0.036×0.008×0.550m centered at Z=0.700m; all non-target objects match R01 and R01 hash is unchanged. Current next task: render one marking-side close-up from T41_white_terminal_standalone_r02_reflector_fix.blend using Cycles/CUDA in a separate Job. Check reflector endpoints and alignment with the vertical text/arrow against photo 13. Do not modify the Blend or begin material calibration."
   ],
   "model_modified_during_p04": false,
   "visual_acceptance": false,
   "physical_1_to_1_verified": false,
-  "next_task": "Latest project checkpoint: R02 has already been built from R01. Do not rebuild it. Independently reopen D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend and verify SHA-256 7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c, 149 asset parts, reflector dimensions 0.036×0.008×0.55m centered at Z≈0.70m, all non-target objects unchanged versus R01, and R01 hash unchanged. Do not render in that verification job.",
+  "next_task": "R02 independent reopen verification passed: 149 asset parts; T41_R5_marking_red_reflector is 0.036×0.008×0.550m centered at Z=0.700m; all non-target objects match R01 and R01 hash is unchanged. Current next task: render one marking-side close-up from T41_white_terminal_standalone_r02_reflector_fix.blend using Cycles/CUDA in a separate Job. Check reflector endpoints and alignment with the vertical text/arrow against photo 13. Do not modify the Blend or begin material calibration.",
   "bottom_view_pending": false,
   "discrepancy_matrix_pending": false,
   "bottom_view": {
@@ -205,5 +205,6 @@
   "r02_sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c",
   "r02_bytes": 5367733,
   "r02_file_metadata_verified": true,
-  "r02_blender_reopen_verified": false
+  "r02_blender_reopen_verified": true,
+  "r02_verification_job_id": "1f2de93ea9a5"
 }
