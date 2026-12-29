@@ -3203,7 +3203,9 @@
         "P00-P07 historical audits and geometry correction",
         "P08 rear/service-side photo review recorded complete under legacy workflow; not a complete assembly delivery and not user acceptance"
       ],
-      "note": "Legacy P08 photo review is recorded complete in last_completed_batch, but no exterior assembly has passed the v3.0 complete geometry+materials+Cycles render+user acceptance gate."
+      "note": "Legacy P08 photo review is recorded complete in last_completed_batch, but no exterior assembly has passed the v3.0 complete geometry+materials+Cycles render+user acceptance gate.",
+      "legacy_last_completed_batch": "T41_ROBOT_ONLY_P08_REAR_SERVICE_PHOTO_REVIEW_R04_COMPLETE",
+      "legacy_last_completed_batch_note": "This is the legacy P08 rear/service-side photo-review batch recorded as complete under the previous workflow. It is not a v3.0 external-assembly completion and does not represent user acceptance."
     }
   },
   "r21_phase16_scope_status": "SUPERSEDED_NOT_TO_BE_EXECUTED_DRIVER_EYE_LANE_DIAGNOSTIC",
@@ -4025,5 +4027,7 @@
     "current_assembly_status": "PENDING",
     "user_acceptance_required_before_next": true,
     "no_internal_modeling": true
-  }
+  },
+  "last_completed_batch_note": "This is the legacy P08 rear/service-side photo-review batch recorded as complete under the previous workflow. It is not a v3.0 external-assembly completion and does not represent user acceptance.",
+  "last_completed_batch_is_legacy": true
 }
