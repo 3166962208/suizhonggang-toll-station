@@ -672,3 +672,14 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 视觉检查：车道、车、机器人和雨棚可见，但仍偏卡通；车辆几何、道路/雨棚材质需要进一步精修，未通过最终验收。
 - 配套驾驶员眼点图已确认操作面透过车窗可见。报告 reports/T41_R21_phase12b_overview_final.md/json。
 - 下一任务 R21 Phase 13：只读盘点lane_05局部道路/雨棚/收费亭/车辆对象边界和网格复杂度。
+
+
+## 2026-12-29 T41 R21 Phase 13：lane_05局部对象空间盘点
+
+- 脚本 scripts/T41_R21_phase13_local_spatial_inventory.py，commit 12c28792cb348f9a0056718e6bbf1a8c492c8490。
+- Job 5464e76ab29f，退出码0；R21b只读审计，未修改模型。
+- 车道净宽X[-4.3,-0.75]约3.55m，lane_05标线Y[-42,1.245]。
+- road surface2个全站网格；road slab25个跨车道对象；canopy17个对象横跨46–52m，均不可对象级改材质。需逐面世界坐标检查。
+- vehicle_01车身56顶点/108面，车窗8/8、车顶4/2；收费亭壳体8/12面，均较简化；mesh data users=1，可只精修目标车。
+- 本地报告 D:/software/blender/projects/reports/T41_R21_phase13_local_spatial_inventory.json，105,850 bytes，SHA-256 bf8b980b6f3dfbec1bfdab9097208eb035375e5feba1fc741234ca7a4fadf0d7。
+- 下一任务 R21 Phase 14：道路板块/雨棚逐面局部性审计，另检查目标车辆/收费亭Modifier。
