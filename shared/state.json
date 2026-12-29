@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_R21_phase9_driver_side_oblique_v4",
-  "last_completed_batch": "T41_R21_phase9_driver_side_oblique_v4",
-  "status": "R21_PHASE9_DRIVER_WINDOW_NOT_VISIBLE",
+  "current_batch": "T41_R21_phase10_driver_eye_window_test",
+  "last_completed_batch": "T41_R21_phase10_driver_eye_window_test",
+  "status": "R21_PHASE10_DRIVER_SIGHTLINE_CONFIRMED_GLASS_REFINEMENT_PENDING",
   "current_model": "D:/software/blender/projects/models/T41_lane05_prototype_r21.blend",
   "model_size_bytes": 6997616,
   "model_sha256": "de80baff26deff525e99bb023301e19da903172c2218ed6f1b9e232e37fd8f84",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "T41 R21 Phase 10: create a true driver-eye POV camera inside vehicle_01. Temporarily hide the vehicle body/roof/door shell while retaining the driver-side window glass, window frame and mirror, then inspect whether the robot operation face is visible through the window direction. Diagnostic only; do not change geometry/materials or save the R21 model.",
+  "next_action": "T41 R21 Phase 11: create an R21b prototype copy from R21 without overwriting R18/R21. Adjust only vehicle_01 driver-side glass tint, transmission and roughness, and slightly shift the driver-eye camera to reduce blue haze and window-frame obstruction. Leave other lanes/shared materials unchanged; render one higher-quality interaction image.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -1935,7 +1935,7 @@
     ],
     "approval_status": "NOT_YET_PRESENTED",
     "full_site_replication_authorized": false,
-    "current_phase": "R21 Phase 10 driver-eye POV through window",
+    "current_phase": "R21 Phase 11 R21b driver glass refinement",
     "deferred_work": "R20 Phase 2 toll-island audit deferred until the single-lane prototype reaches user review.",
     "target_lane_id": "lane_05",
     "vehicle": "vehicle_01",
@@ -2101,5 +2101,16 @@
     "lens_mm": 28,
     "visual_review": "Robot face visible but vehicle roof dominates and driver window not shown. Not accepted.",
     "prototype_model_modified": false
+  },
+  "r21_phase10": {
+    "complete": true,
+    "job_id": "8d734d7aaee9",
+    "exit_code": 0,
+    "render": "D:/software/blender/projects/renders/T41_R21/08_lane05_driver_eye_window_test.png",
+    "render_bytes": 949390,
+    "render_sha256": "06771ecc266e943d2f0fd52b52f5f4f633aac711125a1ba0c02d0fd74cd3ff1e",
+    "sightline_confirmed": true,
+    "visual_review": "Robot operation face is visible from driver-eye position through window glass. Glass tint is too blue/hazy and window pillar intrudes; refine in R21b.",
+    "source_model_modified": false
   }
 }
