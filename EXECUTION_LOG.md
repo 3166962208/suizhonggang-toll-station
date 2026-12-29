@@ -554,3 +554,14 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 本地完整审计 JSON：D:/software/blender/projects/reports/T41_R21_phase1_single_lane_audit.json，405,026 bytes，SHA-256 ddb88f3a4d1428620645e240095d7fc25ae6a2db7a55eef7c378896289c41a3c。
 - GitHub摘要报告 reports/T41_R21_phase1_single_lane_audit.md/json。
 - 源模型未修改。下一任务 R21 Phase 2：使用现有目标车道相机进行短时非破坏性 Cycles 预览；检查构图后再确定调整项。
+
+
+## 2026-12-29 T41 R21 Phase 2：lane_05 Cycles 预览与视觉核查
+
+- 脚本 scripts/T41_R21_phase2_lane05_cycles_preview.py，commit a7de2bc68cb252b3047843906c9be946f28c520b。
+- Job 1b2b4cc322d6，退出码0，57.87秒；Cycles GPU 1280×720 / 16 samples / denoise。
+- 本地PNG：D:/software/blender/projects/renders/T41_R21/01_lane05_cycles_preview.png，1,110,110 bytes，SHA-256 105d7188fc30704fa388af419c4106e9cf9030044719d9c7bc673bbf3eaf666e。
+- 临时保留286对象、隐藏1306对象，仅内存修改可见性；未保存R18。
+- 实际画面检查：机器人与vehicle_01同框，但车辆遮挡交互区、右前景雨棚柱挡画面；材质/照明仍平灰。当前镜头不接受，不作为最终展示。
+- 报告 reports/T41_R21_phase2_lane05_cycles_preview.md/json。
+- 下一任务 R21 Phase 3：只迭代相机位置/焦距/构图，保持几何和材质不变。
