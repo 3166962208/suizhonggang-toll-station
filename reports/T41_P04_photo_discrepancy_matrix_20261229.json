@@ -167,7 +167,7 @@
       "objects": [
         "T41_R5_marking_red_reflector"
       ],
-      "result": "Reflector length is too short: current 0.273m (~11.7% of total modeled height); photo proportion is approximately one quarter of visible body height.",
+      "result": "P07 full-height photo 13 review supersedes the P04 estimate: photo reflector is approximately 14% of marking-panel height; R01 original 0.273m (15.1%) matches, while R02/R03 0.55m (30.4%) is too long.",
       "current_dimensions_m": [
         0.036,
         0.008,
@@ -182,7 +182,14 @@
         0.6
       ],
       "estimated_center_z_m": 0.7,
-      "next": "Create R02 from R01 and change only reflector Z length/range; keep lateral placement."
+      "next": "P07 created and independently verified R04 by restoring reflector length 0.273m; see reports/T41_P07_side_panel_marking_review_20261229.md.",
+      "estimated_target_length_superseded": true,
+      "p07_photo13_height_ratio_estimate": 0.14,
+      "p07_R01_original_length_m": 0.273,
+      "p07_R02_R03_length_m": 0.55,
+      "p07_corrected_length_m": 0.273,
+      "p07_corrected_center_z_m": 0.705,
+      "p07_output_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r04_p07_reflector_ratio_fix.blend"
     },
     {
       "id": "P04-F05",
@@ -215,7 +222,7 @@
   "geometry_acceptance": false,
   "physical_1_to_1_verified": false,
   "user_acceptance": false,
-  "next_action": "R02 independent reopen verification passed: 149 asset parts; T41_R5_marking_red_reflector is 0.036×0.008×0.550m centered at Z=0.700m; all non-target objects match R01 and R01 hash is unchanged. Current next task: render one marking-side close-up from T41_white_terminal_standalone_r02_reflector_fix.blend using Cycles/CUDA in a separate Job. Check reflector endpoints and alignment with the vertical text/arrow against photo 13. Do not modify the Blend or begin material calibration.",
+  "next_action": "P04's original reflector estimate was superseded by P07. P07 is complete on R04; next task is P08 rear and service-side hardware/interface review.",
   "bottom_view_completed": true,
   "bottom_view": {
     "status": "RENDERED",
@@ -257,5 +264,16 @@
   "r02_bytes": 5367733,
   "r02_file_metadata_verified": true,
   "r02_blender_reopen_verified": true,
-  "r02_verification_job_id": "1f2de93ea9a5"
+  "r02_verification_job_id": "1f2de93ea9a5",
+  "p07_reassessment": {
+    "status": "P07_REASSESSED_AND_CORRECTED",
+    "report": "reports/T41_P07_side_panel_marking_review_20261229.md",
+    "photo13_height_ratio_estimate": 0.14,
+    "R01_length_m": 0.273,
+    "R02_R03_length_m": 0.55,
+    "R04_length_m": 0.273,
+    "R04_center_z_m": 0.705,
+    "R04_sha256": "7ddf1ea3b6033e2444d4d32762a57e57bc2ebfe06579b6a53fb704bf7ebf001a",
+    "note": "P04's 0.50–0.60m estimate was a mistaken visual estimate and must not be reused."
+  }
 }
