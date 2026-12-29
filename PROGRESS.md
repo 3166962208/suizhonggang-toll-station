@@ -436,3 +436,17 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 ## 当前唯一下一任务
 
 执行 **T41 R21 Phase 11：创建R21b并优化驾驶员侧玻璃/视点**。从R21另存R21b，不覆盖R18/R21；只调整vehicle_01驾驶员侧玻璃材质的色调、透射、粗糙度，并轻微移动驾驶员视点相机，减少蓝雾和窗框遮挡。其他车道和共享材质不动，生成一张更高质量的交互效果图。
+
+
+## T41 R21 Phase 11：R21b驾驶员侧玻璃优化（2026-12-29）
+
+- 从R21另存R21b：D:/software/blender/projects/models/T41_lane05_prototype_r21b.blend，7,026,943 bytes，SHA-256 e5c26232adaca15fff22d673bd76ff46c2e1c6d3023de7dca00955c77d134d82。R18/R21均未覆盖。
+- 仅调整vehicle_01目标车窗材质：base color 0.58/0.72/0.78，roughness0.022，IOR1.46，transmission0.98，coat0.08。
+- 驾驶员眼点Cycles图 D:/software/blender/projects/renders/T41_R21/09_lane05_driver_eye_clear_glass.png，1200×900/24 samples/GPU，100.89秒，1,317,693 bytes，SHA-256 788acc0bcf7c3b6feded86491ae2d065c20280505244d1589d8e5394a6418141。
+- 机器人操作面透过车窗更清晰，蓝雾减轻；右侧窗框仍略侵入。该图为交互细节图，不是完整车道成片。
+- R21b保留全部10条车道和完整站点；报告 reports/T41_R21_phase11_r21b_glass_test.md/json。
+
+
+## 当前唯一下一任务
+
+执行 **T41 R21 Phase 12：lane_05完整单车道总览最终渲染**。基于R21b，设置较低三分之四总览镜头，确保车道、vehicle_01、白色机器人、island_04/island_05两侧收费亭和雨棚环境同框且主体清晰。只渲染lane_05上下文，使用最终质量Cycles参数；驾驶员眼点图作为交互细节图配套。不得向其他车道复制/铺开。
