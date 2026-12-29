@@ -787,3 +787,14 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - R01未修改；复核SHA-256仍为原值。用户验收与物理1:1验收均未通过。
 - 报告提交：Markdown `ddcd61a5b71336061cc556f891aee42f6d634126`；JSON `d779ad63ccb6b9d2ed1a116c9af90911ff057891`。
 - 下一任务：从R01另存R02，只调整红色反光条长度/垂直范围；保留R01。建模与标识侧近景渲染分开执行。
+
+
+## 2026-12-29 — P04 补充底视角检查
+
+- 已核对 GitHub 既有差异矩阵，确认 P04 照片10–13审计原已完成；本次不重复创建矩阵。
+- 新增脚本 `scripts/T41_P04_robot_only_bottom_render.py`，commit `f747092e6ffb1a8d7e4bf2b54ae0c5e9deb282f9`，本地 SHA-256 `a3d8e57105690acb8b5d0b4442dbd1d0d783853ff5ba18df62df0a1ff56845fa`。
+- Workstation Blender Job `57a5ecc1a6f0`，exit_code=0；Blender 5.3.1，Cycles GPU/CUDA，NVIDIA GeForce 940MX，768×1024，16 samples，耗时14.93秒。
+- 输出 `D:/software/blender/projects/renders/T41_robot_only/bottom_audit_r01.png`，740,285 bytes，SHA-256 `86d0866d1e5af2cad53df3085286777094340263ed060c158c10d0adf9fa53a8`。本地 JSON 报告 `D:/software/blender/projects/reports/T41_P04_bottom_audit_r01.json`，747 bytes，SHA-256 `733034a5fcd7ac555749ae472247301b27c57b88fa49ad17abbfbc0ee975d87b`。
+- 底视角只确认已有电缆环的整体路径；没有底面实拍证据，不新增或推断其他结构。脚本不添加地面、不保存 Blend。
+- R01 SHA-256 仍为 `2502324885bcd68260dee019cc4898ba1e4b2afae6346dfa764945a97c232076`；R18 SHA-256 仍为 `e22ba532199bab5bc5fa728970b71991f9f220dd690217485fad699274ced80d`。
+- P04 差异矩阵结论不变：唯一明确几何缺口是 `T41_R5_marking_red_reflector` 长度不足；下一任务 R02，只改这一对象并保留 R01。
