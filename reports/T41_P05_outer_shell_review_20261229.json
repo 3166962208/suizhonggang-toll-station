@@ -1,0 +1,227 @@
+{
+  "project": "suizhonggang-toll-station",
+  "batch": "T41_ROBOT_ONLY_P05_OUTER_SHELL_REVIEW_COMPLETE",
+  "date": "2026-12-29",
+  "status": "P05_OUTER_SHELL_REVIEW_COMPLETE_NO_PHOTO_PROVEN_GEOMETRY_CHANGE",
+  "input_model": {
+    "path": "D:/software/blender/projects/models/T41_white_terminal_standalone_r02_reflector_fix.blend",
+    "bytes": 5367733,
+    "sha256": "7c7e7a8c183d7de9e63235c8c5c6991167147f09a5600fa73da8c1c464ab639c"
+  },
+  "execution": {
+    "job_id": "d16988866d24",
+    "exit_code": 0,
+    "blender_version": "5.3.1",
+    "script": "scripts/T41_P05_outer_shell_audit_render_r02.py",
+    "script_commit": "cdcb8c40c3d6a3512500412d41fb3e821f952e60",
+    "script_sha256": "03a8455aed06cd0ac59c81960ad81274596bac22fd4ac03ac629534a09bb18a8",
+    "engine": "CYCLES",
+    "device": "GPU",
+    "compute_device_type": "CUDA",
+    "cuda_devices": [
+      "NVIDIA GeForce 940MX (Display)"
+    ],
+    "resolution": [
+      768,
+      1024
+    ],
+    "samples": 16,
+    "render_count": 6,
+    "total_elapsed_seconds": 102.614,
+    "machine_report": {
+      "path": "D:/software/blender/projects/reports/T41_P05_outer_shell_audit_render_r02.json",
+      "bytes": 8271,
+      "sha256": "8f9b9f02ccaa0fdc12b5dcee270616f7a605d9c3fd7575562e799a49f78155ec"
+    }
+  },
+  "asset": {
+    "parts": 149,
+    "overall_bbox_world_xyz_m": [
+      1.00912,
+      1.26683,
+      2.34154
+    ],
+    "overall_bbox_note": "Includes external cable loop and beacon; not cabinet-only dimensions."
+  },
+  "shell_geometry": [
+    {
+      "name": "T41_WHITE_01_cabinet_shell",
+      "world_aabb_xyz_m": [
+        0.72,
+        0.9,
+        2.08
+      ],
+      "bevel_width_m": 0.008,
+      "bevel_segments": 3,
+      "vertices": 58,
+      "polygons": 112
+    },
+    {
+      "name": "T41_WHITE_01_top_white_cap",
+      "world_aabb_xyz_m": [
+        0.68,
+        0.86,
+        0.055
+      ],
+      "bevel_width_m": 0.01,
+      "bevel_segments": 3,
+      "vertices": 8,
+      "polygons": 12
+    },
+    {
+      "name": "T41_WHITE_01_black_base",
+      "world_aabb_xyz_m": [
+        0.745,
+        0.925,
+        0.15
+      ],
+      "bevel_width_m": 0.018,
+      "bevel_segments": 3,
+      "vertices": 58,
+      "polygons": 112
+    },
+    {
+      "name": "T41_R5_front_fascia",
+      "world_aabb_xyz_m": [
+        0.018,
+        0.64,
+        1.894
+      ],
+      "thickness_m": 0.018
+    },
+    {
+      "name": "T41_R5_front_fascia_trim",
+      "world_aabb_xyz_m": [
+        0.03,
+        0.662,
+        1.922
+      ],
+      "thickness_m": 0.03
+    },
+    {
+      "name": "T41_R5_rear_frame",
+      "world_aabb_xyz_m": [
+        0.011,
+        0.847,
+        1.968
+      ],
+      "thickness_m": 0.011
+    },
+    {
+      "name": "T41_R5_marking_panel",
+      "world_aabb_xyz_m": [
+        0.647,
+        0.021,
+        1.81
+      ],
+      "thickness_m": 0.021
+    },
+    {
+      "name": "T41_R5_service_dark_door",
+      "world_aabb_xyz_m": [
+        0.53,
+        0.013,
+        1.781
+      ],
+      "thickness_m": 0.013
+    },
+    {
+      "name": "T41_R5_service_door_frame",
+      "world_aabb_xyz_m": [
+        0.56,
+        0.012,
+        1.815
+      ],
+      "thickness_m": 0.012
+    }
+  ],
+  "footprint_relationships": {
+    "base_overhang_each_side_m": 0.0125,
+    "top_cap_inset_each_side_m": 0.02
+  },
+  "source_photos": [
+    {
+      "file": "10_white_terminal_front.jpg",
+      "sha256": "045796cdfc2ff6993dd4298dac3a0c2352a65f1cc09536623ed7b98586b4f6c0"
+    },
+    {
+      "file": "11_white_terminal_rear.webp",
+      "sha256": "bccbec952bcb2c83712e005a0c3a8a68cf5d5f37d81263c34046942a9dcaf196"
+    },
+    {
+      "file": "12_white_terminal_side_door.webp",
+      "sha256": "e95b999c00c6008ca1d4d5ddf48e854e482f6e81c931520ad6fa5b48e60754c9"
+    },
+    {
+      "file": "13_white_terminal_side_marking.jpg",
+      "sha256": "7e5996a8d7675a051e6b4ed131d405366a02e88d5c8ee25ceec6c9d8c54bd5bc"
+    }
+  ],
+  "renders": [
+    {
+      "view": "front",
+      "file": "renders/T41_robot_only_p05/front_shell_r02.png",
+      "bytes": 864351,
+      "sha256": "d3ba3d24001278839cc566df7db3c02ca4bcc9a705bf0cfe89372f99451ce1f6",
+      "elapsed_seconds": 13.856
+    },
+    {
+      "view": "rear",
+      "file": "renders/T41_robot_only_p05/rear_shell_r02.png",
+      "bytes": 803902,
+      "sha256": "8c391399db285af3573c460ace57584e092d14ecc9f50be61976fdff5820af26",
+      "elapsed_seconds": 14.615
+    },
+    {
+      "view": "service",
+      "file": "renders/T41_robot_only_p05/service_shell_r02.png",
+      "bytes": 755191,
+      "sha256": "7c91f2134b45fc0549248ba554e71bd01e1e3dd9497c34d57cbc8157aa75bfff",
+      "elapsed_seconds": 14.887
+    },
+    {
+      "view": "marking",
+      "file": "renders/T41_robot_only_p05/marking_shell_r02.png",
+      "bytes": 840550,
+      "sha256": "719ee750e25ecd5e956796f0cd97aea97e442cb5c4b9be1667c72610bf98a433",
+      "elapsed_seconds": 15.231
+    },
+    {
+      "view": "three_quarter",
+      "file": "renders/T41_robot_only_p05/three_quarter_shell_r02.png",
+      "bytes": 907371,
+      "sha256": "90cdb3b0bf1be36451ce142bf3ade8eee606ba3ff73ea51a772e8efe9d33b29e",
+      "elapsed_seconds": 21.506
+    },
+    {
+      "view": "top",
+      "file": "renders/T41_robot_only_p05/top_shell_r02.png",
+      "bytes": 697074,
+      "sha256": "2e29e0e3a903ed9b04dd219ee16fa1079fffe9324f2bcd1ddb951b971d2f2140",
+      "elapsed_seconds": 22.352
+    }
+  ],
+  "visual_review": {
+    "overall_silhouette": "Front, rear, service-side and marking-side views show the expected cabinet shell and existing panel divisions. No missing outer-shell component or unambiguous silhouette defect is proven by the available photographs.",
+    "top_cap": "The model has a 55 mm cap with a 10 mm, 3-segment bevel and a 20 mm inset from the cabinet footprint. The photos do not provide a true top view; the top render is self-inspection only, not photo verification.",
+    "base": "The 150 mm black base has an 18 mm, 3-segment bevel and a 12.5 mm overhang on each side. Its visible outline is broadly consistent with the source photos.",
+    "corner_radii": "Cabinet shell 8 mm, top cap 10 mm, base 18 mm bevels are present. Photos confirm rounded edges qualitatively but do not provide enough scale or orthogonal views to justify changing their radii.",
+    "side_panels": "The marking panel and service door/frame are present with layered geometry. The service-side door-to-frame width ratio remains a low-confidence candidate because photo 12 is oblique; no geometry change is justified from that single view.",
+    "panel_thickness_and_seams": "Front fascia, marking panel, service door, frame and rear frame have separate modeled thicknesses and seams. Available photos do not provide reliable edge-on measurements; no correction is proven.",
+    "material_differences": "Dark panel and red reflector color differences are excluded from P05 and deferred to P11 PBR calibration.",
+    "top_photo_available": false
+  },
+  "decision": {
+    "geometry_modified": false,
+    "blend_saved": false,
+    "new_model_version_created": false,
+    "retained_model": "R02",
+    "reason": "No outer-shell geometry change is supported strongly enough by the available non-orthogonal photos. Preserve the verified R02 rather than guessing."
+  },
+  "acceptance": {
+    "visual_review": "P05 audit complete; not final user acceptance",
+    "user_acceptance": false,
+    "physical_1_to_1_verified": false
+  },
+  "next_action": "Start P06 front interaction-area review: inspect upper/lower display modules, glass, recess layers, card/ETC readers, QR windows, buttons, labels, speaker and ventilation details against photo 10. Work one component group at a time; defer PBR material changes to P11."
+}
