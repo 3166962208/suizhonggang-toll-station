@@ -1033,3 +1033,12 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 交互区R02建模Job 8cb74e251805 exit 0，另存5,427,277 bytes，宽高比1.81，保护110个非目标对象；待独立验证与局部内审。
 
 - 接续检查：R02独立重开Job 1edfb3770dd2 exit 0，110个非目标对象签名保持；预览Job fb1293abb4fe exit 0，实际缩略图内审达到提交门槛。高质量近景Job c113f2cbb122 exit 0，1300×1000/64 samples，212.04秒，1,463,458 bytes，SHA-256 866add8ab4cb109d968b6ea55c6bc6fcd2ff11750ec71f8ad27e8b888190f592，无重复渲染。安装正面Job 7ed5858b53d6 已启动。
+
+## 2026-12-30 上部交互区 R02 样件交付，等待李总验收
+
+- 上部交互区R02独立样件 `models/T41_upper_interaction_sample_r02.blend`，5,427,277 bytes，SHA-256 `4ffd2f6c9c252a912da3d1d2dd8a14631ece7c8e510d3a9dad6f0ba8f12d6bf4`。独立重开Job `1edfb3770dd2` exit 0，110个非目标对象签名一致，已验收上部屏幕R04保护通过。
+- 实际Cycles GPU 64 samples：局部1300×1000，Job `c113f2cbb122` exit 0，212.04秒；安装正面900×1200，Job `7ed5858b53d6` exit 0，104.04秒。双图缩略审查Job `b88bc80fe33f` exit 0，达到样件提交门槛，金属表面、ETC窗口及小字仍有差异。二维码为非功能图案，绝对尺寸未实测。
+- 本地离线验收页：`D:/software/blender/projects/renders/T41_upper_interaction_sample_r02/T41_upper_interaction_sample_r02_review.html`，4,098,792 bytes，SHA-256 `842a2c04e5ab9ab9ca5c01eb4e5cf9c78106f825101b9635bcf7f5b81ba3201a`。生成Job `5b1971fdd128` exit 0，独立校验Job `2a2754766b5f` exit 0，四处内嵌图片哈希匹配，已锁定屏幕哈希匹配，Blender进程0。未进行浏览器实际打开测试。
+- 页面使用本地原始照片10及投卡区裁切，最新聊天特写用于建模与内审，未复制至工作站。最终报告：[T41_upper_interaction_sample_r02_final_review.json](reports/T41_upper_interaction_sample_r02_final_review.json)。
+- **等待李总视觉验收**，不继续建模、不启动正式A02/A03，A01外壳仍暂停。
+
