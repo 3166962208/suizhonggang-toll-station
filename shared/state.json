@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "UPPER_INTERACTION_SAMPLE_R02_VERIFY",
+  "current_batch": "UPPER_INTERACTION_SAMPLE_R02_PREVIEW",
   "last_completed_batch": "T41_ROBOT_ONLY_P08_REAR_SERVICE_PHOTO_REVIEW_R04_COMPLETE",
-  "status": "UPPER_INTERACTION_SAMPLE_R02_BUILT_PENDING_VERIFY",
+  "status": "UPPER_INTERACTION_SAMPLE_R02_VERIFIED_PREVIEW_PENDING",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
   "model_size_bytes": 5369498,
   "model_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "上部交互区R02已另存，宽高比约1.81；独立重开对比R01、已验收上屏幕R04哈希与非目标对象，再做局部Cycles内审；不启动正式A02/A03。",
+  "next_action": "交互区R02独立重开通过；只做局部Cycles近景，实际照片对照内审，合格后才做验收页。",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -4459,7 +4459,7 @@
     "acceptance_feedback": "屏幕验收通过，下一个是什么"
   },
   "upper_interaction_sample": {
-    "status": "R02_BUILT_PENDING_VERIFY",
+    "status": "R02_VERIFIED_PREVIEW_PENDING",
     "plan": "T41_UPPER_INTERACTION_SAMPLE_R01_PLAN.md",
     "plan_commit": "328eb00c91f8be640a99df65bad72a1e093b3dd1",
     "input_model": "D:\\software\\blender\\projects\\models\\T41_upper_screen_sample_r04.blend",
@@ -4471,7 +4471,7 @@
     "formal_A03_started": false,
     "preflight_job": "de91259b2fb3",
     "inventory_job": "02fe22e19cb0",
-    "next": "上部交互区R02已另存，宽高比约1.81；独立重开对比R01、已验收上屏幕R04哈希与非目标对象，再做局部Cycles内审；不启动正式A02/A03。",
+    "next": "交互区R02独立重开通过；只做局部Cycles近景，实际照片对照内审，合格后才做验收页。",
     "build": {
       "status": "BUILT_PENDING_VERIFY",
       "source": "D:\\software\\blender\\projects\\models\\T41_upper_screen_sample_r04.blend",
@@ -4571,6 +4571,28 @@
       "script_commit": "6105b74bf2c04f3c6894f637755570c15361336e",
       "script_sha256": "72c522a988540428ba4c9a852a0248c56ddb7dd6dadc55beb6625481c7a08210"
     },
-    "R02_build_report": "reports/T41_upper_interaction_sample_r02_build.json"
+    "R02_build_report": "reports/T41_upper_interaction_sample_r02_build.json",
+    "R02_verify": {
+      "status": "PASS",
+      "non_target_objects_unchanged": 110,
+      "accepted_screen_objects_unchanged": [
+        "T41_R7_upper_screen_surround",
+        "T41_R7_upper_screen_bezel",
+        "T41_R7_upper_screen_glass",
+        "T41_WHITE_01_upper_screen_ui"
+      ],
+      "new_target_objects": 48,
+      "source_sha256": "fc2c763bcba2c50ba7570f7308ac55a0d243156760a5a7812c69b9f014ef929c",
+      "candidate_sha256": "4ffd2f6c9c252a912da3d1d2dd8a14631ece7c8e510d3a9dad6f0ba8f12d6bf4",
+      "A02_started": false,
+      "A03_started": false,
+      "job_id": "1edfb3770dd2",
+      "exit_code": 0,
+      "script": "scripts/T41_upper_interaction_r02_verify.py",
+      "script_commit": "6ce2e4f29ab05b78127f4cb8c569dda0a6bfdccc"
+    },
+    "R02_verify_report": "reports/T41_upper_interaction_sample_r02_verify.json",
+    "R02_render_script": "scripts/T41_upper_interaction_r02_render.py",
+    "R02_render_commit": "2e4b62ea8965c016009ac40d4ce31198e9116ff3"
   }
 }
