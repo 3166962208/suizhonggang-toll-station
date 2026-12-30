@@ -972,3 +972,11 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 已另存R02 `models/T41_upper_screen_sample_r02.blend`（SHA-256 `a6edae387ce3a8e7cb0c6e29d4363e8887d264731ac69e33c037c715fcb34b8f`），只调屏幕玻璃抗眩光粗糙度/透射、LCD改为纯发光材质并降低发光强度、降低摄影灯功率和曝光；不改几何。R02近景Cycles预览Job `7a6cb8c42c40`正在执行（1200×900/48 samples），待检查后再决定是否渲染整机安装状态图。
 - 脚本：`scripts/T41_upper_screen_sample_r01.py`、`scripts/T41_upper_screen_sample_render_r01.py`、`scripts/T41_upper_screen_sample_r02_tune.py`、`scripts/T41_upper_screen_sample_r02_render.py`。建模/渲染脚本和计划已同步GitHub；构建与调光报告见 `reports/T41_upper_screen_sample_r01_build.json`、`reports/T41_upper_screen_sample_r02_tuning.json`。
 - 门禁：R04/R05/R06不覆盖；A01仍未验收；A02未启动；不制作内部结构、不使用付费资产、不宣称物理1:1。
+
+
+## 2026-12-30 — 上屏幕样件中断恢复
+
+- R02近景Job `7a6cb8c42c40` 已完成，退出0；R02画面反射白雾仍明显，内部检查不通过。R04–R06、样件R01/R02 Blend哈希核验不变。
+- R02渲染脚本路径错误导致R01近景PNG被覆盖，原图在已检查路径无备份；R01模型及正面图保留。恢复Job `01c16fa33609` 退出0，将R02近景复制至独立R02目录，校验哈希及分辨率。后续版本目录独立且禁止覆盖；不为重建历史预览而重复渲染。
+- R03脚本未落地、模型未生成、无活动或排队任务、无Blender进程。没有启动新建模/渲染。验收HTML未部署。A01未验收、A02未启动。
+- 恢复报告 `reports/T41_upper_screen_interruption_recovery_20261230.json`（commit `2cbc9c93f8c02dfd70f5c90a2cb49c0fba7cc916`）。接续先做R03屏幕光学诊断，避免盲目调参和整机重复渲染。
