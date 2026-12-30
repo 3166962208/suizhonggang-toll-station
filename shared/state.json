@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "After reconnect, check existing jobs/files, preserve R03. Refine upper-screen frame and LCD artwork according to actual photo, retaining corrected glass. Use unique next revision directory; inspect one small close-up before installation front rendering and local HTML. No A02.",
+  "next_action": "接续上屏幕R04样件（区别于机器人R04基线）：以已核验的上屏幕R03为输入，保留其玻璃光学修正，仅按原始照片修正上屏幕边框厚度/圆角与LCD界面布局。先做一张小范围Cycles近景并与实物对照；内审合格才做安装正面预览和本地HTML验收页。各版本独立目录、禁止覆盖；每个短任务完成及时写回GitHub，避免高频轮询。不做其他部件、不启动A02。",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -4178,7 +4178,7 @@
       "R05",
       "R06"
     ],
-    "next": "After reconnect, check existing jobs/files, preserve R03. Refine upper-screen frame and LCD artwork according to actual photo, retaining corrected glass. Use unique next revision directory; inspect one small close-up before installation front rendering and local HTML. No A02.",
+    "next": "接续上屏幕R04样件（区别于机器人R04基线）：以已核验的上屏幕R03为输入，保留其玻璃光学修正，仅按原始照片修正上屏幕边框厚度/圆角与LCD界面布局。先做一张小范围Cycles近景并与实物对照；内审合格才做安装正面预览和本地HTML验收页。各版本独立目录、禁止覆盖；每个短任务完成及时写回GitHub，避免高频轮询。不做其他部件、不启动A02。",
     "sample_model": "D:/software/blender/projects/models/T41_upper_screen_sample_r01.blend",
     "sample_model_sha256": "ed85fb7400cbd40a5a8515aa2fd419d5c7034fc37911fe3695c6bcf24a1cb1ec",
     "sample_model_bytes": 5396984,
@@ -4263,6 +4263,20 @@
       "internal_acceptance": false
     },
     "R03_review_report": "reports/T41_upper_screen_sample_r03_diagnostic_review.json",
-    "R03_review_commit": "56bc6b6a1af8fa649016d0e4b4d02c04b250776d"
+    "R03_review_commit": "56bc6b6a1af8fa649016d0e4b4d02c04b250776d",
+    "R03_latest_recovery": {
+      "date": "2026-12-30",
+      "job_id": "7f48de9c0d32",
+      "exit_code": 0,
+      "model_sha256_verified": true,
+      "preview_sha256_verified": true,
+      "active": 0,
+      "queued": 0,
+      "blender_processes": 0,
+      "workstation_connection": "restored",
+      "R04_sample_model_not_present_in_inventory": true,
+      "new_modeling_started": false,
+      "new_render_started": false
+    }
   }
 }
