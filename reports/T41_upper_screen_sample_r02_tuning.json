@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-30",
+  "status": "R02_TUNED_PREVIEW_READY",
+  "input_model": "D:/software/blender/projects/models/T41_upper_screen_sample_r01.blend",
+  "input_sha256": "ed85fb7400cbd40a5a8515aa2fd419d5c7034fc37911fe3695c6bcf24a1cb1ec",
+  "output_model": "D:/software/blender/projects/models/T41_upper_screen_sample_r02.blend",
+  "output_bytes": 5396443,
+  "output_sha256": "a6edae387ce3a8e7cb0c6e29d4363e8887d264731ac69e33c037c715fcb34b8f",
+  "tune_job": "c12f987b5fcd",
+  "exit_code": 0,
+  "changes": {
+    "glass": {
+      "roughness": 0.11,
+      "ior": 1.49,
+      "transmission": 0.9
+    },
+    "lcd": {
+      "shader": "Emission",
+      "strength": 0.24,
+      "image": "T41_ScreenSample_UI_16x9",
+      "resolution": [
+        512,
+        288
+      ]
+    },
+    "lights": {
+      "key": 250,
+      "fill": 95,
+      "rim": 190,
+      "glass_reflection": 18
+    },
+    "world_strength": 0.25,
+    "exposure": -0.75
+  },
+  "R01_findings": "R01 previews were too bright; reflected softboxes and LCD luminance washed out the screen. R01 is preserved as a failed look-dev iteration.",
+  "geometry_changed": false,
+  "other_robot_geometry_changed": false,
+  "formal_A02_started": false,
+  "render_job": "7a6cb8c42c40",
+  "render_status": "RUNNING",
+  "view": "upper_screen_closeup_preview",
+  "resolution": [
+    1200,
+    900
+  ],
+  "samples": 48,
+  "scripts": {
+    "tune": {
+      "path": "scripts/T41_upper_screen_sample_r02_tune.py",
+      "commit": "ac711f19e47b46f79fcb6e9708c25e358575ef3b"
+    },
+    "render": {
+      "path": "scripts/T41_upper_screen_sample_r02_render.py",
+      "commit": "90f0a93d1709380e11e9a36e6aa478e2fb1c929b"
+    }
+  }
+}
