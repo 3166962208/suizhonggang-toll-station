@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "A01：直接展示已生成的R06三张原始Cycles渲染，等待李总验收主体外壳。如有反馈，仅调整A01；未经明确认可不得开始A02。不要重跑已完成渲染。",
+  "next_action": "李总在本地打开 D:/software/blender/projects/A01_R06_review.html 查看三张已有渲染并验收A01；如有反馈，仅修改A01。未经明确认可不得开始A02；不要重跑已有渲染。",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -4144,6 +4144,8 @@
     },
     "next_action": "Present existing R06 original renders for A01 review; if user requests adjustments, continue A01 only. No A02 before explicit acceptance.",
     "report": "reports/T41_A01_R06_recovery_20261230.json",
-    "report_commit": "8f014929e64d7a82ecf011f11784b7f6f65fa60e"
+    "report_commit": "8f014929e64d7a82ecf011f11784b7f6f65fa60e",
+    "local_review_html": "D:/software/blender/projects/A01_R06_review.html",
+    "local_review_html_sha256": "348ff5c452d398e6568effa7f0659e6d3c11d52dd7dc72eee68d062fc743c1c2"
   }
 }
