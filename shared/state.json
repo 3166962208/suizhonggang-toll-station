@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "A01_R07_UPPER_SCREEN_SAMPLE_R01",
+  "current_batch": "A01_R07_UPPER_SCREEN_SAMPLE_R01_RENDER",
   "last_completed_batch": "T41_ROBOT_ONLY_P08_REAR_SERVICE_PHOTO_REVIEW_R04_COMPLETE",
-  "status": "A01_R07_SCREEN_SAMPLE_IN_PROGRESS",
+  "status": "A01_R07_SCREEN_SAMPLE_BUILT_RENDER_IN_PROGRESS",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
   "model_size_bytes": 5369498,
   "model_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "执行已批准的窄范围上部屏幕样件：从R06另存新Blend，仅修改上屏幕外框/玻璃/UI材质与比例，保留R04-R06；用真实正面照片作并排参照，先做两张低/中分辨率Cycles预览（整机正面安装图、屏幕近景）。此样件不代表A02正式启动或A01验收通过。",
+  "next_action": "等待上部屏幕安装正面预览 Job bff38d0efc57 完成；核验后再执行独立屏幕近景 Cycles 预览。然后内部检查两张图并制作本地照片对照页。",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -4168,7 +4168,7 @@
     "plan_commit": "7641c8f541c040d41dd113becb7f00b982ca3e5a",
     "input_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
     "input_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
-    "status": "IN_PROGRESS",
+    "status": "MODEL_BUILT_FRONT_PREVIEW_RENDERING",
     "scope": "upper_screen_only_installed_in_robot_for_visual_sample",
     "user_authorized": true,
     "formal_A02_started": false,
@@ -4178,6 +4178,15 @@
       "R05",
       "R06"
     ],
-    "next": "Create new sample Blend and low/mid resolution Cycles previews; compare against original front photo."
+    "next": "Create new sample Blend and low/mid resolution Cycles previews; compare against original front photo.",
+    "sample_model": "D:/software/blender/projects/models/T41_upper_screen_sample_r01.blend",
+    "sample_model_sha256": "ed85fb7400cbd40a5a8515aa2fd419d5c7034fc37911fe3695c6bcf24a1cb1ec",
+    "sample_model_bytes": 5396984,
+    "build_report": "reports/T41_upper_screen_sample_r01_build.json",
+    "build_report_commit": "fd630f28f25f752efe85eddbc31980c1daaf92a8",
+    "build_job_id": "a64da5d27746",
+    "render_job_id": "bff38d0efc57",
+    "non_target_robot_meshes_unchanged": true,
+    "lower_screen_modified": false
   }
 }
