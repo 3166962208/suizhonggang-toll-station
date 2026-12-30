@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "A01_R07_UPPER_SCREEN_R03_DIAGNOSTICS",
+  "current_batch": "A01_R07_UPPER_SCREEN_SAMPLE_R03_REFERENCE_REVIEW",
   "last_completed_batch": "T41_ROBOT_ONLY_P08_REAR_SERVICE_PHOTO_REVIEW_R04_COMPLETE",
-  "status": "A01_R07_SCREEN_SAMPLE_R03_PREVIEW_RUNNING",
+  "status": "A01_R07_SCREEN_SAMPLE_R03_OPTICAL_CORRECTED_REFERENCE_REWORK_PENDING",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
   "model_size_bytes": 5369498,
   "model_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "核查R03构建及近景预览Job 1c15e4a32a75，不重复执行。若玻璃反射和显示内容内审合格，再做安装正面及真实照片对照页。",
+  "next_action": "After reconnect, check existing jobs/files, preserve R03. Refine upper-screen frame and LCD artwork according to actual photo, retaining corrected glass. Use unique next revision directory; inspect one small close-up before installation front rendering and local HTML. No A02.",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -4168,7 +4168,7 @@
     "plan_commit": "7641c8f541c040d41dd113becb7f00b982ca3e5a",
     "input_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
     "input_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
-    "status": "R03_PREVIEW_RUNNING",
+    "status": "R03_OPTICAL_CORRECTED_REFERENCE_REWORK_PENDING",
     "scope": "upper_screen_only_installed_in_robot_for_visual_sample",
     "user_authorized": true,
     "formal_A02_started": false,
@@ -4178,7 +4178,7 @@
       "R05",
       "R06"
     ],
-    "next": "核查R03构建及近景预览Job 1c15e4a32a75，不重复执行。若玻璃反射和显示内容内审合格，再做安装正面及真实照片对照页。",
+    "next": "After reconnect, check existing jobs/files, preserve R03. Refine upper-screen frame and LCD artwork according to actual photo, retaining corrected glass. Use unique next revision directory; inspect one small close-up before installation front rendering and local HTML. No A02.",
     "sample_model": "D:/software/blender/projects/models/T41_upper_screen_sample_r01.blend",
     "sample_model_sha256": "ed85fb7400cbd40a5a8515aa2fd419d5c7034fc37911fe3695c6bcf24a1cb1ec",
     "sample_model_bytes": 5396984,
@@ -4229,7 +4229,7 @@
     "R01_closeup_preserved": false,
     "R01_closeup_note": "R02 renderer output directory bug overwrote R01 closeup; original R01 closeup hash is historical only. R01 model and front preview remain intact.",
     "R03_script_saved": true,
-    "R03_model_exists": false,
+    "R03_model_exists": true,
     "R03_started": true,
     "recovery_report": "reports/T41_upper_screen_interruption_recovery_20261230.json",
     "recovery_report_commit": "2cbc9c93f8c02dfd70f5c90a2cb49c0fba7cc916",
@@ -4244,6 +4244,25 @@
     },
     "R03_build_script": "scripts/T41_screen_r03_build_preview.py",
     "R03_build_commit": "5ed946d4a356d858e466bd06bd538cb424feb68c",
-    "R03_preview_job": "1c15e4a32a75"
+    "R03_preview_job": "1c15e4a32a75",
+    "R03_model": "D:/software/blender/projects/models/T41_upper_screen_sample_r03.blend",
+    "R03_model_sha256": "7df2e7dc7eaa0d7996a9ef15b4b6cfd4060a466f5e05796e2d78929324ce6a7f",
+    "R03_model_bytes": 5397833,
+    "R03_preview": {
+      "path": "renders/T41_upper_screen_sample_r03/r03_closeup_preview.png",
+      "sha256": "6e9c069f2d918e462547a61e36e666f0d9ace7711b322643b4843ef493ddbace",
+      "bytes": 546480,
+      "resolution": [
+        800,
+        600
+      ],
+      "samples": 32,
+      "seconds": 29.83,
+      "job_id": "1c15e4a32a75",
+      "exit_code": 0,
+      "internal_acceptance": false
+    },
+    "R03_review_report": "reports/T41_upper_screen_sample_r03_diagnostic_review.json",
+    "R03_review_commit": "56bc6b6a1af8fa649016d0e4b4d02c04b250776d"
   }
 }
