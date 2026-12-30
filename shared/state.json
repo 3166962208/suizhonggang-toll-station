@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "A01_R07_REALISM_REWORK",
+  "current_batch": "A01_R07_UPPER_SCREEN_SAMPLE_R01",
   "last_completed_batch": "T41_ROBOT_ONLY_P08_REAR_SERVICE_PHOTO_REVIEW_R04_COMPLETE",
-  "status": "A01_R06_REJECTED_REALISM_REWORK_REQUIRED",
+  "status": "A01_R07_SCREEN_SAMPLE_IN_PROGRESS",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
   "model_size_bytes": 5369498,
   "model_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "R06视觉验收不通过。以R06为输入但保留R04-R06全部基线，先按原始正面/背面/侧面照片重新审查材质类别、外壳/面板边缘与装配缝、环境反射和高光控制；制作A01 R07。先做一张低分辨率Cycles look-dev预览，内部检查后再展示，不要立即重复三张高分辨率渲染。A01未获李总明确认可前不得启动A02。",
+  "next_action": "执行已批准的窄范围上部屏幕样件：从R06另存新Blend，仅修改上屏幕外框/玻璃/UI材质与比例，保留R04-R06；用真实正面照片作并排参照，先做两张低/中分辨率Cycles预览（整机正面安装图、屏幕近景）。此样件不代表A02正式启动或A01验收通过。",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -4162,5 +4162,22 @@
     "blend_modified": false,
     "render_started": false,
     "summary": "R06 not accepted: generic uniform materials, untextured top cap, sharp un-beveled visible panels, possibly over-rounded shell edge, isolated studio lighting and insufficient environmental reflections."
+  },
+  "upper_screen_sample": {
+    "plan": "T41_UPPER_SCREEN_SAMPLE_R01_PLAN.md",
+    "plan_commit": "7641c8f541c040d41dd113becb7f00b982ca3e5a",
+    "input_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
+    "input_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
+    "status": "IN_PROGRESS",
+    "scope": "upper_screen_only_installed_in_robot_for_visual_sample",
+    "user_authorized": true,
+    "formal_A02_started": false,
+    "other_robot_geometry_modifiable": false,
+    "preserve": [
+      "R04",
+      "R05",
+      "R06"
+    ],
+    "next": "Create new sample Blend and low/mid resolution Cycles previews; compare against original front photo."
   }
 }
