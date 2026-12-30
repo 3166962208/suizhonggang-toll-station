@@ -1009,3 +1009,12 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 独立近景Job `78af18ce5ca7` exit 0，Cycles GPU 1200×900/64 samples，136.88秒，1,133,990 bytes，SHA-256 `1c60396180a2eb6d2b0083d1743b216eb81ff5bfca4f65115036449d68beb7c8`。模型未变。双图缩略Job `97d40acc85d1` 输出截断，改用更小尺寸Job `9080e5959b72` exit 0，已实际查看两图，达到样件提交门槛，剩余差异见最终报告。
 - HTML生成Job `e91c54e073f2` exit 0；独立校验Job `0473a9965e16` exit 0，四处嵌图哈希一致，HTML SHA-256 `618ff96ea37152bf380fb6c5678cdbd85007941b616fe5d3e876a27f981fdf2b`，3,651,333 bytes，Blender进程0。未进行浏览器实际打开测试。
 - 本地验收页 D:/software/blender/projects/renders/T41_upper_screen_sample_r04/T41_upper_screen_sample_r04_review.html；最终报告 reports/T41_upper_screen_sample_r04_final_review.json；已更新状态及进度。等待李总验收，不锁定A01、不启动A02。
+
+## 2026-12-30 李总验收通过上部屏幕R04样件
+
+- 李总明确反馈：“屏幕验收通过，下一个是什么”。上部屏幕R04独立样件视觉验收通过并锁定，保留原模型、渲染和验收页，不重复建模。
+- 验收报告：[上部屏幕R04用户验收](reports/T41_upper_screen_sample_r04_user_acceptance_20261230.json)；模型SHA-256 `fef329f946e7bd98569937838fdc0ff2006cee3fa2c31a72937e1943ad23c227`。
+- 此次仅为上屏幕样件验收，A01主体外壳R06仍未通过，正式A02未开始；总成已验收数量仍为0。
+- 下一任务：返回A01 R07主体外壳写实度返工。后续使用独立副本，保持已验收上屏幕外观和安装关系，先核对照片，再处理外壳材质、边缘、拼缝及环境反射，局部预览内审后提交A01验收。
+- 本次只记录用户验收及下一任务，未启动建模或渲染。
+
