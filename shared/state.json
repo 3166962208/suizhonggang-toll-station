@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "A01_R07_UPPER_SCREEN_SAMPLE_R04_CLOSEUP",
+  "current_batch": "A01_R07_UPPER_SCREEN_SAMPLE_R04_INSTALLED",
   "last_completed_batch": "T41_ROBOT_ONLY_P08_REAR_SERVICE_PHOTO_REVIEW_R04_COMPLETE",
-  "status": "A01_R07_SCREEN_SAMPLE_R04_PREVIEW_RUNNING",
+  "status": "A01_R07_SCREEN_SAMPLE_R04_PREVIEW_INTERNAL_PASS",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
   "model_size_bytes": 5369498,
   "model_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "先查询既有R04近景Job b7f07d9b35ab并核验输出，不重复渲染；实际照片内审通过才做安装图和HTML，不启动A02。",
+  "next_action": "R04近景对照已达到上屏幕样件提交用户评审的内部门槛；仅做安装正面Cycles图及独立高质量近景、实际检查后生成本地照片对照HTML。未获用户验收，不启动A02。",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -30,7 +30,7 @@
   },
   "note": "2026-12-30 中断恢复：R06候选模型、三张实际Cycles渲染及只读结构检查已核验；R04/R05保留不变。A01未锁定、用户未验收。仅完成有限的接口包围盒检查，非实测1:1或完整碰撞验证。此前历史字段仅供追溯，当前以a01_r06_recovery及next_action为准。",
   "current_script": null,
-  "local_job_id": "b7f07d9b35ab",
+  "local_job_id": null,
   "local_render_result": {
     "status": "six_views_rendered_and_compared",
     "render_directory": "D:/software/blender/projects/renders/T41_robot_only",
@@ -4168,7 +4168,7 @@
     "plan_commit": "7641c8f541c040d41dd113becb7f00b982ca3e5a",
     "input_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
     "input_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
-    "status": "R04_PREVIEW_RUNNING",
+    "status": "R04_PREVIEW_INTERNAL_PASS",
     "scope": "upper_screen_only_installed_in_robot_for_visual_sample",
     "user_authorized": true,
     "formal_A02_started": false,
@@ -4178,7 +4178,7 @@
       "R05",
       "R06"
     ],
-    "next": "先查询既有R04近景Job b7f07d9b35ab并核验输出，不重复渲染；实际照片内审通过才做安装图和HTML，不启动A02。",
+    "next": "R04近景对照已达到上屏幕样件提交用户评审的内部门槛；仅做安装正面Cycles图及独立高质量近景、实际检查后生成本地照片对照HTML。未获用户验收，不启动A02。",
     "sample_model": "D:/software/blender/projects/models/T41_upper_screen_sample_r01.blend",
     "sample_model_sha256": "ed85fb7400cbd40a5a8515aa2fd419d5c7034fc37911fe3695c6bcf24a1cb1ec",
     "sample_model_bytes": 5396984,
@@ -4344,6 +4344,34 @@
     "R04_verify_report": "reports/T41_upper_screen_sample_r04_verify.json",
     "R04_preview_job": "b7f07d9b35ab",
     "R04_render_script": "scripts/T41_screen_r04_render.py",
-    "R04_render_commit": "52b086b1ffa4c7ab4446954fe3a1a14494ad88ff"
+    "R04_render_commit": "52b086b1ffa4c7ab4446954fe3a1a14494ad88ff",
+    "R04_preview": {
+      "mode": "preview",
+      "engine": "CYCLES",
+      "device": "GPU",
+      "resolution": [
+        800,
+        600
+      ],
+      "samples": 32,
+      "seconds": 28.93,
+      "path": "D:\\software\\blender\\projects\\renders\\T41_upper_screen_sample_r04\\r04_closeup_preview.png",
+      "sha256": "1cc03b1911b2953e99a2d3b8d271dd77eee71449ee7313a1825524fba3a14ba7",
+      "bytes": 529094,
+      "model_unchanged": true,
+      "status": "RENDERED_PENDING_VISUAL_REVIEW",
+      "job_id": "b7f07d9b35ab",
+      "exit_code": 0,
+      "visual_review_job": "179f93806749",
+      "reference_crop_job": "c1465fde3f3d",
+      "internal_acceptance": true,
+      "internal_acceptance_scope": "R03 specified optical, bezel proportion/corner and LCD layout corrections; suitable for user sample review, not final robot assembly acceptance",
+      "findings": [
+        "R04 actual thumbnail shows no white veil; dark bezel is squarer and slimmer, centered pale LCD panel with smaller two-line text and blue outer region matches main photo layout.",
+        "Photo still has a more muted graphite surface and lower-left circular detail; UI pictogram and exact colors are approximate. Other adjacent assemblies remain unmodified. Not measured 1:1 or user accepted."
+      ],
+      "A02_started": false
+    },
+    "R04_preview_review_report": "reports/T41_upper_screen_sample_r04_preview_review.json"
   }
 }
