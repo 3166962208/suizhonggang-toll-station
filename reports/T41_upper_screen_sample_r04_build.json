@@ -1,0 +1,37 @@
+{
+  "status": "MODEL_SAVED_PENDING_INDEPENDENT_VERIFICATION",
+  "source": "D:\\software\\blender\\projects\\models\\T41_upper_screen_sample_r03.blend",
+  "source_sha256": "7df2e7dc7eaa0d7996a9ef15b4b6cfd4060a466f5e05796e2d78929324ce6a7f",
+  "model": "D:\\software\\blender\\projects\\models\\T41_upper_screen_sample_r04.blend",
+  "sha256": "fef329f946e7bd98569937838fdc0ff2006cee3fa2c31a72937e1943ad23c227",
+  "bytes": 5413584,
+  "blender": "5.3.1",
+  "non_target_meshes_unchanged": 136,
+  "target_objects": [
+    "T41_R7_upper_screen_surround",
+    "T41_R7_upper_screen_bezel",
+    "T41_R7_upper_screen_glass",
+    "T41_WHITE_01_upper_screen_ui"
+  ],
+  "reference": "photo 10, cropped upper screen; visual proportions, not measured",
+  "outer_frame_m": [
+    0.56,
+    0.36
+  ],
+  "glass_m": [
+    0.48,
+    0.277
+  ],
+  "ui_m": [
+    0.478,
+    0.275
+  ],
+  "ui_layout": "existing text and icon recomposed, blue surround and pale centered panel; not exact UI source",
+  "glass_optics": "unchanged from R03",
+  "A02_started": false,
+  "job_id": "5b1fcaf4e1e1",
+  "exit_code": 0,
+  "script": "scripts/T41_screen_r04_reference_build.py",
+  "script_commit": "9ab35291d3c0ccb8e5eead12f2ac6eb7b5089e61",
+  "script_sha256": "a26a230aee4fbd18b2093dd3da71659fd1e717680cbee7cb02b8fb953e8b2fcc"
+}
