@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "UPPER_INTERACTION_SAMPLE_R01_PREVIEW",
+  "current_batch": "UPPER_INTERACTION_SAMPLE_R02_BUILD",
   "last_completed_batch": "T41_ROBOT_ONLY_P08_REAR_SERVICE_PHOTO_REVIEW_R04_COMPLETE",
-  "status": "UPPER_INTERACTION_SAMPLE_R01_PREVIEW_RUNNING",
+  "status": "UPPER_INTERACTION_SAMPLE_R01_REVIEW_REWORK_REQUIRED",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
   "model_size_bytes": 5369498,
   "model_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "先查既有上部交互区R01预览Job 8456be82bd36真实结果及输出，避免重复渲染；对照用户特写内审，合格才做安装图和验收页。",
+  "next_action": "上部交互区R01近景实际内审未通过：对照最新照片，仅修正外框宽高比例、投卡开口比例、面板暖灰色调及二维码视觉密度；另存R02，独立验证再渲染。保留已验收上屏幕和其他部件。",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -30,7 +30,7 @@
   },
   "note": "2026-12-30 中断恢复：R06候选模型、三张实际Cycles渲染及只读结构检查已核验；R04/R05保留不变。A01未锁定、用户未验收。仅完成有限的接口包围盒检查，非实测1:1或完整碰撞验证。此前历史字段仅供追溯，当前以a01_r06_recovery及next_action为准。",
   "current_script": null,
-  "local_job_id": "8456be82bd36",
+  "local_job_id": null,
   "local_render_result": {
     "status": "six_views_rendered_and_compared",
     "render_directory": "D:/software/blender/projects/renders/T41_robot_only",
@@ -4459,7 +4459,7 @@
     "acceptance_feedback": "屏幕验收通过，下一个是什么"
   },
   "upper_interaction_sample": {
-    "status": "R01_PREVIEW_RUNNING",
+    "status": "R01_REVIEW_REWORK_REQUIRED",
     "plan": "T41_UPPER_INTERACTION_SAMPLE_R01_PLAN.md",
     "plan_commit": "328eb00c91f8be640a99df65bad72a1e093b3dd1",
     "input_model": "D:\\software\\blender\\projects\\models\\T41_upper_screen_sample_r04.blend",
@@ -4471,7 +4471,7 @@
     "formal_A03_started": false,
     "preflight_job": "de91259b2fb3",
     "inventory_job": "02fe22e19cb0",
-    "next": "先查既有上部交互区R01预览Job 8456be82bd36真实结果及输出，避免重复渲染；对照用户特写内审，合格才做安装图和验收页。",
+    "next": "上部交互区R01近景实际内审未通过：对照最新照片，仅修正外框宽高比例、投卡开口比例、面板暖灰色调及二维码视觉密度；另存R02，独立验证再渲染。保留已验收上屏幕和其他部件。",
     "build": {
       "status": "BUILT_PENDING_VERIFY",
       "source": "D:\\software\\blender\\projects\\models\\T41_upper_screen_sample_r04.blend",
@@ -4515,6 +4515,32 @@
     "verify_report": "reports/T41_upper_interaction_sample_r01_verify.json",
     "render_script": "scripts/T41_upper_interaction_r01_render.py",
     "render_commit": "30f8c296486ac9eaa918226f279a265a081b1945",
-    "preview_job": "8456be82bd36"
+    "preview_job": "8456be82bd36",
+    "preview": {
+      "mode": "preview",
+      "engine": "CYCLES",
+      "device": "GPU",
+      "resolution": [
+        850,
+        650
+      ],
+      "samples": 32,
+      "seconds": 43.98,
+      "path": "D:\\software\\blender\\projects\\renders\\T41_upper_interaction_sample_r01\\r01_preview.png",
+      "sha256": "c8191f3afa4b3b624e3cac894b72156e8dc1906bb37af920c48a3049d83f325b",
+      "bytes": 656992,
+      "model_unchanged": true,
+      "status": "RENDERED_PENDING_VISUAL_REVIEW",
+      "job_id": "8456be82bd36",
+      "exit_code": 0,
+      "visual_review_job": "ab96c50b0655",
+      "internal_acceptance": false,
+      "findings": [
+        "R01三列布局、黄色导向开口、圆形ETC外露窗口、求助按钮、编号和标牌已具备，实际Cycles近景可见。",
+        "原特写外框宽高约1.8，R01安装包络宽高约1.49，明显偏高窄；投卡开口偏高，扫码图案过粗，面板偏蓝灰。",
+        "建议R02仅调整本组的宽高、投卡开口比例、浅色表面及非功能二维码视觉密度；保留已验收上屏幕及全部其他对象。"
+      ]
+    },
+    "preview_review_report": "reports/T41_upper_interaction_sample_r01_preview_review.json"
   }
 }
