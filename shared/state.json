@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "A01_R07_UPPER_SCREEN_SAMPLE_R01_RENDER",
+  "current_batch": "A01_R07_UPPER_SCREEN_SAMPLE_R02_LOOKDEV",
   "last_completed_batch": "T41_ROBOT_ONLY_P08_REAR_SERVICE_PHOTO_REVIEW_R04_COMPLETE",
-  "status": "A01_R07_SCREEN_SAMPLE_BUILT_RENDER_IN_PROGRESS",
+  "status": "A01_R07_SCREEN_SAMPLE_R02_CLOSEUP_RENDERING",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
   "model_size_bytes": 5369498,
   "model_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "完成上屏幕近景Cycles预览Job 965a0684c367；检查反射是否遮挡屏幕内容、玻璃与边框材料是否自然。必要时只调整屏幕样件，不修改机器人其他部分。",
+  "next_action": "等待R02屏幕近景Cycles预览Job 7a6cb8c42c40完成并检查屏幕内容可读性、玻璃反射和黑色框体质感；如通过再渲染安装状态正面图。",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -4168,7 +4168,7 @@
     "plan_commit": "7641c8f541c040d41dd113becb7f00b982ca3e5a",
     "input_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
     "input_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
-    "status": "FRONT_PREVIEW_DONE_CLOSEUP_RENDERING",
+    "status": "R02_TUNED_CLOSEUP_RENDERING",
     "scope": "upper_screen_only_installed_in_robot_for_visual_sample",
     "user_authorized": true,
     "formal_A02_started": false,
@@ -4201,6 +4201,16 @@
       "bytes": 1134519,
       "sha256": "8d965eef3f956d745fe01fb773cb53f58e0f04d03f53794c8867929a3392f935"
     },
-    "closeup_render_job_id": "965a0684c367"
+    "closeup_render_job_id": "965a0684c367",
+    "R01_preview_quality": "REJECTED_TOO_BRIGHT",
+    "R01_front_preview_sha256": "8d965eef3f956d745fe01fb773cb53f58e0f04d03f53794c8867929a3392f935",
+    "R01_closeup_preview_sha256": "cc9e441848d465c3507e276ba1574f0784dbe1acf12f27884474a1bd5496aced",
+    "R02_model": "D:/software/blender/projects/models/T41_upper_screen_sample_r02.blend",
+    "R02_model_sha256": "a6edae387ce3a8e7cb0c6e29d4363e8887d264731ac69e33c037c715fcb34b8f",
+    "R02_model_bytes": 5396443,
+    "R02_tuning_report": "reports/T41_upper_screen_sample_r02_tuning.json",
+    "R02_tuning_report_commit": "b81c6420842c346912c9eb6e3852980bacbc5f35",
+    "R02_render_job": "7a6cb8c42c40",
+    "R02_render_status": "RUNNING"
   }
 }
