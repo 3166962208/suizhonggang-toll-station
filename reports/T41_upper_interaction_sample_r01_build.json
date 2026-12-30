@@ -1,0 +1,20 @@
+{
+  "status": "BUILT_PENDING_VERIFY",
+  "source": "D:\\software\\blender\\projects\\models\\T41_upper_screen_sample_r04.blend",
+  "source_sha256": "fef329f946e7bd98569937838fdc0ff2006cee3fa2c31a72937e1943ad23c227",
+  "model": "D:\\software\\blender\\projects\\models\\T41_upper_interaction_sample_r01.blend",
+  "sha256": "fc2c763bcba2c50ba7570f7308ac55a0d243156760a5a7812c69b9f014ef929c",
+  "bytes": 5444728,
+  "non_target_objects_unchanged": 110,
+  "accepted_screen_preserved": true,
+  "qr_artwork": "existing visual placeholder; not verified functional",
+  "scope": "upper interaction area only",
+  "physical_1to1_verified": false,
+  "A02_started": false,
+  "A03_started": false,
+  "job_id": "a0cec69d83dc",
+  "exit_code": 0,
+  "script": "scripts/T41_upper_interaction_r01_build.py",
+  "script_commit": "bef0c3a7bab1536566562ff25a7317a5d688ebf9",
+  "script_sha256": "3b95d971f7c8cc1bc33108f245b4272e9e08fd85275dfeffec88ab2fb59fa6d3"
+}
