@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-30",
+  "status": "BUILT_SCREEN_ONLY_SAMPLE",
+  "input_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
+  "input_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
+  "output_model": "D:/software/blender/projects/models/T41_upper_screen_sample_r01.blend",
+  "output_bytes": 5396984,
+  "output_sha256": "ed85fb7400cbd40a5a8515aa2fd419d5c7034fc37911fe3695c6bcf24a1cb1ec",
+  "build_job_id": "a64da5d27746",
+  "build_exit_code": 0,
+  "blender": "5.3.1",
+  "source_photo": "_T40_source/T40/source/user_photos/02_白色自助缴费终端/10_white_terminal_front.jpg",
+  "source_photo_resolution": [
+    1280,
+    1707
+  ],
+  "screen_objects_modified": [
+    "T41_R7_upper_screen_surround",
+    "T41_R7_upper_screen_bezel",
+    "T41_R7_upper_screen_glass",
+    "T41_WHITE_01_upper_screen_ui"
+  ],
+  "screen_bounds_after": {
+    "surround": [
+      [
+        0.41,
+        0.425
+      ],
+      [
+        -0.3938,
+        0.1662
+      ],
+      [
+        1.54,
+        1.91
+      ]
+    ],
+    "bezel": [
+      [
+        0.417,
+        0.436
+      ],
+      [
+        -0.3688,
+        0.1412
+      ],
+      [
+        1.555,
+        1.895
+      ]
+    ],
+    "glass": [
+      [
+        0.423,
+        0.426
+      ],
+      [
+        -0.3388,
+        0.1112
+      ],
+      [
+        1.59,
+        1.86
+      ]
+    ],
+    "ui": [
+      [
+        0.419,
+        0.419
+      ],
+      [
+        -0.3338,
+        0.1062
+      ],
+      [
+        1.60125,
+        1.84875
+      ]
+    ]
+  },
+  "materials": {
+    "surround": {
+      "name": "T41_SCREEN_SAMPLE_Outer_Graphite_Polymer",
+      "metallic": 0,
+      "roughness_range": [
+        0.31,
+        0.37
+      ],
+      "micro_bump_distance_m": 0.000012
+    },
+    "bezel": {
+      "name": "T41_SCREEN_SAMPLE_Bezel_Satin_ABS",
+      "metallic": 0,
+      "roughness_range": [
+        0.23,
+        0.29
+      ],
+      "micro_bump_distance_m": 0.00001
+    },
+    "glass": {
+      "name": "T41_SCREEN_SAMPLE_Cover_Glass",
+      "ior": 1.49,
+      "roughness": 0.055,
+      "transmission": 0.96,
+      "thickness_m": 0.003
+    },
+    "display": {
+      "name": "T41_SCREEN_SAMPLE_LCD_UI",
+      "image": "T41_ScreenSample_UI_16x9",
+      "image_resolution": [
+        512,
+        288
+      ],
+      "emission_strength": 0.42,
+      "source_image": "Image_1"
+    }
+  },
+  "verification": {
+    "non_target_robot_meshes_unchanged": true,
+    "non_target_mesh_count": 136,
+    "R04_R05_R06_overwritten": false,
+    "lower_screen_modified": false,
+    "other_robot_parts_modified": false
+  },
+  "scripts": {
+    "builder": {
+      "path": "scripts/T41_upper_screen_sample_r01.py",
+      "commit": "c5e61435563be8fbf2ceebafc863e9c56fdfacc6"
+    },
+    "renderer": {
+      "path": "scripts/T41_upper_screen_sample_render_r01.py",
+      "commit": "e3acf1bbbab10cdf76e2ef6913dd2f8d6c1dc1a6"
+    }
+  },
+  "current_render": {
+    "job_id": "bff38d0efc57",
+    "status": "RUNNING",
+    "view": "upper_screen_installed_front_preview",
+    "resolution": [
+      900,
+      1200
+    ],
+    "samples": 48
+  },
+  "scope": {
+    "upper_screen_only": true,
+    "formal_A02_started": false,
+    "A01_accepted": false,
+    "paid_assets_used": false,
+    "internal_parts_created": false,
+    "physical_1_to_1_verified": false
+  }
+}
