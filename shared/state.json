@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "A01_R07_UPPER_SCREEN_SAMPLE_R04_REVIEW",
+  "current_batch": "A01_R07_MAIN_OUTER_SHELL",
   "last_completed_batch": "T41_ROBOT_ONLY_P08_REAR_SERVICE_PHOTO_REVIEW_R04_COMPLETE",
-  "status": "A01_R07_UPPER_SCREEN_SAMPLE_R04_WAITING_LI_ACCEPTANCE",
+  "status": "A01_R07_SHELL_REALISM_REWORK_PENDING",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
   "model_size_bytes": 5369498,
   "model_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "等待李总通过本地原始照片对照HTML验收上部屏幕R04样件；未获明确验收不继续建模、不锁定A01、不启动A02。",
+  "next_action": "返回A01主体外壳R07写实度返工，先对照原始照片确定外壳表面类别、边缘及接缝，再做局部材质与环境反射预览；A01独立验收通过后才可正式开始A02。",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -4168,7 +4168,7 @@
     "plan_commit": "7641c8f541c040d41dd113becb7f00b982ca3e5a",
     "input_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
     "input_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
-    "status": "R04_WAITING_LI_ACCEPTANCE",
+    "status": "R04_LOCKED_USER_ACCEPTED",
     "scope": "upper_screen_only_installed_in_robot_for_visual_sample",
     "user_authorized": true,
     "formal_A02_started": false,
@@ -4178,7 +4178,7 @@
       "R05",
       "R06"
     ],
-    "next": "等待李总通过本地原始照片对照HTML验收上部屏幕R04样件；未获明确验收不继续建模、不锁定A01、不启动A02。",
+    "next": "上部屏幕样件已验收锁定；不重复修改。",
     "sample_model": "D:/software/blender/projects/models/T41_upper_screen_sample_r01.blend",
     "sample_model_sha256": "ed85fb7400cbd40a5a8515aa2fd419d5c7034fc37911fe3695c6bcf24a1cb1ec",
     "sample_model_bytes": 5396984,
@@ -4452,6 +4452,10 @@
     },
     "R04_final_review_report": "reports/T41_upper_screen_sample_r04_final_review.json",
     "R04_final_review_commit": "798b40129f90e7a7cb960b3894430033e5e1d337",
-    "user_accepted": false
+    "user_accepted": true,
+    "locked": true,
+    "acceptance_report": "reports/T41_upper_screen_sample_r04_user_acceptance_20261230.json",
+    "acceptance_commit": "a54a6d42e28f2e5ddcda6973e61983f53d29f2aa",
+    "acceptance_feedback": "屏幕验收通过，下一个是什么"
   }
 }
