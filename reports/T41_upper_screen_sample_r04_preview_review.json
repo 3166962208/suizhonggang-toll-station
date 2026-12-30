@@ -1,0 +1,27 @@
+{
+  "mode": "preview",
+  "engine": "CYCLES",
+  "device": "GPU",
+  "resolution": [
+    800,
+    600
+  ],
+  "samples": 32,
+  "seconds": 28.93,
+  "path": "D:\\software\\blender\\projects\\renders\\T41_upper_screen_sample_r04\\r04_closeup_preview.png",
+  "sha256": "1cc03b1911b2953e99a2d3b8d271dd77eee71449ee7313a1825524fba3a14ba7",
+  "bytes": 529094,
+  "model_unchanged": true,
+  "status": "RENDERED_PENDING_VISUAL_REVIEW",
+  "job_id": "b7f07d9b35ab",
+  "exit_code": 0,
+  "visual_review_job": "179f93806749",
+  "reference_crop_job": "c1465fde3f3d",
+  "internal_acceptance": true,
+  "internal_acceptance_scope": "R03 specified optical, bezel proportion/corner and LCD layout corrections; suitable for user sample review, not final robot assembly acceptance",
+  "findings": [
+    "R04 actual thumbnail shows no white veil; dark bezel is squarer and slimmer, centered pale LCD panel with smaller two-line text and blue outer region matches main photo layout.",
+    "Photo still has a more muted graphite surface and lower-left circular detail; UI pictogram and exact colors are approximate. Other adjacent assemblies remain unmodified. Not measured 1:1 or user accepted."
+  ],
+  "A02_started": false
+}
