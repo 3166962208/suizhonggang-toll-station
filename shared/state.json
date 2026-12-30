@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "A01_R07_UPPER_SCREEN_SAMPLE_R04_VERIFY",
+  "current_batch": "A01_R07_UPPER_SCREEN_SAMPLE_R04_CLOSEUP",
   "last_completed_batch": "T41_ROBOT_ONLY_P08_REAR_SERVICE_PHOTO_REVIEW_R04_COMPLETE",
-  "status": "A01_R07_SCREEN_SAMPLE_R04_BUILT_VERIFICATION_PENDING",
+  "status": "A01_R07_SCREEN_SAMPLE_R04_VERIFIED_PREVIEW_PENDING",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
   "model_size_bytes": 5369498,
   "model_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "上屏幕R04已另存且建模退出0；先独立重开R04，对比R03非目标几何和材质及R01–R03、机器人R04–R06哈希。通过后独立渲染小范围Cycles近景，照片10内审合格才生成安装正面图和本地HTML；不启动A02。",
+  "next_action": "R04独立重开通过；只做一张版本独立Cycles近景预览，核对原图10的边框、玻璃及UI。内审合格才做安装图和HTML；不启动A02。",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -4168,7 +4168,7 @@
     "plan_commit": "7641c8f541c040d41dd113becb7f00b982ca3e5a",
     "input_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
     "input_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
-    "status": "R04_BUILT_VERIFICATION_PENDING",
+    "status": "R04_VERIFIED_PREVIEW_PENDING",
     "scope": "upper_screen_only_installed_in_robot_for_visual_sample",
     "user_authorized": true,
     "formal_A02_started": false,
@@ -4178,7 +4178,7 @@
       "R05",
       "R06"
     ],
-    "next": "上屏幕R04已另存且建模退出0；先独立重开R04，对比R03非目标几何和材质及R01–R03、机器人R04–R06哈希。通过后独立渲染小范围Cycles近景，照片10内审合格才生成安装正面图和本地HTML；不启动A02。",
+    "next": "R04独立重开通过；只做一张版本独立Cycles近景预览，核对原图10的边框、玻璃及UI。内审合格才做安装图和HTML；不启动A02。",
     "sample_model": "D:/software/blender/projects/models/T41_upper_screen_sample_r01.blend",
     "sample_model_sha256": "ed85fb7400cbd40a5a8515aa2fd419d5c7034fc37911fe3695c6bcf24a1cb1ec",
     "sample_model_bytes": 5396984,
@@ -4318,6 +4318,29 @@
       "script_commit": "9ab35291d3c0ccb8e5eead12f2ac6eb7b5089e61",
       "script_sha256": "a26a230aee4fbd18b2093dd3da71659fd1e717680cbee7cb02b8fb953e8b2fcc"
     },
-    "R04_build_report": "reports/T41_upper_screen_sample_r04_build.json"
+    "R04_build_report": "reports/T41_upper_screen_sample_r04_build.json",
+    "R04_verify": {
+      "status": "PASS",
+      "R04_sha256": "fef329f946e7bd98569937838fdc0ff2006cee3fa2c31a72937e1943ad23c227",
+      "verified_hashes": {
+        "T41_upper_screen_sample_r01.blend": "ed85fb7400cbd40a5a8515aa2fd419d5c7034fc37911fe3695c6bcf24a1cb1ec",
+        "T41_upper_screen_sample_r02.blend": "a6edae387ce3a8e7cb0c6e29d4363e8887d264731ac69e33c037c715fcb34b8f",
+        "T41_upper_screen_sample_r03.blend": "7df2e7dc7eaa0d7996a9ef15b4b6cfd4060a466f5e05796e2d78929324ce6a7f",
+        "T41_white_terminal_standalone_r04_p07_reflector_ratio_fix.blend": "7ddf1ea3b6033e2444d4d32762a57e57bc2ebfe06579b6a53fb704bf7ebf001a",
+        "T41_white_terminal_standalone_A01_r06.blend": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
+        "T41_upper_screen_sample_r04.blend": "fef329f946e7bd98569937838fdc0ff2006cee3fa2c31a72937e1943ad23c227"
+      },
+      "robot_R05_observed_hashes": {
+        "T41_white_terminal_standalone_A01_r05.blend": "ec86f371581e8a9763e487c01d35a1d1de9d9318eeff9c7512efacf2e0db6a55"
+      },
+      "non_target_asset_objects_unchanged": 144,
+      "packed_ui": true,
+      "glass_optics_preserved": true,
+      "read_only": true,
+      "job_id": "cef2fc49f56b",
+      "exit_code": 0,
+      "robot_R05_matches_record": true
+    },
+    "R04_verify_report": "reports/T41_upper_screen_sample_r04_verify.json"
   }
 }
