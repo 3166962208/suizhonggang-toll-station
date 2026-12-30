@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-30",
+  "assembly": "A01_MAIN_OUTER_SHELL",
+  "input_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
+  "input_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
+  "status": "R06_VISUAL_REALISM_REJECTED",
+  "audits": [
+    {
+      "job_id": "2c90eefa291d",
+      "exit_code": 0,
+      "type": "read-only material/light/camera/geometry audit"
+    },
+    {
+      "job_id": "cde0fa82090b",
+      "exit_code": 0,
+      "type": "read-only shader-link and edge-detail audit"
+    }
+  ],
+  "findings": {
+    "main_shell": {
+      "dimensions_m": [
+        0.9,
+        0.72,
+        2.08
+      ],
+      "vertices": 58,
+      "faces": 112,
+      "all_faces_smooth": true,
+      "bevel_width_m": 0.014,
+      "bevel_segments": 6,
+      "material": "T41_A01_White_PowderCoat_Final",
+      "principled": {
+        "base_color_linear": [
+          0.8,
+          0.82,
+          0.83
+        ],
+        "metallic": 0,
+        "roughness": 0.37,
+        "ior": 1.47,
+        "coat_weight": 0.08,
+        "coat_roughness": 0.3
+      },
+      "connected_procedural_surface": {
+        "noise_scale": 360,
+        "bump_strength": 0.07,
+        "bump_distance_m": 0.00005,
+        "roughness_range": [
+          0.34,
+          0.4
+        ]
+      },
+      "note": "The shader is connected, but the material response is still a generic, nearly uniform powder-coat approximation."
+    },
+    "top_cap": {
+      "vertices": 8,
+      "faces": 12,
+      "smooth_faces": 0,
+      "bevel_width_m": 0.01,
+      "bevel_segments": 3,
+      "material": "T41_PBR_White_Polymer",
+      "principled": {
+        "base_color_linear": [
+          0.91,
+          0.925,
+          0.91
+        ],
+        "metallic": 0.08,
+        "roughness": 0.34
+      },
+      "texture": "No procedural surface texture or image texture connected."
+    },
+    "visible_panels": [
+      {
+        "name": "T41_R5_front_fascia",
+        "bevel_modifiers": 0
+      },
+      {
+        "name": "T41_R5_front_fascia_trim",
+        "bevel_modifiers": 0
+      },
+      {
+        "name": "T41_R5_marking_panel",
+        "bevel_modifiers": 0
+      },
+      {
+        "name": "T41_R5_rear_upper_door",
+        "bevel_modifiers": 0
+      },
+      {
+        "name": "T41_R5_rear_lower_door",
+        "bevel_modifiers": 0
+      },
+      {
+        "name": "T41_R5_service_dark_door",
+        "bevel_modifiers": 0
+      },
+      {
+        "name": "T41_R5_service_door_frame",
+        "bevel_modifiers": 0
+      }
+    ],
+    "studio": {
+      "lights": [
+        {
+          "name": "A01_Fill_Softbox",
+          "energy_w": 480,
+          "size_m": 3.5
+        },
+        {
+          "name": "A01_Key_Softbox",
+          "energy_w": 720,
+          "size_m": 3
+        },
+        {
+          "name": "A01_Rim_Softbox",
+          "energy_w": 850,
+          "size_m": 2.2
+        },
+        {
+          "name": "A01_Top_Softbox",
+          "energy_w": 280,
+          "size_m": 2.8
+        }
+      ],
+      "world_background": {
+        "color_linear": [
+          0.12,
+          0.13,
+          0.15
+        ],
+        "strength": 0.2
+      },
+      "cameras": {
+        "hero_lens_mm": 58,
+        "depth_of_field": false,
+        "rear_lens_mm": 58,
+        "macro_lens_mm": 70
+      }
+    }
+  },
+  "diagnosis": [
+    "The white housing and top cap use different generic materials; the top cap has no surface texture.",
+    "The main shell has only a low-amplitude procedural bump and narrow roughness variation, which does not create convincing real-world coating response by itself.",
+    "Visible adjacent panels, doors and trims have no bevel modifiers, leaving sharp CG edges and weak manufacturing cues.",
+    "The 14 mm shell edge radius needs to be re-evaluated against source photos; it may be too rounded for the actual cabinet construction.",
+    "The studio uses four isolated area lights and a dark uniform world; reflections lack a convincing environmental context and the upper white highlights were already flagged as too bright.",
+    "The existing R06 render settings (Cycles, 128 samples, denoising) are not evidence of photorealism."
+  ],
+  "remediation": {
+    "next_revision": "A01_R07",
+    "preserve": [
+      "R04",
+      "R05",
+      "R06"
+    ],
+    "sequence": [
+      "Recheck the original front, rear and side photos and classify each visible surface by actual appearance before assigning material response.",
+      "Separate powder-coated metal, molded polymer, dark trim and glass only where photo evidence supports those materials.",
+      "Rework physically plausible roughness/specular response and subtle scale-correct microtexture; avoid visible procedural noise or invented dirt/wear.",
+      "Reassess shell and panel edge radii, seams and panel offsets against photos; add manufacturing details only where evidenced.",
+      "Replace the generic isolated studio look with controlled product-photography lighting and useful environmental reflections; protect white highlight detail.",
+      "Render one low-resolution Cycles look-development preview first. Do not run the three high-resolution finals until the preview has been internally checked."
+    ],
+    "no_A02_before_A01_acceptance": true,
+    "physical_1_to_1_claim": false
+  },
+  "scope": {
+    "read_only_audit_only": true,
+    "blend_modified": false,
+    "render_started": false,
+    "paid_assets_used": false,
+    "A02_started": false
+  }
+}
