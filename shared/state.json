@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "A01_R07_UPPER_SCREEN_SAMPLE_R02_LOOKDEV",
+  "current_batch": "A01_R07_UPPER_SCREEN_SAMPLE_R03_DIAGNOSTIC_PENDING",
   "last_completed_batch": "T41_ROBOT_ONLY_P08_REAR_SERVICE_PHOTO_REVIEW_R04_COMPLETE",
-  "status": "A01_R07_SCREEN_SAMPLE_R02_CLOSEUP_RENDERING",
+  "status": "A01_R07_SCREEN_SAMPLE_R02_RENDER_VERIFIED_REWORK_REQUIRED",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
   "model_size_bytes": 5369498,
   "model_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "等待R02屏幕近景Cycles预览Job 7a6cb8c42c40完成并检查屏幕内容可读性、玻璃反射和黑色框体质感；如通过再渲染安装状态正面图。",
+  "next_action": "上屏幕R02近景已完成但内部检查仍不通过；R03脚本未落地、模型未生成、无活动任务。接续时先核对R02屏幕玻璃透射、LCD亮度及反射路径，做小范围诊断预览，禁止盲目降低亮度或直接跑整机渲染。后续脚本必须使用各自版本输出目录并禁止覆盖旧渲染。只处理上屏幕，不启动A02。",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -4168,7 +4168,7 @@
     "plan_commit": "7641c8f541c040d41dd113becb7f00b982ca3e5a",
     "input_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
     "input_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
-    "status": "R02_TUNED_CLOSEUP_RENDERING",
+    "status": "R02_RENDER_VERIFIED_INTERNAL_REJECT_R03_PENDING",
     "scope": "upper_screen_only_installed_in_robot_for_visual_sample",
     "user_authorized": true,
     "formal_A02_started": false,
@@ -4178,7 +4178,7 @@
       "R05",
       "R06"
     ],
-    "next": "Create new sample Blend and low/mid resolution Cycles previews; compare against original front photo.",
+    "next": "上屏幕R02近景已完成但内部检查仍不通过；R03脚本未落地、模型未生成、无活动任务。接续时先核对R02屏幕玻璃透射、LCD亮度及反射路径，做小范围诊断预览，禁止盲目降低亮度或直接跑整机渲染。后续脚本必须使用各自版本输出目录并禁止覆盖旧渲染。只处理上屏幕，不启动A02。",
     "sample_model": "D:/software/blender/projects/models/T41_upper_screen_sample_r01.blend",
     "sample_model_sha256": "ed85fb7400cbd40a5a8515aa2fd419d5c7034fc37911fe3695c6bcf24a1cb1ec",
     "sample_model_bytes": 5396984,
@@ -4211,6 +4211,28 @@
     "R02_tuning_report": "reports/T41_upper_screen_sample_r02_tuning.json",
     "R02_tuning_report_commit": "b81c6420842c346912c9eb6e3852980bacbc5f35",
     "R02_render_job": "7a6cb8c42c40",
-    "R02_render_status": "RUNNING"
+    "R02_render_status": "FINISHED_EXIT_0",
+    "R02_closeup": {
+      "path": "renders/T41_upper_screen_sample_r02/upper_screen_closeup_preview.png",
+      "job_id": "7a6cb8c42c40",
+      "exit_code": 0,
+      "elapsed_seconds": 198.02,
+      "resolution": [
+        1200,
+        900
+      ],
+      "samples": 48,
+      "bytes": 1156864,
+      "sha256": "989fff399ccf0160621180885310935d5ff8d294b32aece4c4127b2f01b015c5",
+      "internal_visual_acceptance": false
+    },
+    "R01_closeup_preserved": false,
+    "R01_closeup_note": "R02 renderer output directory bug overwrote R01 closeup; original R01 closeup hash is historical only. R01 model and front preview remain intact.",
+    "R03_script_saved": false,
+    "R03_model_exists": false,
+    "R03_started": false,
+    "recovery_report": "reports/T41_upper_screen_interruption_recovery_20261230.json",
+    "recovery_report_commit": "2cbc9c93f8c02dfd70f5c90a2cb49c0fba7cc916",
+    "local_review_html_deployed": false
   }
 }
