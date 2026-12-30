@@ -1,16 +1,16 @@
 {
   "project": "suizhonggang-toll-station",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "repo": "https://github.com/3166962208/suizhonggang-toll-station",
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "T41_EXTERNAL_ASSEMBLY_WORKFLOW_V3_0_APPROVED",
+  "current_batch": "T41_A01_R06_RENDERED_PENDING_USER_REVIEW",
   "last_completed_batch": "T41_ROBOT_ONLY_P08_REAR_SERVICE_PHOTO_REVIEW_R04_COMPLETE",
-  "status": "EXTERNAL_ASSEMBLY_WORKFLOW_V3_APPROVED_A01_PENDING",
-  "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_r04_p07_reflector_ratio_fix.blend",
-  "model_size_bytes": 5362578,
-  "model_sha256": "7ddf1ea3b6033e2444d4d32762a57e57bc2ebfe06579b6a53fb704bf7ebf001a",
+  "status": "A01_R06_RENDERED_PENDING_USER_REVIEW",
+  "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
+  "model_size_bytes": 5369498,
+  "model_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
   "model_binary_location": "local_only",
   "baseline": {
     "objects": 784,
@@ -21,14 +21,14 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "A01 主体外壳总成：从R04开始，按用户原始照片完成主体外壳总成的外部几何与细节、最终材质/贴图、装配适配、实际Cycles高质量渲染和用户验收。用户明确认可A01前不得开始A02。机器人内部结构全部不做；旧P08任务已被新流程取代。",
+  "next_action": "A01：直接展示已生成的R06三张原始Cycles渲染，等待李总验收主体外壳。如有反馈，仅调整A01；未经明确认可不得开始A02。不要重跑已完成渲染。",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
     "script": "shared/inbox_from_xiaoba/T38_r4d1/01_audit_canopy_followup_r4d1.py",
     "commit": "574cdf0855b991f4572af8ea1d0673b839ec3603"
   },
-  "note": "User approved T41 v3.0 external-only assembly workflow. Legacy P08 rear/service photo review is recorded complete but is not a v3.0 assembly acceptance. One external assembly must be fully completed including geometry/details, final materials/textures, fit, high-quality Cycles renders and explicit user acceptance before the next assembly starts. No robot interior modeling. Current R04 is a working baseline only; no assembly has been accepted under v3.0. Next A01 main outer shell.",
+  "note": "2026-12-30 中断恢复：R06候选模型、三张实际Cycles渲染及只读结构检查已核验；R04/R05保留不变。A01未锁定、用户未验收。仅完成有限的接口包围盒检查，非实测1:1或完整碰撞验证。此前历史字段仅供追溯，当前以a01_r06_recovery及next_action为准。",
   "current_script": null,
   "local_job_id": null,
   "local_render_result": {
@@ -4024,10 +4024,126 @@
     "workflow_version": "3.0",
     "accepted_assemblies": [],
     "current_assembly": "A01_MAIN_OUTER_SHELL",
-    "current_assembly_status": "PENDING",
+    "current_assembly_status": "RENDERED_PENDING_USER_REVIEW",
     "user_acceptance_required_before_next": true,
-    "no_internal_modeling": true
+    "no_internal_modeling": true,
+    "candidate_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
+    "user_visual_acceptance": false,
+    "locked": false,
+    "A02_started": false
   },
   "last_completed_batch_note": "This is the legacy P08 rear/service-side photo-review batch recorded as complete under the previous workflow. It is not a v3.0 external-assembly completion and does not represent user acceptance.",
-  "last_completed_batch_is_legacy": true
+  "last_completed_batch_is_legacy": true,
+  "a01_r06_recovery": {
+    "date": "2026-12-30",
+    "workflow": "T41 external assembly v3.0",
+    "assembly": "A01_MAIN_OUTER_SHELL",
+    "status": "A01_R06_RENDERED_PENDING_USER_REVIEW",
+    "recovery": "Previous conversation stopped during macro render polling. The workstation job completed with exit code 0. No render was repeated. A transient MCP connection failure occurred during thumbnail retrieval, after which connection and macro thumbnail retrieval succeeded. No new modeling or rendering started during recovery.",
+    "root": "D:/software/blender/projects",
+    "files": [
+      {
+        "path": "models/T41_white_terminal_standalone_r04_p07_reflector_ratio_fix.blend",
+        "bytes": 5362578,
+        "sha256": "7ddf1ea3b6033e2444d4d32762a57e57bc2ebfe06579b6a53fb704bf7ebf001a"
+      },
+      {
+        "path": "models/T41_white_terminal_standalone_A01_r05.blend",
+        "bytes": 5369478,
+        "sha256": "ec86f371581e8a9763e487c01d35a1d1de9d9318eeff9c7512efacf2e0db6a55"
+      },
+      {
+        "path": "models/T41_white_terminal_standalone_A01_r06.blend",
+        "bytes": 5369498,
+        "sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b"
+      },
+      {
+        "path": "reports/T41_A01_fit_audit_r06.json",
+        "bytes": 12441,
+        "sha256": "57ee22ecccdcb70c176f6819d77487319414d42b4918340f277b910640b459b4"
+      },
+      {
+        "path": "reports/T41_A01_r06_studio.json",
+        "bytes": 2320,
+        "sha256": "39edc55372159e18f93a5a606dbdd9ea0e3e59ef03d35bb6a7f26754a78506f4"
+      },
+      {
+        "path": "renders/T41_A01/A01_r06_hero_front_three_quarter.png",
+        "bytes": 2755139,
+        "sha256": "cbd99e7ec95e9867e4f74c3a7834353e10dbab01ac0937a1bb2fe5d4eeafa4b5",
+        "resolution": [
+          1440,
+          1800
+        ],
+        "job_id": "73acc121a60c",
+        "exit_code": 0,
+        "elapsed_seconds": 387.32
+      },
+      {
+        "path": "renders/T41_A01/A01_r06_rear_three_quarter.png",
+        "bytes": 2554027,
+        "sha256": "5d9c846e29af1487b0a35d00dc242f7cab46f011a3db0f65d818f4c2e8fb8b2a",
+        "resolution": [
+          1440,
+          1800
+        ],
+        "job_id": "8ac6c7df087f",
+        "exit_code": 0,
+        "elapsed_seconds": 407.12
+      },
+      {
+        "path": "renders/T41_A01/A01_r06_shell_corner_macro.png",
+        "bytes": 2104054,
+        "sha256": "ed216f2569c27ff47f3a18d543120dc6dcac61d5097dee97a345875bf71d97d3",
+        "resolution": [
+          1440,
+          1440
+        ],
+        "job_id": "db644ea39806",
+        "exit_code": 0,
+        "elapsed_seconds": 516.42
+      }
+    ],
+    "verification": {
+      "hash_inventory_job": "315284c9a99c",
+      "exit_code": 0,
+      "fit_audit_job": "e1c9d50408cd",
+      "fit_audit_exit_code": 0,
+      "fit_audit_status": "PASS_READ_ONLY_A01_FIT_AUDIT",
+      "asset_objects": 148,
+      "shell_non_manifold_edges": 0,
+      "shell_boundary_edges": 0,
+      "bevel_width_m": 0.014,
+      "bevel_segments": 6,
+      "limitations": "AABB interface review only; not exhaustive collision or measured physical dimensional validation. All three renders decoded and resolution checked. Front/rear thumbnails reviewed previously; macro thumbnail reviewed after recovery. White upper shell highlights still bright; photographic realism and full-resolution appearance remain subject to user review. Adjacent assemblies are not finished."
+    },
+    "render_settings": {
+      "blender": "5.3.1",
+      "engine": "CYCLES",
+      "device": "GPU (configured)",
+      "samples": 128,
+      "denoising": true
+    },
+    "scripts": [
+      "scripts/T41_A01_finalize_shell_r05.py",
+      "scripts/T41_A01_update_studio_r05.py",
+      "scripts/T41_A01_finalize_render_r06.py",
+      "scripts/T41_A01_render_view_r06.py",
+      "scripts/T41_A01_fit_audit_r06.py"
+    ],
+    "scope": {
+      "r04_preserved": true,
+      "r05_preserved": true,
+      "r06_candidate_only": true,
+      "internal_parts_created": false,
+      "paid_assets_used": false,
+      "A02_started": false,
+      "physical_1_to_1_verified": false,
+      "user_acceptance": false,
+      "locked": false
+    },
+    "next_action": "Present existing R06 original renders for A01 review; if user requests adjustments, continue A01 only. No A02 before explicit acceptance.",
+    "report": "reports/T41_A01_R06_recovery_20261230.json",
+    "report_commit": "8f014929e64d7a82ecf011f11784b7f6f65fa60e"
+  }
 }
