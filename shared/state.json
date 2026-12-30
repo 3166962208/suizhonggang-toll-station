@@ -4391,6 +4391,10 @@
       "job_id": "4aff4428b3d7",
       "exit_code": 0
     },
-    "R04_detail_job": "78af18ce5ca7"
+    "R04_detail_job": "78af18ce5ca7",
+    "R04_final_visual_job": "97d40acc85d1",
+    "R04_review_page_script": "scripts/T41_screen_r04_review_page.py",
+    "R04_review_page_script_commit": "6959c468a2ebad53401e5bc52d79e826ee45785b",
+    "R04_review_page_script_sha256": "beca48205f8f744866061f7f5e05b7a514e0c2a54301a99df024ac27becdb5e8"
   }
 }
