@@ -1000,3 +1000,5 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - Job 5b1fcaf4e1e1 exit 0；输出 D:\software\blender\projects\models\T41_upper_screen_sample_r04.blend，5413584 bytes，SHA-256 fef329f946e7bd98569937838fdc0ff2006cee3fa2c31a72937e1943ad23c227；报告 reports/T41_upper_screen_sample_r04_build.json。待独立重开验证，未渲染、不启动A02。
 
 - R04独立重开验证 Job cef2fc49f56b exit 0；144个非目标对象签名一致，UI内嵌、玻璃光学保持，报告 reports/T41_upper_screen_sample_r04_verify.json。待近景渲染。
+
+- R04近景Job b7f07d9b35ab exit 0；实际缩略图与照片10裁切对照，样件提交内部门槛通过，差异及哈希见 reports/T41_upper_screen_sample_r04_preview_review.json；仍待用户评审。
