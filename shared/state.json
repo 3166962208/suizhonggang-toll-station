@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "A01_R07_UPPER_SCREEN_SAMPLE_R03_DIAGNOSTIC_PENDING",
+  "current_batch": "A01_R07_UPPER_SCREEN_R03_DIAGNOSTICS",
   "last_completed_batch": "T41_ROBOT_ONLY_P08_REAR_SERVICE_PHOTO_REVIEW_R04_COMPLETE",
-  "status": "A01_R07_SCREEN_SAMPLE_R02_RENDER_VERIFIED_REWORK_REQUIRED",
+  "status": "A01_R07_SCREEN_SAMPLE_R03_DIAGNOSTICS_RUNNING",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
   "model_size_bytes": 5369498,
   "model_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "上屏幕R02近景已完成但内部检查仍不通过；R03脚本未落地、模型未生成、无活动任务。接续时先核对R02屏幕玻璃透射、LCD亮度及反射路径，做小范围诊断预览，禁止盲目降低亮度或直接跑整机渲染。后续脚本必须使用各自版本输出目录并禁止覆盖旧渲染。只处理上屏幕，不启动A02。",
+  "next_action": "先检查已启动的R03诊断Job cf03ba109b83及renders/T41_upper_screen_sample_r03/diagnostics/diagnostic_progress.json，三张小图分别为R02控制组、无玻璃LCD、关闭环境照明的玻璃+LCD。检查中心视线遮挡与显示图像，再做针对性修正。禁止重复已完成图、不覆盖旧图、不启动A02。",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -4168,7 +4168,7 @@
     "plan_commit": "7641c8f541c040d41dd113becb7f00b982ca3e5a",
     "input_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
     "input_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
-    "status": "R02_RENDER_VERIFIED_INTERNAL_REJECT_R03_PENDING",
+    "status": "R03_DIAGNOSTICS_RUNNING",
     "scope": "upper_screen_only_installed_in_robot_for_visual_sample",
     "user_authorized": true,
     "formal_A02_started": false,
@@ -4178,7 +4178,7 @@
       "R05",
       "R06"
     ],
-    "next": "上屏幕R02近景已完成但内部检查仍不通过；R03脚本未落地、模型未生成、无活动任务。接续时先核对R02屏幕玻璃透射、LCD亮度及反射路径，做小范围诊断预览，禁止盲目降低亮度或直接跑整机渲染。后续脚本必须使用各自版本输出目录并禁止覆盖旧渲染。只处理上屏幕，不启动A02。",
+    "next": "先检查已启动的R03诊断Job cf03ba109b83及renders/T41_upper_screen_sample_r03/diagnostics/diagnostic_progress.json，三张小图分别为R02控制组、无玻璃LCD、关闭环境照明的玻璃+LCD。检查中心视线遮挡与显示图像，再做针对性修正。禁止重复已完成图、不覆盖旧图、不启动A02。",
     "sample_model": "D:/software/blender/projects/models/T41_upper_screen_sample_r01.blend",
     "sample_model_sha256": "ed85fb7400cbd40a5a8515aa2fd419d5c7034fc37911fe3695c6bcf24a1cb1ec",
     "sample_model_bytes": 5396984,
@@ -4228,11 +4228,14 @@
     },
     "R01_closeup_preserved": false,
     "R01_closeup_note": "R02 renderer output directory bug overwrote R01 closeup; original R01 closeup hash is historical only. R01 model and front preview remain intact.",
-    "R03_script_saved": false,
+    "R03_script_saved": true,
     "R03_model_exists": false,
-    "R03_started": false,
+    "R03_started": true,
     "recovery_report": "reports/T41_upper_screen_interruption_recovery_20261230.json",
     "recovery_report_commit": "2cbc9c93f8c02dfd70f5c90a2cb49c0fba7cc916",
-    "local_review_html_deployed": false
+    "local_review_html_deployed": false,
+    "R03_diagnostic_job": "cf03ba109b83",
+    "R03_diagnostic_script": "scripts/T41_screen_r03_diagnostics.py",
+    "R03_diagnostic_commit": "3830f388723edef5ceb3d9bb38eecdd631824465"
   }
 }
