@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "UPPER_INTERACTION_SAMPLE_R02_PREVIEW",
+  "current_batch": "UPPER_INTERACTION_SAMPLE_R02_DELIVERY",
   "last_completed_batch": "T41_ROBOT_ONLY_P08_REAR_SERVICE_PHOTO_REVIEW_R04_COMPLETE",
-  "status": "UPPER_INTERACTION_SAMPLE_R02_VERIFIED_PREVIEW_PENDING",
+  "status": "UPPER_INTERACTION_SAMPLE_R02_PREVIEW_INTERNAL_PASS",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
   "model_size_bytes": 5369498,
   "model_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "交互区R02独立重开通过；只做局部Cycles近景，实际照片对照内审，合格后才做验收页。",
+  "next_action": "交互区R02局部内审达到样件提交门槛；仅生成独立高质量近景、安装正面图及本地原始照片对照HTML；待李总明确验收，不启动正式A02/A03。",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -4459,7 +4459,7 @@
     "acceptance_feedback": "屏幕验收通过，下一个是什么"
   },
   "upper_interaction_sample": {
-    "status": "R02_VERIFIED_PREVIEW_PENDING",
+    "status": "R02_PREVIEW_INTERNAL_PASS",
     "plan": "T41_UPPER_INTERACTION_SAMPLE_R01_PLAN.md",
     "plan_commit": "328eb00c91f8be640a99df65bad72a1e093b3dd1",
     "input_model": "D:\\software\\blender\\projects\\models\\T41_upper_screen_sample_r04.blend",
@@ -4471,7 +4471,7 @@
     "formal_A03_started": false,
     "preflight_job": "de91259b2fb3",
     "inventory_job": "02fe22e19cb0",
-    "next": "交互区R02独立重开通过；只做局部Cycles近景，实际照片对照内审，合格后才做验收页。",
+    "next": "交互区R02局部内审达到样件提交门槛；仅生成独立高质量近景、安装正面图及本地原始照片对照HTML；待李总明确验收，不启动正式A02/A03。",
     "build": {
       "status": "BUILT_PENDING_VERIFY",
       "source": "D:\\software\\blender\\projects\\models\\T41_upper_screen_sample_r04.blend",
@@ -4593,6 +4593,33 @@
     },
     "R02_verify_report": "reports/T41_upper_interaction_sample_r02_verify.json",
     "R02_render_script": "scripts/T41_upper_interaction_r02_render.py",
-    "R02_render_commit": "2e4b62ea8965c016009ac40d4ce31198e9116ff3"
+    "R02_render_commit": "2e4b62ea8965c016009ac40d4ce31198e9116ff3",
+    "R02_preview": {
+      "mode": "preview",
+      "engine": "CYCLES",
+      "device": "GPU",
+      "resolution": [
+        850,
+        650
+      ],
+      "samples": 32,
+      "seconds": 48.63,
+      "path": "D:\\software\\blender\\projects\\renders\\T41_upper_interaction_sample_r02\\r02_preview.png",
+      "sha256": "ecfadad2b91718205c5fe00dbe7e171fef530a885379e2642846ebbdc1f9f8b9",
+      "bytes": 670179,
+      "model_unchanged": true,
+      "status": "RENDERED_PENDING_VISUAL_REVIEW",
+      "job_id": "fb1293abb4fe",
+      "exit_code": 0,
+      "visual_review_job": "fd42e1c2ab8c",
+      "internal_acceptance": true,
+      "internal_acceptance_scope": "upper interaction sample suitable for user visual review only",
+      "findings": [
+        "实际近景显示外框宽高比、投卡口比例、三列布局、临时车牌标牌、求助按钮与编号相对R01更接近参考图；扫码图案密度与中心青色标记已校正。",
+        "保留参考差异：面板金属表面偏均匀，ETC窗口及细小状态文字未精确复刻，二维码为非功能视觉图案，绝对尺寸未实测。",
+        "不涉及上屏幕、下部模块或正式A02/A03。"
+      ]
+    },
+    "R02_preview_review_report": "reports/T41_upper_interaction_sample_r02_preview_review.json"
   }
 }
