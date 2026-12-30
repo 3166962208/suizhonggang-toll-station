@@ -8,12 +8,20 @@
 - **当前模型：** `D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend`，5,369,498 bytes，SHA-256 `3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b`；A01候选，未锁定。
 - **基线保护：** R01–R04保留；R04原始SHA-256 `7ddf1ea3b6033e2444d4d32762a57e57bc2ebfe06579b6a53fb704bf7ebf001a`核验不变，R05候选也保留。
 - **新规则下验收状态：** A01 R06视觉验收不通过：模型有明显CG/模型感，材料质感不足。R06保留为失败候选，不覆盖；A01进入R07写实度返工，已锁定总成仍为0。
-- **唯一下一任务：** 上部交互区R02已另存，独立重开校验后进行局部Cycles近景内审；不启动正式A02/A03。
+- **唯一下一任务：** 等待李总打开本地R02上部交互区实物对照HTML并验收；保护已验收上屏幕，不继续建模，不启动正式A02/A03。
 - **P00–P08：** 历史审计和几何修正已完成（旧P08为背面/服务侧照片审查，状态记录为完成），可复用其照片证据、对象清单和报告；但旧P08没有完成新规则要求的总成材质、Cycles高质量渲染和用户验收；这些历史阶段均不等于新规则下的总成验收。
 - **旧任务处理：** 旧P08“背面与服务侧宽泛审查”及P09–P13独立阶段安排已被新工作流取代，不得按旧next_action执行。
 - **P04反光条估算：** P04的0.50–0.60m估算已被P07全高照片对照推翻；R04当前长度0.273m，以P07报告为准。
 - **当前执行环境：** 用户本地Windows工作站，通过Workstation MCP运行Blender 5.3.1；Muse已暂停。GitHub存放文档/脚本/报告，Blend和渲染成果保存在本地。
 - **物理尺寸边界：** 缺少厂家尺寸图或现场测量时，只能按照片比例还原，不宣称物理1:1实测通过。
+
+## 2026-12-30 上部交互区 R02 样件交付，等待李总验收
+
+- 上部交互区R02独立样件 `models/T41_upper_interaction_sample_r02.blend`，5,427,277 bytes，SHA-256 `4ffd2f6c9c252a912da3d1d2dd8a14631ece7c8e510d3a9dad6f0ba8f12d6bf4`。独立重开Job `1edfb3770dd2` exit 0，110个非目标对象签名一致，已验收上部屏幕R04保护通过。
+- 实际Cycles GPU 64 samples：局部1300×1000，Job `c113f2cbb122` exit 0，212.04秒；安装正面900×1200，Job `7ed5858b53d6` exit 0，104.04秒。双图缩略审查Job `b88bc80fe33f` exit 0，达到样件提交门槛，金属表面、ETC窗口及小字仍有差异。二维码为非功能图案，绝对尺寸未实测。
+- 本地离线验收页：`D:/software/blender/projects/renders/T41_upper_interaction_sample_r02/T41_upper_interaction_sample_r02_review.html`，4,098,792 bytes，SHA-256 `842a2c04e5ab9ab9ca5c01eb4e5cf9c78106f825101b9635bcf7f5b81ba3201a`。生成Job `5b1971fdd128` exit 0，独立校验Job `2a2754766b5f` exit 0，四处内嵌图片哈希匹配，已锁定屏幕哈希匹配，Blender进程0。未进行浏览器实际打开测试。
+- 页面使用本地原始照片10及投卡区裁切，最新聊天特写用于建模与内审，未复制至工作站。最终报告：[T41_upper_interaction_sample_r02_final_review.json](reports/T41_upper_interaction_sample_r02_final_review.json)。
+- **等待李总视觉验收**，不继续建模、不启动正式A02/A03，A01外壳仍暂停。
 
 ## 2026-12-30 上部交互区独立样件R01（李总指定优先）
 
