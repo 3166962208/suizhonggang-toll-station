@@ -1002,3 +1002,5 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - R04独立重开验证 Job cef2fc49f56b exit 0；144个非目标对象签名一致，UI内嵌、玻璃光学保持，报告 reports/T41_upper_screen_sample_r04_verify.json。待近景渲染。
 
 - R04近景Job b7f07d9b35ab exit 0；实际缩略图与照片10裁切对照，样件提交内部门槛通过，差异及哈希见 reports/T41_upper_screen_sample_r04_preview_review.json；仍待用户评审。
+
+- R04安装正面Job `4aff4428b3d7` exit 0，Cycles GPU 900×1200/64 samples，68.38秒，1,163,085 bytes，SHA-256 `b9a94eb712a1e3808f795a648760c54dba9990ae7d80aba4f60e96347012e428`；未修改模型。独立近景Job `78af18ce5ca7` 已启动，待实际结果。
