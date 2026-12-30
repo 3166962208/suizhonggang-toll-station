@@ -1025,3 +1025,5 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 计划 [T41_UPPER_INTERACTION_SAMPLE_R01_PLAN.md](T41_UPPER_INTERACTION_SAMPLE_R01_PLAN.md)。以已验收上屏幕R04为输入另存，Job `a0cec69d83dc` exit 0，`models/T41_upper_interaction_sample_r01.blend`，5,444,728 bytes，SHA-256 `fc2c763bcba2c50ba7570f7308ac55a0d243156760a5a7812c69b9f014ef929c`，建模时110个非目标资产对象签名一致。
 - 建模报告 `reports/T41_upper_interaction_sample_r01_build.json`。二维码沿用既有视觉图案，未验证实际发票功能；尺寸按照片估算。待独立重开校验、局部渲染内审及用户验收。
 
+
+- 上部交互区R01独立重开Job 5d512efe6677 exit 0，110个非目标对象保持一致，包括已验收屏幕；48个新目标对象。待局部近景内审。
