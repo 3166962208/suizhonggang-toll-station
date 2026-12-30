@@ -1,0 +1,26 @@
+{
+  "mode": "preview",
+  "engine": "CYCLES",
+  "device": "GPU",
+  "resolution": [
+    850,
+    650
+  ],
+  "samples": 32,
+  "seconds": 48.63,
+  "path": "D:\\software\\blender\\projects\\renders\\T41_upper_interaction_sample_r02\\r02_preview.png",
+  "sha256": "ecfadad2b91718205c5fe00dbe7e171fef530a885379e2642846ebbdc1f9f8b9",
+  "bytes": 670179,
+  "model_unchanged": true,
+  "status": "RENDERED_PENDING_VISUAL_REVIEW",
+  "job_id": "fb1293abb4fe",
+  "exit_code": 0,
+  "visual_review_job": "fd42e1c2ab8c",
+  "internal_acceptance": true,
+  "internal_acceptance_scope": "upper interaction sample suitable for user visual review only",
+  "findings": [
+    "实际近景显示外框宽高比、投卡口比例、三列布局、临时车牌标牌、求助按钮与编号相对R01更接近参考图；扫码图案密度与中心青色标记已校正。",
+    "保留参考差异：面板金属表面偏均匀，ETC窗口及细小状态文字未精确复刻，二维码为非功能视觉图案，绝对尺寸未实测。",
+    "不涉及上屏幕、下部模块或正式A02/A03。"
+  ]
+}
