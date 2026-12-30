@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "UPPER_INTERACTION_SAMPLE_R01_BUILD",
+  "current_batch": "UPPER_INTERACTION_SAMPLE_R01_VERIFY",
   "last_completed_batch": "T41_ROBOT_ONLY_P08_REAR_SERVICE_PHOTO_REVIEW_R04_COMPLETE",
-  "status": "UPPER_INTERACTION_SAMPLE_R01_BUILD_PENDING",
+  "status": "UPPER_INTERACTION_SAMPLE_R01_BUILT_PENDING_VERIFY",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
   "model_size_bytes": 5369498,
   "model_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "依李总最新特写照片优先制作上部交互区独立样件R01。输入已验收上屏幕R04；只改该组投卡、ETC、二维码及标牌/外框，独立另存，保护上屏幕、下部模块及其他部件；不启动正式A02/A03。先建模、独立验证及局部Cycles内审。",
+  "next_action": "上部交互区R01已建模另存；先独立重开并校验已验收上屏幕和其余非目标对象，再做局部Cycles预览与照片内审；不启动正式A02/A03。",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -4459,7 +4459,7 @@
     "acceptance_feedback": "屏幕验收通过，下一个是什么"
   },
   "upper_interaction_sample": {
-    "status": "R01_BUILD_PENDING",
+    "status": "R01_BUILT_PENDING_VERIFY",
     "plan": "T41_UPPER_INTERACTION_SAMPLE_R01_PLAN.md",
     "plan_commit": "328eb00c91f8be640a99df65bad72a1e093b3dd1",
     "input_model": "D:\\software\\blender\\projects\\models\\T41_upper_screen_sample_r04.blend",
@@ -4471,6 +4471,27 @@
     "formal_A03_started": false,
     "preflight_job": "de91259b2fb3",
     "inventory_job": "02fe22e19cb0",
-    "next": "依李总最新特写照片优先制作上部交互区独立样件R01。输入已验收上屏幕R04；只改该组投卡、ETC、二维码及标牌/外框，独立另存，保护上屏幕、下部模块及其他部件；不启动正式A02/A03。先建模、独立验证及局部Cycles内审。"
+    "next": "上部交互区R01已建模另存；先独立重开并校验已验收上屏幕和其余非目标对象，再做局部Cycles预览与照片内审；不启动正式A02/A03。",
+    "build": {
+      "status": "BUILT_PENDING_VERIFY",
+      "source": "D:\\software\\blender\\projects\\models\\T41_upper_screen_sample_r04.blend",
+      "source_sha256": "fef329f946e7bd98569937838fdc0ff2006cee3fa2c31a72937e1943ad23c227",
+      "model": "D:\\software\\blender\\projects\\models\\T41_upper_interaction_sample_r01.blend",
+      "sha256": "fc2c763bcba2c50ba7570f7308ac55a0d243156760a5a7812c69b9f014ef929c",
+      "bytes": 5444728,
+      "non_target_objects_unchanged": 110,
+      "accepted_screen_preserved": true,
+      "qr_artwork": "existing visual placeholder; not verified functional",
+      "scope": "upper interaction area only",
+      "physical_1to1_verified": false,
+      "A02_started": false,
+      "A03_started": false,
+      "job_id": "a0cec69d83dc",
+      "exit_code": 0,
+      "script": "scripts/T41_upper_interaction_r01_build.py",
+      "script_commit": "bef0c3a7bab1536566562ff25a7317a5d688ebf9",
+      "script_sha256": "3b95d971f7c8cc1bc33108f245b4272e9e08fd85275dfeffec88ab2fb59fa6d3"
+    },
+    "build_report": "reports/T41_upper_interaction_sample_r01_build.json"
   }
 }
