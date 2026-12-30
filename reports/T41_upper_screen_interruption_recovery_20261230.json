@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-30",
+  "status": "R02_RENDER_VERIFIED_VISUAL_REWORK_REQUIRED",
+  "recovery_only": true,
+  "interruption": "Previous turn ended after attempting to write R03 tuning script; no successful write response, no R03 model, and no active Blender job.",
+  "baselines": [
+    {
+      "model": "R04",
+      "sha256": "7ddf1ea3b6033e2444d4d32762a57e57bc2ebfe06579b6a53fb704bf7ebf001a"
+    },
+    {
+      "model": "R05",
+      "sha256": "ec86f371581e8a9763e487c01d35a1d1de9d9318eeff9c7512efacf2e0db6a55"
+    },
+    {
+      "model": "R06",
+      "sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b"
+    },
+    {
+      "model": "upper_screen_sample_r01",
+      "sha256": "ed85fb7400cbd40a5a8515aa2fd419d5c7034fc37911fe3695c6bcf24a1cb1ec"
+    },
+    {
+      "model": "upper_screen_sample_r02",
+      "sha256": "a6edae387ce3a8e7cb0c6e29d4363e8887d264731ac69e33c037c715fcb34b8f"
+    }
+  ],
+  "R02_closeup": {
+    "job_id": "7a6cb8c42c40",
+    "exit_code": 0,
+    "elapsed_seconds": 198.02,
+    "engine": "CYCLES",
+    "device": "GPU configured",
+    "samples": 48,
+    "resolution": [
+      1200,
+      900
+    ],
+    "bytes": 1156864,
+    "sha256": "989fff399ccf0160621180885310935d5ff8d294b32aece4c4127b2f01b015c5",
+    "path": "renders/T41_upper_screen_sample_r02/upper_screen_closeup_preview.png",
+    "verified_copy_job": "01c16fa33609",
+    "copy_exit_code": 0,
+    "visual_status": "INTERNAL_REJECT",
+    "finding": "R02 frame has improved darkness, but the display remains heavily washed out by a pale reflection/veil; text contrast is poor compared with the source photo. Not ready for acceptance."
+  },
+  "R01_front": {
+    "path": "renders/T41_upper_screen_sample_r01/upper_screen_installed_front_preview.png",
+    "sha256": "8d965eef3f956d745fe01fb773cb53f58e0f04d03f53794c8867929a3392f935",
+    "status": "PRESERVED_REJECTED_PREVIEW"
+  },
+  "defect": {
+    "description": "R02 renderer mistakenly retained R01 output directory and reused R01 close-up filename, overwriting R01 close-up PNG. Original R01 close-up hash cc9e441848d465c3507e276ba1574f0784dbe1acf12f27884474a1bd5496aced no longer matches that path; no separate backup found in checked paths. R01 model is intact. Verified R02 PNG copied to its own revision directory; mislabeled original path still contains R02 data. Do not use it as R01.",
+    "correction_required": "Before any next render, ensure version-specific output directory, filename, and no-overwrite assertion. Do not rerender R01 solely to recreate historical preview."
+  },
+  "R03": {
+    "script_exists_in_CX": false,
+    "script_exists_in_local_project": false,
+    "model_exists": false,
+    "executed": false,
+    "proposed_next": "Diagnose the washed-out screen using a screen-only diagnostic comparison (glass transmission, LCD radiance, reflection angles/light contributions) before another full render. Do not blindly repeat brightness reductions. Preserve R02 and use unique revision paths."
+  },
+  "review_html": {
+    "status": "NOT_DELIVERED",
+    "reason": "Draft was written in prior turn, but no verified local deployed review page; R01/R02 did not meet internal preview quality threshold."
+  },
+  "workstation": {
+    "active": 0,
+    "queued": 0,
+    "blender_processes": 0
+  },
+  "scope": {
+    "upper_screen_only": true,
+    "A01_accepted": false,
+    "formal_A02_started": false,
+    "new_modeling_started": false,
+    "new_render_started": false,
+    "physical_1_to_1_verified": false
+  }
+}
