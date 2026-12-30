@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "等待上部屏幕安装正面预览 Job bff38d0efc57 完成；核验后再执行独立屏幕近景 Cycles 预览。然后内部检查两张图并制作本地照片对照页。",
+  "next_action": "完成上屏幕近景Cycles预览Job 965a0684c367；检查反射是否遮挡屏幕内容、玻璃与边框材料是否自然。必要时只调整屏幕样件，不修改机器人其他部分。",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -4168,7 +4168,7 @@
     "plan_commit": "7641c8f541c040d41dd113becb7f00b982ca3e5a",
     "input_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
     "input_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
-    "status": "MODEL_BUILT_FRONT_PREVIEW_RENDERING",
+    "status": "FRONT_PREVIEW_DONE_CLOSEUP_RENDERING",
     "scope": "upper_screen_only_installed_in_robot_for_visual_sample",
     "user_authorized": true,
     "formal_A02_started": false,
@@ -4187,6 +4187,20 @@
     "build_job_id": "a64da5d27746",
     "render_job_id": "bff38d0efc57",
     "non_target_robot_meshes_unchanged": true,
-    "lower_screen_modified": false
+    "lower_screen_modified": false,
+    "front_preview": {
+      "path": "renders/T41_upper_screen_sample_r01/upper_screen_installed_front_preview.png",
+      "job_id": "bff38d0efc57",
+      "exit_code": 0,
+      "elapsed_seconds": 106.89,
+      "resolution": [
+        900,
+        1200
+      ],
+      "samples": 48,
+      "bytes": 1134519,
+      "sha256": "8d965eef3f956d745fe01fb773cb53f58e0f04d03f53794c8867929a3392f935"
+    },
+    "closeup_render_job_id": "965a0684c367"
   }
 }
