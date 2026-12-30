@@ -993,3 +993,8 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 
 - Workstation MCP已恢复，活动/排队任务均0；只读校验Job `7f48de9c0d32` 退出0，Blender进程0。上屏幕R03模型5,397,833 bytes及近景PNG 546,480 bytes的SHA-256均与断点一致，样件R01–R03模型存在，尚无样件R04。
 - 未启动新建模或渲染。下一短任务仅从上屏幕R03修正边框及LCD布局，保留玻璃修正；先近景内审，再做安装图及本地HTML。禁止覆盖旧文件，不启动A02。
+
+
+## 2026-12-30 上屏幕R04建模
+- 预检83d8d0e56f80 exit 0；R03哈希匹配、R04此前不存在；原图和R03真实近景已查看。
+- Job 5b1fcaf4e1e1 exit 0；输出 D:\software\blender\projects\models\T41_upper_screen_sample_r04.blend，5413584 bytes，SHA-256 fef329f946e7bd98569937838fdc0ff2006cee3fa2c31a72937e1943ad23c227；报告 reports/T41_upper_screen_sample_r04_build.json。待独立重开验证，未渲染、不启动A02。
