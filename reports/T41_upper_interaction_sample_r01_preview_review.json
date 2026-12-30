@@ -1,0 +1,25 @@
+{
+  "mode": "preview",
+  "engine": "CYCLES",
+  "device": "GPU",
+  "resolution": [
+    850,
+    650
+  ],
+  "samples": 32,
+  "seconds": 43.98,
+  "path": "D:\\software\\blender\\projects\\renders\\T41_upper_interaction_sample_r01\\r01_preview.png",
+  "sha256": "c8191f3afa4b3b624e3cac894b72156e8dc1906bb37af920c48a3049d83f325b",
+  "bytes": 656992,
+  "model_unchanged": true,
+  "status": "RENDERED_PENDING_VISUAL_REVIEW",
+  "job_id": "8456be82bd36",
+  "exit_code": 0,
+  "visual_review_job": "ab96c50b0655",
+  "internal_acceptance": false,
+  "findings": [
+    "R01三列布局、黄色导向开口、圆形ETC外露窗口、求助按钮、编号和标牌已具备，实际Cycles近景可见。",
+    "原特写外框宽高约1.8，R01安装包络宽高约1.49，明显偏高窄；投卡开口偏高，扫码图案过粗，面板偏蓝灰。",
+    "建议R02仅调整本组的宽高、投卡开口比例、浅色表面及非功能二维码视觉密度；保留已验收上屏幕及全部其他对象。"
+  ]
+}
