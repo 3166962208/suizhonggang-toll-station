@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "non_target_objects_unchanged": 110,
+  "accepted_screen_objects_unchanged": [
+    "T41_R7_upper_screen_surround",
+    "T41_R7_upper_screen_bezel",
+    "T41_R7_upper_screen_glass",
+    "T41_WHITE_01_upper_screen_ui"
+  ],
+  "new_target_objects": 48,
+  "source_sha256": "fc2c763bcba2c50ba7570f7308ac55a0d243156760a5a7812c69b9f014ef929c",
+  "candidate_sha256": "4ffd2f6c9c252a912da3d1d2dd8a14631ece7c8e510d3a9dad6f0ba8f12d6bf4",
+  "A02_started": false,
+  "A03_started": false,
+  "job_id": "1edfb3770dd2",
+  "exit_code": 0,
+  "script": "scripts/T41_upper_interaction_r02_verify.py",
+  "script_commit": "6ce2e4f29ab05b78127f4cb8c569dda0a6bfdccc"
+}
