@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-30",
+  "status": "LOCKED_USER_ACCEPTED",
+  "user_feedback": "屏幕验收通过，下一个是什么",
+  "scope": "上部屏幕R04独立样件视觉验收；不等于A01或正式A02总成验收",
+  "model": "D:\\software\\blender\\projects\\models\\T41_upper_screen_sample_r04.blend",
+  "sha256": "fef329f946e7bd98569937838fdc0ff2006cee3fa2c31a72937e1943ad23c227",
+  "review_report": "reports/T41_upper_screen_sample_r04_final_review.json",
+  "review_page": "D:\\software\\blender\\projects\\renders\\T41_upper_screen_sample_r04\\T41_upper_screen_sample_r04_review.html",
+  "physical_1to1_verified": false,
+  "A01_accepted": false,
+  "A02_started": false,
+  "lock_policy": "保留已验收样件及渲染不覆盖；后续外壳返工使用独立副本并保持已验收上屏幕外观与安装位置，涉及接口变化需单独确认。",
+  "next": "返回A01主体外壳R07写实度返工，先对照原始照片确定外壳表面类别、边缘及接缝，再做局部材质与环境反射预览；A01独立验收通过后才可正式开始A02。"
+}
