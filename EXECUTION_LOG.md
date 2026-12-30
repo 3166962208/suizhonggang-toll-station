@@ -961,3 +961,14 @@ R20：对完整收费站场景开展短批次视觉审计，核对10条车道、
 - 证据：外壳材质仅以低幅度程序噪声驱动Bump和粗糙度变化；顶盖为无纹理简单白色材质；多块可见面板和门无倒角Modifier；14mm外壳边缘需重新按照片核定；四盏独立Area灯配暗色均匀World，缺少可信环境反射，白色高光仍需压制。详见 `reports/T41_A01_R06_realism_audit_20261230.json`（commit `8fede3bf80345ed582a2aa75b6cf3a0732465749`）。
 - R06模型和三张R06渲染全部保留，未覆盖、未重跑。R04–R06均保留；A01未验收/未锁定；A02未启动。
 - 当前断点 `A01_R06_REJECTED_REALISM_REWORK_REQUIRED`。下一步只做A01 R07：基于原始照片确认材质类别和边缘/接缝细节，重做表面微观响应及摄影环境反射；先做一张低分辨率Cycles look-dev预览，内部检查后再交李总，不立即执行三张高分辨率最终渲染。物理1:1仍未实测。
+
+
+## 2026-12-30 — 上部屏幕独立写实样件 R01/R02（不启动A02）
+
+- 李总授权只做一个屏幕，并明确要求安装在机器人上部屏幕位置，与真实机器人照片并排对照。按此建立窄范围任务 `T41_UPPER_SCREEN_SAMPLE_R01_PLAN.md`（commit `7641c8f541c040d41dd113becb7f00b982ca3e5a`）；样件不构成A02正式开工或A01验收通过。
+- 原始照片 `10_white_terminal_front.jpg`（1280×1707）显示上部横向显示屏、深色圆角边框、蓝灰LCD和“欢迎使用/自助缴费系统”及车辆图形。复用R06中已嵌入的同款UI图像，不另造内容。
+- 从R06另存 `models/T41_upper_screen_sample_r01.blend`（SHA-256 `ed85fb7400cbd40a5a8515aa2fd419d5c7034fc37911fe3695c6bcf24a1cb1ec`）。只修改上部屏幕surround/bezel/glass/UI四个对象；非目标机器人136个Mesh签名一致，下屏幕及其他车身几何未修改。玻璃厚度改为3mm，框体/显示比例按照片修正，框体材质改为深色聚合物，UI保留原图并补足16:9画幅。
+- R01实际Cycles预览：安装正面图Job `bff38d0efc57`退出0，900×1200/48 samples，SHA-256 `8d965eef3f956d745fe01fb773cb53f58e0f04d03f53794c8867929a3392f935`；屏幕近景Job `965a0684c367`退出0，1200×900/64 samples，SHA-256 `cc9e441848d465c3507e276ba1574f0784dbe1acf12f27884474a1bd5496aced`。内部检查判定R01高光和LCD亮度过强，显示内容被冲淡，不提交用户验收。
+- 已另存R02 `models/T41_upper_screen_sample_r02.blend`（SHA-256 `a6edae387ce3a8e7cb0c6e29d4363e8887d264731ac69e33c037c715fcb34b8f`），只调屏幕玻璃抗眩光粗糙度/透射、LCD改为纯发光材质并降低发光强度、降低摄影灯功率和曝光；不改几何。R02近景Cycles预览Job `7a6cb8c42c40`正在执行（1200×900/48 samples），待检查后再决定是否渲染整机安装状态图。
+- 脚本：`scripts/T41_upper_screen_sample_r01.py`、`scripts/T41_upper_screen_sample_render_r01.py`、`scripts/T41_upper_screen_sample_r02_tune.py`、`scripts/T41_upper_screen_sample_r02_render.py`。建模/渲染脚本和计划已同步GitHub；构建与调光报告见 `reports/T41_upper_screen_sample_r01_build.json`、`reports/T41_upper_screen_sample_r02_tuning.json`。
+- 门禁：R04/R05/R06不覆盖；A01仍未验收；A02未启动；不制作内部结构、不使用付费资产、不宣称物理1:1。
