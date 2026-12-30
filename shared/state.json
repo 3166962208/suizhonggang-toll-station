@@ -5,9 +5,9 @@
   "shared_channel": "github_public_repo",
   "execution_environment": "local_windows_workstation_mcp",
   "muse_status": "paused",
-  "current_batch": "A01_R07_UPPER_SCREEN_SAMPLE_R04_INSTALLED",
+  "current_batch": "A01_R07_UPPER_SCREEN_SAMPLE_R04_REVIEW",
   "last_completed_batch": "T41_ROBOT_ONLY_P08_REAR_SERVICE_PHOTO_REVIEW_R04_COMPLETE",
-  "status": "A01_R07_SCREEN_SAMPLE_R04_DETAIL_RUNNING",
+  "status": "A01_R07_UPPER_SCREEN_SAMPLE_R04_WAITING_LI_ACCEPTANCE",
   "current_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
   "model_size_bytes": 5369498,
   "model_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
@@ -21,7 +21,7 @@
     "blender_version": "5.3.1",
     "read_exit_code": 0
   },
-  "next_action": "R04近景对照已达到上屏幕样件提交用户评审的内部门槛；仅做安装正面Cycles图及独立高质量近景、实际检查后生成本地照片对照HTML。未获用户验收，不启动A02。",
+  "next_action": "等待李总通过本地原始照片对照HTML验收上部屏幕R04样件；未获明确验收不继续建模、不锁定A01、不启动A02。",
   "pending_muse_batch": {
     "id": "T38_r4d1",
     "status": "paused_not_verified_executed",
@@ -30,7 +30,7 @@
   },
   "note": "2026-12-30 中断恢复：R06候选模型、三张实际Cycles渲染及只读结构检查已核验；R04/R05保留不变。A01未锁定、用户未验收。仅完成有限的接口包围盒检查，非实测1:1或完整碰撞验证。此前历史字段仅供追溯，当前以a01_r06_recovery及next_action为准。",
   "current_script": null,
-  "local_job_id": "78af18ce5ca7",
+  "local_job_id": null,
   "local_render_result": {
     "status": "six_views_rendered_and_compared",
     "render_directory": "D:/software/blender/projects/renders/T41_robot_only",
@@ -4168,7 +4168,7 @@
     "plan_commit": "7641c8f541c040d41dd113becb7f00b982ca3e5a",
     "input_model": "D:/software/blender/projects/models/T41_white_terminal_standalone_A01_r06.blend",
     "input_sha256": "3447093c8e4090481cf6b4f59b88366ea3613511fe03e7cca71d0faf3b18a57b",
-    "status": "R04_DETAIL_RUNNING",
+    "status": "R04_WAITING_LI_ACCEPTANCE",
     "scope": "upper_screen_only_installed_in_robot_for_visual_sample",
     "user_authorized": true,
     "formal_A02_started": false,
@@ -4178,7 +4178,7 @@
       "R05",
       "R06"
     ],
-    "next": "R04近景对照已达到上屏幕样件提交用户评审的内部门槛；仅做安装正面Cycles图及独立高质量近景、实际检查后生成本地照片对照HTML。未获用户验收，不启动A02。",
+    "next": "等待李总通过本地原始照片对照HTML验收上部屏幕R04样件；未获明确验收不继续建模、不锁定A01、不启动A02。",
     "sample_model": "D:/software/blender/projects/models/T41_upper_screen_sample_r01.blend",
     "sample_model_sha256": "ed85fb7400cbd40a5a8515aa2fd419d5c7034fc37911fe3695c6bcf24a1cb1ec",
     "sample_model_bytes": 5396984,
@@ -4233,7 +4233,7 @@
     "R03_started": true,
     "recovery_report": "reports/T41_upper_screen_interruption_recovery_20261230.json",
     "recovery_report_commit": "2cbc9c93f8c02dfd70f5c90a2cb49c0fba7cc916",
-    "local_review_html_deployed": false,
+    "local_review_html_deployed": true,
     "R03_diagnostic_job": "cf03ba109b83",
     "R03_diagnostic_script": "scripts/T41_screen_r03_diagnostics.py",
     "R03_diagnostic_commit": "3830f388723edef5ceb3d9bb38eecdd631824465",
@@ -4392,9 +4392,66 @@
       "exit_code": 0
     },
     "R04_detail_job": "78af18ce5ca7",
-    "R04_final_visual_job": "97d40acc85d1",
+    "R04_final_visual_job": "9080e5959b72",
     "R04_review_page_script": "scripts/T41_screen_r04_review_page.py",
     "R04_review_page_script_commit": "6959c468a2ebad53401e5bc52d79e826ee45785b",
-    "R04_review_page_script_sha256": "beca48205f8f744866061f7f5e05b7a514e0c2a54301a99df024ac27becdb5e8"
+    "R04_review_page_script_sha256": "beca48205f8f744866061f7f5e05b7a514e0c2a54301a99df024ac27becdb5e8",
+    "R04_detail": {
+      "mode": "detail",
+      "engine": "CYCLES",
+      "device": "GPU",
+      "resolution": [
+        1200,
+        900
+      ],
+      "samples": 64,
+      "seconds": 136.88,
+      "path": "D:\\software\\blender\\projects\\renders\\T41_upper_screen_sample_r04\\r04_closeup_final.png",
+      "sha256": "1c60396180a2eb6d2b0083d1743b216eb81ff5bfca4f65115036449d68beb7c8",
+      "bytes": 1133990,
+      "model_unchanged": true,
+      "status": "RENDERED_PENDING_VISUAL_REVIEW",
+      "job_id": "78af18ce5ca7",
+      "exit_code": 0
+    },
+    "R04_final_visual_review": {
+      "job_id": "9080e5959b72",
+      "exit_code": 0,
+      "actual_images_viewed": true,
+      "previous_thumbnail_job": "97d40acc85d1",
+      "previous_thumbnail_output_truncated": true,
+      "findings": [
+        "Installed front shows upper screen in place on existing robot, no obvious mounting mismatch at thumbnail scale.",
+        "Final closeup shows slimmer squared bezel, legible centered UI, blue outer field and pale center, no obvious white veil.",
+        "Graphite tone, lower-left circular detail and exact UI graphic/colors differ from reference. Adjacent components not evaluated. No 1:1 measurements or user acceptance."
+      ],
+      "internal_submission_gate": "PASS"
+    },
+    "R04_review_page": {
+      "status": "LOCAL_HTML_CREATED",
+      "path": "D:\\software\\blender\\projects\\renders\\T41_upper_screen_sample_r04\\T41_upper_screen_sample_r04_review.html",
+      "sha256": "618ff96ea37152bf380fb6c5678cdbd85007941b616fe5d3e876a27f981fdf2b",
+      "bytes": 3651333,
+      "photo_sha256": "045796cdfc2ff6993dd4298dac3a0c2352a65f1cc09536623ed7b98586b4f6c0",
+      "installed_sha256": "b9a94eb712a1e3808f795a648760c54dba9990ae7d80aba4f60e96347012e428",
+      "detail_sha256": "1c60396180a2eb6d2b0083d1743b216eb81ff5bfca4f65115036449d68beb7c8",
+      "self_contained": true,
+      "A02_started": false,
+      "job_id": "e91c54e073f2",
+      "exit_code": 0
+    },
+    "R04_review_page_validation": {
+      "status": "PASS",
+      "html_sha256": "618ff96ea37152bf380fb6c5678cdbd85007941b616fe5d3e876a27f981fdf2b",
+      "bytes": 3651333,
+      "embedded_image_count": 4,
+      "embedded_hashes_match": true,
+      "blender_processes": 0,
+      "job_id": "0473a9965e16",
+      "exit_code": 0
+    },
+    "R04_final_review_report": "reports/T41_upper_screen_sample_r04_final_review.json",
+    "R04_final_review_commit": "798b40129f90e7a7cb960b3894430033e5e1d337",
+    "user_accepted": false
   }
 }
