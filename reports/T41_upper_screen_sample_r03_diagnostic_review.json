@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-30",
+  "status": "R03_OPTICAL_CORRECTION_RENDERED_REFERENCE_MATCH_PENDING",
+  "scope": "upper screen sample only",
+  "diagnostic": {
+    "job_id": "cf03ba109b83",
+    "exit_code": 0,
+    "resolution": [
+      400,
+      300
+    ],
+    "samples": 12,
+    "results": [
+      {
+        "name": "01_r02_control",
+        "sha256": "20c3c327a7d161d73099de2985f0170d43930d850a3eeb6f1794fe90229c0456",
+        "finding": "White reflection veil obscures display"
+      },
+      {
+        "name": "02_lcd_without_glass",
+        "sha256": "d36aa9d163f4bc5b186bfdd31df7a8b96c2276becb8987ed79409983d23bacdd",
+        "finding": "LCD readable"
+      },
+      {
+        "name": "03_glass_lcd_no_environment",
+        "sha256": "1464d75053a074474855a1188e9a0235676617c9be2514e772123188bf23e0a2",
+        "finding": "LCD readable through glass with environment disabled"
+      }
+    ],
+    "center_ray_order": [
+      "glass",
+      "LCD",
+      "front fascia"
+    ],
+    "conclusion": "Environment reflection/scattering is the main cause of the veil; central LCD is not blocked by opaque geometry."
+  },
+  "candidate": {
+    "model": "models/T41_upper_screen_sample_r03.blend",
+    "sha256": "7df2e7dc7eaa0d7996a9ef15b4b6cfd4060a466f5e05796e2d78929324ce6a7f",
+    "bytes": 5397833,
+    "job_id": "1c15e4a32a75",
+    "exit_code": 0,
+    "non_target_mesh_signatures_unchanged": 138,
+    "glass": {
+      "ior": 1.49,
+      "roughness": 0.025,
+      "transmission": 1
+    },
+    "lcd": {
+      "tint": [
+        0.63,
+        0.81,
+        1
+      ],
+      "emission": 0.32
+    },
+    "lighting": "Moved key/fill/strip lights away from central specular path, reduced world strength to 0.16",
+    "preview": {
+      "path": "renders/T41_upper_screen_sample_r03/r03_closeup_preview.png",
+      "sha256": "6e9c069f2d918e462547a61e36e666f0d9ace7711b322643b4843ef493ddbace",
+      "bytes": 546480,
+      "resolution": [
+        800,
+        600
+      ],
+      "samples": 32,
+      "seconds": 29.83
+    }
+  },
+  "visual_review": {
+    "comparison_job": "74dc50eb1702",
+    "finding": "Actual side-by-side photo and R03 preview inspected: white veil substantially removed and text readable. Original screen has a squarer, slimmer, muted dark frame and a blue outer LCD background with pale centered panel and smaller text. Candidate has thicker rounded dark surround and exaggerated bold UI text/vehicle graphic. Optical defect improved, but overall reference matching not yet qualified.",
+    "internal_acceptance": false
+  },
+  "blocker": "Workstation MCP timed out during a further reference crop request; subsequent list_jobs returned UNAVAILABLE Connection failed. No further model write or render was requested. Current activity cannot be reverified after disconnect.",
+  "next": "After reconnect, check existing jobs/files, preserve R03. Refine upper-screen frame and LCD artwork according to actual photo, retaining corrected glass. Use unique next revision directory; inspect one small close-up before installation front rendering and local HTML. No A02.",
+  "acceptance": {
+    "A01": false,
+    "A02_started": false,
+    "user_visual_acceptance": false
+  },
+  "baseline_policy": "R04–R06 and sample R01/R02 not overwritten; R03 is new. Historical R01 close-up overwrite already recorded in previous recovery."
+}
